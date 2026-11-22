@@ -1,0 +1,34 @@
+%abc-2.1
+%
+% Cecilijo, svijetlog raja si kras – napjev i dvije kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 523, br. 10
+% („Sv. Ceciliji.”, „Spjevala S. Marija Salezija.”, „S. Marija
+% Tarzicija Fosić.”). Prepisan je gornji glas četveroglasnog stavka.
+% Svaki redak počinje predtaktom pa takt prelazi preko granice retka.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Cecilijo, svijetlog raja si kras
+M:C
+L:1/4
+Q:1/4=80
+K:F
+% --- 1. stih
+A | c3/2 B/2 A2 | (d c) (B A) | G2 F G | !fermata!A2 z
+w: Ce-ci-li-jo, svijet_ log_ ra-ja si kras,
+w: O dje-vi-ce sve_ ta,_ u-zo-re naš,
+% --- 2. stih
+D | F2 G A | (d c) (=B A) | (^G e) d d | !fermata!c2 z
+w: ko di-vo-tna him_ na_ ži_ vot bje tvoj.
+w: od Sve-viš-njeg dar_ nam_ pri_ ba-vi taj,
+% --- 3. stih
+C | A2 G F | (c B) (A G) | (F E) F G | !fermata!A2 z
+w: A pre-bije-li li_ ljan_ iz_ sr-ca tvog
+w: da ži-vot naš bu_ de_ za_ Bo-ga pjev,
+% --- 4. stih
+F | (d c) B A | (c B) (A G) | (F B) A G | !fermata!F2 z |]
+w: baš za_ se je hti_ o_ ve_ li-ki Bog.
+w: da pro_ si-ne u_ njem_ kre_ po-sti sijev.

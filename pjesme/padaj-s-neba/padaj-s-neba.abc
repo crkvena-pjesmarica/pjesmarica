@@ -1,0 +1,61 @@
+%abc-2.1
+%
+% Padaj s neba – pjevačka melodija i šest kitica.
+%
+% Napjev: Hrvatski crkveni kantual, Zagreb 1934., str. 197–198, br. 7
+% (gornji glas četveroglasnog stavka; uz naslov stoji „Vallinger.”).
+% Kitice 1, 2, 4, 5 i 6 prema Kantualu (pod notama 1. kitica, ostale ispod
+% notnog zapisa s oznakama „Na Slavu”, „Na vjerovanje”, „Na prikazanje”,
+% „Na Svet”). 3. kitica („Uzraduj se, srce moje”) nije u Kantualu; potvrđena je
+% u Božjem djetetu (1959., str. 234, „Slava b)”) i Kruhu nebeskom (1961.,
+% str. 376), a ista je i u Malom misalu (2020., A9).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Kako je zapis složen (vidi i zdravo-djevo.abc):
+% - Svaki glazbeni redak je jedan stih; ispod njega po jedan w: redak za svaku kiticu.
+% - Zadnji stih se ponavlja (|: … :|). U 1. volti pjevaju se zadnji slog stiha
+%   i dva sloga koja vode u ponavljanje (u 1. kitici „spas, u taj”), u 2. volti
+%   samo zadnji slog („spas.”).
+% - „_” produljuje slog na sljedeću notu (luk u izvorniku), „~” spaja riječi u
+%   jedan slog („s~ne-ba”), a dvoglas „ije” je jedan slog („svije-ta”).
+%
+% U izvorniku je oznaka tempa „Umjereno”; Q: je izbor za učenje.
+%
+X:7
+T:Padaj s neba
+M:3/4
+L:1/8
+Q:1/4=96
+K:D
+% --- 1. stih (predtakt i taktovi 1–4)
+DF | E2D2 FA | G2F2 FG | A2A2 GF | E2 z2
+w: Pa-daj s~ne-ba, ro-so sve-ta, pa-daj s~raj-ske vi-si-ne!
+w: Već se bli-ži vrije-me bla-go, već se bli-ži o-naj čas,
+w: Uz-ra-duj se, sr-ce mo-je, sve-tom, či-stom ra-do-sti
+w: Svije-tlo Bo-žje, da-ru lije-pi si-đi s~Bo-žjeg kri-la dol',
+w: Sve na svije-tu, Bo-že bla-gi, da-re Ti pri-ka-zu-je,
+w: Slo-ži glas svoj, du-šo mo-ja, sa ne-be-skim če-ta-ma,
+% --- 2. stih (taktovi 4–8)
+DF | E2D2 FA | G2F2 FG | A2A2 GF | E2 z2
+w: Va-pi-ja-hu sta-rog svije-ta du-še či-ste pra-ve-dne.
+w: Kad će i-zić sun-ce dra-go, sva-nut sve-mu svije-tu spas.
+w: jer u-sli-ši mol-be tvo-je O-tac vječ-ne mi-lo-sti.
+w: Um pro-svije-tli, vo-lju krije-pi, lije-či du-še teš-ku bol.
+w: Pri-mi i taj dar pre-dra-gi, ko-ji puk Tvoj žr-tvu-je:
+w: Pje-vaj-te Mu, u-sta mo-ja, ko-ji je nad zvije-zda-ma!
+% --- 3. stih (taktovi 8–12); zadnja dva sloga vode u ponavljanje
+FG | A2A2 BB | (AG) F2 EF | G2G2 AA | (GF) E2 DA,
+w: O-tvo-ri se, zem-ljo mi-_la, da iz plod-nog tvo-ga kri-_la u taj
+w: Sva-ni, da-ne, i noć skra-_ti, si-ni sun-ce, i po-vra-_ti Bo-gu
+w: Već je bli-zu o-noj no-_ći u ko-joj će na svijet do-_ći Spa-si-
+w: Ja-či u nas vje-ru sve-_tu, ko-ju I-sus do-nije svije-_tu, Sva-ki
+w: Pod pri-li-kom kru-ha, vi-_na, krv i tije-lo Tvo-ga Si-_na, Ne-iz-
+w: Sve, što bije-še i sve, što_ je, sve je pu-no sla-ve Tvo-_je, Sve Te
+% --- 4. stih (taktovi 13–17), ponavlja se; 1. i 2. volta
+|: D2E2 FE | (F2G2) AA | B2 (AG) FE |1 D2 z2 DA, :|2 D2 z4 |]
+w: sre-tan bla-žen čas_ sve-mu svije-tu_ ni-kne spas, u taj spas.
+w: čast na vi-si-ni,_ svije-tu mir na_ ni-zi-ni! Bo-gu ni!
+w: telj i Gos-pod tvoj_ da iz-ba-vi_ na-rod svoj! Spa-si- svoj!
+w: da to dje-lu-je,_ što u sr-cu_ vje-ru-je. Sva-ki je.
+w: mjer-ne cije-ne dar,_ stav-lja Te-bi_ na ol-tar. Ne-iz- tar.
+w: di-či i sla-vi,_ O-če vječ-ne_ lju-ba-vi! Sve Te vi!

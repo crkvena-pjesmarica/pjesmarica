@@ -1,0 +1,78 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>U se vrijeme godišta – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="U se vrijeme godišta – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 230, br. 6).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>U se vrijeme godišta</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/u-se-vrijeme-godista.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 230, br. 6 (sken: <a href="https://archive.org/details/KantualA4/page/n254/mode/1up">str. 230</a>)</dd>
+          <dt>Kitice 1–14</dt><dd>Mali misal 2020., B13, str. 220; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.</dd>
+          <dt>Kitice 15–21</dt><dd>Mali misal 2020., B13, str. 221; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.</dd>
+          <dt>Napjev</dt><dd>Pučki napjev; u Kantualu („U to vrijeme godišta.”, str. 230) podrijetlo nije navedeno, a Pjevajte Gospodu (2010., br. 410) ga označuje kao dalmatinski.</dd>
+          <dt>Harmonizacija</dt><dd>O. Anselmo Canjuga („Harm. O. Anselmo Canjuga.”, str. 230). Četveroglasni stavak ovdje nije preuzet.</dd>
+          <dt>Riječi</dt><dd>Pučka pjesma; autor nije naveden. 21 kitica, potvrđeno u Božjem djetetu (1959.), str. 241–243, i Kruhu nebeskom (1961.), str. 394–395, br. XXX („U se vrime godišta”). <a href="https://archive.org/download/bozje_dijete_molitvenik_1959-frano_kovacevic/bozje_dijete_molitvenik_1959-frano_kovacevic.pdf#page=121">Božje dijete 1959.</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu (2010.), br. 410, str. 351 („U to vrijeme godišta”, Dalmacija, harm. A. Klobučar). Zapis je u F-duru, veliku tercu niže; intervali i ritam jednaki su u svih 16 taktova, a drugi dio se i ondje ponavlja. <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=351">Pjevajte Gospodu, str. 351</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.</li>
+          <li>Napjev je iz Kantuala, a riječi su iz Malog misala. Kantual pod tim napjevom ima kraći tekst od četiri kitice: „U to vrijeme godišta, mir se svijetu naviješta, porođenjem Djetešca, kom je majka Djevica”, zatim „Anđeli se javili”, „Djeva Sina rodila” i „A mi Kristu hvalimo”. Isti tekst i napjev donosi Pjevajte Gospodu (br. 410). Kruh nebeski (1961.) ima obje pjesme: „U se vrime godišta” (br. XXX, 21 kitica) i „U to vrijeme godišta” (br. XXXI, 4 kitice).</li>
+          <li>Pjevajte Gospodu donosi 21 kiticu „U se vrijeme godišta” uz druge, područne napjeve (br. 411 i 415–418). Ovdje se pjeva na Kantualov napjev, kojemu odgovara broj slogova (7 + 7 + 7 + 7).</li>
+          <li>Drugi dio kitice (3. i 4. stih) ponavlja se s istim riječima, kao u Malom misalu (|: :|) i u Kantualu.</li>
+          <li>Razlike u tekstu: 14. kitica u Malom misalu počinje „Anđel priđe nebeski”, a u Božjem djetetu 1959. i Kruhu nebeskom 1961. „Duh doleti nebeski”. U 5. kitici Božje dijete ima „Od njeg milost primahu”, a Kruh nebeski i Mali misal „U njeg milost prošahu”. Kruh nebeski tiska tekst ikavski („vrime”, „pivaše”). Ovdje je zadržan tekst Malog misala; 10. i 17. kitica u svim su izvorima jednake.</li>
+          <li>Slogovi: „anđeoske” se pjeva u tri sloga (an-đeo-ske), u 9. kitici „Oci u” spaja se u dva sloga (O-ci u), a dvoglas „ije” pjeva se kao jedan slog. 3. kitica („a kršćane oslobodi”) ima osam slogova, pa se prve dvije note 3. stiha, koje su inače pod lukom, pjevaju na „a krš-”.</li>
+          <li>Oznaka tempa u izvorniku: „Allegretto”. Snimka je izrađena u tempu od 116 četvrtinki u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="u-se-vrijeme-godista.abc">u-se-vrijeme-godista.abc</a>. Snimka: <a href="zvuk/u-se-vrijeme-godista.mp3">u-se-vrijeme-godista.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

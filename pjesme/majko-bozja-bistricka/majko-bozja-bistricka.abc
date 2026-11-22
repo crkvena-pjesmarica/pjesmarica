@@ -1,0 +1,41 @@
+%abc-2.1
+%
+% Majko Božja Bistrička – hodočasnička pjesma, dvije kitice s dva pripjeva.
+%
+% Napjev i tekst: Pjevajte Gospodu pjesmu novu, Zagreb 2010., br. 784,
+% str. 695–696, harm. A. Klobučar (gornji glas). Ponavljanja su ispisana.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Majko Božja Bistrička
+M:4/4
+L:1/4
+Q:1/4=100
+K:C
+% --- kitica (dvaput)
+E E G E | D G F2 | E E G E | D3 z |
+w: Maj-ko Bo-žja Bi-strič-ka, mo-li se za nas.
+w: Maj-ko Bo-žja Bi-strič-ka, mo-li se za nas.
+E E G E | D G F2 | E E G E | D3 z ||
+w: Mi smo Tvo-ji pu-tni-ci, bla-go-slo-vi nas.
+w: S~To-bom nam se ra-sta-ti ža-lo-stan je čas.
+% --- pripjev I
+"^Pripjev"G A G F | E A G2 | G A G F | E A G2 |
+w: Mi Ti ru-ke pru-ža-mo, sr-cem Te po-zdrav-lja-mo:
+w: Mi Ti ru-ke pru-ža-mo, sr-cem Te po-zdrav-lja-mo:
+A A2 z | G G2 z | F F G F | E3 z |
+w: zdra-vo, zdra-vo, zdra-vo, Ma-ri-jo!
+w: zbo-gom, zbo-gom, zbo-gom, Ma-ri-jo!
+A A2 z | G G2 z | F F G F | E3 z ||
+w: zdra-vo, zdra-vo, zdra-vo, Ma-ri-jo!
+w: zbo-gom, zbo-gom, zbo-gom, Ma-ri-jo!
+% --- pripjev II
+[M:2/4] G2 |[M:4/4] c c B B |[M:6/4] (AG) F2 !breath!G2 |[M:4/4] B B A A |[M:6/4] G3 z E2 |
+w: U-mno-ži na-šu vje_ ru, u-čvr-sti u-fa-nje, po-
+w: U-mno-ži na-šu vje_ ru, u-čvr-sti u-fa-nje, ras-
+[M:4/4] A A G G | F E D2 | B A G F | E3 z |]
+w: vra-ti, mi-la Maj-či-ce, i-zgu-blje-ne sve.
+w: plam-ti, mi-la Maj-či-ce, lju-bav-lju nas sve.
+

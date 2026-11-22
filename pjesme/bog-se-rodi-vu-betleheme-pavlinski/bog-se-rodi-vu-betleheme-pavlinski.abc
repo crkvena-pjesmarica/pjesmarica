@@ -1,0 +1,91 @@
+%abc-2.1
+%
+% Bog se rodi vu Betleheme (Pavlinski zbornik) – kajkavska inačica, 15 dvostiha.
+%
+% Napjev: Pavlinski zbornik (1644.), fol. 102r, „Eadem [Dete se rodi vu
+% Betleheme]”, jedan od triju napjeva na koje zbornik upućuje za pjesmu
+% „Bog se rodi vu Betleheme”. Suvremeni prijepis prema stranici Hrvatskoga
+% katoličkog sveučilišta (Virtualni svitak, A. Štuban). Ključ C na četiri crte
+% prenesen je u violinski s osmicom; ovdje je napisana ta visina.
+% Riječi: kajkavska popijevka „Bog se rodi vu Betleheme” (isti izvor).
+% Podloga riječi napjevu je urednička: zbornik daje samo uputu na napjev.
+% Pravilo podloge opisano je u pjesma.json.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Bog se rodi vu Betleheme (Pavlinski zbornik)
+M:none
+L:1/4
+Q:1/4=112
+K:Gdor
+% --- 1. stih
+G G G A2 A B2 G G F2 |
+w: Bog se ro-di vu Be-tle-he-me,
+w: Tu_ pa-sti-ri bli-zu sta-hu,
+w: Svet-_lost Bo-žja na nih pri-de,
+w: Je-_den an-gel k~nim po-te-če
+w: „Po-_te-če-te k~Be-tle-he-mu,
+w: Vam se je ro-dil Go-spon de-nes,
+w: Pa-_sti-ri se zgo-vo-ri-še,
+w: „Po-_gle-daj-mo Bo-žja gra-da,
+w: O-_ni ta-mo do-te-ko-še,
+w: De-_va si-na po-vi-ja-še
+w: Vo-_lek zi-mu od-ga-na-še,
+w: O,_ Je-žu-še, Bo-žji si-nu,
+w: Ti_ si pri-šel z~ne-bes do-le,
+w: Re-_či nam se smi-lu-va-ti
+w: kam_ nas vči-ni do-pe-la-ti
+% --- ponovljen kraj 1. stiha
+F B2 c B A2 B2 |
+w: ro-di v~Be-tle-he-me,
+w: bli-_zu_ sta-hu,
+w: Bo-žja na nih pri-de,
+w: an-gel k~nim po-te-če
+w: k~Be-_tle-_he-mu,
+w: ro-dil Go-spon de-nes,
+w: se_ zgo-vo-ri-še,
+w: Bo-_žja_ gra-da,
+w: ta-mo do-te-ko-še,
+w: si-na po-vi-ja-še
+w: zi-mu od-ga-na-še,
+w: Bo-_žji_ si-nu,
+w: pri-šel z~ne-bes do-le,
+w: nam se smi-lu-va-ti
+w: vči-ni do-pe-la-ti
+% --- 2. stih
+c B B2 B B A2 A G2 F G2 |
+w: vra-gu si-lu on po-_lo-mi._
+w: pri ov-či-cah, i ne_ spa-hu._
+w: pre-ko-noč-na tma o-_di-de._
+w: i pa-sti-rom ta-ko_ re-če:_
+w: še-tuj-te k~Bo-žje-mu_ do-mu._
+w: ki je pri-šel za vas_ z~ne-bes.”_
+w: jed-nem gla-som vsi re-_ko-še:_
+w: poz-dra-ve-mo kra-la_ mla-da!”_
+w: ču-do ve-li-ko naj-_do-še._
+w: i sen-ce mu pro-sti-_ra-še._
+w: a lu-di ga ne spo-_zna-še!_
+w: spa-si, du-ša da ne_ zgi-nu!_
+w: za nas ter-pet vno-ge_ bo-li._
+w: i raj ne-be-ski nam_ da-ti,_
+w: O-tec, Sin i_ Duh Sve-_ti!_
+% --- 2. stih ponovljen
+G G F2 G G A2 B G2 F G4 |]
+w: vra-gu si-lu on po-_lo-mi._
+w: pri ov-či-cah, i ne_ spa-hu._
+w: pre-ko-noč-na tma o-_di-de._
+w: i pa-sti-rom ta-ko_ re-če:_
+w: še-tuj-te k~Bo-žje-mu_ do-mu._
+w: ki je pri-šel za vas_ z~ne-bes.”_
+w: jed-nem gla-som vsi re-_ko-še:_
+w: poz-dra-ve-mo kra-la_ mla-da!”_
+w: ču-do ve-li-ko naj-_do-še._
+w: i sen-ce mu pro-sti-_ra-še._
+w: a lu-di ga ne spo-_zna-še!_
+w: spa-si, du-ša da ne_ zgi-nu!_
+w: za nas ter-pet vno-ge_ bo-li._
+w: i raj ne-be-ski nam_ da-ti,_
+w: O-tec, Sin i Duh Sve-ti! A-men._
+

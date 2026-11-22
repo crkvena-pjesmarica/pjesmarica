@@ -1,0 +1,54 @@
+%abc-2.1
+%
+% Poslan bi anđel Gabrijel – pjevačka melodija i šest kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 193–194, br. 3
+% („Cithara Octochorda 1701.”, „Harm. Franjo Dugan.”). Prepisan je gornji
+% glas četveroglasnog stavka. Pod notama je 1. kitica; kitice 2–6 otisnute
+% su ispod nota (str. 194). Izvor, osobe i napomene: pjesma.json.
+%
+% Pravila zapisa kao u zdravo-djevo.abc. Kitice nemaju jednak broj slogova:
+% gdje 4. stih ima osam slogova (1. kitica ima devet), predzadnji slog pjeva se
+% na tri note (a–g–a); u 1. stihu 6. kitice (devet slogova) dvije note pod
+% lukom u 2. taktu pjevaju se na dva sloga.
+%
+% Oznaka tempa u izvorniku: „Lagano”; Q: je izbor za učenje.
+%
+X:3
+T:Poslan bi anđel Gabrijel
+M:3/4
+L:1/8
+Q:1/4=88
+K:G
+% --- 1. stih (taktovi 1–4)
+G2 B2 B2 | (B2 c2) d2 | c4 c2 | B6 |
+w: Po-slan bi an-_đel Ga-bri-jel
+w: Kad Ma-ri-ji_ on do-te-če,
+w: Ve-se-lje sad_ će po-če-ti,
+w: Si-na ćeš ti_ po-ro-di-ti,
+w: Oj kr-šća-ni_ svi-ko-li-ci,
+w: Oj zdra-vo, Dje-vo i-za-bra-na,
+% --- 2. stih (taktovi 5–8)
+G2 B2 B2 | (B2 c2) d2 | c4 c2 | B6 |
+w: od Bo-ga u_ grad Na-za-ret
+w: Po-ni-zno joj_ o-vo re-če:
+w: Si-na ćeš Bo-_žjeg za-če-ti,
+w: I-sus će se_ na-zi-va-ti,
+w: Za-hva-li-mo_ toj Dje-vi-ci!
+w: Od svi-ju sve-_tih što-va-na,
+% --- 3. stih (taktovi 9–12)
+B2 A2 B2 | c4 c2 | (B2 A2) B2 | A6 |
+w: k~je-dnoj po-ni-znoj Dje-_vi-ci,
+w: Oj zdra-vo pu-na mi-_lo-sti,
+w: Bog Duh će Sve-ti s~to-_bom bit
+w: A plod Tvoj bit će Bo-_žji Sin
+w: Lije-po je svi u-pro-_si-mo,
+w: Gre-šni-ma bud mi-lo-_sti-va,
+% --- 4. stih (taktovi 13–16)
+D2 E2 F2 | G4 B2 | B2 (AG) A2 | G6 |]
+w: i k~pra-voj Bo-žjoj slu-žbe-_ni-ci.
+w: Dje-vi-ce, kru-no sve-to-__sti.
+w: I o-ve rije-či is-pu-__nit.
+w: I pra-vi Bog i Go-spo-__din.
+w: S~an-đe-lom je poz-dra-vi-__mo:
+w: Maj-ka nam sveđ do-bro-sti-__va!

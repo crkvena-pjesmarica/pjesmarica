@@ -1,0 +1,89 @@
+%abc-2.1
+%
+% Svemožni Bože – napjev i četiri kitice.
+%
+% Izvor: Hosanna (S. Hadrović), Zagreb 1911., str. 193–194, br. 6
+% („Svemožni Bože.”), jednoglasno. Posljednji stih s dodatkom „o Oče naš!”
+% ponavlja se, kako je ispisano u izvoru.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (tempo u izvoru nije naveden).
+%
+X:1
+T:Svemožni Bože
+M:3/4
+L:1/4
+Q:1/4=104
+K:D
+% --- 1. redak
+D F A | d c z |
+w: Sve-mo-žni Bo-že,
+w: Pri-mi od svo-ga
+w: Daj nam po-dije-li,
+w: Za mu-ke Si-na
+% --- 2. redak
+d c B | B A z |
+w: mi-lo-sti vre-lo,
+w: skru-še-nog pu-ka
+w: O-če naš bla-gi,
+w: pre-te-ške Tvo-ga,
+% --- 3. redak
+D F D | B A z |
+w: iz di-ke svo-je
+w: tu žr-tvu či-stu,
+w: da pre-stav grije-hom
+w: u-sli-ši, O-če,
+% --- 4. redak
+E G C | D2 z |
+w: po-gle-daj nas.
+w: spo-men pre-svet
+w: Te vrije-đa-ti,
+w: Ti bije-dne nas:
+% --- 5. redak
+D F A | d c z |
+w: Po-gle-daj žr-tvu:
+w: tr-plje-nih za nas
+w: bu-de-mo Te-bi
+w: na-kon ži-vo-ta
+% --- 6. redak
+d c B | B A z |
+w: Krv sve-tu, Tije-lo,
+w: pre-gor-kih mu-ka,
+w: mi-li i dra-gi,
+w: ze-malj-skog to-ga
+% --- 7. redak
+D F D | B A z |
+w: što žr-tvu-je-mo
+w: što ih pod-ne-se
+w: vijek vjer-na dje-ca,
+w: daj ra-dost vje-čnu
+% --- 8. redak
+E G C | D2 z |
+w: mi za svoj spas,
+w: Spa-si-telj naš,
+w: Ti O-tac naš,
+w: skru-še-ni-ma,
+% --- 9. redak
+A E G | F2 z |
+w: mi za svoj spas,
+w: Spa-si-telj naš,
+w: Ti O-tac naš,
+w: skru-še-ni-ma,
+% --- 10. redak
+A A A | A2 z |
+w: o O-če naš!
+w: o O-če naš!
+w: o O-če naš!
+w: o O-če naš!
+% --- 11. redak
+A E G | F2 z |
+w: mi za svoj spas,
+w: Spa-si-telj naš,
+w: Ti O-tac naš,
+w: skru-še-ni-ma,
+% --- 12. redak
+A B c | d3 |]
+w: o O-če naš!
+w: o O-če naš!
+w: o O-če naš!
+w: o O-če naš!

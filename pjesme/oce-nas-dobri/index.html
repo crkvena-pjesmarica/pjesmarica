@@ -1,0 +1,74 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Oče naš dobri – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Oče naš dobri – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 113, br. 2).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Oče naš dobri</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/oce-nas-dobri.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 113, br. 2 (sken: <a href="https://archive.org/details/KantualA4/page/n137/mode/1up">str. 113</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Kantual 1934., str. 113</dd>
+          <dt>Napjev</dt><dd>Cithara octochorda 1701. („(Cithara octochorda g. 1701.)”), harm. Franjo Dugan (Kantual, str. 113). Autor riječi nije naveden.</dd>
+          <dt>Kitice</dt><dd>Anđeosko cvijeće (1938.), Božje dijete (1959.) i Mali misal (2020.), R13, imaju iste tri kitice. <a href="https://archive.org/download/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/aneosko%20cvijece%20crkvena%20pjesmarica%201938%20-%20franjo%20perse.pdf#page=15">Anđeosko cvijeće 1938.</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu (2010.), br. 224, str. 204 („Oče naš dobri”, Cithara octochorda, harm. F. Dugan), u Es-duru, cijeli ton niže. Mjera, ritam i slijed tonova jednaki su u svih 14 taktova; ondje je dodan orguljski uvod. <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=204">Pjevajte Gospodu, str. 204</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.</li>
+          <li>Kitice su sapfičke: tri stiha od jedanaest slogova i jedan od pet.</li>
+          <li>Kantual osobne zamjenice za Boga piše malim slovom („u te”, „tvoji”, „od tebe”); ovdje su velikim slovom, kao u Malom misalu. Mali misal ima „boštvu” (Kantual „Boštvu”).</li>
+          <li>Riječ „svijetu” pjeva se dvosložno (svije-tu).</li>
+          <li>Oznaka tempa u izvorniku: „Andante”. Snimka je izrađena u tempu od 84 četvrtinke u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="oce-nas-dobri.abc">oce-nas-dobri.abc</a>. Snimka: <a href="zvuk/oce-nas-dobri.mp3">oce-nas-dobri.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

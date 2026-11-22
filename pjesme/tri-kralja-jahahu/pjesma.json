@@ -1,0 +1,120 @@
+{
+  "naslov": "Tri kralja jahahu",
+  "pocetniStih": "Tri kralja jahahu s onih sunčanih stran",
+  "teme": [
+    "Bogojavljenje"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "254",
+    "broj": 1,
+    "skenovi": [
+      {
+        "oznaka": "str. 254",
+        "poveznica": "https://archive.org/details/KantualA4/page/n278/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Pučka pjesma; uz naslov u Kantualu stoji „Istarska.” (str. 254). Autor nije naveden."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”, str. 254). Četveroglasni stavak ovdje nije preuzet."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 254 (pod notama)",
+      "tekst": [
+        "Tri kralja jahahu",
+        "S onih sunčanih stran,",
+        "Tri dara nošahu:",
+        "Mir, zlato, tamijan."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 254",
+      "tekst": [
+        "Tri kralja dođoše",
+        "Pred grad Jerusolim",
+        "Pitajuć za mjesto,",
+        "Gdje se rodi Isus."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 254",
+      "tekst": [
+        "U palači stojeć’",
+        "Odgovori Irud:",
+        "Naći Ga ne ćete,",
+        "Zalud je sav vaš trud."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 254",
+      "tekst": [
+        "Ako Ga nađete,",
+        "Natrag se vratite",
+        "I meni Irudu",
+        "Glase donesite."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 254",
+      "tekst": [
+        "Irude prehudi,",
+        "Irude prekruti,",
+        "Krista hoćeš ubit’ —",
+        "To nam srce sluti."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 254",
+      "tekst": [
+        "Al im od anđela",
+        "U snu nauk je dan,",
+        "Neka dalje krenu",
+        "Iskati drugi stan."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 254",
+      "tekst": [
+        "Sjutradan pođoše,",
+        "Irud nije znao,",
+        "Pravi put nađoše,",
+        "Bog im pomagao."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 254",
+      "tekst": [
+        "Mariji rekoše:",
+        "Zdravo, oj Djevice,",
+        "Zdravo, oj Majčice,",
+        "Nebeska Kraljice."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 254",
+      "tekst": [
+        "Isus digne ruke:",
+        "Drago im hvaljaše,",
+        "I nebeske dvore",
+        "Njima obećaše."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "U Kantualu je pod notama 1. kitica; kitice 2–9 otisnute su ispod nota. Drugi dio kitice ponavlja se.",
+    "Napjev počinje predtaktom („Tri”); i drugi dio počinje predtaktom.",
+    "Mali misal (2020., B10) donosi istih devet kitica s pravopisnim razlikama (npr. „Jeruzalem”, „Sutradan”). Ovdje je zadržan tekst Kantuala.",
+    "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 104 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

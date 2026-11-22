@@ -1,0 +1,92 @@
+{
+  "naslov": "Kakvo čudo",
+  "pocetniStih": "Kakvo čudo dogodi se noćas gradu Betlemu",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah",
+    "mjesto": "Budim",
+    "godina": 1850,
+    "stranice": "41",
+    "broj": "III",
+    "skenovi": [
+      {
+        "oznaka": "str. 41",
+        "poveznica": "https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n59/mode/1up"
+      },
+      {
+        "oznaka": "kitice: Vinac 1852., str. 50–51",
+        "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n75/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Pisma III. Božićna u Jaićevim Napivima (1850.), dvoglasno s pratnjom orgulja. Autor nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Vinac bogoljubnih pisamah (1852.), str. 50–51, Pisma III, ima pet kitica.",
+      "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n76/mode/1up",
+      "oznakaPoveznice": "Vinac 1852., str. 51"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Jaić 1850., str. 41 (pod notama: 1. i 2. stih te 3. i 4. stih); Vinac 1852., str. 50",
+      "tekst": [
+        "Kakvo čudo dogodi se noćas gradu Betlemu!",
+        "Bog i čovik porodi se, slava Bogu višnjemu!",
+        "A mir ljudma dobre volje svi Anđeli pivaše,",
+        "prosvitli se tavno polje, sva nebesa sivaše."
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 50",
+      "tekst": [
+        "Što pastiri kad vidiše, kakvoj' čudo rekoše!",
+        "Hitro stado povedoše, ter gradu potekoše,",
+        "i najdoše u štalici novog Kralja rođenog,",
+        "ležećega na slamici, svog Mesiju priželjnog."
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 50",
+      "tekst": [
+        "Svi se skupa začudiše gledeć milo Ditešce,",
+        "ponizno se pokloniše, jer Otajstvo vidiše;",
+        "suze rone od veselja, jer je Isus svih želja!",
+        "Ponizno se njem' klanjaju, jer i Boga spoznaju."
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 51",
+      "tekst": [
+        "O Isuse! o Ufanje! Ti se za nas uputi:",
+        "Ti si pravo Božje Janje, od grihah nas otkupi;",
+        "čin' da srdca naša gore ognjem tvoje ljubavi,",
+        "o sjajnosti vične zore, sve nas od zla izbavi."
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 51",
+      "tekst": [
+        "Slava Bogu na visini, koi tvori sva ova;",
+        "da po Sinku nas posini i grišne pomilova.",
+        "Slava Bogu i Čoviku, koi nas grišne pohodi:",
+        "slava Duhu u svem viku: Isus nam se porodi!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji glas Jaićeva dvoglasnog zapisa; drugi glas, pratnja i orguljski uvod nisu prepisani.",
+    "Jaić prvi dio bilježi s ponavljanjem: pjeva se dvaput, s 1. i 2. stihom kitice. Drugi dio pjeva se jednom, a posljednji se poluredak ponavlja s drugim završetkom. Ovdje je ponavljanje prvog dijela ispisano.",
+    "Na kraju prvog dijela („Bet-le-mu!”) i na kraju 8. stiha („si-va-še,”) Jaić ima koronu. Na „le” u „Bet-le-mu” je cis.",
+    "Kitice su prepisane iz Vinca (1852.) u suvremeni pravopis, uz zadržane ikavske i starije oblike („čovik”, „pivaše”, „prosvitli”, „Ditešce”, „grihah”, „vične”, „viku”, „koi”). Vinac piše „Bethlemu”, „Angjeli”, „rodjenog”, „Mesiu”, „odkupi”, „sèrdca” i spojeno „porodise”, „Svise”, „Poniznose”, „Isusnamse”; ovdje je „Betlemu”, „Anđeli”, „rođenog”, „Mesiju”, „otkupi”, „srdca” i rastavljeno.",
+    "U 5. kitici „koi” se u 1. retku pjeva kao dva sloga (ko-i), a u 3. retku kao jedan.",
+    "„Anđeli” se pjeva s tri sloga (An-đe-li), kao kod Jaića („An-gje-li”).",
+    "Oznaka tempa u izvorniku („Moderato”) stoji uz orguljski uvod. Snimka je izrađena u tempu od 80 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

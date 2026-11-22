@@ -1,0 +1,78 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Vi krasne zvijezde – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Vi krasne zvijezde – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 517–518, br. 6).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Vi krasne zvijezde</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/vi-krasne-zvijezde.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 517–518, br. 6 (sken: <a href="https://archive.org/details/KantualA4/page/n541/mode/1up">str. 517</a>, <a href="https://archive.org/details/KantualA4/page/n542/mode/1up">str. 518</a>)</dd>
+          <dt>1. kitica</dt><dd>Kantual 1934., str. 517–518</dd>
+          <dt>Kitice 2–7</dt><dd>Kantual 1934., str. 518</dd>
+          <dt>Napjev</dt><dd>Rudolf Taclik („Sv. Ćirilu i Metodiju.”, Kantual, str. 517).</dd>
+          <dt>Tekst</dt><dd>Prepjev himna „Lux o decora” (Milan Pavelić, prema Kantualu).</dd>
+          <dt>Kitice</dt><dd>Anđeosko cvijeće (1938.), br. 221, ima istih sedam kitica. <a href="https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n92/mode/1up">Anđeosko cvijeće, str. 171</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu (2010.), br. 649, str. 546 („Vi krasne zvijezde”, R. Taclik), polustepen niže (C-dur), u mjeri 4/2 s istim notnim vrijednostima. Slijed tonova, ritam i lukovi jednaki su u svih 16 taktova; ondje je svih sedam kitica. <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=546">Pjevajte Gospodu, str. 546</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka (gornji od dvaju violinskih sustava).</li>
+          <li>U 2. kitici Kantual ima „U susret Rima vam pohrli” (devet slogova); ovdje je „Rim”, kao u Anđeoskom cvijeću (1938.) i u pjesmarici Pjevajte Gospodu, jer je „Rim” subjekt rečenice i stih tada ima osam slogova kao ostali.</li>
+          <li>Kantual u 6. kitici piše „nadje”, „svedj” i „predjima”; ovdje je „nađe”, „sveđ” i „pređima”, kao u Anđeoskom cvijeću (1938.).</li>
+          <li>Anđeosko cvijeće (1938.) ima u 4. kitici „Množinu duša”; Kantual i Pjevajte Gospodu imaju „množinom”.</li>
+          <li>Kantual na kraju 7. kitice ima „Amen.”, bez nota.</li>
+          <li>„cijelog”, „svijeta”, „zvijezde”, „lijep”, „cvijet” i „pijev” pjevaju se tako da je „ije” jedan slog.</li>
+          <li>Oznaka tempa u izvorniku: „Animato”. Snimka je izrađena u tempu od 66 polovinki u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="vi-krasne-zvijezde.abc">vi-krasne-zvijezde.abc</a>. Snimka: <a href="zvuk/vi-krasne-zvijezde.mp3">vi-krasne-zvijezde.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

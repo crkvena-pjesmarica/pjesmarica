@@ -1,0 +1,89 @@
+{
+  "naslov": "Ponizno se Teb' klanjamo",
+  "pocetniStih": "Ponizno se Teb' klanjamo, lice k zemlji prigibamo",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Sveta Cecilija",
+    "svezak": "br. 3",
+    "mjesto": "Zagreb",
+    "godina": 1932,
+    "stranice": "104–105",
+    "skenovi": [
+      {
+        "oznaka": "str. 104",
+        "poveznica": "https://archive.org/download/sveta_cecilija_br_1922_1939/sveta_cecilija_br_3_1932_text.pdf#page=26"
+      },
+      {
+        "oznaka": "str. 105",
+        "poveznica": "https://archive.org/download/sveta_cecilija_br_1922_1939/sveta_cecilija_br_3_1932_text.pdf#page=27"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Pučki napjev iz Kreševa. „Sve ove napjeve zapisao je veleč. fra Mladen Momčinović u Kreševu” (bilješka 1, str. 104)."
+    },
+    {
+      "uloga": "Članak",
+      "podatak": "fra Augustin Kristić, „Pučki crkveni napjevi u Kreševu”, Sveta Cecilija, br. 3 (1932.), str. 103–106. Pjesmu „puk pjeva na mlade nedjelje mjesto »Zdravo Tijelo«”, kod izlaganja Presvetoga Sakramenta."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Sveta Cecilija 1932/3, str. 104 (prva dva stiha pod notama)",
+      "tekst": [
+        "Ponizno se Teb' klanjamo,",
+        "lice k zemlji prigibamo.",
+        "O nebeski živi kruše,",
+        "slatka hrano naše duše."
+      ]
+    },
+    {
+      "izvor": "Sveta Cecilija 1932/3, str. 104",
+      "tekst": [
+        "Bez prestanka mi hvalimo",
+        "Ime sveto, svi slavimo",
+        "Isukrsta, Božjeg Sina,",
+        "upućena iz visina."
+      ]
+    },
+    {
+      "izvor": "Sveta Cecilija 1932/3, str. 104",
+      "tekst": [
+        "I Djevice okrunjene,",
+        "u začeću neoskvrnjene,",
+        "koja no je Božja mati,",
+        "da nam bude pomoć dati."
+      ]
+    },
+    {
+      "izvor": "Sveta Cecilija 1932/3, str. 105",
+      "tekst": [
+        "I svetoga oca Franje,",
+        "koji nosi svete rane",
+        "Isukrsta propetoga,",
+        "rad ljubavi umrloga."
+      ]
+    },
+    {
+      "izvor": "Sveta Cecilija 1932/3, str. 105",
+      "tekst": [
+        "I opet se Teb' klanjamo,",
+        "lice zemlji prigibamo,",
+        "O nebeski živi kruše,",
+        "slatka hrano naše duše."
+      ]
+    }
+  ],
+  "napomene": [
+    "Pod notama su prva dva stiha; treći i četvrti stih svake kitice pjevaju se na isti napjev. Ovdje je napjev za svaku kiticu ispisan dvaput.",
+    "Napjev je u F-duru, u mjeri 3/4; na kraju svake polovice napjeva je korona.",
+    "Riječi su podložene prema položaju slogova pod notama. U 4. taktu („kla-nja-mo”) luk spaja b i a, ali je svaki od tri sloga otisnut pod svojom notom; ovdje je tako i podloženo.",
+    "U 5. kitici, koja ponavlja prvu, članak ima „Lice zemlji prigibamo” (bez „k”).",
+    "U 3. kitici „neoskvrnjene” se pjeva s četiri sloga (neo-skvr-nje-ne), da broj slogova odgovara napjevu.",
+    "Oznaka tempa u izvorniku: „Dostojanstveno”. Snimka je izrađena u tempu od 76 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

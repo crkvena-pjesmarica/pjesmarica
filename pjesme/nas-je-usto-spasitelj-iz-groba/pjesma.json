@@ -1,0 +1,61 @@
+{
+  "naslov": "Naš je usto Spasitelj iz groba",
+  "pocetniStih": "Naš je usto Spasitelj iz groba",
+  "teme": [
+    "Uskrs"
+  ],
+  "izvor": {
+    "naziv": "Crkvena glazba, Naš je usto Spasitelj iz groba",
+    "mjesto": "Zagreb, mrežni notni prilog",
+    "godina": 2018,
+    "stranice": "1",
+    "skenovi": [
+      {
+        "oznaka": "Hrvatska partitura s dva pjevana teksta",
+        "poveznica": "https://www.crkvena-glazba.hr/wp-content/uploads/2018/02/Nas%CC%8C-je-usto-Spasitelj-iz-groba-G.-Rihar.pdf"
+      },
+      {
+        "oznaka": "Povijest hrvatskoga prepjeva, str. 1",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2022/11/Glazbena-suradnja-hrvatskih-i-slovenskih-cecilijanaca-u-casopisu-Sv-Cecilija.docx.pdf"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Skladatelj",
+      "podatak": "Gregor Rihar, slovenska uskrsna popijevka Zveličar naš je vstal iz groba. Hrvatski je prepjev posvjedočen u repertoriju prve polovice 20. stoljeća.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2022/11/Glazbena-suradnja-hrvatskih-i-slovenskih-cecilijanaca-u-casopisu-Sv-Cecilija.docx.pdf",
+      "oznakaPoveznice": "Glazbena suradnja hrvatskih i slovenskih cecilijanaca"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Crkvena glazba, notni prilog, str. 1",
+      "tekst": [
+        "Naš je usto Spasitelj iz groba,",
+        "vesel’te se, o kršćani!",
+        "Svaka skršena je đavlu zloba,",
+        "krasni svanuše nam dani.",
+        "Sad paklu strta je oblast",
+        "i oduzeta njemu vlast.",
+        "Aleluja, aleluja, aleluja."
+      ]
+    },
+    {
+      "izvor": "Crkvena glazba, notni prilog, str. 1",
+      "tekst": [
+        "Vječne sreće luč zasinu sjajna,",
+        "slobode prave eto čas!",
+        "Himna stoga, himna veličajna,",
+        "nek se diže k nebu u sav glas.",
+        "Da Spasitelja slavi vijek",
+        "i njemu hvalu daje tek.",
+        "Aleluja, aleluja, aleluja."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prenesen je gornji glas četveroglasnoga notnog priloga. U drugoj kitici ispravljen je tiskarski propust u riječi Spasitelja. Obje kitice tekstualno potvrđuje i Mali misal Društva Benedictus, Zagreb 2020., str. 228, s manjim razlikama u poretku riječi.",
+    "Završni se dio od „Sad paklu”, odnosno „Da Spasitelja”, prema znaku ponavljanja pjeva dvaput. U drugom su završetku tri završna sloga aleluje raspoređena kao pri prvom pjevanju. Brzina snimke služi učenju."
+  ]
+}

@@ -1,0 +1,75 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Marijo, ti mila Majčice – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Marijo, ti mila Majčice – note i zvuk za učenje pjevanja (Crkvena pjesmarica Vilka Novaka (I. dio; sken Ureda za crkvenu glazbu Varaždinske biskupije), Zagreb 1909., str. 68–69, br. 74).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Marijo, ti mila Majčice</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/marijo-ti-mila-majcice.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Crkvena pjesmarica Vilka Novaka (I. dio; sken Ureda za crkvenu glazbu Varaždinske biskupije)</cite>, Zagreb 1909., str. 68–69, br. 74 (sken: <a href="https://glazba.biskupija-varazdinska.hr/UserDocsImages/file/Pjesmarica_Vilka_Novaka.pdf#page=66">Novak, br. 74, str. 68–69</a>, <a href="https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n122/mode/1up">tekst: Anđeosko cvijeće 1938., br. 327</a>)</dd>
+          <dt>1. kitica</dt><dd>Novak, br. 74, pod notama</dd>
+          <dt>2. kitica</dt><dd>Novak, br. 74, ispod nota</dd>
+          <dt>Napjev</dt><dd>Novak, br. 74 („Uznosito.”), četveroglasni stavak bez imena autora; kitica u C-duru, pripjev „Marijo, Hrvati te zovu” u F-duru, iza pripjeva „D. C. al fine”. Anđeosko cvijeće (1938.), br. 327, za note upućuje na „Novak I-68, II-119” i Magnificat br. 290. Godinu izdanja (1909.) navodi Klobučar za Novakovu pjesmaricu; sken nema naslovne stranice.</dd>
+          <dt>Tekst</dt><dd>Novak, br. 74: prva kitica i pripjev pod notama, druga kitica ispod nota. Anđeosko cvijeće (1938.) ima iste dvije kitice i pripjev, s nekoliko razlika (u 1. kitici „Pred Tobom” bez „Mi”, u 2. „Zaštita nam Ti budi sveta”). Mali misal (M24) ima tri kitice; njegova druga („Al grijeha velik nas straši broj …”) nije pronađena u starijim izvorima. <a href="https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n122/mode/1up">Anđeosko cvijeće, str. 230</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Napjev je prepisan iz Novaka, br. 74; prepisan je gornji glas četveroglasnog stavka. Kitica počinje predtaktom od dviju osminki u mjeri C, drugi takt je u 3/4, a ostatak opet u C. Pripjev je u F-duru. Novak pripjev bilježi s predznakom F-dura; ovdje je zapisan bez promjene predznaka, s izričitim b¹ (snizilicom) na tri mjesta, jer se promjena predznaka pri prijelomu notnog retka na uskom zaslonu ne prikazuje pouzdano.</li>
+          <li>Novak iza pripjeva piše „D. C. al fine”: nakon pripjeva ponavlja se kitica do oznake „Fine” (na kraju kitice). Ovdje se, kao u Malom misalu, svaka kitica pjeva s pripjevom; za završni povratak na kiticu nakon zadnjeg pripjeva odaberite tu kiticu još jednom.</li>
+          <li>Dvojbeno: u 4. taktu („ni-či-ce”) gornja glava stoji tik ispod donje crte crtovlja; zapisano d¹ (moguće e¹). U 5. taktu polovinka na „čuj” zapisana je kao g¹ (moguće a¹); dva mjerenja na skenu daju središte između ta dva tona, a g¹ daje postupan tijek e¹–f¹–g¹.</li>
+          <li>Tekst prema Novaku, s velikim slovima za Mariju (Ti, Tobom, Majko, Majčice) kao u Anđeoskom cvijeću. Novak piše „gr&#39;jeha” i „prosv&#39;jeti”; ovdje „grijeha” i „prosvijeti”, pjevano tako da je „ije” jedan slog. Ponovljeni zadnji stih („ah, spasi, Majčice, spasi nas”) Novak ispisuje u notama; za drugu kiticu ponovljen je zadnji stih, kao u Anđeoskom cvijeću.</li>
+          <li>Mali misal ima „čuj žalosti, boli tužan glas”, „usliši njim prošnju Ti ovu” i „dom mili milost nek prosvijetli”; Anđeosko cvijeće „Hrvatska sva da Boga slavi”.</li>
+          <li>Snimka je izrađena u tempu od 88 četvrtinki u minuti; izvor ima samo oznaku „Uznosito.”.</li>
+          <li>Zapis u obliku ABC: <a href="marijo-ti-mila-majcice.abc">marijo-ti-mila-majcice.abc</a>. Snimka: <a href="zvuk/marijo-ti-mila-majcice.mp3">marijo-ti-mila-majcice.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

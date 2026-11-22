@@ -1,0 +1,47 @@
+%abc-2.1
+%
+% O Isuse, ja spoznajem – pjevačka melodija i pet kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 280–281, br. 5
+% („O Isuse, ja spoznajem.”, „(Cithara octochorda g. 1757.)”,
+% „Harm. Franjo Dugan.”, Moderato). Prepisan je gornji glas četveroglasnog
+% stavka. Pod notama je 1. kitica; kitice 2–5 otisnute su ispod nota.
+% Zadnji stih se ponavlja (1. i 2. volta), kao u izvoru.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje.
+%
+X:5
+T:O Isuse, ja spoznajem
+M:C|
+L:1/4
+Q:1/2=60
+K:F
+% --- 1. stih
+F2 A2 | G2 A2 | B2 (AG) | A2 F2 |
+w: O I-su-se, ja spo-_zna-jem,
+w: S~Ju-dom sam i Kaj-fom_ Te-bi
+w: I-zdje-la-o križ sam_ Te-bi,
+w: Ja sam u-zrok Tvo-joj_ smr-ti,
+w: O I-su-se, ja se_ ka-jem;
+% --- 2. stih
+F2 A2 | G2 A2 | B2 (AG) | A3 z |
+w: da sam Te-bi zgrije-ši-_o,
+w: Svje-do-či-o, su-di-_o,
+w: O-štru kru-nu sple-o_ Ti,
+w: Da se li-la sve-ta_ krv,
+w: Grije-šnom me-ni mi-lost_ daj,
+% --- 3. stih
+F2 A2 | G2 A2 | B2 (AG) | A2 F2 |
+w: te-škim grije-hom, ja-dnik,_ Tvo-ju
+w: Te s~He-ro-dom i Pi-_la-tom
+w: Bi-čem sam te bi-če-_va-o,
+w: Di-o-nik sam ras-pi-_nja-nja,
+w: Da Ti slu-žim sve do_ smr-ti
+% --- 4. stih, ponavlja se
+|: c2 B2 | A2 (BA) | (GF) G2 |1 A3 z :|2 A3 z |]
+w: lju-bav sam iz-_gu-_bi-o! o!
+w: Te-bi smrt do-_su-_di-o. o.
+w: Drz-nuh Te se_ pro-_bo-sti. sti.
+w: O ja ja-dni_ zem-_ski crv! crv!
+w: I da ste-čem_ vje-_čni raj! raj!

@@ -1,0 +1,79 @@
+%abc-2.1
+%
+% O pastiri, vjerni čuvari – napjev i četiri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 243–245, br. 16
+% („O pastiri, vjerni čuvari.”, „(Stara hrvatska božićna pjesma.)”,
+% „Harm. Franjo Dugan.”, „Odrešito”). Prepisan je gornji glas
+% četveroglasnog stavka; orguljski uvod (4 takta) nije prepisan.
+% Kantual pod notama ima 1. kiticu, u kojoj se ponavljaju „gore do neba” i
+% „Boga svojega”; u kiticama 2–4 ponavlja se odgovarajući polustih (kao u
+% Pjevajte Gospodu, br. 405, za 2. kiticu).
+% U 2. kitici („Po-klo-ni-te se svi du-bo-ko”, 9 slogova) dvije osminke u
+% 15. taktu pjevaju se na dva sloga.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Odrešito”).
+%
+X:1
+T:O pastiri, vjerni čuvari
+M:C
+L:1/4
+Q:1/4=104
+K:Gdor
+% --- 1. i 2. stih
+G G d c | B A/ A/ B c |
+w: O pa-sti-ri, vjer-ni ču-va-ri,
+w: O ču-va-ri, vjer-ni ov-ča-ri,
+w: O ču-va-ri, va-ma se mla-di
+w: Ah, što lije-pim da-nas to cvijet-kom
+d d (_e/d/) c | B3 z |
+w: sad se pre_ ni-te!
+w: vi ste bla_ že-ni:
+w: Kralj svim ra_ du-je,
+w: zem-lja ro_ di-la,
+% --- 3. i 4. stih
+G G d c | B A/ A/ B c |
+w: Da-re kra-lju sprem-te u po-čast,
+w: Od svih lju-di naj-več-ma lju-bi
+w: Šta će Nje-mu, da tašt i va-rav
+w: Ah, što div-nim da-rom ne-be-sa
+d d (_e/d/) c | B3 z |
+w: na put kre_ ni-te!
+w: Kralj vas ro_ đe-ni.
+w: svijet Ga po_ štu-je?
+w: nam u-go_ di-la:
+% --- 5. stih
+c =B c (d/c/) | (B/A/) (G/F/) G A |
+w: U-skli-kni-te:_ A_ le_ lu-ja!
+w: Ma-lo Dije-te_ po_ ho_ di-te
+w: Sr-ca či-sta_ On_ tek_ i-šte,
+w: Dje-va ru-ža,_ I_ sus_ cvije-tak,
+% --- 6. stih (dvaput)
+B c (B/A/) (G/F/) | (G2 A2) |
+w: go-re do_ ne_ ba;_
+w: vi u Be_ tle_ mu,_
+w: pu-na mi_ lo_ sti,_
+w: Jo-sip lji_ ljan_ čist,_
+B c (B/A/) (G/F/) | G3 z |
+w: go-re do_ ne_ ba;
+w: vi u Be_ tle_ mu,
+w: pu-na mi_ lo_ sti,
+w: Jo-sip lji_ ljan_ čist,
+% --- 7. stih (u 2. kitici bez luka na osminkama)
+c =B c d/ c/ | (B/A/) (G/F/) G A |
+w: jer po-zna-je_ sva_ pri_ ro-da
+w: Po-klo-ni-te se svi_ du_ bo-ko
+w: On u nji-ma_ sta_ nak_ tra-ži
+w: Ra-duj-mo se,_ o_ pa_ sti-ri,
+% --- 8. stih (dvaput)
+B c (B/A/) (G/F/) | (G2 A2) |
+w: Bo-ga svo_ je_ ga,_
+w: Bo-gu svo_ je_ mu,_
+w: rad po-ni_ zno_ sti,_
+w: ro-di nam_ se_ Krist,_
+B c (B/A/) (G/F/) | G3 z |]
+w: Bo-ga svo_ je_ ga.
+w: Bo-gu svo_ je_ mu!
+w: rad po-ni_ zno_ sti.
+w: ro-di nam_ se_ Krist!

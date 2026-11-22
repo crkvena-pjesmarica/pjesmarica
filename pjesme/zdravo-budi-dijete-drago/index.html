@@ -1,0 +1,73 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Zdravo budi, dijete drago – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Zdravo budi, dijete drago – note i zvuk za učenje pjevanja (Pjevajte Gospodu pjesmu novu, Zagreb 2010., str. 709, br. 803).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Zdravo budi, dijete drago</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/zdravo-budi-dijete-drago.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Pjevajte Gospodu pjesmu novu</cite>, Zagreb 2010., str. 709, br. 803 (sken: <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=709">str. 709, br. 803</a>, <a href="https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf">Pavlinski zbornik 1644. (Wikimedia Commons)</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Pjevajte Gospodu 2010., br. 803</dd>
+          <dt>Napjev</dt><dd>Pjevajte Gospodu pjesmu novu (2010.), br. 803, navodi napjev kao „Pavlinska pjesmarica”. Harmonizirao F. Dugan. Prepisan je gornji glas suvremenog zapisa.</dd>
+          <dt>Riječi</dt><dd>Četiri kitice prema pjesmarici Pjevajte Gospodu, u posuvremenjenu obliku. <a href="https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf">Pavlinski zbornik</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Pavlinski zbornik iz 1644. bilježi napjev kvadratnom notacijom na četiri crte.</dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Drugi stih svake kitice ponavlja se, kao u izvoru (znak ponavljanja).</li>
+          <li>Na „-di” (budi) pjevaju se dvije note pod lukom (a–g), a u drugom stihu dvije note na „-ce” (srce). drugi stih četvrte kitice ima slog manje („koje sve si stvorilo”), pa se ovdje na „-ri-” i „-lo” pjevaju po dvije note.</li>
+          <li>Prepisan je gornji glas. Snimka je izrađena u tempu od 72 polovinke u minuti.</li>
+          <li>Zapis u obliku ABC: <a href="zdravo-budi-dijete-drago.abc">zdravo-budi-dijete-drago.abc</a>. Snimka: <a href="zvuk/zdravo-budi-dijete-drago.mp3">zdravo-budi-dijete-drago.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,60 @@
+%abc-2.1
+%
+% Majko Božja čudotvorna – napjev i šest kitica s pripjevom.
+%
+% Izvor napjeva: Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah, Budim
+% 1850., str. 76, Pisma V. („Majko Božja čudotvorna” — „na listu 109.”).
+% Prepisan je gornji glas dvoglasnog zapisa s pratnjom. Drugi dio kitice
+% Jaić bilježi s ponavljanjem (dva stiha pod notama, „piano”), a pripjev
+% „O Mario! brani nas!” pjevaju svi („Tutti”). Ovdje je ponavljanje ispisano.
+% Kitice: Vinac bogoljubnih pisamah, 1852., str. 118, Pisma V.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Majko Božja čudotvorna
+M:3/4
+L:1/8
+Q:1/4=88
+K:Eb
+% --- 1. stih
+e (d/c/) c2 B2 | e B A2 G2 |
+w: Maj-ko_ Bo-žja ču-do-tvor-na,
+w: Mi-lost_ tvo-ju k'~nam o-bra-ti,
+w: Sjaj-nom_ kru-nom o-kru-nje-na,
+w: Maj-ko_ vru-tak od sla-do-sti!
+w: Kad svit_ ne-čist pa-met sme-ta;
+w: Kad o_ sta-vi du-ša ti-lo,
+% --- 2. stih
+e (d/c/) c2 B2 | e B A2 G2 |
+w: zdra-va_ zvi-zdo ve-le-zor-na;
+w: bu-di_ vaz-da na-ša Ma-ti,
+w: od Bo_ ga si na-ki-će-na;
+w: Di-vi_ čan-ski cvit ra-do-sti!
+w: daj nam_ po-moć, Di-vo sve-ta:
+w: o Ma_ ri-o bla-go mi-lo!
+% --- 3. stih
+"^piano"G2 (3(FGA) G2 | F4 z2 | B2 (AG) (GB) | F4 z2 |
+w: Tvo-je__ o-či na nas_ vr_ zi,
+w: Ku-gu,__ voj-sku, glad za_ bra_ ni,
+w: Mo-li__ za nas Sin-ka_ tvo_ ga,
+w: Daj nam__ vi-re di-la_ sli_ dit,
+w: Si-lu__ vra-žju svu sa_ ta_ ri;
+w: Ti nas__ on-da bla-go_ slo_ vi
+% --- 4. stih (ponavljanje)
+G2 (3(FGA) G2 | F4 z2 | B2 (AG) (GB) | F4 z2 |
+w: proš-nje__ na-še ne od_ vr_ zi;
+w: u po__ ko-ju nas sa_ hra_ ni.
+w: za grih__ svi-ta pro-pe_ to_ ga.
+w: u či__ sto-ći vaz-da_ ži_ vit.
+w: da du__ ši-ce ne pri_ va_ ri.
+w: i u__ kri-lo k'~te-bi_ zo_ vi.
+% --- Pripjev (isti za sve kitice)
+"^Tutti"B B c c d B | e4 z2 | G2 F c !fermata!B2 | G2 F c !fermata!B2 | (GB) (AG) E2 |]
+w: O Ma-ri-o! bra-ni nas! u bo-le-sti, u ža-lo-sti, sva_ ki_ čas!
+w: O Ma-ri-o! bra-ni nas! u bo-le-sti, u ža-lo-sti, sva_ ki_ čas!
+w: O Ma-ri-o! bra-ni nas! u bo-le-sti, u ža-lo-sti, sva_ ki_ čas!
+w: O Ma-ri-o! bra-ni nas! u bo-le-sti, u ža-lo-sti, sva_ ki_ čas!
+w: O Ma-ri-o! bra-ni nas! u bo-le-sti, u ža-lo-sti, sva_ ki_ čas!
+w: O Ma-ri-o! bra-ni nas! u bo-le-sti, u ža-lo-sti, sva_ ki_ čas!

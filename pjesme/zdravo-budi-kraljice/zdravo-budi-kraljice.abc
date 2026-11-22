@@ -1,0 +1,43 @@
+%abc-2.1
+%
+% Zdravo budi, Kraljice – napjev i četiri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 486–487, br. 10
+% („Zdravo budi, Kraljice!”, „(Iz zbirke Gjure Vejkovića iz god. 1807.)”,
+% „Harm. Franjo Dugan.”, „Mirno”). Prepisan je gornji glas
+% četveroglasnog stavka; orguljski uvod, međuigra i završetak nisu
+% prepisani.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Mirno”).
+%
+X:1
+T:Zdravo budi, Kraljice
+M:2/4
+L:1/8
+Q:1/4=66
+K:Gm
+% --- 1. stih
+G A B A | B c d2 |
+w: Zdra-vo bu-di, Kra-lji-ce,
+w: K~Te-bi o-či di-že-mo,
+w: Hra-bri nas sma-lak-sa-le,
+w: Slat-ka na-ša u-tje-ho,
+% --- 2. stih
+d c d c | B2 A2 |
+w: zdra-vo, Maj-ko sve-ta,
+w: na po-moć nam bu-di,
+w: ža-lo-sne nas tje-ši,
+w: Maj-ko Bo-žjeg Si-na,
+% --- 3. stih
+d d d d | c B c2 |
+w: Ti si na-ša na-da sva,
+w: i pri-vi-ni sva-kog nas
+w: te-škim pu-tem kre-po-sti
+w: tek po Te-bi če-ka nas
+% --- 4. stih
+(B/c/) d c B | A2 G2 |]
+w: Ti_ si sun-ce svije-ta!
+w: na_ maj-čin-ske gru-di.
+w: ko_ rak nam po-spje-ši!
+w: raj_ ska do-mo-vi-na!

@@ -1,0 +1,83 @@
+{
+  "naslov": "O da mogu",
+  "pocetniStih": "O da mogu kao Herub Božji pobožno se Isusu klanjati",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "128–129",
+    "broj": "6",
+    "skenovi": [
+      {
+        "oznaka": "str. 128",
+        "poveznica": "https://archive.org/details/KantualA4/page/n152/mode/1up"
+      },
+      {
+        "oznaka": "str. 129",
+        "poveznica": "https://archive.org/details/KantualA4/page/n153/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi",
+      "podatak": "Ivan Evanđelist Šarić (prema Virgini Matri, 1921., str. 68; Kantual autora riječi ne navodi)."
+    },
+    {
+      "uloga": "Napjev",
+      "podatak": "Rudolf Taclik (Kantual, str. 128)."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Srce Isusovo (1932.), br. 92, Anđeosko cvijeće (1938.), br. 25, Kruh nebeski (1941.), br. VIII, i Mali misal (2020.), S8, imaju iste tri kitice.",
+      "poveznica": "https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=256",
+      "oznakaPoveznice": "Srce Isusovo 1932."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Virgini Matri (1921.), str. 68 („O, da mogu!”), ima iste riječi na drugi napjev (A. Canjuga – F. Dugan). Anđeosko cvijeće (1938.) navodi i Svetu Ceciliju (1903., 1915., 1919.) i Magnifikat br. 150.",
+      "poveznica": "https://archive.org/details/virgini_matri_crkvena_pjesmarica_za_dvo_i_troglasni_zenski_zbor_uz_pratnju_orgulja_1921/page/n39/mode/1up",
+      "oznakaPoveznice": "Virgini Matri, str. 68"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 128–129 (pod notama)",
+      "tekst": [
+        "O da mogu kao Herub Božji",
+        "pobožno se Isusu klanjati!",
+        "O da mogu ko Marija Djeva",
+        "nad kolijevkom Isusu pjevati!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 129",
+      "tekst": [
+        "O da mogu kao Magdalena",
+        "svete noge Isusu oprati!",
+        "O da mogu ko ljubljeni Ivan",
+        "na Isusa glavu naslanjati!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 129",
+      "tekst": [
+        "O da mogu vječno svjetlo biti,",
+        "pred Isusom trepteći plamsati!",
+        "O da mogu tabernakul biti,",
+        "pa dan i noć Isusa čuvati!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Na „da” u prvom stihu i na predzadnji slog trećeg stiha („Dje” u Djeva, „I” u Ivan, „bi” u biti) pjevaju se dvije note pod lukom.",
+    "„Herub” je prema Kantualu i Kruhu nebeskom (1941.); Srce Isusovo (1932.), Virgini Matri (1921.), Kruh nebeski (1961.) i Mali misal imaju „Kerub”.",
+    "Posljednji stih 3. kitice glasi u Kantualu „Pa dan i noć Isusa čuvati!”; Srce Isusovo (1932.), Virgini Matri (1921.), Kruh nebeski (1961.) i Mali misal imaju „pa Isusa dan i noć čuvati”. Zadržan je Kantual, jer su riječi otisnute uz ovaj napjev; oba reda riječi imaju isti broj slogova.",
+    "„kolijevkom” se pjeva tako da je „ije” jedan slog (ko-lijev-kom).",
+    "Oznaka tempa u izvorniku: „Andante moderato”. Snimka je izrađena u tempu od 60 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

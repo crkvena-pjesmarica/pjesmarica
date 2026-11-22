@@ -1,0 +1,113 @@
+{
+  "naslov": "O dođi, Stvorče, Duše Svet",
+  "pocetniStih": "O dođi, Stvorče, Duše Svet, pohodi duše vjernika",
+  "teme": [
+    "Duhovi"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "412 (napjev), 410 (sve kitice)",
+    "skenovi": [
+      {
+        "oznaka": "str. 412",
+        "poveznica": "https://archive.org/details/KantualA4/page/n436/mode/1up"
+      },
+      {
+        "oznaka": "str. 410",
+        "poveznica": "https://archive.org/details/KantualA4/page/n434/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "O. Anselmo Canjuga (Kantual, str. 412). Hrvatski prijevod himna „Veni Creator Spiritus”; prevoditelj nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Kantual na str. 410 (uz gregorijanski napjev „Veni Creator Spiritus”, harm. F. Dugan) donosi svih sedam hrvatskih kitica, a na str. 412 uz Canjugin napjev četiri (1., 3., 5. i 7.). Anđeosko cvijeće (1938.), br. 140 (uz uputu „Hrv. Crkv. Kantual 410 i 412”) i Mali misal (2020.), R19, imaju istih sedam.",
+      "poveznica": "https://archive.org/download/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/aneosko%20cvijece%20crkvena%20pjesmarica%201938%20-%20franjo%20perse.pdf#page=68",
+      "oznakaPoveznice": "Anđeosko cvijeće 1938."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu pod br. 552 donosi isti tekst na gregorijanski napjev, a Hrvatska crkvena pjesmarica (1967.) na gregorijanski i Vidakovićev napjev."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 412 (pod notama) i str. 410",
+      "tekst": [
+        "O dođi, Stvorče, Duše Svet,",
+        "pohodi duše vjernika,",
+        "poteci višnjom milosti",
+        "u grudi, štono stvori ih."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 410",
+      "tekst": [
+        "Ti nazivaš se Tješitelj,",
+        "blagodat Boga svevišnjeg,",
+        "studenac živi, ljubav, plam",
+        "i pomazanje duhovno."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 412 (pod notama, 2. kitica) i str. 410",
+      "tekst": [
+        "Darova sedam razdaješ,",
+        "Ti prste desne Očeve,",
+        "od vječnog Oca obećan",
+        "Ti puniš usta besjedom."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 410",
+      "tekst": [
+        "Zapali svijetlo u srcu,",
+        "zadahni dušu ljubavlju,",
+        "u nemoćima tjelesnim",
+        "potkrepljuj nas bez prestanka."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 412 i 410",
+      "tekst": [
+        "Dušmana od nas otjeraj",
+        "i postojani mir nam daj,",
+        "ispred nas idi, vodi nas,",
+        "da svakog zla se klonimo."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 410",
+      "tekst": [
+        "Daj Oca da upoznamo",
+        "i Krista, Sina njegova,",
+        "i u Te, Duha Njihova,",
+        "da vjerujemo sveudilj."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 412 i 410",
+      "tekst": [
+        "Sva slava Ocu vječnomu",
+        "i uskrslomu Sinu Mu,",
+        "sa Tješiteljem Presvetim",
+        "nek bude sad i u vijeke. Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Mjera je 4/2, kao u izvoru; „Amen” ima dva takta (drugi s brevisom) i pjeva se samo nakon 7. kitice.",
+    "Uz Canjugin napjev Kantual tiska 1., 3., 5. i 7. kiticu himna, numerirane 1–4. Kitice 2, 4 i 6 ovdje su prema Kantualu, str. 410 (= Anđeosko cvijeće 1938., Mali misal).",
+    "Na slogovima „če” (Stvorče), „še” (duše) i „u” (u grudi) te na odgovarajućim slogovima ostalih kitica pjevaju se dvije četvrtinke pod lukom.",
+    "Tekst: 4. kitica Kantual „svijetlo”, Mali misal „svjetlo”; 7. kitica Kantual „i u vijeke”, Mali misal „i uvijeke”. Ovdje je Kantual.",
+    "Riječi „svijetlo” i „vijeke” pjevaju se dvosložno (svije-tlo, vije-ke).",
+    "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 56 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

@@ -1,0 +1,55 @@
+%abc-2.1
+%
+% O Marijo, zvijezdo mora – napjev, pet kitica i pripjev.
+%
+% Izvor: Hosanna, crkvena pjesmarica, sastavio Stjepan Hadrović, Zagreb 1911.,
+% str. 392–393, br. 4 („Marijo, ti zv’jezdo mora.”). Jednoglasni zapis u 3/4
+% s predtaktom; taktovi prelaze preko granica redaka (jedan redak = jedan stih).
+% Pripjev se pjeva dvaput, drugi put s drukčijim napjevom (ispisano u izvoru).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Tempo u izvoru nije naveden; Q: je izbor za učenje.
+%
+X:4
+T:O Marijo, zvijezdo mora
+M:3/4
+L:1/8
+Q:1/4=96
+K:C
+% --- 1. stih
+E G | G2 E2 c A | G2 E2
+w: O Ma-ri-jo, zvije-zdo mo-ra,
+w: Pri-mi nas, o Maj-ko, pri-mi
+w: Daj, da sta-ze Tvo-je slije-dit,
+w: Mo-li, Maj-ko, Sin-ka svo-ga,
+w: Bra-ni na-šu do-mo-vi-nu,
+% --- 2. stih
+E D | E2 G2 F E | D2 z2
+w: svije-tli na-ma do na kraj;
+w: pod o-kri-lje mi-lo-sti,
+w: Dje-vi-ce ti ne-vi-na,
+w: da nam grije-he o-pro-sti,
+w: hr-vat-ski nam na-rod vas;
+% --- 3. stih
+E F | G2 E2 c A | G2 E2
+w: pre-ko Tvo-ga za-go-vo-ra
+w: s~du-ša na-ših bije-dnih sni-mi
+w: sla-vu Tvo-ju u-na-prije-dit
+w: i da sva-kog pra-ved-no-ga
+w: daj, da ja-di svi ga mi-nu,
+% --- 4. stih
+c c | B2 G2 ^F A | G2 z2 ||
+w: daj nam doć u vječ-ni raj!
+w: bre-me sva-ke gre-šno-sti.
+w: že-lja nam je je-di-na.
+w: u-tvr-di u kre-po-sti.
+w: daj mu sre-ću, vječ-ni spas!
+% --- Pripjev (dvaput, drugi put s drugim napjevom)
+"^Pripjev"G A | D3 E F G | E2 z2
+w: O Ma-ri-jo, lijep si cvijet,
+G A | D3 E F G | E2 z2
+w: Te-be štu-je cije-li svijet!
+G G | G2 E2 c c | (c2 A2)
+w: O Ma-ri-jo, lijep si cvijet,_
+A3/2 A/2 | G3 E F D | C6 |]
+w: Te-be štu-je cije-li svijet!

@@ -1,0 +1,88 @@
+{
+  "naslov": "Čuj, jasni glas odjekuje",
+  "pocetniStih": "Čuj, jasni glas odjekuje, u tami nas opominje",
+  "teme": [
+    "došašće"
+  ],
+  "izvor": {
+    "naziv": "Milan Pavelić, Crkveni himni (tekst); napjev: gregorijanski, IV. modus, notni list harm. F. Portier",
+    "mjesto": "Zagreb",
+    "godina": 1945,
+    "stranice": "39–40",
+    "skenovi": [
+      {
+        "oznaka": "tekst: Pavelić 1945., str. 39–40",
+        "poveznica": "https://archive.org/download/crkveni_himni-milan_pavelic/crkveni_himni-milan_pavelic.pdf#page=39"
+      },
+      {
+        "oznaka": "napjev: notni list, harm. F. Portier (PDF)",
+        "poveznica": "https://glazba.biskupija-varazdinska.hr/userdocsimages/skladbe/%C4%8Cuj%2C%20jasni%20glas%20odjekuje%20%28harm.%20F.%20Portier%29.pdf"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Gregorijanski napjev himna „En clara vox redarguit” (IV. modus), prema notnom listu Ureda za crkvenu glazbu Varaždinske biskupije s harmonizacijom Ferdinanda Portiera (1914.–2009.); himan za došašće (do 16. prosinca)."
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Latinski tekst: autor nepoznat, najkasnije 10. stoljeće. Hrvatski prepjev: Milan Pavelić (1878.–1939.), Crkveni himni, Zagreb 1945., str. 39–40 (u odjeljku „Hvale”, pod „En clara vox redarguit!”), svih pet kitica.",
+      "poveznica": "https://archive.org/download/crkveni_himni-milan_pavelic/crkveni_himni-milan_pavelic.pdf#page=39",
+      "oznakaPoveznice": "Pavelić 1945., str. 39"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Pavelić 1945., str. 39",
+      "tekst": [
+        "Čuj, jasni glas odjekuje,",
+        "u tami nas opominje:",
+        "odà sna sad se trgnite,",
+        "s nebesa Isus dolazi."
+      ]
+    },
+    {
+      "izvor": "Pavelić 1945., str. 39",
+      "tekst": [
+        "Nek duh se diže klonuli,",
+        "nek praha više ne grli,",
+        "u visu nova zvijezda sja,",
+        "od rana da nas ozdravlja."
+      ]
+    },
+    {
+      "izvor": "Pavelić 1945., str. 39",
+      "tekst": [
+        "To Bog nam šalje Jaganjca,",
+        "da briše naše dugove;",
+        "svi skupa sad sa suzama",
+        "za oproštenje mòlimo."
+      ]
+    },
+    {
+      "izvor": "Pavelić 1945., str. 40",
+      "tekst": [
+        "Kad iznovice dođe on",
+        "i strahom zemlju napuni,",
+        "nek nè kazni nas grješnika,",
+        "nek pomiluje blago nas."
+      ]
+    },
+    {
+      "izvor": "Pavelić 1945., str. 40",
+      "tekst": [
+        "Gospodstvo, slava, hvala, čast",
+        "sa Ocem Sinu višnjemu",
+        "i s njima Duhu Svetomu",
+        "nek bude u sve vjekove. Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je prepisan iz notnog lista (gornji glas Portierova stavka, D-dur predznak, koral u osminkama bez mjere). Prvi i treći stih završavaju kratkom notom s predahom, drugi i četvrti četvrtinkom. „Amen” se pjeva samo nakon pete kitice.",
+    "Tekst je prema Paveliću (1945.), s naglasnim znakovima izvora („odà”, „nè”, „mòlimo”). Notni list i Mali misal (2020., A1) imaju „oda sna”, „nek ne kazni nas grešnike” i „Duhu Svetomu”.",
+    "„zvijezda” se pjeva s „ije” kao jednim slogom; „s njima” i „s nebesa” s predlogom spojenim uz idući slog.",
+    "Snimka je izrađena u tempu od 176 osminki u minuti; izvor nema oznake tempa."
+  ]
+}

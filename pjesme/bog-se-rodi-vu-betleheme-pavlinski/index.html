@@ -1,0 +1,73 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bog se rodi vu Betleheme (Pavlinski zbornik) – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Bog se rodi vu Betleheme (Pavlinski zbornik) – note i zvuk za učenje pjevanja (Pavlinski zbornik, fol. 102r (napjev „Dete se rodi vu Betleheme”), prema Virtualnom svitku Hrvatskoga katoličkog sveučilišta, Zagreb 1644., str. fol. 102r).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Bog se rodi vu Betleheme (Pavlinski zbornik)</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/bog-se-rodi-vu-betleheme-pavlinski.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Pavlinski zbornik, fol. 102r (napjev „Dete se rodi vu Betleheme”), prema Virtualnom svitku Hrvatskoga katoličkog sveučilišta</cite>, Zagreb 1644., str. fol. 102r (sken: <a href="https://unicath.hr/povijest/virtualni-svitak/najstarija-hrvatska-bozicna-popijevka">HKS, Virtualni svitak (prijepis i tekst)</a>, <a href="https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf">Pavlinski zbornik 1644. (Wikimedia Commons)</a>, <a href="https://stin.hr/wp-content/uploads/2021/06/CD-16-8.ogg">Dobrinj, 1955. (snimka)</a>, <a href="https://stin.hr/wp-content/uploads/2021/06/CD-34-7.ogg">Lanišće, 1957. (snimka)</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Pavlinski zbornik 1644. (prema HKS)</dd>
+          <dt>Napjev</dt><dd>Pavlinski zbornik (1644.), fol. 102r: „Eadem [Dete se rodi vu Betleheme]”, menzuralna notacija na četiri crte. Zbornik bilježi tri napjeva pjesme „Dete se rodi vu Betleheme” (kajkavske inačice pjesme „Puer natus in Betlehem”). Za „Bog se rodi vu Betleheme” upućuje da se pjeva na jedan od njih. Prepisan je suvremeni prijepis jednoga od triju napjeva, kako ga donosi Hrvatsko katoličko sveučilište (A. Štuban, Virtualni svitak). <a href="https://unicath.hr/povijest/virtualni-svitak/najstarija-hrvatska-bozicna-popijevka">HKS, Virtualni svitak</a></dd>
+          <dt>Riječi</dt><dd>Kajkavska popijevka „Bog se rodi vu Betleheme” iz Pavlinskog zbornika (1644.), u obliku koji donosi HKS, s 15 dvostiha. To je kajkavska inačica srednjovjekovne čakavske pjesme „Bog se rodi v Vitliomi”, zapisane oko 1380. u Pariškoj pjesmarici (Code slave 11). Usporedbu starih zapisa donosi A. Kapetanović. <a href="https://hrcak.srce.hr/file/78918">Kapetanović</a></dd>
+          <dt>Snimke čakavske inačice</dt><dd>Staroslavenski institut čuva snimke čakavske inačice „Bog se rodi v Vitliomi” iz Dobrinja (1955., CD 16/8) i Lanišća (1957., CD 34/7). <a href="https://stin.hr/sadrzaj/8639/">fonoteka STIN</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Podloga riječi je urednička. Napjev ima četiri dijela: prvi stih (9 nota), ponovljen kraj prvoga stiha (6 nota) i dvaput drugi stih (po 10 nota), kao u tekstu „Dete se rodi vu Betleheme, rodi v Betleheme, komu se veseli Jeruzalem, komu se veseli Jeruzalem”.</li>
+          <li>Pravilo podloge: osmerac prvoga stiha pjeva prvi slog na dvije note. Za ponavljanje se uzimaju posljednje cijele riječi prvoga stiha do najviše šest slogova, a višak nota pripada njihovim prvim slogovima. U drugom stihu šesti i posljednji slog dobivaju po dvije note. U prvom dvostihu ponavljanje glasi „rodi v Betleheme”, kao u izvoru napjeva. U posljednjem dvostihu „Amen” se pjeva samo u ponovljenom drugom stihu.</li>
+          <li>Prijepis ima ključ C na četiri crte; ovdje je zapisan violinskim ključem s osmicom, s jednom snizilicom i završetkom na g. Izvor nema taktova; okomite crte ovdje označavaju dahove iz prijepisa. Snimka je izrađena u tempu od 112 četvrtinki u minuti.</li>
+          <li>Zapis u obliku ABC: <a href="bog-se-rodi-vu-betleheme-pavlinski.abc">bog-se-rodi-vu-betleheme-pavlinski.abc</a>. Snimka: <a href="zvuk/bog-se-rodi-vu-betleheme-pavlinski.mp3">bog-se-rodi-vu-betleheme-pavlinski.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>
+

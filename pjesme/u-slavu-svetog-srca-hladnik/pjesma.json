@@ -1,0 +1,117 @@
+{
+  "naslov": "U slavu svetog Srca (Ignacij Hladnik)",
+  "pocetniStih": "U slavu svetog Srca nek jekne pjesme glas",
+  "teme": [
+    "Srce Isusovo"
+  ],
+  "izvor": {
+    "naziv": "Pjevajte Gospodu pjesmu novu",
+    "mjesto": "Zagreb",
+    "godina": 2013,
+    "stranice": "677",
+    "broj": "756",
+    "skenovi": [
+      {
+        "oznaka": "Notni zapis, br. 756",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=677"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Ignacij Hladnik. Slovenski notni zapis „Presveto Srce” nalazi se u pjesmarici Prijatelj otroški (Maribor 1909.), br. 10, str. 19–20 (stranice 109–110 u PDF-u). Ondje melodija počinje u As-duru, a u hrvatskoj pjesmarici u G-duru.",
+      "poveznica": "https://www.dlib.si/details/URN:NBN:SI:DOC-IU4D9B9Y",
+      "oznakaPoveznice": "Prijatelj otroški (1909.), br. 10"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "U notnom arhivu crkvene glazbe Hladnikov je napjev zapisan u G-duru i ima ponovljeni pripjev.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2022/06/U-slavu-svetog-Srca-I.-Hladnik.pdf",
+      "oznakaPoveznice": "U slavu svetog Srca, I. Hladnik (note)"
+    },
+    {
+      "uloga": "Izvedba",
+      "podatak": "Mješoviti zbor Župe Presvetog Srca Isusova, Visoka, Split (lipanj 2021.). Obrada i ravnanje: Andro Čalo.",
+      "poveznica": "https://www.youtube.com/watch?v=PC3Mqsoi3rE",
+      "oznakaPoveznice": "Poslušaj zbor s Visoke"
+    },
+    {
+      "uloga": "Tekst 1.–3. kitice i pripjeva",
+      "podatak": "Hrvatski crkveni kantual, Zagreb 1934., str. 456–457. Pod Hladnikovim notama u izdanju iz 2013. otisnute su prve dvije kitice.",
+      "poveznica": "https://archive.org/details/KantualA4/page/n480/mode/2up",
+      "oznakaPoveznice": "Hrvatski crkveni kantual, str. 456–457"
+    },
+    {
+      "uloga": "Tekst 4. i 5. kitice",
+      "podatak": "Kruh nebeski, Zagreb 1941., str. 421 (pjesma II). U četvrtoj kitici uzet je oblik „Srca”, potvrđen i u notnom zapisu Hladnikova napjeva.",
+      "poveznica": "https://archive.org/download/KruhNebeskiCrkveniMolitvenik1941/kruh%20nebeski%20crkveni%20molitvenik%201941.pdf#page=211",
+      "oznakaPoveznice": "Kruh nebeski, str. 421"
+    },
+    {
+      "uloga": "Drugi napjev",
+      "podatak": "Hrvatski crkveni kantual iz 1934. donosi drugi napjev uz iste riječi.",
+      "poveznica": "../u-slavu-svetog-srca/index.html",
+      "oznakaPoveznice": "Napjev Krste Odaka"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 456 (pod notama)",
+      "tekst": [
+        "U slavu svetog Srca",
+        "nek jekne pjesme glas,",
+        "i nebu, zemlji javi,",
+        "tko ljubi, brani nas.",
+        "Pripjev: Nek hvaljeno i slavno",
+        "u svaki bude čas,",
+        "to divno sveto Srce,",
+        "u kom je jedin spas!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 457",
+      "tekst": [
+        "O Srce probodeno,",
+        "Ti nosiš znamen drag;",
+        "to ljubavi je Tvoje,",
+        "a mojih grijeha trag.",
+        "Nek hvaljeno …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 457",
+      "tekst": [
+        "Božanski Spasitelju,",
+        "čuj želju srca mog:",
+        "daj meni stanak mali",
+        "u srijedi Srca svog!",
+        "Nek hvaljeno …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1941., str. 421, 3. kitica (= Mali misal 2020., R4, 4. kitica)",
+      "tekst": [
+        "U rani Tvoga Srca",
+        "tu tražim pokoj svoj,",
+        "il sretan ili bijedan,",
+        "ja kličem zemlji svoj:",
+        "Nek hvaljeno …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1941., str. 421, 5. kitica",
+      "tekst": [
+        "I kad ugasne oko,",
+        "kad zadnji mine boj,",
+        "o Isusovo Srce,",
+        "o daj, da budem Tvoj!",
+        "Nek hvaljeno …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Pripjev se pjeva dvaput nakon svake kitice, prema znakovima ponavljanja u oba notna izvora.",
+    "Za vježbu je izdvojen gornji pjevački glas."
+  ]
+}

@@ -1,0 +1,46 @@
+%abc-2.1
+%
+% Danas se čuje – pjevačka melodija, tri kitice i pripjev.
+%
+% Izvor napjeva: Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah, Budim 1850.,
+% str. 43, Pisma VII. Božićna („Danas se čuje”; orguljska predigra na str. 42).
+% Glas je u izvoru zapisan na zasebnom crtovlju iznad orguljske pratnje.
+% Međuigra orgulja nakon 16. takta nije prepisana.
+% Kitice: Kruh nebeski 1961., str. 382, br. IV (= Mali misal, B16).
+% U 16. taktu četvrtinka cis2 podijeljena je na dvije osminke jer 4. stih
+% u sve tri kitice ima devet slogova (u Jaića, s drugim tekstom, osam).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Tempo u izvoru nije naveden; Q: je izbor za učenje.
+%
+X:7
+T:Danas se čuje
+M:2/4
+L:1/8
+Q:1/4=88
+K:G
+% --- 1. stih (taktovi 1–4)
+G2 AB | c2 c2 | c2 cB | c2 A z |
+w: Da-nas se ču-je do-ga-đaj no-vi,
+w: To vam se da-nas sre-ća do-go-di,
+w: Za-to svi da-re nje-mu no-si-mo
+% --- 2. stih (taktovi 5–8)
+G2 AB | c2 c2 | c2 cB | c2 A z |
+w: u ze-mlji na-šoj i je-ste o-vi:
+w: što vam se Ja-nje ne-be-sko ro-di:
+w: i mi-lost o-vu od njeg' pro-si-mo:
+% --- 3. stih (taktovi 9–12)
+G2 Bd | ^c2 d2 | G2 (Bd) | ^c2 d2 |
+w: Bra-ćo pa-sti-ri, po-hi-_ti-te
+w: O-vo je Ja-nje o-no_ mi-lo,
+w: Ne-ka nam grije-he sve o-_pro-sti,
+% --- 4. stih (taktovi 13–16)
+g2 e2 | ^c2 d2 | g2 e2 | ^cc !fermata!d2 |
+w: k~bet-lem-skoj šta-li i vi-di-te:
+w: ko-je je sav svijet iz-ba-vi-lo:
+w: raj-ske nam da-de sad ra-do-sti:
+% --- Pripjev (taktovi 17–24), ponavlja se
+|: "^Pripjev"d2 dd | c2 c2 | B2 (dB) | A4 |
+w: Je-dno ne-be-sko Dje-te-_šce
+A2 Bc | (dB) G2 | (cA) (GF) | G2 z2 :|
+w: u kri-lu Maj-_ke Dje-_vi-_ce.

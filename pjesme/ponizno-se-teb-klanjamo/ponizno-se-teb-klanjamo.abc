@@ -1,0 +1,48 @@
+%abc-2.1
+%
+% Ponizno se Teb' klanjamo – kreševski napjev i pet kitica.
+%
+% Izvor: fra Augustin Kristić, „Pučki crkveni napjevi u Kreševu”, Sveta
+% Cecilija, br. 3 (1932.), str. 104–105 („Dostojanstveno”). Napjeve je u
+% Kreševu zapisao fra Mladen Momčinović (bilješka na str. 104).
+% Kitice 1–3 su na str. 104, a 4. i 5. na str. 105. Pod notama su prva
+% dva stiha; ostali stihovi kitice pjevaju se na isti napjev, pa je napjev
+% za svaku kiticu ispisan dvaput.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Dostojanstveno”).
+%
+X:1
+T:Ponizno se Teb' klanjamo
+M:3/4
+L:1/8
+Q:1/4=76
+K:F
+% --- 1. stih
+B3 A c2 | B2 A2 G2 | c3 B c2 | B2 A2 !fermata!G2 |
+w: Po_ ni-zno_ se Teb'__ kla-nja-mo,
+w: Bez_ pre-stan_ ka mi__ hva-li-mo
+w: I_ Dje-vi_ ce o__ kru-nje-ne
+w: I_ sve-to_ ga o__ ca Fra-nje
+w: I_ o-pet_ se Teb'__ kla-nja-mo,
+% --- 2. stih
+F2 (GA) B2 | B3 A G2 | c3 B A2 | G2 (GA) !fermata!F2 |
+w: li-ce_ k~ze-mlji__ pri__ gi-ba_ mo.
+w: I-me_ sve-to__ svi__ sla-vi_ mo
+w: u za_ če-ću__ ne~o__ skvr-nje_ ne,
+w: ko-ji_ no-si__ sve__ te ra_ ne
+w: li-ce_ ze-mlji__ pri__ gi-ba_ mo.
+% --- 3. stih (napjev 1. stiha)
+B3 A c2 | B2 A2 G2 | c3 B c2 | B2 A2 !fermata!G2 |
+w: O_ ne-be_ ski ži__ vi kru-še,
+w: I_ su-kr_ sta Bo__ žjeg Si-na,
+w: Ko_ ja no_ je Bo__ žja ma-ti,
+w: I_ su-kr_ sta pro__ pe-to-ga
+w: O_ ne-be_ ski ži__ vi kru-še,
+% --- 4. stih (napjev 2. stiha)
+F2 (GA) B2 | B3 A G2 | c3 B A2 | G2 (GA) !fermata!F2 |]
+w: sla-tka_ hra-no__ na__ še du_ še.
+w: u-pu_ će-na__ iz__ vi-si_ na.
+w: da nam_ bu-de__ po__ moć da_ ti.
+w: rad lju_ ba-vi__ u__ mr-lo_ ga.
+w: sla-tka_ hra-no__ na__ še du_ še.

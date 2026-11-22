@@ -1,0 +1,42 @@
+%abc-2.1
+%
+% Kada zvijezda divna – napjev i četiri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 255–257, br. 2
+% („Kada zvijezda divna.”, „(Iz zbirke Gjure Veljkovića od g. 1807.)”,
+% „Harm. Franjo Dugan.”). Prepisan je gornji glas četveroglasnog stavka;
+% orguljski uvod („Mirno”, 6/4) i završetak nisu prepisani.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor uvoda: „Mirno”).
+%
+X:1
+T:Kada zvijezda divna
+M:C
+L:1/4
+Q:1/2=60
+K:G
+% --- 1. stih
+G2 A2 | B2 A2 | B c B A | B2 A2 | B B A A | G2 z2 |
+w: Ka-da zvije-zda di-vna ne-bom pla-nu i svoj pro-su sjaj,
+w: Mi-lost Bož-ja du-še nji-ma ga-nu, da spo-zna-du čas;
+w: Dije-te I-sus dal-ko sa-da ni-je, On je bli-zu nam;
+w: On ne tra-ži kra-ljev-skih da-ro-va od si-ro-ta nas,
+% --- 2. stih
+G2 A2 | B2 A2 | B c B A | B2 A2 | B B A A | G2 z2 |
+w: Kra-lje-vi se sve-ti spre-mat sta-nu u da-le-ki kraj.
+w: Sre-tan ča-sak što-no svije-tu sva-nu, kad se ro-di Spas.
+w: Kad-god že-lja Nje-ga na-ći ti je, u svet u-đi hram!
+w: Al do svo-jih kće-ri i si-no-va mi-li ša-lje glas:
+% --- 3. stih
+B A B d | c B A2 | A B c c | B B A2 |
+w: Vođ im zvije-zde baj-ni čar, sva-ki od njih no-si dar:
+w: Sve im mu-ke pu-ta tog za-sla-đi-vo dra-gi Bog,
+w: Tuj raz-ga-li, ot-krij tad, du-še, sr-ca svo-ga jad;
+w: Sr-ce, sr-ce daj-te Mi, dje-co svije-ta to-ga svi,
+% --- 4. stih
+G G A B | c2 z2 | B B A A | G2 z2 |]
+w: ni-je da-rak sam, s~njim je sr-ca plam!
+w: Krije-pi-o im grud, bla-go-sli-vo trud!
+w: Tuj ćeš na-ći vijek, bo-li sva-koj lijek!
+w: Mo-je gr-li sve, Mo-je za vas mre!

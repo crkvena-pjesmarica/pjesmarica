@@ -1,0 +1,47 @@
+%abc-2.1
+%
+% Pojte, pojte, romari – kajkavska hodočasnička pjesma Majci Božjoj Bistričkoj.
+%
+% Napjev: Vinko Žganec, Narodne popijevke Hrvatskog zagorja, sv. I: Napjevi,
+% Zagreb 1950., br. 259 (str. 160), „Luka”, dvoglasno; prepisan je gornji glas.
+% Tekst: isti zbornik, sv. II: Tekstovi, Zagreb 1952., br. 259 (str. 158).
+% Zapis 26. IX. 1947., Franjo Hlad (1905.), seljak, Luka.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+X:1
+T:Pojte, pojte, romari
+M:6/8
+L:1/8
+Q:3/8=55
+K:Eb
+G2 G F2 (G/F/) | A2 G F3 |
+w: Poj-te, poj-te_ ro-ma-ri,
+w: Tam vam je jen_ le-pi kraj,
+w: Kaj je te-bi,_ lu-bi brat,
+w: kaj te vi-dim_ tu-kaj stat,
+w: Pr-vi se zgo_ var-ja-ju,
+w: dru-gi se zgo_ var-ja-ju,
+w: Tret-ji se zgo_ var-ja-ju,
+w: Gde su o-ni_ ro-ma-ri,
+w: Jel su ži-vi,_ jel mr-tvi,
+A2 A G2 A | B2 A G3 |
+w: k~maj-ki bo-žji bi-strič-ki,
+w: ro-ma-rom je ce-sta fraj,
+w: kaj te vi-dim tu-kaj stat,
+w: pa mi ne češ go-vor dat,
+w: da~lep-ga bra-šna ne-ma-ju,
+w: da~do-sta no-vac ne-ma-ju,
+w: da~paj-da-ši-je ne-ma-ju,
+w: ki su la-ni tu bi-li,
+w: jel vu Bo-žjoj mi-lo-sti,
+B2 B A2 c | B3 A3 | G3- G2 z |]
+w: k~maj-ki bo-žji bi-stri-čki. _
+w: ro-ma-rom je ce-sta fraj. _
+w: kaj te vi-dim tu-kaj stat, _
+w: pa mi ne češ go-vor dat? _
+w: da~lep-ga bra-šna ne-ma-ju; _
+w: da~do-sta no-vac ne-ma-ju. _
+w: da~paj-da-ši-je ne-ma-ju. _
+w: ki su la-ni mo-li-li. _
+w: jel vu cr-noj zem-lji-ci. _
+

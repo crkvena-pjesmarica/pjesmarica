@@ -1,0 +1,76 @@
+{
+  "naslov": "O Marijo, prejasna zornice",
+  "pocetniStih": "O Marijo, ti sjajna zornice",
+  "teme": [
+    "došašće"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "200",
+    "broj": "9",
+    "skenovi": [
+      {
+        "oznaka": "str. 200",
+        "poveznica": "https://archive.org/details/KantualA4/page/n224/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Cithara octochorda, 1701. (prema Kantualu, str. 200; harm. Franjo Dugan)."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 52, i Virgini Matri (1921.), str. 28–29, imaju iste tri kitice.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n23/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće 1938."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Virgini Matri (1921.), str. 28–29, br. 4 („O Marijo”, „Cithara octochorda 1757”, harm. F. Dugan), u istom tonalitetu (F-dur) i mjeri. Slijed tonova i ritam jednaki su u svih devetnaest taktova, i luk na „ne-be-ski”.",
+      "poveznica": "https://archive.org/details/virgini_matri_crkvena_pjesmarica_za_dvo_i_troglasni_zenski_zbor_uz_pratnju_orgulja_1921/page/n19/mode/1up",
+      "oznakaPoveznice": "Virgini Matri, str. 28"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 200 (pod notama)",
+      "tekst": [
+        "O Marijo, ti sjajna zornice,",
+        "na nebu modrom zlatna zvijezdice!",
+        "Ti svijetliš nam ko alem kam",
+        "i kažeš put u raj nebeski nam."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 200",
+      "tekst": [
+        "O Marijo, ti vrata nebeska,",
+        "o danice ti među zvijezdama,",
+        "o Djevice svih djevica,",
+        "Ti prva od sviju si stvorova."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 200",
+      "tekst": [
+        "O Marijo, ti morska zvjezdice,",
+        "što ploviš morem slave nebeske:",
+        "kroz život cio ti nam sjaj,",
+        "pokazuj ti nam put u lijepi raj!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Pjesma počinje predtaktom.",
+    "Na „be” (nebeski) i odgovarajućim slogovima ostalih kitica pjevaju se dvije note pod lukom.",
+    "Kantual osobnu zamjenicu za Mariju u kiticama piše malim slovom („ti”), osim na početku rečenice; Anđeosko cvijeće (1938.) i Virgini Matri pišu „Ti”. Zadržan je Kantual.",
+    "U 3. kitici Kantual i Virgini Matri imaju „Kroz život cio”, Anđeosko cvijeće „Kroz život eto”; zadržan je Kantual.",
+    "„zvijezdice”, „zvijezdama”, „svijetliš” i „lijepi” pjevaju se tako da je „ije” jedan slog.",
+    "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 104 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

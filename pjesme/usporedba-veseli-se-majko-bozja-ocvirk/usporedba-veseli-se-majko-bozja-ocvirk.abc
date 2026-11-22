@@ -1,0 +1,34 @@
+%abc-2.1
+% Božićna iz Dalmacije. Harmonizirao Ivan Ocvirk, Sv. Cecilija 1923., glazbeni prilog 1, br. 3, str. 4.
+% Glas I. Izvorni završetak prve kitice glasi „Boga malahna”. Ovdje je prilagođen tekstu pjesmarice iz 1938.
+% Četiri kitice prema Anđeoskom cvijeću (1938.), br. 266. Oznaka u izvoru: Allegretto. Brojčani tempo je urednički.
+X:1
+T:Veseli se, Majko Božja
+M:6/8
+L:1/8
+Q:3/8=66
+K:F
+% --- 1. stih
+A2 B c2 d | c2 B A2 G | A2 B c2 B | A3-A z z |
+w: Ve-se-li se, Maj-ko Bož-ja, pu-na mi-lo-sti,
+w: Ve-se-li se, ka-ko vaz-da Ti si že-li-la
+w: Ve-sel'-te se, svi an-đe-li, ko-ji pje-va-ste,
+w: Ve-sel'-mo se i mi, bra-ćo, sad svi za-je-dno,
+% --- 2. stih
+A2 B c2 d | c2 B A2 G | A2 B c2 B | A3-A z z |
+w: ve-se-li se, ra-duj nam se, raj-ska svje-tlo-sti,
+w: i rad šta si svo-ga Bo-ga sve-đer mo-li-la:
+w: ko-ji: „Sla-va Bo-gu, a mir lju-dem” na-zva-ste.
+w: al' ve-se-lje na-še ne-ka bu-de pra-ve-dno:
+% --- 3. i 4. stih
+d3/2 d/2 d d3 | c2 B d c2 | d3/2 d/2 d d3 | c2 B d c2 |
+w: jer si no-ćas po-ro-di-la, u ja-sli-ce po-lo-ži-la
+w: Dje-vi-com si vaz-da bi-la, Dje-vi-com si po-ro-di-la
+w: Sa-da Bog se ro-di svi-ma, k~na-ma do-đe ne-volj-ni-ma
+w: grije-ha sad se o-sta-vi-mo, a svi žar-ko u-zlju-bi-mo
+% --- 5. stih (pjeva se dvaput)
+[M:3/8] (cB) A | (BA) G | (A2 c) | (cB) A | (BA) G | !fermata!A3 |]
+w: Bo-_ga na-_še-ga,_ Bo-_ga na-_še-ga!
+w: Bo-_ga na-_še-ga,_ Bo-_ga na-_še-ga!
+w: svo-_jom mi-_lo-sti,_ svo-_jom mi-_lo-sti!
+w: Bo-_ga na-_še-ga,_ Bo-_ga na-_še-ga!

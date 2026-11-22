@@ -1,0 +1,58 @@
+%abc-2.1
+% Pjevajte Gospodu pjesmu novu, Zagreb 2013., str. 390, br. 456.
+% Gornji pjevački glas. Osam kitica i pripjev iz Kantuala 1934., str. 287.
+X:456
+T:Prosti, moj Bože (zapis iz Pjevajte Gospodu)
+M:4/4
+L:1/4
+Q:1/4=88
+K:Eb
+% --- 1. stih kitice
+[M:4/4] G2 F (G/B/) | [M:5/4] (B3/2 A/ G) F2 |
+w: Pro-sti, moj_ Bo-__že,
+w: Bez bro-ja_ da-__re
+w: Mi-lost mi_ Tvo-__ja
+w: Ne-ma mi_ mi-__ra,
+w: O-dav-no_ ve-__će
+w: Di-goh se_ na__ Te
+w: Za-slu-žih_ pa-__ko
+w: Mr-zim na_ grije-__he,
+% --- 2. stih kitice
+[M:4/4] c2 B (A/c/) | [M:5/4] (B2 A) G2 |
+w: ka-jem se,_ pro-_sti:
+w: Me-ni si_ da-_o,
+w: Pre-če-sto_ si-_nu,
+w: Prem-no-ge_ da-_ne
+w: Cr-nu mi_ pa-_kost,
+w: S~pa-kle-nim_ zma-_jem,
+w: Mno-go već_ pu-_ta,
+w: O-pra-ti_ že-_lim
+% --- 3. stih kitice
+[M:4/4] G2 F (G/B/) | [M:5/4] (B3/2 A/ G) F2 |
+w: Gle, u ža-_lo-__sti
+w: A ja sam,_ ja-__o,
+w: A-li je_ ri-__nuh
+w: Pe-ku me_ ra-__ne,
+w: Lu-du mi_ mla-__kost
+w: Ka-jem se,_ ka-__jem,
+w: Lu-do od-_lu-__tah
+w: Su-za-ma_ vre-__lim
+% --- 4. stih kitice
+[M:5/4] c B A G2 |
+w: sr-ce mi mre.
+w: Ne-har-ni stvor.
+w: Od se-be ja.
+w: U-bog sam, nag.
+w: Pod-no-siš Ti.
+w: I-su-se moj!
+w: Od Te-be ja.
+w: Sva-ki im trag.
+% --- Pripjev: isti napjev
+[M:4/4] "^Pripjev"G2 F (G/B/) | [M:5/4] (B3/2 A/ G) F2 |
+w: Pro-sti, moj_ Bo-__že,
+[M:4/4] c2 B (A/c/) | [M:5/4] (B2 A) G2 |
+w: mo-je sla-_bo-_će,
+[M:4/4] G2 F (G/B/) | [M:5/4] (B3/2 A/ G) F2 |
+w: Pa-ko-sne_ zlo-__će
+[M:5/4] c B A G2 |]
+w: Pro-sti mi blag!

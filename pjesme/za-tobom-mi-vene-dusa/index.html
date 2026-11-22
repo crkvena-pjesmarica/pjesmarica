@@ -1,0 +1,69 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Za tobom mi vene duša – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Za tobom mi vene duša – note i zvuk za učenje pjevanja (Crkvena pjesmarica za ženska srednja učilišta, Zagreb 1909., str. 47, br. 53).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Za tobom mi vene duša</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/za-tobom-mi-vene-dusa.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Crkvena pjesmarica za ženska srednja učilišta</cite>, Zagreb 1909., str. 47, br. 53 (sken: <a href="https://glazba.biskupija-varazdinska.hr/UserDocsImages/file/Pjesmarica_Vilka_Novaka.pdf#page=45">Note i sve kitice, str. 47</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 53, str. 47.</dd>
+          <dt>Usporedni zapis</dt><dd>„Tradicijske crkvene pučke pjesme na području Požeške biskupije”, br. 206, donose notni prijepis iz rukopisne pjesmarice vlč. Mije Bestića, Vetovo 1950., br. 93. Početak i pripjev melodijski su podudarni s Novakovim zapisom. Za ostale kitice izdanje navodi Magnifikat (1931.), br. 151. <a href="https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=223">Notni zapis, str. 222</a></dd>
+          <dt>Drugi Novakov zapis</dt><dd>U troglasnom izdanju istoga priređivača, br. 15, napjev se vidi u prvoj pjevačkoj dionici, iznad zasebno tiskane orguljske pratnje. U tom izdanju druga kitica ima „od-s’jev”, a u izdanju iz 1909. „ots’jev”. <a href="https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n31/mode/1up">Troglasno izdanje s orguljama, str. 30</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Za pjevanje je prepisana gornja dionica. Broj otkucaja u minuti odabran je za vježbanje.</li>
+          <li>Zapis u obliku ABC: <a href="za-tobom-mi-vene-dusa.abc">za-tobom-mi-vene-dusa.abc</a>. Snimka: <a href="zvuk/za-tobom-mi-vene-dusa.mp3">za-tobom-mi-vene-dusa.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+{
+  "naslov": "O pastiri, vjerni čuvari",
+  "pocetniStih": "O pastiri, vjerni čuvari, sad se prenite",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "243–245",
+    "broj": "16",
+    "skenovi": [
+      {
+        "oznaka": "str. 243",
+        "poveznica": "https://archive.org/details/KantualA4/page/n267/mode/1up"
+      },
+      {
+        "oznaka": "str. 244",
+        "poveznica": "https://archive.org/details/KantualA4/page/n268/mode/1up"
+      },
+      {
+        "oznaka": "str. 245",
+        "poveznica": "https://archive.org/details/KantualA4/page/n269/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Stara hrvatska božićna pjesma (Kantual, str. 243; harm. Franjo Dugan). Pjevajte Gospodu (2010.) navodi da je iz zbirke Đure Vejkovića."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 78, ima iste četiri kitice.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n29/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće 1938."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 405, str. 346 („O pastiri, vjerni čuvari”, iz zbirke Đ. Vejkovića, harm. M. Lešćan), mala terca niže. Slijed tonova i ritam jednaki su u svih dvadeset taktova; ondje su pod notama 1. i 2. kitica, a u 2. kitici „po-klon'te se svi du-bo-ko” (osam slogova).",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=346",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 346"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 243–245 (pod notama)",
+      "tekst": [
+        "O pastiri, vjerni čuvari,",
+        "sad se prenite!",
+        "Dare kralju sprem'te u počast,",
+        "na put krenite!",
+        "Uskliknite: Aleluja!",
+        "Gore do neba, gore do neba;",
+        "jer poznaje sva priroda",
+        "Boga svojega, Boga svojega."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 245",
+      "tekst": [
+        "O čuvari, vjerni ovčari,",
+        "vi ste blaženi:",
+        "od svih ljudi najvećma ljubi",
+        "Kralj vas rođeni.",
+        "Malo Dijete pohodite",
+        "vi u Betlemu,",
+        "poklonite se svi duboko",
+        "Bogu svojemu!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 245",
+      "tekst": [
+        "O čuvari, vama se mladi",
+        "Kralj svim raduje,",
+        "šta će Njemu, da tašt i varav",
+        "svijet Ga poštuje?",
+        "Srca čista On tek ište,",
+        "puna milosti,",
+        "On u njima stanak traži",
+        "rad poniznosti."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 245",
+      "tekst": [
+        "Ah, što lijepim danas to cvijetkom",
+        "zemlja rodila,",
+        "ah, što divnim darom nebesa",
+        "nam ugodila:",
+        "Djeva ruža, Isus cvijetak,",
+        "Josip ljiljan čist, —",
+        "radujmo se, o pastiri,",
+        "rodi nam se Krist!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Orguljski uvod i pratnja nisu prepisani.",
+    "Predznak je jedan b, a napjev završava na g (g-mol, dorski obris).",
+    "U drugoj polovici kitice ponavlja se drugi i četvrti polustih („gore do neba”, „Boga svojega”); Kantual to ispisuje pod notama 1. kitice, a ovdje je jednako i u ostalim kiticama, kao u Pjevajte Gospodu za 2. kiticu.",
+    "U 2. kitici stih „Poklonite se svi duboko” ima devet slogova; zato se dvije osminke u 15. taktu pjevaju na dva sloga („te se”). Pjevajte Gospodu ima „poklon'te se” (osam slogova).",
+    "Kantual na kraju ima i drugi završni takt s oznakom „ili” (za 4. kiticu, s drugim akordom u pratnji); u gornjem glasu nota je ista.",
+    "„lijepim”, „cvijetkom”, „cvijetak”, „svijet” i „Dijete” pjevaju se tako da je „ije” jedan slog.",
+    "Oznaka tempa u izvorniku: „Odrešito”. Snimka je izrađena u tempu od 104 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

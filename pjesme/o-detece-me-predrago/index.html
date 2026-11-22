@@ -1,0 +1,72 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>O, detece mê predrago – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="O, detece mê predrago – note i zvuk za učenje pjevanja (Cithara octochorda, Zagreb 1757., str. 127–128).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>O, detece mê predrago</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/o-detece-me-predrago.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Cithara octochorda</cite>, Zagreb 1757., str. 127–128 (sken: <a href="https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n135/mode/1up">str. 127, napjev i kitice 1–4</a>, <a href="https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n136/mode/1up">str. 128, kitice 5–6</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Cithara octochorda (Zagreb, 1757.), str. 127–128</dd>
+          <dt>Napjev i tekst</dt><dd>Kajkavska božićna uspavanka. Ivan Zvonar navodi prva tri izdanja Cithare, a za prvo izdanje (Beč, 1701.) daje str. 155–156. <a href="https://kaj-spravisce.hr/wp-content/uploads/2023/12/Kaj-3-4-2023-puni-opseg.pdf">I. Zvonar, Kaj, 2023., rasprava o pjesmi</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Tihomir Prša obradio je napjev prema Cithari iz 1701. U njegovu gornjem glasu napjev počinje f–f–b–b, za čistu kvartu više od zapisa iz 1757. Od Prše su preuzeti četveročetvrtinska mjera, trajanja i zapisana stanka. <a href="https://crkvena-glazba.hr/wp-content/uploads/2019/02/O-Detece-me-predrago-Full-Score.pdf">Pršina obrada</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>C-ključ na drugoj crti odozdo određuje visinu u izdanju 1757. Napjev počinje c¹–c¹–f¹–f¹. Dvije završne fraze u tisku imaju iste tonove e¹–d¹–e¹–d¹–c¹.</li>
+          <li>Pjevaju se svih šest kitica redom kako su otisnute u Cithari. Zadnjih se pet slogova svake kitice ponavlja.</li>
+          <li>Stari slovopis prenesen je današnjim slovima. U drugoj kitici sačuvano je tiskano „ſzercheni” (serčeni). U četvrtoj je oštećeni oblik „szkol” dopunjen kao „sokol”, da se otpjeva svih pet slogova u završnoj frazi.</li>
+          <li>Tiskani „Amen” na kraju šeste kitice nema posebnih nota pa je naveden uz tekst za čitanje.</li>
+          <li>Zapis u obliku ABC: <a href="o-detece-me-predrago.abc">o-detece-me-predrago.abc</a>. Snimka: <a href="zvuk/o-detece-me-predrago.mp3">o-detece-me-predrago.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

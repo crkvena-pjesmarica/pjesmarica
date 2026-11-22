@@ -1,0 +1,44 @@
+%abc-2.1
+%
+% Trinaestog se svibnja – fatimska pjesma, deset kitica s pripjevom „Ave, Maria”.
+%
+% Napjev: „Ave de Fátima”, službeni notni list Svetišta u Fatimi (Cânticos
+% de Fátima, CF001), F-dur, 3/4: kitica i pripjev.
+% Tekst: Mali misal (2020.), M 22, svih deset kitica i pripjev.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Trinaestog se svibnja
+M:3/4
+L:1/4
+Q:1/4=120
+K:F
+% --- kitica
+C | F F A | c c A | c c A | G G A |
+w: Tri-nae-stog se svib-nja u do-li I-ri-ja u-
+w: Svi-banj-ski je pod-nev-ni sun-ča-ni sjaj_ o-
+w: Sijev-nu-la je mu-nja, za-gr-mi-o grom_ pa-
+w: U tre-nu se nad nji-ma o-tvo-ri Raj_ a
+w: Kra-lji-ca je ne-be-ska sta-la pred njih_ i
+w: Pa-sti-ri-ći kle-če, u ču-du su svi_ jer
+w: „Tr-pi-te i mo-li-te s~lju-bav-lju vi_ da
+w: „Po-hi-ti-te br-zo u Sr-ca mog Raj_ da
+w: Kra-lji-cu od Kru-ni-ce mo-li-mo mi_ jer
+w: U Bez-gre-šnom Sr-cu sav bli-sta se Raj,_ tko
+B B G | A A F | G G C | F F ||
+w: ka-za-la dje-či-ci Dje-va Ma-ri-ja.
+w: ba-sja-o či-ta-vi fa-tim-ski kraj._
+w: sti-ri po-hi-te da sti-gnu u dom._
+w: ne-be-ski blje-sak ras-vije-tli-o kraj._
+w: mo-li-tvu žar-ku za-tra-ži od svih._
+w: po-ru-ku pri-ma-ju s~ne-ba za mir._
+w: gre-šni-ci svije-ta se o-bra-te svi.”_
+w: ne vla-da u va-ma pa-kle-ni zmaj.”_
+w: nje-zi-nu po-moć mi tre-ba-mo svi._
+w: u nje-mu ži-vi taj spa-šen je, znaj._
+% --- pripjev
+C | A2 G | F2 F | G A B | G2 C | c2 B | A2 F | G C A | F2 |]
+w: A-ve, A-ve, A-ve, Ma-ri-a! A-ve, A-ve, A-ve, Ma-ri-a!
+

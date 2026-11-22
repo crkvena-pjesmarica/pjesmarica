@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ja se kajem – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Ja se kajem – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 286, br. 10).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Ja se kajem</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/ja-se-kajem.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 286, br. 10 (sken: <a href="https://archive.org/details/KantualA4/page/n310/mode/1up">str. 286</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Kantual 1934., str. 286</dd>
+          <dt>Riječi i napjev</dt><dd>Pučka pjesma; uz naslov u Kantualu stoji „(Dalmacija.)” (str. 286). Autor nije naveden.</dd>
+          <dt>Harmonizacija</dt><dd>Ivan Ocvirk („Harm. Ivan Ocvirk.”, str. 286). Četveroglasni stavak ovdje nije preuzet.</dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu (2010.), br. 457, str. 391 („Dalmacija, harm. A. Klobučar”). Isti tonalitet (Es-dur) i isti slijed tonova u sva četiri stiha; zapis je u 3/4, 5/4 i 4/4 s dvostruko duljim vrijednostima. Razlika: na „ka-jem” i „sr-ce” Kantual ima g1 s točkom i b1 (osminka s točkom i šesnaestinka), a Pjevajte Gospodu polovinku g1 i b1 kao predudar. <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=391">Pjevajte Gospodu, str. 391</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.</li>
+          <li>U Kantualu je pod notama 1. kitica; kitice 2–5 otisnute su ispod nota.</li>
+          <li>Mali misal (2020., K2) donosi prve četiri kitice i ponavlja drugu polovicu kitice (|: :|). Kantual i Pjevajte Gospodu kiticu pjevaju bez ponavljanja, pa je tako i ovdje. Peta kitica („Grijehe svoje i prikore”) je samo u Kantualu.</li>
+          <li>Razlike u tekstu prema Malom misalu: 2. kitica „pustit neće” (Kantual „ne će”) i „skrušen grešnik”. Ovdje je zadržan tekst Kantuala.</li>
+          <li>Mjera se mijenja kao u izvoru: taktovi 7, 8 i 14 su u 4/8, ostali u 3/8. U 8. taktu („Mo-je”) je triola šesnaestinki. Korona na zadnjoj noti u snimci je produljena za pola trajanja note.</li>
+          <li>Iza 5. kitice Kantual ima „Amen.” s notama; ovdje nije prepisan.</li>
+          <li>Oznaka tempa u izvorniku: „Allegretto”. Snimka je izrađena u tempu od 126 osminki u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="ja-se-kajem.abc">ja-se-kajem.abc</a>. Snimka: <a href="zvuk/ja-se-kajem.mp3">ja-se-kajem.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

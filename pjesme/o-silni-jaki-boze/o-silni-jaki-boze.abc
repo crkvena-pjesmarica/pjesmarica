@@ -1,0 +1,82 @@
+%abc-2.1
+%
+% O silni, jaki Bože – napjev i pet kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 114–115, br. 3
+% („O silni, jaki Bože.”, „Franjo pl. Lučić.”, „Andante”). Prepisan je gornji
+% glas četveroglasnog stavka. Posljednji stih kitice pjeva se dvaput, na
+% drugi napjev, kako je otisnuto u izvoru.
+% Taktovi prelaze preko granica redaka (predtakt na kraju retka).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Andante”).
+%
+X:1
+T:O silni, jaki Bože
+M:C
+L:1/4
+Q:1/4=84
+K:C
+% --- 1. stih
+G | c3/2 c/ (E/F/) (G/A/) | A2 G
+w: O sil-ni, ja-_ki_ Bo-že,
+w: Vijek sla-va na_ vi-_si-ni,
+w: U Te-be vje-_ru-_je-mo,
+w: O Bo-že, po_ mi-_lo-sti
+w: Pre-sve-ti ja-_ki_ Bo-že,
+% --- 2. stih
+G | C (D/E/) F (E/D/) | E2 z
+w: čuj mol-be_ pu-ka_ svog,
+w: ne-be-ski_ pje-va_ zbor;
+w: ne-be-ski_ O-če_ blag,
+w: na o-vaj_ gle-dni_ dar,
+w: svet od vje-_ko-va_ si:
+% --- 3. stih
+G | c3/2 c/ (E/F/) (G/A/) | A2 G
+w: daj do-stoj-no_ da_ mo-že
+w: vijek sla-va na_ ni-_zi-ni,
+w: svom du-šom pri-_zna-_je-mo,
+w: svom na-ro-du_ o-_pro-sti,
+w: svet klik-ni sve,_ što_ mo-že,
+% --- 4. stih
+A | d3/2 d/ (G/A/) B | c2 z
+w: pro-sla-vit Si-_na Tvog.
+w: sad kli-če sva-_ki stvor.
+w: da Spa-si-telj_ je drag
+w: koj' sni-žen pred_ ol-tar
+w: Go-spo-din svet_ si Ti.
+% --- 5. stih
+E | A (A/B/) c c | (B3/2 A/) G
+w: Za gor-ku_ smrt i mu-_ku,
+w: A me-đu_ na-ma tu-_de
+w: Tvoj pra-vi_ Sin od vije-_ka,
+w: u skru-še-_no-sti pa-_da,
+w: Nek sla-vom_ na vi-si-_ni
+% --- 6. stih
+A | B (c/B/) (A/G/) ^F | E2 z
+w: što za naš_ pod-_nje spas,
+w: nek vla-da_ mi-_ra raj,
+w: od kog is-_ho-_di nam
+w: da dra-gom_ žr-_tvom tom,
+w: ne-be-sa_ o-_re sva,
+% --- 7. stih
+E | G3/2 G/ (A/B/) (c/d/) | e2 e
+w: o-pro-sti svo-_me_ pu-ku
+w: da kr-šća-ni-_nu_ bu-de
+w: Duh Sve-ti, koj'_ čo-_vje-ka
+w: na-mi-ri du-_ge_ sa-da
+w: a o-vdje na_ ni-_zi-ni
+% --- 8. stih
+d | c c (c/B/) (A/B/) | c2 z
+w: mi-lo-sti-vo_ dug_ vas,
+w: spas du-ši ži-_vot_ taj,
+w: za svoj o-da-_bra_ hram,
+w: po mi-lo-sr-_đu_ Tvom,
+w: nek hva-lu svak_ Ti_ da,
+% --- 8. stih ponovljen
+A | G G (G/F/) (E/F/) | E2 z |]
+w: mi-lo-sti-vo_ dug_ vas.
+w: spas du-ši ži-_vot_ taj.
+w: za svoj o-da-_bra_ hram.
+w: po mi-lo-sr-_đu_ Tvom.
+w: nek hva-lu svak_ Ti_ da.

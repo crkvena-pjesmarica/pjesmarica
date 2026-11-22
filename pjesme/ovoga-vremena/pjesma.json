@@ -1,0 +1,121 @@
+{
+  "naslov": "Ovoga vremena",
+  "pocetniStih": "Ovoga vremena čestita ljudem",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Pjevajte Gospodu pjesmu novu",
+    "mjesto": "Zagreb",
+    "godina": 2010,
+    "stranice": "716",
+    "broj": 814,
+    "skenovi": [
+      {
+        "oznaka": "str. 716, br. 814",
+        "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=716"
+      },
+      {
+        "oznaka": "Jankov 2013., prilog 6 (Glibotić 1968.)",
+        "poveznica": "https://hrcak.srce.hr/en/file/156889"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Pučki napjev iz Sinja, harmonizirao A. Milanović (Pjevajte Gospodu pjesmu novu, 2010., br. 814; prema Jankovu napjev je već u izdanju iz 1985., str. 681). Prepisan je gornji glas."
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Fra Paškal Jukić (1748.–1806.), božićna pjesma „Ovogh vrimena”, rukopisna zbirka Pisme duhovne (1802.), Arhiv franjevačkoga samostana u Makarskoj, br. 25A (prema M. Jankovu, Tusculum 6, 2013.). Ovdje je tekst iz Pjevajte Gospodu, u ijekavskom obliku i sa šest kitica.",
+      "poveznica": "https://hrcak.srce.hr/en/file/156889",
+      "oznakaPoveznice": "Jankov 2013."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "I. Glibotić, Pivajmo, braćo kršćani! (1968.), str. 174–175: „Ovoga vrimena (pučka iz Dalmacije)”, Es-dur, 6/8, tri kitice u ikavici („čestita ljudma, radostan anđela …”). Faksimil donosi Jankov (2013., prilog 6). To je drukčiji napjev od sinjskoga. U dostupnom faksimilu (436 × 608 točaka) rukom pisane note nisu dovoljno čitljive za prijepis.",
+      "poveznica": "https://hrcak.srce.hr/en/file/156889",
+      "oznakaPoveznice": "Jankov 2013., prilog 6"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 814 (pod notama)",
+      "tekst": [
+        "Ovoga vremena čestita ljudem,",
+        "radosna anđela zaori glas,",
+        "rođenu Djetiću pjevamo slatko,",
+        "pjevati Djetiću sada je čas.",
+        "K njemu teci, ter mu reci:",
+        "Božji Sinu, koj' prosinu,",
+        "|: ti si Bog predobri rođen za nas. :|"
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 814",
+      "tekst": [
+        "Malahni Djetićak Djevice plodne",
+        "donese radosni čovjeku god.",
+        "Sinak Previsokog vesele noći",
+        "k dolini gorkosti upravi hod:",
+        "premda cvili on u špilji,",
+        "diže žalost, nosi radost,",
+        "|: svojim bo porodom utješi nas. :|"
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 814",
+      "tekst": [
+        "Čobani blaženi s Kraljim dohode,",
+        "ugodni slušaju pjevati slog:",
+        "pomiri čovjeka srditi Stvorac,",
+        "davši mu jedinog Sinčića svog.",
+        "Anđel pjeva, mir naziva,",
+        "tješi Djeva i cjeliva",
+        "|: Djetića rođena jur za naš spas. :|"
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 814",
+      "tekst": [
+        "Ledena griju sad živine mile",
+        "u špilji pustošnoj rođena tam:",
+        "nastoji Djevica hraniti gladna,",
+        "pita ga, ljulja ga, želi mu san:",
+        "spavaj, sinko, rajska diko,",
+        "već ne cvili u toj špilji",
+        "|: koju si hotio odabrat sam. :|"
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 814",
+      "tekst": [
+        "Muke te čekaju, gorčine jošte",
+        "prijeći će nemilo u doba tad;",
+        "al' nije vremena misliti na to,",
+        "istom si malešan zenuo sad:",
+        "nu počivaj i uživaj",
+        "na to slame, pokraj mame,",
+        "|: rođeni ljudskoga spasenja rad. :|"
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 814",
+      "tekst": [
+        "Isuse rođeni, smiluj se nama,",
+        "koji si hotio ljubezan sav",
+        "trpjeti uboštvo, krivine grdne,",
+        "samo da na put nas izvedeš prav:",
+        "pruži ruku milom puku,",
+        "blagoslovi, kralju novi,",
+        "|: čovjeka skrušena kod tebe sad! :|"
+      ]
+    }
+  ],
+  "napomene": [
+    "Mjera se mijenja kao u izvoru: prva četiri stiha u mjeri C, srednji dio u 3/4, a posljednji stih ponovno u mjeri C. Posljednji stih ponavlja se (u izvoru znakom ponavljanja), pa je ovdje ispisan dvaput.",
+    "Na slogovima „lju-” (ljudem) i „slat-” (slatko) te na odgovarajućim slogovima ostalih kitica pjevaju se po dvije osminke.",
+    "Snimka je izrađena u tempu od 104 četvrtinke u minuti."
+  ]
+}

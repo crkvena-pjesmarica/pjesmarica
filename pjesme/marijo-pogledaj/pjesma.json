@@ -1,0 +1,111 @@
+{
+  "naslov": "Marijo, pogledaj",
+  "pocetniStih": "Marijo, pogledaj na nas s visina",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "487–489",
+    "broj": "11",
+    "skenovi": [
+      {
+        "oznaka": "str. 487",
+        "poveznica": "https://archive.org/details/KantualA4/page/n511/mode/1up"
+      },
+      {
+        "oznaka": "str. 488",
+        "poveznica": "https://archive.org/details/KantualA4/page/n512/mode/1up"
+      },
+      {
+        "oznaka": "str. 489",
+        "poveznica": "https://archive.org/details/KantualA4/page/n513/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Iz zbirke Đure (Gjure) Vejkovića, 1816. (prema Kantualu, str. 487; harm. Franjo Dugan)."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 195, ima istih pet kitica s nekoliko manjih razlika (vidi napomene).",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n85/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće, str. 156–157"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 780, str. 692 („Marijo, pogledaj nas”, iz zbirke Đ. Vejkovića, harm. F. Dugan, „Suzdržano”), cijeli ton niže (C-dur), s oznakom mjere 3+2/4. Slijed tonova i ritam jednaki su u svim taktovima.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=692",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 692"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 488–489 (pod notama)",
+      "tekst": [
+        "Marijo, pogledaj na nas s visina,",
+        "velika dođe nas k Tebi množina,",
+        "da Te svi slavimo,",
+        "da Te svi molimo.",
+        "Slava Ti budi",
+        "od sviju ljudi, o Marijo!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 489",
+      "tekst": [
+        "Lijepa li i draga mjesta i kraja!",
+        "Kako se sjaje od rajskoga sjaja:",
+        "tvoji su obrazi",
+        "sunčani odrazi,",
+        "neka nam siju,",
+        "neka nas griju, o Marijo!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 489",
+      "tekst": [
+        "K sunašcu nebeskom diže se cvijeće,",
+        "k Tebi se, o Majko, pogled naš skreće:",
+        "k Tebi da pođemo,",
+        "k Tebi da dođemo,",
+        "naša je velja",
+        "jedina želja, o Marijo!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 489",
+      "tekst": [
+        "Bezbroj nas pritište boli i jada,",
+        "zato gle k Tebi sad stara i mlada,",
+        "svatko nas moli Te:",
+        "skini nam boli te,",
+        "jade utaži,",
+        "brige ublaži, o Marijo!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 489",
+      "tekst": [
+        "Iz tih, gle, jada svih, krasna li cvijeta:",
+        "zavjeta sada nam pobožna, sveta:",
+        "sve Ti žrtvovati,",
+        "dovijek Te štovati,",
+        "i poći amo,",
+        "čast da Ti damo, o Marijo!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Orguljski uvod („Lento”), međuigra i svršetak nisu prepisani.",
+    "Mjera se izmjenjuje: prva dva stiha imaju po dva takta u 3/4 i četiri u 2/4; srednji dio je u 3/4, a zaziv „o Marijo!” u 2/4. Pjesmarica Pjevajte Gospodu to bilježi oznakom 3+2/4.",
+    "Tekst kitica je prema Kantualu. Anđeosko cvijeće (1938.) ima u 2. kitici „Kako sjaje se” i „Nek nam siju”, a u 5. kitici „pobožnoga sveta”; „Nek” i „pobožnoga” ne odgovaraju broju nota pa su zadržani Kantualovi oblici.",
+    "Pjevajte Gospodu (2010.) ima „pogled naš kreće”, „naša je volja”, „boli ublaži” i „dovijek’ te štovati”; ovdje su zadržani Kantualovi oblici „skreće”, „velja” i „brige ublaži”.",
+    "„Lijepa”, „cvijeće”, „cvijeta” i „dovijek” pjevaju se tako da je „ije” jedan slog.",
+    "Oznaka tempa u izvorniku: „Sostenuto”. Snimka je izrađena u tempu od 72 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

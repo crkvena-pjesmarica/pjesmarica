@@ -1,0 +1,77 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ti, Kriste, Kralj si vjekova (napjev gregorijanskog himna „Te saeculorum Principem”) – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Ti, Kriste, Kralj si vjekova – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 459).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Ti, Kriste, Kralj si vjekova (napjev gregorijanskog himna „Te saeculorum Principem”)</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/ti-kriste-kralj-si-vjekova.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 459 (sken: <a href="https://archive.org/details/KantualA4/page/n483/mode/1up">str. 459</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Kantual 1934., str. 459</dd>
+          <dt>Napjev</dt><dd>Gregorijanski napjev himna „Te saeculorum Principem” (svetkovina Krista Kralja), harm. Franjo Dugan (Kantual, str. 459). Prevoditelj nije naveden.</dd>
+          <dt>Kitice</dt><dd>Anđeosko cvijeće (1938.), br. 178 (uz uputu „Hrv. Crkv. Kantual 459, Mag. 243, 244”) ima prvih sedam kitica, a Kruh nebeski (1961.), „Himan Krista Kralja”, iste kitice kao Kantual. Mali misal (2020.), R10, ima tri kitice i pripjev. <a href="https://archive.org/download/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/aneosko%20cvijece%20crkvena%20pjesmarica%201938%20-%20franjo%20perse.pdf#page=80">Anđeosko cvijeće 1938.</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Gregorijanski napjev svih četiriju stihova kitice i završnoga „Amen” nalazi se i u izdanju Liber usualis (1961.), str. 1716. <a href="https://gregobase.selapa.net/chant.php?id=2654">Liber usualis, str. 1716</a></dd>
+          <dt>Drugi napjev</dt><dd>U Malom misalu uz ovaj se tekst pjeva i pripjev „Kriste, Kralju, mir i jedinstvo”. <a href="../ti-kriste-kralj-si-vjekova-tomasic/index.html">Njemački napjev s pripjevom, obrada Đure Tomašića</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja i latinski tekst („Te saeculorum Principem”) nisu prepisani.</li>
+          <li>„Amen” se pjeva samo nakon 8. kitice, kako je otisnuto u izvoru.</li>
+          <li>U Malom misalu (R10) pripjev prati drugi napjev. Prva dva stiha njegove druge kitice preuzeta su iz šeste kitice Kantuala, a zadnja dva iz druge.</li>
+          <li>Na pojedinim slogovima pjevaju se dvije ili tri note pod lukom, kako je otisnuto u izvoru; u svim kiticama na istim mjestima stiha.</li>
+          <li>Riječi „svijetom”, „svijeta” i „vijeke” pjevaju se dvosložno (svije-tom, svije-ta, vije-ke), a „probijeno” četverosložno (pro-bi-je-no).</li>
+          <li>Tempo u izvoru nije naveden. Snimka je izrađena u tempu od 160 osminki u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="ti-kriste-kralj-si-vjekova.abc">ti-kriste-kralj-si-vjekova.abc</a>. Snimka: <a href="zvuk/ti-kriste-kralj-si-vjekova.mp3">ti-kriste-kralj-si-vjekova.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>
+

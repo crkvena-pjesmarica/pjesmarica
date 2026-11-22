@@ -1,0 +1,42 @@
+%abc-2.1
+%
+% S rajskih visina – napjev, tri kitice i pripjev.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 122–123, br. 2
+% („S rajskih visina.”, „Zlatko Špoljar.”, „Moderato”).
+% Prepisan je gornji glas četveroglasnog stavka.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Moderato”).
+%
+X:1
+T:S rajskih visina
+M:C
+L:1/4
+Q:1/4=100
+K:F
+% --- 1. stih
+A2 A B | (A3/2 G/) F2 | E2 F G | F2 E2 |
+w: S~raj-skih vi-si-_na e-vo Te k~na-ma,
+w: Ko-je li ču-_do pred na-ma bi-va!
+w: Ne-kad na kri-_žu za nas se da-de,
+% --- 2. stih
+F2 G A | (c3/2 B/) A2 | B2 A G | F4 |
+w: cije-li Te na-_rod po-zdrav-lja Tvoj!
+w: I-sus gle raj-_ski o-sta-vlja kras:
+w: lju-de za grije-_šne sve-ti naš Bog.
+% --- 3. stih
+A2 A B | (A3/2 G/) F2 | E2 F G | F2 E2 |
+w: Ra-dost, ve-se-_lje ne-ka Ti re-če
+w: lju-bav na ze-_mlju k~na-ma ga vo-di,
+w: Sad na ol-ta-_ru žr-tvu-je žr-tvu,
+% --- 4. stih
+F2 G A | (c3/2 B/) A2 | B2 A G | F4 ||
+w: pje-sme sad na-_še za-no-sni poj!
+w: lju-bav i skrb_ za vje-čni naš spas.
+w: Kr-vi i Tije-_la sve-to-ga svog.
+% --- Pripjev
+"^Pripjev"A2 d3/2 d/ | ^c2 d2 | B2 B c | (A3/2 G/) F2 |
+w: Ho-sa-na Te-bi I-su-se Kri-_ste
+F2 B A | G2 F2 | G2 E2 | D3 z |]
+w: u sli-ci sve-te Ho-sti-je!

@@ -1,0 +1,106 @@
+{
+  "naslov": "Zlatnih krila",
+  "pocetniStih": "Zlatnih krila anđela si, Bože, k meni poslao",
+  "teme": [
+    "došašće",
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "191",
+    "broj": 1,
+    "skenovi": [
+      {
+        "oznaka": "str. 191",
+        "poveznica": "https://archive.org/details/KantualA4/page/n215/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi",
+      "podatak": "Autor nije naveden u izvoru."
+    },
+    {
+      "uloga": "Napjev",
+      "podatak": "Kantual navodi „Cithara octochorda g. 1723 str. 388.” (str. 191)."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”, str. 191). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 370, str. 313 („Cithara octochorda, Harm: I. Špralja”). Napjev je isti, nota po nota, ali u D-duru (ovdje F-dur prema Kantualu) i u mjeri 4/2. Drugi dio se ponavlja, kao u Kantualu.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=313",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 313"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 191 (pod notama)",
+      "tekst": [
+        "Zlatnih krila anđela si,",
+        "Bože, k meni poslao.",
+        "Anđeo me svetom riječi",
+        "Majkom Božjom prozvao."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 191",
+      "tekst": [
+        "Hvala, Višnji, Tebi hvala",
+        "Za tu milost toliku,",
+        "A u suzi u mom oku",
+        "Čitaj ljubav veliku!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 191",
+      "tekst": [
+        "Ja se klanjam kao cvijetak,",
+        "Što pod večer milotni",
+        "Sklanja glavu hvaleć Tebi",
+        "Za svoj ukras divotni."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 191",
+      "tekst": [
+        "Usred trave, sitne trave,",
+        "Tajno miri ljubica,",
+        "Nad njom cvate divna ruža,",
+        "Divna kao kraljica."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 191",
+      "tekst": [
+        "Al Ti, Višnji, Ti si ubro",
+        "Rukom svojom ljubicu,",
+        "Ti si, Kralju, skromnu Djevu",
+        "Uzeo za kraljicu."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 191",
+      "tekst": [
+        "Slušaj srce, pjevaj srce,",
+        "Dobrom Kralju svojemu,",
+        "Pjevaj vijekom pjesmu lijepu,",
+        "Pjesmu svoju zahvalnu!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "U Kantualu je pod notama 1. kitica; kitice 2–6 otisnute su ispod nota i ovdje su podložene pod istu melodiju. Druga polovica svake kitice ponavlja se (znak ponavljanja u 9. i 16. taktu).",
+    "U 2. taktu treći slog („kri-”, „Viš-”, „kla-”, „tra-”, „sr-”) pjeva se na dvije note pod lukom.",
+    "Mali misal (2020., A7) donosi istih šest kitica s nekoliko razlika: 5. kitica „rukom svoju ljubicu” (Kantual „rukom svojom”), 6. kitica „Slušaj, srce, pjevaj, srce”. Ovdje je zadržan tekst Kantuala.",
+    "Korona na zadnjoj noti u snimci je produljena za pola trajanja note.",
+    "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 60 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}
+

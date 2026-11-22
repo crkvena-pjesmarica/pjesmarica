@@ -1,0 +1,130 @@
+{
+  "naslov": "Prosti, moj Bože (zapis iz Pjevajte Gospodu)",
+  "pocetniStih": "Prosti, moj Bože, kajem se, prosti",
+  "teme": [
+    "korizma"
+  ],
+  "izvor": {
+    "naziv": "Pjevajte Gospodu pjesmu novu",
+    "mjesto": "Zagreb",
+    "godina": 2013,
+    "stranice": "390",
+    "broj": 456,
+    "skenovi": [
+      {
+        "oznaka": "str. 390",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=390"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev i harmonizacija",
+      "podatak": "Dalmatinski pučki napjev, harmonizacija Ivana Ocvirka. Isti je napjev zapisan u Hrvatskom crkvenom kantualu 1934., str. 287, br. 11.",
+      "poveznica": "https://archive.org/details/KantualA4/page/n311/mode/1up",
+      "oznakaPoveznice": "Kantual 1934., str. 287"
+    },
+    {
+      "uloga": "Usporedba napjeva",
+      "podatak": "Ruža s. Domagoja Ljubičić u članku „Korizmene crkvene pučke popijevke” opisuje sedam taktova inačice br. 456 i pjevanje pripjeva na melodiju kitice. Napjev navodi i u Badurinovoj pjesmarici Pjevajte Gospodinu (Washington, 1968.).",
+      "poveznica": "https://www.klanjateljice.hr/liturgijski-kutak/korizmene-crkvene-pucke-popijevke/",
+      "oznakaPoveznice": "Analiza napjeva br. 456"
+    },
+    {
+      "uloga": "Koncertna izvedba",
+      "podatak": "Vokalisti Lada, crkva sv. Marka u Zagrebu, 7. svibnja 2014. Program za ovu izvedbu navodi Hrvatski crkveni kantual iz 1934. i obradu J. Primorca.",
+      "poveznica": "https://www.youtube.com/watch?v=Gomny5svqJw&t=871s",
+      "oznakaPoveznice": "Lado, početak pjesme (14 min 31 s)"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 287 (pod notama)",
+      "tekst": [
+        "Prosti, moj Bože,",
+        "Kajem se, prosti:",
+        "Gle, u žalosti",
+        "Srce mi mre.",
+        "Pripjev: Prosti, moj Bože,",
+        "Moje slaboće,",
+        "Pakosne zloće",
+        "Prosti mi blag!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 287",
+      "tekst": [
+        "Bez broja dare",
+        "Meni si dao,",
+        "A ja sam, jao,",
+        "Neharni stvor.",
+        "Prosti, moj Bože …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 287",
+      "tekst": [
+        "Milost mi Tvoja",
+        "Prečesto sinu,",
+        "Ali je rinuh",
+        "Od sebe ja.",
+        "Prosti, moj Bože …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 287",
+      "tekst": [
+        "Nema mi mira,",
+        "Premnoge dane",
+        "Peku me rane,",
+        "Ubog sam, nag.",
+        "Prosti, moj Bože …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 287",
+      "tekst": [
+        "Odavno veće",
+        "Crnu mi pakost,",
+        "Ludu mi mlakost",
+        "Podnosiš Ti.",
+        "Prosti, moj Bože …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 287",
+      "tekst": [
+        "Digoh se na Te",
+        "S paklenim zmajem,",
+        "Kajem se, kajem,",
+        "Isuse moj!",
+        "Prosti, moj Bože …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 287",
+      "tekst": [
+        "Zaslužih pako",
+        "Mnogo već puta,",
+        "Ludo odlutah",
+        "Od Tebe ja.",
+        "Prosti, moj Bože …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 287",
+      "tekst": [
+        "Mrzim na grijehe,",
+        "Oprati želim",
+        "Suzama vrelim",
+        "Svaki im trag.",
+        "Prosti, moj Bože …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Pjeva se gornji glas iz sedam taktova između znakova ponavljanja. Kitica i pripjev imaju istu melodiju. Snimka za učenje počinje pjevačkom melodijom i izostavlja instrumentalni uvod i završetak.",
+    "Osam kitica i pripjev preuzeti su iz Kantuala (1934.). Pjevajte Gospodu pod notama donosi prvu kiticu i pripjev.",
+    "Zapisu odgovaraju mjere 4/4 i 5/4 i tonalitet Es-dura. Za oznaku „Umjereno” odabrano je 88 četvrtinki u minuti, kao u drugom sviraču, radi lakše usporedbe."
+  ]
+}

@@ -1,0 +1,31 @@
+%abc-2.1
+%
+% O Isuse, o moj Spasitelju – napjev i pet kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 139, br. 14
+% („O Isuse!”, „Spjevao dr. Ivan Ev. Šarić.”, „Zlatko Špoljar.”, „Andante”).
+% Prepisan je gornji glas četveroglasnog stavka; orguljski uvod nije prepisan.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Andante”).
+%
+X:1
+T:O Isuse, o moj Spasitelju
+M:C
+L:1/4
+Q:1/4=96
+K:E
+% --- 1. stih
+G2 B2 | E2 F2 | G2 B2 | c2 B2 | (BA) G2 |
+w: O I-su-se, o moj Spa-si-te_ lju,
+w: Po-gle-daj me iz Ho-sti-je sve_ te,
+w: Riječ lju-ba-vi mi-lo mi pro-zbo_ ri,
+w: Za-gr-li me, o moj Spa-si-te_ lju,
+w: Da u-gle-dam Sr-ca Tvo-ga pla_ men,
+% --- 2. stih
+G2 F2 | B2 G2 | E F A G | F4 | E4 |]
+w: is-pu-ni mi sr-ca vru-ću že-lju!
+w: da mi mi-sli za To-bom po-le-te.
+w: Sr-ce svo-je sr-cu mi o-tvo-ri!
+w: is-pu-ni mi sr-ca vru-ću že-lju!
+w: da Te lju-bim u sve vije-ke, a-men!

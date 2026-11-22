@@ -1,0 +1,115 @@
+{
+  "naslov": "O Isuse izranjeni",
+  "pocetniStih": "O Isuse izranjeni, drvu križa pribijeni",
+  "teme": [
+    "korizma"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "279–280",
+    "broj": 4,
+    "skenovi": [
+      {
+        "oznaka": "str. 279",
+        "poveznica": "https://archive.org/details/KantualA4/page/n303/mode/1up"
+      },
+      {
+        "oznaka": "str. 280",
+        "poveznica": "https://archive.org/details/KantualA4/page/n304/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Franjo pl. Lučić („Franjo pl. Lučić.”, Kantual, str. 279)."
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Autor nije naveden u izvoru."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 461, str. 393 („F. Lučić, harm. prilagodio dvoglasju A. Klobučar”). Isti napjev u istom tonalitetu (c-mol), zapisan u 4/2; slijed tonova i ritam jednaki su u sva četiri stiha, uključujući ponovljeni treći stih sa završetkom na c1.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=393",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 393"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 279 (pod notama)",
+      "tekst": [
+        "O Isuse izranjeni,",
+        "Drvu križa pribijeni,",
+        "Dušu si ispustio,",
+        "Dušu si ispustio,"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 280",
+      "tekst": [
+        "Od ljubavi prevelike",
+        "Za sve ljude nas grešnike —",
+        "Ah, da Te ne ljubim ja?"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 280",
+      "tekst": [
+        "Pustit nigda Tebe ne ću,",
+        "Nit svog srca vrijeđat sreću,",
+        "Nikad više grijesima!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 280",
+      "tekst": [
+        "Ljubavlju ću ljubav vraćat,",
+        "Za sve boli vijek ću plaćat",
+        "Slatkom Tebi utjehom."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 280",
+      "tekst": [
+        "Daj da rado svagda snosim",
+        "Križ i muke, pa Te prosim,",
+        "Daj mi za to milosti."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 280",
+      "tekst": [
+        "Daj da svoje sve krivine,",
+        "Prije neg' mi život mine,",
+        "Od sveg srca okajem."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 280",
+      "tekst": [
+        "Da života imam trista,",
+        "Rad bi dao sve za Krista,",
+        "Samo ovo vapijem:"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 280",
+      "tekst": [
+        "Kada kucnu zadnji časi,",
+        "Ti me, dobri Kriste, spasi,",
+        "Nemoj me osuditi!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Ovo je napjev br. 4 u Kantualu (Franjo pl. Lučić). Kantual na str. 281–282 (br. 6) ima drugi napjev za isti tekst (O. Anselmo Canjuga).",
+    "Pod notama je 1. kitica; kitice 2–8 otisnute su ispod nota s tri stiha. Treći stih se pjeva dvaput, kao u 1. kitici, gdje je ponavljanje zapisano notama (drugi put sa završetkom na c1).",
+    "Mali misal (2020., K5) donosi istih osam kitica; razlike su pravopisne („neću”, „neg”) i u 5. kitici „nosim” (Kantual „snosim”). Ovdje je zadržan tekst Kantuala.",
+    "U 6. kitici „prije” se pjeva u dva sloga (pri-je), jer stih ima osam slogova; inače se dvoglas „ije” pjeva kao jedan slog (vrije-đat, vijek, grije-si-ma).",
+    "Tempo u izvoru nije naveden. Snimka je izrađena u tempu od 60 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

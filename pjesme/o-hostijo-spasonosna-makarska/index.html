@@ -1,0 +1,73 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>O Hostijo spasonosna (napjev iz Makarske, 1967.) – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="O Hostijo spasonosna (napjev iz Makarske, 1967.) – note i zvuk za učenje pjevanja (Pjevajmo, braćo kršćani!, Makarska 1967., str. 1 zasebnog notnog lista).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>O Hostijo spasonosna (napjev iz Makarske, 1967.)</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/o-hostijo-spasonosna-makarska.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Pjevajmo, braćo kršćani!</cite>, Makarska 1967., str. 1 zasebnog notnog lista (sken: <a href="https://crkvena-glazba.hr/wp-content/uploads/2020/09/O-hostijo-spasonosna-harm.-S.-Marovic.pdf">Notni zapis, harmonizacija Šime Marovića</a>, <a href="https://archive.org/download/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/aneosko%20cvijece%20crkvena%20pjesmarica%201938%20-%20franjo%20perse.pdf#page=18">Franjo Perše, Anđeosko cvijeće, br. 31, str. 21 (1938.)</a>)</dd>
+          <dt>1. kitica</dt><dd>Franjo Perše, Anđeosko cvijeće (1938.), br. 31, str. 21</dd>
+          <dt>2. kitica</dt><dd>Notni list prema pjesmarici Pjevajmo, braćo kršćani! (Makarska, 1967.), 2. kitica</dd>
+          <dt>3. kitica</dt><dd>Franjo Perše, Anđeosko cvijeće (1938.), br. 31, str. 21</dd>
+          <dt>Harmonizacija</dt><dd>Šime Marović. U prijepisu je pjevačka melodija soprana iz njegove obrade napjeva makarske pjesmarice. <a href="https://crkvena-glazba.hr/wp-content/uploads/2020/09/O-hostijo-spasonosna-harm.-S.-Marovic.pdf">Partitura Instituta za crkvenu glazbu</a></dd>
+          <dt>Izvedba</dt><dd>Zborovi iz Karlovca i Zdenčine 22. studenoga 1998. pjevali su ovaj himan u Nacionalnom svetištu sv. Josipa na Dubovcu. Izvještaj kao izvor napjeva navodi „Pjevajmo Braćo”. <a href="https://hrcak.srce.hr/file/373979">Sveta Cecilija (1999.), str. 11</a></dd>
+          <dt>Drugi napjev</dt><dd>U pjesmarici je i napjev koji donosi Hrvatski crkveni kantual iz 1934. <a href="../o-hostijo-spasonosna/">Napjev iz Hrvatskoga crkvenog kantuala (1934.)</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Zadnja se dva stiha svake kitice ponavljaju. Sopran započinje treći stih dva doba prije ostalih glasova.</li>
+          <li>Druga kitica „O Hostijo najsvetija” podložena je notama u makarskoj inačici. Za prvu i treću kiticu postoji i pretkoncilski tekst objavljen kod Franje Peršea 1938.</li>
+          <li>Zapis u obliku ABC: <a href="o-hostijo-spasonosna-makarska.abc">o-hostijo-spasonosna-makarska.abc</a>. Snimka: <a href="zvuk/o-hostijo-spasonosna-makarska.mp3">o-hostijo-spasonosna-makarska.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

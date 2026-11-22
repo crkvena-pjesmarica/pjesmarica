@@ -1,0 +1,76 @@
+{
+  "naslov": "Djevice nevina",
+  "pocetniStih": "Djevice nevina, Majčice blaga",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "500",
+    "broj": 19,
+    "skenovi": [
+      {
+        "oznaka": "str. 500",
+        "poveznica": "https://archive.org/details/KantualA4/page/n524/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "O. Anton Hribar („O. A. Hribar.”, Kantual, str. 500). Kantual uz pjesmu ne navodi autora riječi ni posebnog harmonizatora."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 766, str. 684 („Djevice nevina”, A. Hribar). Zapis je u G-duru, malu tercu niže; slijed tonova i ritam jednaki su u svih 16 taktova. Jedina je razlika u 12. taktu („dra-ga”): u Kantualu je drugi slog četvrtinka sa stankom, a ondje polovinka.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=684",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 684"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 500 (pod notama)",
+      "tekst": [
+        "Djevice nevina, Majčice blaga,",
+        "Pogledaj ovaj nevoljni svijet.",
+        "Koj Te zaziva, Majčice draga,",
+        "I moli za Tvoj zagovor svet."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 500",
+      "tekst": [
+        "Ah ne ogluši se, usliši, Djevo,",
+        "Ponizne molbe, smjerni nam glas;",
+        "Zaštiti bijedne grešnike evo,",
+        "Što pomoć ištu u ovaj čas."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 500",
+      "tekst": [
+        "Ljubljena Djevice, Ti srećo naša,",
+        "Gdje put je pravi, vodi nas vijek;",
+        "Molba nek sveta Tvoja donaša",
+        "Blagoslov svima, bolnima lijek."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 500",
+      "tekst": [
+        "Prečista Djevice, Isusa moli,",
+        "Da nas po smrti primi u raj,",
+        "Da nam za patnje suzne te doli",
+        "U carstvu svome utiša vaj!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Drugi dio kitice (3. i 4. stih) ponavlja se s istim riječima, kao u izvoru i Malom misalu (|: :|).",
+    "Mali misal (2020., M3) ima iste četiri kitice, s nekoliko razlika: 2. kitica „uslišaj” (Kantual „usliši”), 4. kitica „udijeli svima nebeski raj” (Kantual „U carstvu svome utiša vaj!”). Ovdje je zadržan tekst Kantuala. Pjevajte Gospodu ima samo prve tri kitice.",
+    "Oznaka tempa u izvorniku: „Andante con moto”. Snimka je izrađena u tempu od 84 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

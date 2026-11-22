@@ -1,0 +1,31 @@
+%abc-2.1
+%
+% Zdravo budi, dijete drago – napjev iz Pavlinske pjesmarice, četiri kitice.
+%
+% Izvor: Pjevajte Gospodu pjesmu novu, Zagreb 2010., br. 803, str. 709
+% („Zdravo budi, dijete drago”, „Pavlinska pjesmarica”, „Harm: F. Dugan”,
+% „Allegretto”). Prepisan je gornji glas. Drugi dio (drugi stih) ponavlja se,
+% kao u izvoru.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Allegretto”).
+%
+X:1
+T:Zdravo budi, dijete drago
+M:C|
+L:1/4
+Q:1/2=72
+K:F
+% --- 1. stih
+F2 F2 | G2 (AG) | c2 B2 | B2 c2 | c2 B2 | B2 Hc2 ||
+w: Zdra-vo bu-di,_ dije-te dra-go, dije-te mi-lo!
+w: Što mi ra-diš_ tu u ja-slih, mi-lo dije-te,
+w: Za-što ta-ko_ u-bo-go si, dije-te dra-go,
+w: Za-što ta-ko_ sla-ba-šno si, dije-te ja-ko,
+% --- 2. stih (ponavlja se)
+|: c2 c2 | d2 c2 | A2 (BA) | G2 A2 | F2 G2 | A2 B2 | G4 | F3 z :|
+w: Zdra-vo bu-di, sr-ce_ mo-je, zdra-vo, zdra-vo bi-lo!
+w: ko-je vla-daš na ne-_be-sih, pre-mi-lo dje-teš-ce?
+w: od ko-je-ga sve je_ bla-go, dje-teš-ce pre-dra-go?
+w: ko-je sve si stvo-ri-_lo,_ dje-teš-ce pre-ja-ko?
+

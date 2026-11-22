@@ -1,0 +1,26 @@
+%abc-2.1
+%
+% Svet, svet, svet – pjesma pri izlaganju Presvetoga Sakramenta.
+%
+% Napjev i tekst: Hrvatski crkveni kantual, Zagreb 1934., str. 437,
+% „5. Svet.”, harm. Franjo Dugan (prvi dio; nastavak „Ne ostavi nas
+% nigdar” vidi zasebnu stranicu). Prepisan je gornji glas.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Svet, svet, svet
+M:C
+L:1/4
+Q:1/2=56
+K:F
+c4 | B4 | A4- | A2 z2 ||
+w: Svet, svet, svet, _
+c4 | B2 B2 | A4- | A2 z2 ||
+w: svet i pre-svet, _
+c2 c2 | B2 B2 | A2 A2 | G3 z |
+w: I-sus u ol-tar-sko-mu
+A2 B2 | c2 (dB) | A2 G2 | F3 z |]
+w: O-taj-stvu pre_ sve-to-mu.
+

@@ -1,0 +1,39 @@
+%abc-2.1
+%
+% Pastiru dobrostiv – napjev i tri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 513–514, br. 4
+% („Sv. Petru i Pavlu.”, „O. Anselmo Canjuga.”, „Con moto”).
+% Prepisan je gornji glas četveroglasnog stavka. Ispod nota u
+% skeniranom primjerku rukom su dopisane 2. i 3. kitica; one nisu
+% dio tiska i ovdje se ne uzimaju u obzir.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Con moto”).
+%
+X:1
+T:Pastiru dobrostiv
+M:C|
+L:1/4
+Q:1/2=56
+K:F
+% --- 1. stih
+F3 A | G F G A | c A B A | G4 |
+w: Pa-sti-ru do-bro-stiv, Pe-tre bla-že-ni,
+w: U-či-te-lju div-ni, ti, o Pav-le svet,
+w: Sve-viš-nje-mu Troj-stvu, Bo-gu je-di-nom,
+% --- 2. stih
+G3 B | A G A B | d B c B | A4 |
+w: po-slu-šaj što smjer-no mo-li-mo Te mi:
+w: u-či nas, za-no-si u ne-be-ski svijet,
+w: ko-ji vla-da ne-bom ko i ze-mljom svom,
+% --- 3. stih
+A3 A | =B ^c d A | ^c d e d | ^c4 |
+w: o-ko-ve nam grije-ha Ti po-ra-str-gaj,
+w: gdje-no vje-ra ga-sne po-put zvije-zdi-ca,
+w: ne-ka bu-de sla-va, nek se o-ri poj
+% --- 4. stih
+d3 f | e d c A | F B A G | F4 |]
+w: koj' o-tvo-rit mo-žeš i za-tvo-rit raj.
+w: a ko sun-ce vije-kom sa-mo lju-bav sja.
+w: u sve vije-ke vije-ka po va-si-o-noj.

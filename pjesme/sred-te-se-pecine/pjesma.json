@@ -1,0 +1,97 @@
+{
+  "naslov": "Sred te se pećine",
+  "pocetniStih": "Sred te se pećine Marija javi, iz rajske visine svak je pozdravi",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual (napjev); Mali misal i Anđeosko cvijeće (riječi)",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "502",
+    "broj": 21,
+    "skenovi": [
+      {
+        "oznaka": "Kantual, str. 502",
+        "poveznica": "https://archive.org/details/KantualA4/page/n526/mode/1up"
+      },
+      {
+        "oznaka": "Anđeosko cvijeće, str. 244",
+        "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n129/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Francuski lurdski napjev. U Kantualu je pod naslovom „Nebeska se Gospa” (br. 21, str. 502), harm. Franjo Dugan. Anđeosko cvijeće (1938., br. 205) za tu pjesmu kaže: „Pjeva se kao: Sred te se pećine.”"
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Autor nije naveden. Šest kitica u Anđeoskom cvijeću (Zagreb 1938., br. 363, „Kolander 345”) i u Malom misalu (M21)."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 798, str. 706 („Sred te se pećine”, Francuska, harm. I. Špralja). Zapis je u F-duru, cijeli ton niže. Kitica je jednaka u svim taktovima. U pripjevu je isti slijed tonova (c2–c2–h1–h1–a1–a1–a1), ali drukčiji ritam: ondje pripjev počinje na prvoj dobi (četvrtinka i polovinka), bez predtakta g1, a „Ma-ri-jo” na kraju prvog retka pjeva se d2–c2–h1 umjesto a1–a1–d2.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=706",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 706"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Mali misal 2020., M21; potvrđeno u Anđeoskom cvijeću 1938., br. 363",
+      "tekst": [
+        "Sred te se pećine Marija javi,",
+        "iz rajske visine svak je pozdravi:",
+        "Pripjev: Zdravo, zdravo, zdravo, Marijo!",
+        "Zdravo, zdravo, zdravo, Marijo!"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M21; potvrđeno u Anđeoskom cvijeću 1938., br. 363",
+      "tekst": [
+        "Djevojče moleći hitru uz Gavu",
+        "tu gleda nebeske Marije slavu.",
+        "Zdravo …"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M21; potvrđeno u Anđeoskom cvijeću 1938., br. 363",
+      "tekst": [
+        "Marija bezgrešna zove se Djeva,",
+        "Bernarda prva joj hvalu tu pjeva.",
+        "Zdravo …"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M21; potvrđeno u Anđeoskom cvijeću 1938., br. 363",
+      "tekst": [
+        "Svud narod vijest ovu brzo dočuje",
+        "i sa sviju strana k Lurdu putuje.",
+        "Zdravo …"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M21; potvrđeno u Anđeoskom cvijeću 1938., br. 363",
+      "tekst": [
+        "Hrvati se, evo, k Tebi utiču",
+        "i s pjesmom Ti, Djevo, veselo kliču:",
+        "Zdravo …"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M21; potvrđeno u Anđeoskom cvijeću 1938., br. 363",
+      "tekst": [
+        "Čuj, Majko, nas bijeda kad dođe prijeka",
+        "da budemo djeca Tvoja dovijeka.",
+        "Zdravo …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je prepisan iz Kantuala, gdje ima tekst „Nebeska se Gospa ukazala tu …” s pripjevom „Zdravo, zdravo, zdravo, čista sva, zdravo, zdravo, zdravo, Marija!”. Riječi „Sred te se pećine” imaju isti broj slogova (6 + 5) i pjevaju se na taj napjev, kako navodi Anđeosko cvijeće.",
+    "Pripjev je prema Malom misalu („Zdravo, zdravo, zdravo, Marijo!” dvaput). Anđeosko cvijeće u drugom retku pripjeva ima „Zdravo, zdravo, Marijo!”, što ima dva sloga manje od napjeva.",
+    "Razlike u tekstu između Malog misala i Anđeoskog cvijeća: 1. kitica „svak je pozdravi” (AC „svak Ju pozdravi”); 3. kitica „joj hvalu tu pjeva” (AC „Joj hvalu pjeva”, slog manje); 5. kitica „i s pjesmom Ti” (AC „I pjesme Ti”). Zadržan je Mali misal jer njegovi stihovi odgovaraju napjevu.",
+    "Tempo u izvoru nije naveden; snimka je izrađena u tempu od 112 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

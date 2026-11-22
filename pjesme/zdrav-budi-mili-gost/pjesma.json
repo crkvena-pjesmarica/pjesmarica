@@ -1,0 +1,56 @@
+{
+  "naslov": "Zdrav budi, mili gost",
+  "pocetniStih": "Zdrav budi, mili gost, Isuse mali",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Sveta Cecilija",
+    "svezak": "br. 6",
+    "mjesto": "Zagreb",
+    "godina": 1931,
+    "stranice": "204",
+    "skenovi": [
+      {
+        "oznaka": "str. 204",
+        "poveznica": "https://archive.org/download/sveta_cecilija_br_1922_1939/sveta_cecilija_br_6_1931_text.pdf#page=18"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Božićna pjesma Bunjevaca u Bačkoj, koja se u crkvi pjeva „obično poslije podizanja”. Autor nije naveden."
+    },
+    {
+      "uloga": "Članak",
+      "podatak": "Bela Tumbas, „Božićne popijevke kod Bunjevaca”, Sveta Cecilija, br. 6 (1931.), str. 202–204."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Sveta Cecilija 1931/6, str. 204 (pod notama)",
+      "tekst": [
+        "Zdrav budi, mili gost, Isuse mali,",
+        "kog' smo odavno željno čekali.",
+        "Pripjev: Hodite, vidite, hvalite, slavite",
+        "Isusa sad, Isusa sad!"
+      ]
+    },
+    {
+      "izvor": "Sveta Cecilija 1931/6, str. 204 (pod notama)",
+      "tekst": [
+        "Hodite sada, pastiri stari,",
+        "mladi volari, skupa bojtari.",
+        "Hodite, vidite …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Autor članka razlikuje pripjev u crkvi od kućnog: „Kad pjevaju tu popijevku kod kuće, onda je pripjev kod druge kitice ovaj: »Sada skupa, hopa cupa, Tome, Luka, Joška, Gjuka, vesel'te se sad.«” Taj pripjev ima drugi broj slogova i drugu građu, a članak ne pokazuje kako se podlaže pod note, pa ovdje nije podložen.",
+    "Autor dodaje: „Puk uživa u toj pjesmi, no napjev očito nije naš, jer ne odgovara našem glazbenom osjećanju.” Zapis je ovdje prenesen kako je otisnut.",
+    "U 2. kitici na „sa-da” slog „sa” traje dvije note (h – h).",
+    "U pripjevu iza prvog „sad” stoji polovinska stanka; završni „sad!” je polovinka s točkom (a).",
+    "Članak ne navodi tempo. Snimka je izrađena u tempu od 100 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

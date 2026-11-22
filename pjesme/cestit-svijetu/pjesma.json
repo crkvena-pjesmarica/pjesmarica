@@ -1,0 +1,152 @@
+{
+  "naslov": "Čestit svijetu",
+  "pocetniStih": "Čestit svijetu danak svemu",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Napivi bogoljubnih cerkvenih pisamah (Marijan Jaić)",
+    "mjesto": "Budim",
+    "godina": 1850,
+    "stranice": "45",
+    "broj": "XIV",
+    "skenovi": [
+      {
+        "oznaka": "str. 45",
+        "poveznica": "https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n63/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Pučka pjesma; u Jaića „Pisma XIV. Božićna. „Čestit svitu danak.” — Na listu 55.” (upućuje na stranicu s punim tekstom u pjesmarici). Autor nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Kruh nebeski (1961.), str. 381, br. I: deset kitica s pripjevom. Mali misal (2020., B15) donosi prve tri.",
+      "poveznica": "https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=196",
+      "oznakaPoveznice": "Kruh nebeski 1961."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 828, str. 725 („Pučki napjev”, harm. I. Špralja), u 4/4 i F-duru. Napjev je srodan, ali pojednostavljen, bez Jaićevih ukrasnih osminki. Obris se slaže u 1., 2. i 4. stihu te u drugom dijelu pripjeva („vi-šnje-mu”: e–e–d; „a mir ljud-ma po nje-mu”: c–A–B–G–A–A–G, preračunato u G-dur). Razlike: kraj 1. i 2. stiha („sve-mu”) u Jaića je g–d, a u PG h–g; 3. stih („Tužni mrak je prošao”) u Jaića je d–g | fis–e–d | e–fis–g–e | d, a u PG c–a–h–g | e–e–d; u PG se drugi dio pripjeva ponavlja.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=725",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 725"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I (= Mali misal 2020., B15)",
+      "tekst": [
+        "Čestit svijetu danak svemu,",
+        "Jer ogranu sunce njemu;",
+        "Tužni mrak je prošao,",
+        "Sunce — Isus — došao.",
+        "Pripjev: Zapjevajmo malenomu",
+        "Kralju danas rođenomu:",
+        "Slava Bogu višnjemu,",
+        "A mir ljudma po njemu!"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I (= Mali misal 2020., B15)",
+      "tekst": [
+        "Došao je uzdisani",
+        "I od Boga obećani,",
+        "Željni sviju Spasitelj,",
+        "Svijeta razveselitelj.",
+        "Zapjevajmo …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I (= Mali misal 2020., B15)",
+      "tekst": [
+        "Djeva, Majka svijetu svemu,",
+        "Nema mjesta u Betlemu —",
+        "Za stan nađe štalicu,",
+        "Za postelju slamicu.",
+        "Zapjevajmo …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I",
+      "tekst": [
+        "U po noći to se zgodi,",
+        "Kada Djeva-Majka rodi",
+        "Sada Sina svojega,",
+        "Vijekom Sina Božjega.",
+        "Zapjevajmo …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I",
+      "tekst": [
+        "U to s rajskih lete dvora",
+        "Anđeoskih čete zbora,",
+        "Kralja svoga poznaju,",
+        "Smjerno mu se klanjaju.",
+        "Zapjevajmo …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I",
+      "tekst": [
+        "A pastiri vjerni bdješe,",
+        "Od anđela razumješe",
+        "Čudo Božje milosti,",
+        "Izvor svake radosti.",
+        "Zapjevajmo …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I",
+      "tekst": [
+        "Hite k štali puni želje,",
+        "Hite vidjet to veselje,",
+        "Idu k čudnoj svjetlosti",
+        "Sa nebeske visosti.",
+        "Zapjevajmo …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I",
+      "tekst": [
+        "Nađu Dijete premileno,",
+        "U jaslicam povijeno;",
+        "Boga u njem spoznaju,",
+        "Dare njemu davaju.",
+        "Zapjevajmo …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I",
+      "tekst": [
+        "Postelja mu oštra slama",
+        "Među dvjema živinama.",
+        "Evo čuda novoga:",
+        "Vidjet Boga uboga.",
+        "Zapjevajmo …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I",
+      "tekst": [
+        "O Djetešce božanstveno!",
+        "O Djetešce preljubljeno!",
+        "Tko te ne bi ljubio,",
+        "Srca ne bi imao.",
+        "Zapjevajmo …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji glas (prim) Jaićeva dvoglasnog zapisa s pratnjom. Pratnja i donji glas nisu prepisani.",
+    "U Jaića je otisnuta samo 1. kitica, ikavski („Čestit svitu danak svemu, / Jer izajde sunce njemu …”, pripjev „Zapivajmo … vičnjemu! i mir ljudma po njemu”). Kitice su ovdje prema Kruhu nebeskom 1961. (str. 381), koji donosi deset kitica; prve tri jednake su u Malom misalu.",
+    "1. stih zapisan je u Jaića sa znakom ponavljanja i dva retka teksta; ovdje je ispisan dvaput. U kraju tog stiha napjev silazi s g na donji d („sve-mu”).",
+    "Pripjev („Puk.”) pjeva se iza svake kitice, jedanput, kao u Jaića. Mali misal uz drugi dio pripjeva („Slava Bogu višnjemu, a mir ljud’ma po njemu”) ima znak ponavljanja.",
+    "Mjera u izvoru nije ispisana; taktovi imaju po dvije četvrtinke (2/4). Korone su u 8. i 12. taktu, kao u izvoru; u snimci su produljene za pola trajanja note.",
+    "U 16. taktu („ma-le-no-mu”) dvije su šesnaestinke i četvrtinka s točkom, a u 20. taktu („ro-đe-no-mu”) dvije četvrtinke, kao u izvoru.",
+    "Oznaka tempa u izvorniku: „Andante”. Snimka je izrađena u tempu od 76 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

@@ -1,0 +1,39 @@
+%abc-2.1
+%
+% Klikujte sada zanosno – napjev iz Cithare octochorde, tri kitice.
+%
+% Izvor: Nova crkvena pjesmarica, Zagreb (Kršćanska sadašnjost) 1974.,
+% „Došašće”, br. 97, str. 75 („Klikujte sada zanosno”, „N: Cithara octochorda,
+% 1723”, „T: Serafim Mičić”, „Predigra: F. Dugan”, „Harm: V. Žganec”,
+% „Završetak: A. Vidaković”, „Zanosno”). Prepisan je gornji glas pjevanog
+% dijela. Predigra i završetak (orgulje) nisu prepisani. Drugi dio se
+% ponavlja (znak ponavljanja u izvoru).
+% Usporedba: Pjevajte Gospodu pjesmu novu (2010.), br. 364, str. 306 – isti
+% napjev u mjeri 4/2, bez stanke iza „vi!”.
+% Riječi: kao u izvoru; Mali misal 2020., A6, počinje „Pjevajte sada zanosno”.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Zanosno”).
+%
+X:1
+T:Klikujte sada zanosno
+M:C
+L:1/4
+Q:1/2=56
+K:G
+% --- 1. i 2. stih
+B2 A G | F2 G2 | A2 B2 | G4 | B2 A G | F2 G2 | A2 B2 | G3 z |
+w: Kli-kuj-te sa-da za-no-sno, ne-bo i mo-dri vr-ho-vi!
+w: Do-đi, o Bo-že mi-lo-sni, mi-rom nas svo-jim po-ho-di
+w: O da se ma-knu pla-ni-ne, pla-va ne-be-sa ra-stvo-re!
+% --- 3. i 4. stih
+G2 A2 | B2 A2 | G2 F2 | E2 D2 | G2 F2 | E2 D2 |
+w: Nek nam go-re pro-vru me-dom, ro-de prav-dom:
+w: da se Te-bi či-sta sr-ca ra-du-je-mo.
+w: Do-đi, Bo-že, ka-ži na-ma li-ce svo-je.
+% --- 5. i 6. stih (ponavljaju se)
+|: G2 G G | G2 A2 | B2 c2 | B4 | B2 A G | F2 G2 | A2 B2 | G4 :|
+w: sko-ro će do-ći Spa-si-telj po-mo-ći bijed-nim lju-di-ma.
+w: U-sta-ni, Bo-že sve-moć-ni, vo-di nas pu-tem spa-se-nja.
+w: Go-spo-de, ne-moj ka-sni-ti: smi-luj se pu-ku svo-je-mu.
+

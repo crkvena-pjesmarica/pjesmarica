@@ -1,0 +1,64 @@
+{
+  "naslov": "Cecilijo, svijetlog raja si kras",
+  "pocetniStih": "Cecilijo, svijetlog raja si kras",
+  "teme": [
+    "svetačke"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "523",
+    "broj": "10",
+    "skenovi": [
+      {
+        "oznaka": "str. 523",
+        "poveznica": "https://archive.org/details/KantualA4/page/n547/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "S. Marija Tarzicija Fosić („Sv. Ceciliji.”, Kantual, str. 523)."
+    },
+    {
+      "uloga": "Tekst",
+      "podatak": "S. Marija Salezija („Spjevala S. Marija Salezija.”, Kantual, str. 523)."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 225, ima iste dvije kitice i upućuje na notne zapise u Svetoj Ceciliji 1914., sv. 6, i 1924., sv. 6, koji nisu u digitaliziranoj zbirci.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n93/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće, str. 172"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 523 (pod notama)",
+      "tekst": [
+        "Cecilijo, svijetlog raja si kras,",
+        "ko divotna himna život bje tvoj.",
+        "A prebijeli liljan iz srca tvog",
+        "baš za se je htio veliki Bog."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 523 (pod notama)",
+      "tekst": [
+        "O djevice sveta, uzore naš,",
+        "od Svevišnjeg dar nam pribavi taj,",
+        "da život naš bude za Boga pjev,",
+        "da prosine u njem kreposti sijev."
+      ]
+    }
+  ],
+  "napomene": [
+    "Naslov je prema prvom stihu. U Kantualu pjesma nosi naslov „Sv. Ceciliji” (br. 10).",
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Svaki stih završava koronom.",
+    "Kantual pod notama ima „li-ljan”; Anđeosko cvijeće (1938.) ima „ljiljan”. Zadržan je Kantualov oblik.",
+    "Kantual piše „tvoj”, „tvog” i „se” malim slovom; Anđeosko cvijeće (1938.) ima „Tvoj”, „Tvog” i „Se”.",
+    "„svijetlog” i „prebijeli” pjevaju se tako da je „ije” jedan slog; „sijev” je jedan slog.",
+    "Kantual ne navodi oznaku tempa. Snimka je izrađena u tempu od 80 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

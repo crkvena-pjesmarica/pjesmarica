@@ -1,0 +1,47 @@
+%abc-2.1
+%
+% U rajskim sad se dvorima – napjev (jedna kitica).
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 515–516, br. 5
+% („Sv. Ćirilu i Metodiju.”, „Franjo Dugan.”). Prepisan je gornji glas
+% četveroglasnog stavka. Pjesma je prokomponirana: ima jednu kiticu,
+% a posljednji se stih ponavlja s drugim završetkom.
+% Svaki redak počinje predtaktom pa takt prelazi preko granice retka.
+% Lukovi su postavljeni prema podložnim slogovima (vidi pjesma.json).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:U rajskim sad se dvorima
+M:C|
+L:1/4
+Q:1/2=56
+K:G
+% --- 1. fraza
+G | B2 G2 | A2 (B d) | d (c B2) | A2 z
+w: U raj-skim sad se_ dvo-ri_ ma
+% --- 2. fraza
+B | c2 (B A) | (G A) B2 | A2 (G A) | F2 z
+w: na mol-bu_ na_ šu o-zri_ te:
+% --- 3. fraza
+A | B2 B2 | e2 e2 | d2 c2 | B2 z
+w: Sla-ven-stvu šti-tom bu-di-te,
+% --- 4. fraza
+B | A2 F2 | (E F) (G A) | F2 (E7/4 D/4) | D2 z
+w: uz Viš-njeg sveđ_ da_ o-sta_ ne,
+% --- 5. fraza
+F | B2 F2 | B2 (B ^c) | d2 (^c7/4 B/4) | ^c2 z
+w: Je-din-cat Kri-stov_ ov-či_ njak
+% --- 6. fraza
+F | B2 F2 | E2 (E F) | (G B) (A7/4 G/4) | F2 z
+w: nek sa-ku-pi za_ lu_ ta_ le,
+% --- 7. fraza
+B, | E2 E2 | B2 (A G) | (A B c) d | B2 z
+w: da na-slje-du-juć_ dje__ do-ve
+% --- 8. fraza
+G | e2 e2 | (d c) B2 | (A B) c2 | B2 z
+w: u vje-ri u_ vijek cvje_ ta-ju,
+% --- 9. fraza
+E | c2 c2 | (B A) G2 | B4 | (A7/2 G/2) | G2- | G z z2 |]
+w: u vje-ri u_ vijek cvje-ta_ ju!_

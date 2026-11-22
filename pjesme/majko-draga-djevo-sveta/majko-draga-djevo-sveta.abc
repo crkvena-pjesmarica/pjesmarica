@@ -1,0 +1,36 @@
+%abc-2.1
+%
+% Majko draga, Djevo sveta – marijanska pjesma, četiri kitice s pripjevom.
+%
+% Napjev i tekst: „Majko draga, Djevo sveta”, pučka, harm. Marin Römer, notni
+% list Ureda za crkvenu glazbu Varaždinske biskupije (2022.), D-dur, 3/4,
+% „Mirno”; prepisan je gornji glas. Ponavljanja su ispisana.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje („Mirno”).
+%
+X:1
+T:Majko draga, Djevo sveta
+M:3/4
+L:1/8
+Q:1/4=88
+K:D
+% --- kitica (napjev dvaput)
+A G | F2 A2 G F | E2 E2 B A | G2 B2 A G | F4 A G |
+w: Maj-ko dra-ga, Dje-vo sve-ta, slu-šaj svo-je dje-ce glas! Boj-ni
+w: Dra-gi na-ši re-dom gi-nu na boj-nim po-lja-na-ma. Maj-ko,
+w: Grad za gra-dom lju-to stra-da, mir-na se-la mo-ri strah, smrt i
+w: Ne-će vi-še mir nam cva-sti a-ko se ne smi-lu-ješ, dom i
+F2 A2 G F | E2 E2 B A | G2 B2 A G | F4 E F |
+w: vi-hor, mr-žnja kle-ta u-ni-šti-ti ho-će nas. Dom nam
+w: daj po svo-me Si-nu lije-ka na-šim ra-na-ma. Dom nam
+w: pu-stoš svu-da vla-da, pla-čuć' pa-da-mo u prah. Dom nam
+w: na-rod, sve će pa-sti a-ko Ti ne po-mo-gneš! Dom nam
+% --- pripjev
+G2 A2 c B | A2 F2 E F | G2 A2 c B | A4 D D |
+w: ču-vaj, Bo-žja ma-ti, i si-no-va na-ših cvijet. Tvo-jom
+B2 d2 c B | A2 c2 B A | G2 B2 A G | F4 D D |
+w: mol-bom nek' se vra-ti Bo-žji mir na cije-li svijet. Tvo-jom
+B2 d2 c B | A2 c2 B A | G2 B2 A G | F4 |]
+w: mol-bom nek' se vra-ti Bo-žji mir na cije-li svijet.
+

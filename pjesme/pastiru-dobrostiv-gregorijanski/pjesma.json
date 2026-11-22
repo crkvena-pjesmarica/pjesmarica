@@ -1,0 +1,80 @@
+{
+  "naslov": "Pastiru dobrostiv",
+  "pocetniStih": "Pastiru dobrostiv, Petre blaženi",
+  "teme": [
+    "svetačke"
+  ],
+  "izvor": {
+    "naziv": "The Liber Usualis",
+    "mjesto": "Tournai – New York",
+    "godina": 1961,
+    "stranice": "1516–1517",
+    "skenovi": [
+      {
+        "oznaka": "Latinski koral, str. 1516",
+        "poveznica": "https://gregobase.selapa.net/sources/3/1735.png"
+      },
+      {
+        "oznaka": "Latinski koral, str. 1517",
+        "poveznica": "https://gregobase.selapa.net/sources/3/1736.png"
+      },
+      {
+        "oznaka": "str. 513",
+        "poveznica": "https://archive.org/details/KantualA4/page/n537/mode/1up"
+      },
+      {
+        "oznaka": "str. 514",
+        "poveznica": "https://archive.org/details/KantualA4/page/n538/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Gregorijanski himan „Beate Pastor Petre”, IV. način, za jutarnje hvale na blagdan sv. Petra i Pavla, 29. lipnja. Izvornik donosi note svih triju kitica.",
+      "poveznica": "https://gregobase.selapa.net/chant.php?id=1988",
+      "oznakaPoveznice": "Skenovi i prijepis latinskog izvornika"
+    },
+    {
+      "uloga": "Hrvatski tekst",
+      "podatak": "Hrvatski crkveni kantual (1934.), str. 513–514, br. 4 „Sv. Petru i Pavlu”. Ondje je tekst podložen skladbi o. Anselma Canjuge. Uspoređen je i zapis Franje Peršea u Anđeoskom cvijeću (1938.), br. 219.",
+      "poveznica": "https://archive.org/details/KantualA4/page/n537/mode/1up",
+      "oznakaPoveznice": "Kantual, str. 513"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 513–514 (pod notama)",
+      "tekst": [
+        "Pastiru dobrostiv, Petre blaženi,",
+        "poslušaj što smjerno molimo te mi:",
+        "Okove nam grijeha ti porastrgaj,",
+        "koj' otvorit možeš i zatvorit raj."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 514",
+      "tekst": [
+        "Učitelju divni, ti, o Pavle svet,",
+        "Uči nas, zanosi u nebeski svijet,",
+        "Gdjeno vjera gasne poput zvijezdica,",
+        "A ko sunce vijekom samo ljubav sja."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 514",
+      "tekst": [
+        "Svevišnjemu Trojstvu, Bogu jedinom,",
+        "Koji vlada nebom ko i zemljom svom,",
+        "Neka bude slava, nek se ori poj",
+        "U sve vijeke vijeka po vasionoj. Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "Ovdje je svaka od triju hrvatskih kitica podložena gregorijanskoj melodiji odgovarajuće latinske kitice. Raspored hrvatskih slogova urednički je izbor. Zadržane su razlike u broju nota među kiticama.",
+    "Hrvatski stihovi o Petru i ključevima, Pavlu i ljubavi te slavi Presvetoga Trojstva redom odgovaraju latinskim kiticama „Beate Pastor Petre”, „Egregie Doctor Paule” i „Sit Trinitati”.",
+    "Ujednačeno osnovno trajanje u zvučnom primjeru prilagođeno je učenju korala u slobodnom ritmu. „Amen” pjeva se nakon treće kitice prema Liber usualis."
+  ],
+  "napjev": "gregorijanski"
+}

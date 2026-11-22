@@ -1,0 +1,115 @@
+{
+  "naslov": "Usta moja",
+  "pocetniStih": "Usta moja, uzdižite k preslavnome Tijelu glas",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "430",
+    "skenovi": [
+      {
+        "oznaka": "str. 430",
+        "poveznica": "https://archive.org/details/KantualA4/page/n454/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Cithara octochorda, 1757. (Kantual, str. 430; harm. Franjo Dugan). Riječi su prijevod himna „Pange lingua” sv. Tome Akvinskoga; prevoditelj nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Kantual ima tri kitice („Usta moja”, „Divnoj dakle”, „Bogu Ocu”). Srce Isusovo (1932.), br. 79, Kruh nebeski (1961.) i Mali misal (2020.), S13, imaju i tri kitice između njih („Dan je svima”, „Kad je s braćom”, „Gospod zbori”); one su ovdje uvrštene prema Srcu Isusovu.",
+      "poveznica": "https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=253",
+      "oznakaPoveznice": "Srce Isusovo 1932."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 266, str. 234 („Usta moja”, Cithara octochorda, harm. F. Dugan), cijeli ton niže (Es-dur). Slijed tonova i ritam jednaki su u svih dvanaest taktova, i osminka sa šesnaestinkama na „vi” (proslavite).",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=234",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 234"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 430 (pod notama)",
+      "tekst": [
+        "Usta moja, uzdižite",
+        "k preslavnome Tijelu glas",
+        "i Krv dragu proslavite,",
+        "što je proli za sve nas",
+        "Čedo Majke plemenite,",
+        "ljudskog roda Kralj i Spas."
+      ]
+    },
+    {
+      "izvor": "Srce Isusovo 1932., br. 79",
+      "tekst": [
+        "Dan je svima smrtnicima,",
+        "Djeva nam Ga porodi,",
+        "i On prođe sijuć tlima",
+        "zrnje riječi Božijih,",
+        "a na kraju vjernicima",
+        "divan spomen ostavi."
+      ]
+    },
+    {
+      "izvor": "Srce Isusovo 1932., br. 79",
+      "tekst": [
+        "Kad je s braćom večerao",
+        "Spas na gozbi posljednjoj,",
+        "sav je zakon obdržao",
+        "On u hrani vazmenoj,",
+        "i ko hranu tad je dao",
+        "sama sebe družbi svoj."
+      ]
+    },
+    {
+      "izvor": "Srce Isusovo 1932., br. 79",
+      "tekst": [
+        "Gospod zbori i kruh biva",
+        "svetim Tijelom Njegovim,",
+        "likom vina krv se skriva,",
+        "okom toga ne vidim,",
+        "ali sama vjera živa",
+        "kazuje bezazlenim."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 430 (2. kitica)",
+      "tekst": [
+        "Divnoj dakle Tajni ovoj",
+        "klanjamo se smjerno mi,",
+        "stari zakon žrtvi novoj",
+        "nek se sada ukloni,",
+        "vjera duši čovjekovoj",
+        "nek spoznanje dopuni."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 430 (3. kitica)",
+      "tekst": [
+        "Bogu Ocu, Bogu Sinu",
+        "hvala s pjesmom radosnom,",
+        "slavimo im veličinu,",
+        "častimo ih dušom svom,",
+        "k Duhu Svetom nek se vinu",
+        "glasi s dikom jednakom."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Kitice su poredane kao u Srcu Isusovu (1932.) i Malom misalu: 2.–4. kitica su iz Srca Isusova, a 5. i 6. kitica su Kantualova 2. i 3. kitica.",
+    "U 5. kitici Kantual ima „klanjamo se smjerno mi”, Srce Isusovo (1932.) i Mali misal „klanjajmo se”. Zadržan je Kantual.",
+    "U 1. kitici Kantual i Srce Isusovo imaju „k preslavnome”, Mali misal „k preslavnomu”.",
+    "Srce Isusovo (1932.) i Mali misal nakon posljednje kitice imaju „Amen”; Kantual uz ovaj napjev nema „Amen” pa on nije dodan.",
+    "Na četvrti slog 2. i 6. stiha pjevaju se dvije osminke pod lukom; u 3. stihu na šesti slog dvije osminke, a na sedmi („vi” u proslavite) osminka i dvije šesnaestinke pod lukom.",
+    "„Tijelu”, „Tijelom” i „riječi” pjevaju se tako da je „ije” jedan slog.",
+    "Oznaka tempa u izvorniku: „Odriješito”. Snimka je izrađena u tempu od 100 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

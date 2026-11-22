@@ -1,0 +1,45 @@
+{
+  "naslov": "Zdravo, Djevo",
+  "pocetniStih": "Zdravo, Djevo, svih milosti puna",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "495–496",
+    "broj": 16,
+    "skenovi": [
+      {
+        "oznaka": "str. 495",
+        "poveznica": "https://archive.org/details/KantualA4/page/n519/mode/1up"
+      },
+      {
+        "oznaka": "str. 496",
+        "poveznica": "https://archive.org/details/KantualA4/page/n520/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi",
+      "podatak": "Petar Perica, 1904.",
+      "poveznica": "https://www.franjevci-split.hr/pitanje-autorstva-pjesama-do-nebesa-i-zdravo-djevo/"
+    },
+    {
+      "uloga": "Napjev",
+      "podatak": "Češki napjev pjesme „Tisíckráte pozdravujem tebe“. Skladatelj je nepoznat."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan, prema Kantualu iz 1934."
+    }
+  ],
+  "napomene": [
+    "Svira gornji, pjevački glas Duganova četveroglasnog stavka.",
+    "Svih pet kitica i pripjev preuzeti su iz Kantuala. U Malom misalu (str. 231) nalaze se prve dvije kitice, a uz pripjev stoji oznaka za ponavljanje. Ovdje se pripjev pjeva jedanput, prema Kantualu.",
+    "U riječima „zvijezda“, „grijeha“ i „prijeti“ skupina „ije“ pjeva se na jednom slogu.",
+    "Za vježbanje je odabran tempo od 80 četvrtinki u minuti."
+  ]
+}

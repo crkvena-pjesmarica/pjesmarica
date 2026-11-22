@@ -1,0 +1,40 @@
+%abc-2.1
+%
+% Rodio se Bog i čovjek – pjevačka melodija, šest kitica i pripjev.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 241–243, br. 15
+% („Rodio se Bog.”, „Iz zbirke Gjure Veljkovića, od g. 1807.”, „Harm. Franjo Dugan.”).
+% Prepisan je gornji glas četveroglasnog stavka. Pod notama su 1. i 2. kitica
+% (str. 241) i pripjev (str. 242); kitice 3–6 otisnute su na str. 243.
+% Uvod, međuigra i završetak za orgulje nisu prepisani.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Oznaka tempa u izvorniku: „Gipko”; Q: je izbor za učenje.
+%
+X:15
+T:Rodio se Bog i čovjek
+M:C
+L:1/8
+Q:1/4=96
+K:G
+% --- 1. stih (taktovi 1–4)
+d2 c2 B2 d2 | d2 (cB) (AB) c2 | (BA) (GF) (GA) B2 | A6 z2 |
+w: Ro-di-o se Bog i_ čo-_vjek u-_sred_ sta-_ji-ce,
+w: Tu na sla-mi si-nak_ le-_ži, to-_či_ su-_zi-ce,
+w: Me-đu vo-lom, me-đu_ o-_slom tu-_žno_ tu-_gu-je,
+w: Al pa-sti-ri sa svog_ po-_lja hi-_tro_ u-_sta-ju,
+w: S~i-sto-ka tri sve-ta_ kra-_lja ta-_mo_ pu-_tu-ju,
+w: I ti du-še, k~mla-dom_ kra-_lju sad_ se_ ot-_pra-vi,
+% --- 2. stih (taktovi 5–8)
+d2 c2 B2 d2 | d2 (cB) (AB) c2 | d2 G2 (BA) (GF) | G6 z2 |
+w: ru-men cvije-tak, dra-gi_ si-_nak sve-te Dje-_vi-_ce.
+w: za nas sla-be, grije-šne_ lju-_de, svo-je ov-_či-_ce.
+w: od sveg svije-ta nit-ko_ Nje-_ga tu ne mi-_lu-_je.
+w: i-du k~Nje-mu, pa se_ Nje-_mu lije-po kla-_nja-_ju.
+w: hi-tno do-đu k~mla-dom_ kra-_lju pa Ga da-_ru-_ju.
+w: mo-li-tvom i pje-smom_ Nje-_ga lije-po poz-_dra-_vi.
+% --- Pripjev (isti za sve kitice; taktovi 9–16)
+"^Pripjev"B2 c2 d2 (cB) | (AB) c2 B4 | B2 c2 d2 (cB) | (AB) c2 B4 |
+w: An-đe-li, čuj,_ pje-_va-ju: sla-va Bo-gu_ na_ ne-bu,
+d2 c2 B2 d2 | d2 (cB) (AB) c2 | d2 G2 (BA) (GF) | G6 z2 |]
+w: a mir ljud-ma do-bre_ vo-_lje, na ni-zi-_ni_ tu!

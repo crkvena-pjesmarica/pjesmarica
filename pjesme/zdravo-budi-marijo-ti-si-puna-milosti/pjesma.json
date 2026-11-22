@@ -1,0 +1,81 @@
+{
+  "naslov": "Zdravo budi, Marijo, ti si puna milosti",
+  "pocetniStih": "Zdravo budi, Marijo, ti si puna milosti.",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica",
+    "godina": 2013,
+    "mjesto": "Zagreb",
+    "broj": 599,
+    "stranice": "503",
+    "skenovi": [
+      {
+        "oznaka": "Napjev i tri kitice, br. 599, str. 503",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=503"
+      },
+      {
+        "oznaka": "Pjevajte s nama (Stenjevec, 1976.), br. 116, str. 80",
+        "poveznica": "https://archive.org/details/pjevajte_s_nama_crkvena_pjesmarica_zupe_stenjevec_1976/page/n42/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Skladatelj",
+      "podatak": "Anđelko Klobučar. U pjesmarici je potpisan kao A. Klobučar. Za jednoglasno pjevanje prepisan je gornji glas pjevačke dionice."
+    },
+    {
+      "uloga": "Zborska obrada",
+      "podatak": "Miroslav Martinjak obradio je istu skladbu za mješoviti zbor. Zapis donosi oznaku tempa od približno 88 do 90 četvrtinki u minuti.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2016/02/Zdravo-budi-Marijo-A.-Klobu%C4%8Dar-M.-Martinjak.pdf",
+      "oznakaPoveznice": "Zborska partitura"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), br. 599, str. 503",
+      "tekst": [
+        "Zdravo budi, Marijo,",
+        "ti si puna milosti.",
+        "Vječni Bog je uza te,",
+        "blagoslov je na tebi.",
+        "Zdravo budi, zdravo, zdravo budi,",
+        "Majko Božja Marijo!",
+        "Zdravo budi, zdravo, zdravo budi,",
+        "Majko Božja Marijo!"
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), br. 599, str. 503",
+      "tekst": [
+        "Zdravo budi, Marijo,",
+        "blagoslovljen plod je tvoj.",
+        "Blagoslovljen plod je tvoj,",
+        "dragi Isus Božji Sin.",
+        "Zdravo budi, zdravo, zdravo budi,",
+        "Majko Božja Marijo!",
+        "Zdravo budi, zdravo, zdravo budi,",
+        "Majko Božja Marijo!"
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), br. 599, str. 503",
+      "tekst": [
+        "Sveta Djevo Marijo,",
+        "moli za nas Isusa.",
+        "Moli sad i dovijeka.",
+        "Amen, Djevo prečista.",
+        "Zdravo budi, zdravo, zdravo budi,",
+        "Majko Božja Marijo!",
+        "Zdravo budi, zdravo, zdravo budi,",
+        "Majko Božja Marijo!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Župna pjesmarica iz Stenjevca donosi sve tri kitice i dvaput ispisuje pripjev. Na kraju druge kitice tiska kraći izraz „dragi Isus Sin”. Ovdje se pjeva „dragi Isus Božji Sin” kako je pod notama u službenoj pjesmarici.",
+    "Pripjev se ponavlja iza svake kitice. Prvi put završava uzlazno, a drugi silazno."
+  ]
+}

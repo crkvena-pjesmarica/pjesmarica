@@ -1,0 +1,107 @@
+{
+  "naslov": "Kada zvijezda divna",
+  "pocetniStih": "Kada zvijezda divna nebom planu i svoj prosu sjaj",
+  "teme": [
+    "Bogojavljenje"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "255–257",
+    "broj": "2",
+    "skenovi": [
+      {
+        "oznaka": "str. 255",
+        "poveznica": "https://archive.org/details/KantualA4/page/n279/mode/1up"
+      },
+      {
+        "oznaka": "str. 256",
+        "poveznica": "https://archive.org/details/KantualA4/page/n280/mode/1up"
+      },
+      {
+        "oznaka": "str. 257",
+        "poveznica": "https://archive.org/details/KantualA4/page/n281/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Iz zbirke Đure (Gjure) Veljkovića, 1807. (prema Kantualu, str. 255; harm. Franjo Dugan)."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 85, i Pjevajte Gospodu pjesmu novu (2010.), br. 423, imaju iste četiri kitice.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n31/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće 1938."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 423, str. 360 („Kada zvijezda divna”, iz zbirke Đ. Vejkovića, harm. A. Klobučar), cijeli ton niže (F-dur). Slijed tonova i ritam jednaki su u svih dvadeset taktova; ondje se prva polovica kitice pjeva uz znak ponavljanja (prvi i drugi stih na isti napjev, kao u Kantualu).",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=360",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 360"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 255–256 (pod notama)",
+      "tekst": [
+        "Kada zvijezda divna nebom planu",
+        "i svoj prosu sjaj,",
+        "kraljevi se sveti spremat stanu",
+        "u daleki kraj.",
+        "Vođ im zvijezde bajni čar,",
+        "svaki od njih nosi dar:",
+        "nije darak sam,",
+        "s njim je srca plam!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 257",
+      "tekst": [
+        "Milost Božja duše njima ganu,",
+        "da spoznadu čas;",
+        "sretan časak što no svijetu svanu,",
+        "kad se rodi Spas.",
+        "Sve im muke puta tog",
+        "zaslađivo dragi Bog,",
+        "krijepio im grud,",
+        "blagoslivo trud!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 257",
+      "tekst": [
+        "Dijete Isus dalko sada nije,",
+        "On je blizu nam;",
+        "kadgod želja Njega naći ti je,",
+        "u svet uđi hram!",
+        "Tuj razgali, otkrij tad,",
+        "duše, srca svoga jad;",
+        "tuj ćeš naći vijek,",
+        "boli svakoj lijek!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 257",
+      "tekst": [
+        "On ne traži kraljevskih darova",
+        "od sirota nas,",
+        "al do svojih kćeri i sinova",
+        "mili šalje glas:",
+        "Srce, srce dajte Mi,",
+        "djeco svijeta toga svi —",
+        "Moje grli sve,",
+        "Moje za vas mre!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Orguljski uvod (u 6/4, „Mirno”), završetak i pratnja nisu prepisani.",
+    "U trećem stihu („Vođ im zvijezde bajni čar”) u Kantualu pjevaju samo gornji glasovi (p), a cijeli zbor nastupa na „svaki od njih” (mf).",
+    "Kantual u 2.–4. kitici piše starijim pravopisom „svietu”, „Kriepio”, „liek”; ovdje je „svijetu”, „Krijepio”, „lijek”, kao u Anđeoskom cvijeću (1938.) i Pjevajte Gospodu.",
+    "„zvijezda”, „zvijezde”, „svijetu”, „svijeta”, „Krijepio”, „Dijete”, „vijek” i „lijek” pjevaju se tako da je „ije” jedan slog.",
+    "Kantual ovdje nema oznake tempa za pjevani dio (uvod: „Mirno”). Snimka je izrađena u tempu od 60 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

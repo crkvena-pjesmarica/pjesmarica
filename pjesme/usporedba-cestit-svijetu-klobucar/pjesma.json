@@ -1,0 +1,152 @@
+{
+  "naslov": "Čestit svijetu (pučki napjev, zapis A. Klobučara)",
+  "pocetniStih": "Čestit svijetu danak svemu",
+  "teme": [
+    "Božić"
+  ],
+  "kitice": [
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I (= Mali misal 2020., B15)",
+      "tekst": [
+        "Čestit svijetu danak svemu,",
+        "Jer ogranu sunce njemu;",
+        "Tužni mrak je prošao,",
+        "Sunce — Isus — došao.",
+        "Pripjev: Zapjevajmo malenomu",
+        "Kralju danas rođenomu:",
+        "Slava Bogu višnjemu,",
+        "A mir ljudma po njemu!"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I (= Mali misal 2020., B15)",
+      "tekst": [
+        "Došao je uzdisani",
+        "I od Boga obećani,",
+        "Željni sviju Spasitelj,",
+        "Svijeta razveselitelj.",
+        "Zapjevajmo …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I (= Mali misal 2020., B15)",
+      "tekst": [
+        "Djeva, Majka svijetu svemu,",
+        "Nema mjesta u Betlemu —",
+        "Za stan nađe štalicu,",
+        "Za postelju slamicu.",
+        "Zapjevajmo …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I",
+      "tekst": [
+        "U po noći to se zgodi,",
+        "Kada Djeva-Majka rodi",
+        "Sada Sina svojega,",
+        "Vijekom Sina Božjega.",
+        "Zapjevajmo …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I",
+      "tekst": [
+        "U to s rajskih lete dvora",
+        "Anđeoskih čete zbora,",
+        "Kralja svoga poznaju,",
+        "Smjerno mu se klanjaju.",
+        "Zapjevajmo …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I",
+      "tekst": [
+        "A pastiri vjerni bdješe,",
+        "Od anđela razumješe",
+        "Čudo Božje milosti,",
+        "Izvor svake radosti.",
+        "Zapjevajmo …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I",
+      "tekst": [
+        "Hite k štali puni želje,",
+        "Hite vidjet to veselje,",
+        "Idu k čudnoj svjetlosti",
+        "Sa nebeske visosti.",
+        "Zapjevajmo …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I",
+      "tekst": [
+        "Nađu Dijete premileno,",
+        "U jaslicam povijeno;",
+        "Boga u njem spoznaju,",
+        "Dare njemu davaju.",
+        "Zapjevajmo …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I",
+      "tekst": [
+        "Postelja mu oštra slama",
+        "Među dvjema živinama.",
+        "Evo čuda novoga:",
+        "Vidjet Boga uboga.",
+        "Zapjevajmo …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 381, br. I",
+      "tekst": [
+        "O Djetešce božanstveno!",
+        "O Djetešce preljubljeno!",
+        "Tko te ne bi ljubio,",
+        "Srca ne bi imao.",
+        "Zapjevajmo …"
+      ]
+    }
+  ],
+  "izvor": {
+    "naziv": "Čestit svijetu, harmonizirao Anđelko Klobučar",
+    "mjesto": "",
+    "godina": "",
+    "stranice": "1",
+    "skenovi": [
+      {
+        "oznaka": "Notni zapis",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2019/11/%C4%8Cestit-svijetu-harm.-A.-KLobu%C4%8Dar.pdf"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Pučki božićni napjev. Klobučarov notni zapis upućuje na Jaićevu zbirku iz 1850. U usporedbi s Jaićevim izdanjem razlikuju se završetak prvih dvaju stihova, melodija uz „Tužni mrak je prošao” i ponavljanje završetka pripjeva."
+    },
+    {
+      "uloga": "Prvi notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu, br. 828. Harmonizacija Izaka Špralje.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=725",
+      "oznakaPoveznice": "Str. 725."
+    },
+    {
+      "uloga": "Drugi notni zapis",
+      "podatak": "Čestit svijetu. Harmonizacija Anđelka Klobučara. U oba zapisa prepisana je pjevačka melodija za jednoglasno učenje.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2019/11/%C4%8Cestit-svijetu-harm.-A.-KLobu%C4%8Dar.pdf",
+      "oznakaPoveznice": "Zborske note."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Kruh nebeski (1961.), str. 381, br. I: deset kitica s pripjevom. Mali misal (2020., B15) donosi prve tri.",
+      "poveznica": "https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=196",
+      "oznakaPoveznice": "Kruh nebeski 1961."
+    }
+  ],
+  "napomene": [
+    "Svih deset kitica pjeva se s pripjevom. Od riječi „Slava Bogu višnjemu” završni se dio pripjeva pjeva dvaput, kako je označeno u oba zapisa."
+  ],
+  "uzPjesmu": "cestit-svijetu-pucki"
+}

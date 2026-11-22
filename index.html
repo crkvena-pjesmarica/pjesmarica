@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Starije hrvatske katoličke pjesme s notama i zvukom za učenje pjevanja.">
+  <link rel="stylesheet" href="zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <h1>Hrvatska crkvena pjesmarica</h1>
+      <p class="izvor">Starije hrvatske katoličke pjesme s notama i zvukom za učenje pjevanja.</p>
+    </header>
+    <main>
+      <div class="pretraga" role="search" aria-label="Pretraga pjesmarice">
+        <label for="trazi-pjesmu">Pronađi pjesmu</label>
+        <input type="search" id="trazi-pjesmu" placeholder="Naslov ili početni stih"
+               aria-controls="popis" maxlength="200" enterkeyhint="search">
+      </div>
+      <div class="alati-popisa">
+        <div class="prikazi" role="tablist" aria-label="Prikaz popisa pjesama">
+          <button type="button" role="tab" id="prikaz-abeceda" aria-selected="true" aria-controls="popis">Po abecedi</button>
+          <button type="button" role="tab" id="prikaz-tema" aria-selected="false" aria-controls="popis">Po temi</button>
+        </div>
+        <div class="velicina-zapisa" id="velicina-popisa" role="group" aria-label="Veličina slova"></div>
+      </div>
+      <p id="rezultat-pretrage" role="status"></p>
+      <div id="popis" role="tabpanel"></div>
+      <noscript><p>Za popis pjesama i slušanje potreban je JavaScript.</p></noscript>
+    </main>
+  </div>
+  <script src="pjesme/popis.js"></script>
+  <script src="zajednicko/naslovnica.js"></script>
+</body>
+</html>
+

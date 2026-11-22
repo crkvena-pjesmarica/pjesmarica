@@ -1,0 +1,30 @@
+%abc-2.1
+% Podunavski napjev prema Pjevajte Gospodu pjesmu novu (2013.), br. 810.
+% Varaždinski jednoglasni zapis navodi Pjevnik (1895.) i potvrđuje tonove i trajanja.
+% Ponavljanja se ispisuju da se pri svakom prolazu vidi tekst koji se pjeva.
+X:810
+T:Danas se čuje (podunavski napjev)
+M:4/4
+L:1/8
+Q:1/4=100
+K:D
+A2 F G A2 B2 | A F G A F4 |
+w: Da-nas se ču-je do-ga-đaj no-vi,
+w: To vam se da-nas sre-ća do-go-di,
+w: Za-to svi da-re nje-mu no-si-mo
+A2 F G A2 B2 | A F G A F4 |
+w: u ze-mlji na-šoj i je-ste o-vi:
+w: što vam se Ja-nje ne-be-sko ro-di:
+w: i mi-lost o-vu od njeg' pro-si-mo:
+(GF) E E (EF) G2 | F2 F F E4 |
+w: Bra-_ćo pa-sti-_ri, po-hi-ti-te
+w: O-_vo je Ja-_nje o-no mi-lo,
+w: Ne-_ka nam grije-_he sve o-pro-sti,
+(GF) E E (EF) G2 | F2 F F E4 |
+w: k~bet-_lem-skoj šta-_li i vi-di-te:
+w: ko-_je je sav_ svijet iz-ba-vi-lo:
+w: raj-_ske nam da-_de sad ra-do-sti:
+"^Pripjev"B2 (d/c/) B A2 F2 | (GF) (GA) (FG A2) |
+w: Je-dno_ ne-be-sko Dje-_te-_šce__
+B2 (d/c/) B A2 F2 | (GF) (GA) F4 |]
+w: u kri-_lu Maj-ke Dje-_vi-_ce.

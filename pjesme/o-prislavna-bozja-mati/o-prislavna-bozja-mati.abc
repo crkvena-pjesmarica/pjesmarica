@@ -1,0 +1,79 @@
+%abc-2.1
+%
+% O prislavna, Božja Mati – pučki napjev iz Solina, sedam kitica.
+%
+% Napjev: Mirko Jankov, Nekoliko crkvenih pučkih napjeva iz Solina,
+% Tusculum 6 (2013.), prilog 2, str. 167 (transkripcija M. Jankov, 2013.;
+% „Moderato”; troglasni muški zbor). Prepisan je prvi tenor (zapisan
+% violinskim ključem s osmicom; pjeva se oktavu niže).
+% Izvor nema mjere; isprekidane taktne crte ovdje su obične (M:none).
+% Ukrasne note (šesnaestinke pred 4., 9. i 22. taktom) nisu prepisane.
+% Iza svakoga stiha pjeva se melizam na njegovu posljednjem samoglasniku,
+% kod Jankova „(i)” i „(a)”; ovdje je zapisan samoglasnik dotične kitice.
+% Riječi: 1. kitica pod notama (Solin); 2.–7. prema pjesmarici Pjevajte
+% Gospodu pjesmu novu (2010.), str. 689; vidi pjesma.json.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Moderato”).
+%
+X:1
+T:O prislavna, Božja Mati
+M:none
+L:1/8
+Q:1/2=60
+K:G
+% --- 1. stih
+d4 d4- (3dcd) e2 d2 B4 | c4 B3 e e4 | e4 d6 | d4 c2 d2 e4 |
+w: O pri-___slav-_na, Bo-žja__ Ma-_ti,___
+w: Da sva___ mo-_ja go-vo-__re-_nja,___
+w: Po-mo-___zi_ me, još te__ mo-_lim,___
+w: O-be-___ća-_jem pri-je__ mrije-_ti,___
+w: Smi-luj___ mi_ se, Maj-ko__ slav-_na,___
+w: Naj-pre,___ Maj-_ko, Si-nu__ tvo-_mu___
+w: On je___ vre-_lo od mi-__lo-_sti,___
+% --- melizam i 2. stih
+d4 e2 d2 c4 | d4 f4 e2 e4 | d c B d d c- c3 |
+w: (i)___ do-__stoj nam se mi-lost da-ti,_
+w: (a)___ dje-__lo-va-nja i mi-šlje-nja_
+w: (i)___ da__ s'od grije-ha sve-đer bo-jim,_
+w: (i)___ ne-__go li ga u-vrije-di-ti_
+w: (a)___ jer__ znam da si vaz-da sprav-na_
+w: (u)___ po-__kla-njam se pre-slat-ko-mu;_
+w: (i)___ ti__ si vru-tak od slat-ko-sti!_
+% --- melizam
+B4 c4 | d4 e2 d2 c4 | B4 A2 B2 c4 | B4 A4 | A6 B4 | c6 B4 |
+w: (i)_ (i)___ (i)___ (i)_ (i)_ (i)_
+w: (a)_ (a)___ (a)___ (a)_ (a)_ (a)_
+w: (i)_ (i)___ (i)___ (i)_ (i)_ (i)_
+w: (i)_ (i)___ (i)___ (i)_ (i)_ (i)_
+w: (a)_ (a)___ (a)___ (a)_ (a)_ (a)_
+w: (u)_ (u)___ (u)___ (u)_ (u)_ (u)_
+w: (i)_ (i)___ (i)___ (i)_ (i)_ (i)_
+% --- 3. stih
+d4 d4 c d e2 d2 B4 | c4 B4 e4 | e4 d6 | d4 c2 d2 e4 |
+w: Da ja__ lju-_bin Sin-ka_ tvo-_ga,___
+w: vaz-da__ bu-_dem u-pra-_vi-_ti,___
+w: ko-jim__ sam_ ga u-vrije-_di-_o,___
+w: i-li__ što-_god po-mi-_sli-_ti,___
+w: mo-le-__će-_ga u-sli-_ša-_ti___
+w: za-tim__ te-_bi, ko-ja_ je-_si___
+w: Nje-mu__ hva-_la, nje-mu_ di-_ka___
+% --- melizam i 4. stih
+d4 e2 d2 c4 | d4 f4 e2 e4 | d c B d d c- c3 |
+w: (a)___ a__ mog Bo-ga pri-dob-ro-ga._
+w: (i)___ ka-__ko ću mu u-go-di-ti._
+w: (o)___ i__ grije-še-ći po-gr-di-o._
+w: (i)___ što__ mu mo-že ža-o bi-ti._
+w: (i)___ i__ ja-ku mu po-moć da-ti._
+w: (i)___ za__ njim pr-va na ne-be-sih._
+w: (a)___ te-__bi po-klon u-vijek vije-ka._
+% --- završni melizam
+B4 c4 | d4 e2 d2 c4 | B4 A2 B2 c4 | B6 A4 | A6 B4 | c6 B4 |]
+w: (a)_ (a)___ (a)___ (a)_ (a)_ (a)_
+w: (i)_ (i)___ (i)___ (i)_ (i)_ (i)_
+w: (o)_ (o)___ (o)___ (o)_ (o)_ (o)_
+w: (i)_ (i)___ (i)___ (i)_ (i)_ (i)_
+w: (i)_ (i)___ (i)___ (i)_ (i)_ (i)_
+w: (i)_ (i)___ (i)___ (i)_ (i)_ (i)_
+w: (a)_ (a)___ (a)___ (a)_ (a)_ (a)_
+

@@ -1,0 +1,242 @@
+{
+  "naslov": "U se vrijeme godišta",
+  "pocetniStih": "U se vrijeme godišta, mir se svijetu naviješta",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "230",
+    "broj": 6,
+    "skenovi": [
+      {
+        "oznaka": "str. 230",
+        "poveznica": "https://archive.org/details/KantualA4/page/n254/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Pučki napjev; u Kantualu („U to vrijeme godišta.”, str. 230) podrijetlo nije navedeno, a Pjevajte Gospodu (2010., br. 410) ga označuje kao dalmatinski."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "O. Anselmo Canjuga („Harm. O. Anselmo Canjuga.”, str. 230). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Pučka pjesma; autor nije naveden. 21 kitica, potvrđeno u Božjem djetetu (1959.), str. 241–243, i Kruhu nebeskom (1961.), str. 394–395, br. XXX („U se vrime godišta”).",
+      "poveznica": "https://archive.org/download/bozje_dijete_molitvenik_1959-frano_kovacevic/bozje_dijete_molitvenik_1959-frano_kovacevic.pdf#page=121",
+      "oznakaPoveznice": "Božje dijete 1959."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 410, str. 351 („U to vrijeme godišta”, Dalmacija, harm. A. Klobučar). Zapis je u F-duru, veliku tercu niže; intervali i ritam jednaki su u svih 16 taktova, a drugi dio se i ondje ponavlja.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=351",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 351"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Mali misal 2020., B13, str. 220; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "U se vrijeme godišta,",
+        "mir se svijetu naviješta.",
+        "Porođenje Djetića,",
+        "od Djevice Marije."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 220; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "Od prečiste Djevice",
+        "i nebeske Kraljice,",
+        "anđeoske Cesarice,",
+        "svete Djeve Marije."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 220; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "Djeva Sina porodi,",
+        "đavlu silu svu slomi,",
+        "a kršćane oslobodi",
+        "sveta Djeva Marija."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 220; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "U jasle ga stavljaše,",
+        "Majka mu se klanjaše,",
+        "ter ga slatko ljubljaše,",
+        "sveta Djeva Marija."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 220; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "Anđeli mu služahu,",
+        "novu pjesmu pjevahu,",
+        "u njeg milost prošahu,",
+        "svetom Djevom Marijom."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 220; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "U ponoć se Bog rodi,",
+        "nebo, zemlju prosvijetli,",
+        "ko u podne svjetlost bi,",
+        "svetom Djevom Marijom."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 220; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "Zrak izađe zornice,",
+        "od prečiste Djevice,",
+        "anđeoske cesarice,",
+        "svete Djeve Marije."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 220; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "Svako svijeta stvorenje",
+        "ima sada veselje,",
+        "Božje štujuć rođenje",
+        "od Djevice Marije."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 220; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "Oci u limbu pjevaše,",
+        "kad te glase slušaše,",
+        "da Bog rođen bijaše,",
+        "od Djevice Marije."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 220; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "Slava Bogu višnjemu,",
+        "Gospodinu našemu,",
+        "i čovjeku smjernomu,",
+        "svetom Djevom Marijom."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 220; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "Koj u tminah stajahu,",
+        "i bez zraka bijahu,",
+        "Sina Božjeg čekahu,",
+        "od Djevice Marije."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 220; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "Kog obeća Bog dati,",
+        "i na svijet im poslati,",
+        "ter iz tmina puštati,",
+        "svetom Djevom Marijom."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 220; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "To željahu vidjeti,",
+        "i s veseljem primiti,",
+        "pa s njim uvijek živjeti,",
+        "svetom Djevom Marijom."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 220; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "Anđel priđe nebeski,",
+        "ter pastirom navijesti",
+        "prevelike radosti,",
+        "svetom Djevom Marijom."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 221; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "O pastiri, tecite,",
+        "stada vaša pustite,",
+        "Sina Božjeg vidite,",
+        "svetom Djevom Marijom."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 221; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "Tad pastiri pođoše,",
+        "Sina Božjeg nađoše,",
+        "ter mu hvale dadoše,",
+        "svetom Djevom Marijom."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 221; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "Slava Bogu višnjemu,",
+        "Gospodinu našemu,",
+        "i čovjeku smjernomu,",
+        "svetom Djevom Marijom."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 221; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "Slavu vječnu vidješe,",
+        "ter se vele čudiše,",
+        "Bogu poklon činiše,",
+        "svetom Djevom Marijom."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 221; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "I to čudo procvjeta",
+        "nad tim kraljem od svijeta,",
+        "kog uboga, čestita,",
+        "povi Majka Marija."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 221; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "Kralj u jaslam ležaše,",
+        "a odjeće nemaše,",
+        "jer uboštvo ljubljaše,",
+        "svetom Djevom Marijom."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., B13, str. 221; potvrđeno u Božjem djetetu 1959. i Kruhu nebeskom 1961.",
+      "tekst": [
+        "Teb, Isuse, hvalimo,",
+        "Sveto Trojstvo slavimo,",
+        "Majku Tvoju častimo,",
+        "Svetu Djevu Mariju."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Napjev je iz Kantuala, a riječi su iz Malog misala. Kantual pod tim napjevom ima kraći tekst od četiri kitice: „U to vrijeme godišta, mir se svijetu naviješta, porođenjem Djetešca, kom je majka Djevica”, zatim „Anđeli se javili”, „Djeva Sina rodila” i „A mi Kristu hvalimo”. Isti tekst i napjev donosi Pjevajte Gospodu (br. 410). Kruh nebeski (1961.) ima obje pjesme: „U se vrime godišta” (br. XXX, 21 kitica) i „U to vrijeme godišta” (br. XXXI, 4 kitice).",
+    "Pjevajte Gospodu donosi 21 kiticu „U se vrijeme godišta” uz druge, područne napjeve (br. 411 i 415–418). Ovdje se pjeva na Kantualov napjev, kojemu odgovara broj slogova (7 + 7 + 7 + 7).",
+    "Drugi dio kitice (3. i 4. stih) ponavlja se s istim riječima, kao u Malom misalu (|: :|) i u Kantualu.",
+    "Razlike u tekstu: 14. kitica u Malom misalu počinje „Anđel priđe nebeski”, a u Božjem djetetu 1959. i Kruhu nebeskom 1961. „Duh doleti nebeski”. U 5. kitici Božje dijete ima „Od njeg milost primahu”, a Kruh nebeski i Mali misal „U njeg milost prošahu”. Kruh nebeski tiska tekst ikavski („vrime”, „pivaše”). Ovdje je zadržan tekst Malog misala; 10. i 17. kitica u svim su izvorima jednake.",
+    "Slogovi: „anđeoske” se pjeva u tri sloga (an-đeo-ske), u 9. kitici „Oci u” spaja se u dva sloga (O-ci u), a dvoglas „ije” pjeva se kao jedan slog. 3. kitica („a kršćane oslobodi”) ima osam slogova, pa se prve dvije note 3. stiha, koje su inače pod lukom, pjevaju na „a krš-”.",
+    "Oznaka tempa u izvorniku: „Allegretto”. Snimka je izrađena u tempu od 116 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

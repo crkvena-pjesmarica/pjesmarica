@@ -1,0 +1,59 @@
+%abc-2.1
+%
+% Radujte se, narodi – pjevačka melodija, pet kitica s ponovljenim pripjevom.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 227, br. 3
+% („Harm. Franjo Dugan.”). Bilješka: „Ako tu pjesmu pjeva puk jednoglasno,
+% neka se transponira za jedan ton dublje.” Ovdje je zadržan otisnuti tonalitet.
+% Prepisan je gornji glas četveroglasnog stavka. Pod notama je 1. kitica (dva
+% retka teksta pod prvim četirima taktovima); kitice 2–5 otisnute su ispod nota.
+% Pripjev (taktovi 5–10) ponavlja se (|: :|) s istim tekstom.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Kitice nemaju jednak broj slogova (12, 13 ili 14 u prva četiri takta, 16 ili
+% 17 u pripjevu); note pod lukom pjevaju se po potrebi na dva sloga. „~” spaja
+% dva sloga na jednoj noti (npr. „An-đe~o”).
+%
+% Oznaka tempa u izvorniku: „Andante”; Q: je izbor za učenje.
+%
+X:3
+T:Radujte se, narodi
+M:C
+L:1/8
+Q:1/4=88
+K:G
+% --- 1. polustih (taktovi 1–4)
+G2 B2 d2 d2 | (de) (dc) B4 | c2 (cB) A2 d2 | B6 z2 |
+w: Ra-duj-te se na-_ro-_di, kad ču-_je-te glas,
+w: Vi-di Bo-žje O-_taj-stvo u po-dr-toj šta-li-ci
+w: Ra-du-je se Ma-_ri-_ja s~Jo-si-pom gle-de-ći,
+w: Po-đi i ti na-_ro-_de, k~be-tle-hem-skom dvo-ru,
+w: Zdra-vo, ma-li I-su-se, ko-ji sad nas_ po-ho-di!
+% --- 2. polustih (taktovi 1–4 ponovljeni)
+G2 B2 d2 d2 | (de) (dc) B4 | c2 (cB) A2 d2 | B6 z2 |
+w: Da se I-sus po-_ro-_di u bla-_že-ni čas.
+w: I tko tr-pi u-_boš-tvo na toj tvr-doj sla-mi-ci.
+w: An-đe~o pje-va »Glo-_ri-_a« po zra-ku le-te-ći
+w: Pri-dru-ži se kla-_nja-_juć an-đe-o-skom ko-ru,
+w: Te-be sav puk uz-no-si, nas u sla-vu_ vo-di Ti!
+% --- Pripjev (taktovi 5–6), ponavlja se
+|: c2 (cB) A2 d2 | B4 B4 |
+w: Sva-ki_ na-rod čuj, čuj,
+w: To O-_taj-stvo čuj, čuj!
+w: I ti svije-te či-ta-vi,
+w: Lije-pe_ da-re daj, daj,
+w: Sve-to Tvo-je ro-đe-nje
+% --- taktovi 7–8
+c2 (cB) A2 d2 | B2 (BA) B4 |
+w: i Bet-_le-mu pri-stup-_ljuj,
+w: i k~ja-_sli-cam pri-stup-_ljuj,
+w: Spa-si-_te-lja poz-dra-_vi,
+w: pa mu_ lije-po za-pje-_vaj,
+w: bi-lo_ svim na spa-se-_nje,
+% --- taktovi 9–10
+(d2e2) (d2c2) | B6 z2 :|
+w: pri-_stup-_ljuj!
+w: pri-_stup-_ljuj!
+w: poz-_dra-_vi!
+w: za-_pje-_vaj!
+w: spa-_se-_nje!

@@ -1,0 +1,57 @@
+{
+  "naslov": "Stipan jur blaženi",
+  "pocetniStih": "Stipan jur blaženi svakoga zove",
+  "teme": [
+    "Božić",
+    "svetačke"
+  ],
+  "izvor": {
+    "naziv": "Mirko Jankov, Nekoliko crkvenih pučkih napjeva iz Solina, Tusculum 6 (prilog 7, transkripcija M. Jankov)",
+    "mjesto": "Solin",
+    "godina": 2013,
+    "stranice": "186–187",
+    "skenovi": [
+      {
+        "oznaka": "Tusculum 6, str. 186–187 (PDF)",
+        "poveznica": "https://hrcak.srce.hr/en/file/156889"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Pučki napjev iz Solina (crkva Gospe od Otoka), pjeva se u božićno vrijeme. Transkripciju za troglasni muški zbor izradio je Mirko Jankov (2013.). Jankov ga smatra svojstvenim Solinu. Napjev uspoređuje s napjevom „Ovoga vrimena” iz Glibotićeve pjesmarice (1968.), od kojega se razlikuje opsegom i trodijelnim oblikom. Prepisan je vodeći glas.",
+      "poveznica": "https://hrcak.srce.hr/en/file/156889",
+      "oznakaPoveznice": "Jankov 2013."
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Fra Paškal Jukić (1748.–1806.), „Pisnicza na S. Stipana muçenika”, dio božićnog ciklusa koji počinje pjesmom „Ovogh vrimena”. Rukopisna zbirka Pisme duhovne (1802.), Arhiv franjevačkoga samostana u Makarskoj, br. 25A (prema Jankovu, sl. 13). Ovdje je samo prva kitica, kakva se pjeva u Solinu i stoji pod notama.",
+      "poveznica": "https://hrcak.srce.hr/en/file/156889",
+      "oznakaPoveznice": "Jankov 2013., sl. 13"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Jankov navodi i rukom pisani list „Na Boxich” s tekstom i melodijom iz Makarske te orguljsku pastoralu iz zbirke Glazbeni dragulji."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Jankov 2013., prilog 7 (pod notama)",
+      "tekst": [
+        "Stipan jur blaženi svakoga zove",
+        "svadbenu štovati današnji dan,",
+        "mrtvačke gorkosti njegove muke,",
+        "tvrdim što kamenom zlotvor mu da.",
+        "On umire radi vire,",
+        "mladi' lita plemenita,",
+        "|: biše mu krunica stavljena tad. :|"
+      ]
+    }
+  ],
+  "napomene": [
+    "Tenori su u izvoru zapisani violinskim ključem s osmicom, a ovdje je napisana ta visina; pjeva se oktavu niže. U srednjem dijelu („On umire radi vire …”) tenori šute i pjevaju samo basovi. Prepisan je njihov gornji glas, prenesen za oktavu više da ostane u istom retku.",
+    "Mjera se mijenja kao u izvoru: 5/8, zatim 6/8 i ponovno 5/8. Jankov napominje da je 5/8 nastala odstupanjem od izvorne mjere 6/8. Posljednji se stih ponavlja.",
+    "Jankov uz „Svadbenu” stavlja „[!]”. Oblik je zadržan kako se pjeva. Snimka je izrađena u tempu od 210 osminki u minuti."
+  ]
+}

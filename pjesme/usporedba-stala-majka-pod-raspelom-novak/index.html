@@ -1,0 +1,75 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Stala Majka pod raspelom (zapis Vilka Novaka) – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Stala Majka pod raspelom (zapis Vilka Novaka) – note i zvuk za učenje pjevanja (Crkvena pjesmarica za ženska srednja učilišta, Zagreb, oko 1900., str. 49, br. 34).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Stala Majka pod raspelom (zapis Vilka Novaka)</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/usporedba-stala-majka-pod-raspelom-novak.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Crkvena pjesmarica za ženska srednja učilišta</cite>, Zagreb, oko 1900., str. 49, br. 34 (sken: <a href="https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n50/mode/1up">str. 49</a>)</dd>
+          <dt>Kitice 1–2</dt><dd>Novak, str. 49</dd>
+          <dt>Kitice 3–9</dt><dd>Kantual 1934., str. 284</dd>
+          <dt>10. kitica</dt><dd>Kantual 1934., str. 284, i Anđeosko cvijeće (1938.), br. 95</dd>
+          <dt>Notni zapis</dt><dd>Vilko Novak priredio je ovu pjesmaricu za tri glasa uz orgulje. Prepisan je najviši glas. Godina izdanja određena je približno. <a href="https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n50/mode/1up">Notni zapis br. 34</a></dd>
+          <dt>Suvremena izvedba</dt><dd>Na albumu Magnificat anima mea (2024.) uz ovu su pjesmu kao skladatelj naveden Vilko Novak, a kao obrađivač Alen Kopunović Legetin. Ovdje se pjeva prema starom tiskanom zapisu. <a href="https://music.apple.com/us/song/stala-majka-pod-raspelom/1775874303">Izvedba i podatci o skladbi</a></dd>
+          <dt>Tekst</dt><dd>Prve dvije kitice otisnute su u Novakovu zapisu. Za daljnje kitice poslužili su Hrvatski crkveni kantual (1934.), str. 284, te za riječ „Plam” u desetoj kitici Anđeosko cvijeće (1938.), br. 95. <a href="https://archive.org/details/KantualA4/page/n308/mode/1up">Tekst u Kantualu</a></dd>
+          <dt>Deseta kitica</dt><dd>Anđeosko cvijeće (1938.), br. 95. <a href="https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n37/mode/1up">Tekst iz 1938.</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>U Novaka se prvi i drugi stih pjevaju na istu melodiju. Završni stih pjeva se jedanput. Znak ponavljanja na kraju odnosi se na novu kiticu. U Duganovu zapisu ponavlja se završni stih.</li>
+          <li>Razrješilica na slogu „la” spušta dis na d. Usporedni se zapisi razlikuju i u ukrasima i ritmu završetka.</li>
+          <li>Produženja označena koronom izvode se u snimci. Tempo za vježbu je 62 četvrtinke u minuti.</li>
+          <li>Zapis u obliku ABC: <a href="usporedba-stala-majka-pod-raspelom-novak.abc">usporedba-stala-majka-pod-raspelom-novak.abc</a>. Snimka: <a href="zvuk/usporedba-stala-majka-pod-raspelom-novak.mp3">usporedba-stala-majka-pod-raspelom-novak.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

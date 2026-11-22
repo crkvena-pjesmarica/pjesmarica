@@ -1,0 +1,39 @@
+%abc-2.1
+%
+% Istom poče ja najbolje spavati – bunjevački božićni napjev (jedna kitica).
+%
+% Izvor: Bela Tumbas, „Božićne popijevke kod Bunjevaca”, Sveta Cecilija,
+% br. 6 (1931.), str. 204. „To je jedna od najviše omiljelih božićnih
+% pastirskih pjesama medju Bunjevcima.” Note su tiskane uz riječi.
+% Srednji dio („al opazi ja trčećeg, / ovo meni govorećeg”) izvornik
+% bilježi znakom ponavljanja s dva retka teksta; ovdje je ispisan.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Istom poče ja najbolje spavati
+M:2/4
+L:1/8
+Q:1/4=72
+K:F
+% --- 1. dio
+F G A B | c c c d | c =B c d | c =B c d |
+w: I-stom po-če ja naj-bo-lje spa_ va-ti, sa_ nja-ti
+% --- 2. dio
+c f e d | B4 | F G A B |
+w: ču-dno-va-te sne na tra-vi-ci
+% --- 3. dio
+c =B c d | c f e d | c =B c2 |
+w: le_ že-ći u srid ra-vne po-lja-ne;
+% --- 4. dio (ponavlja se)
+A (B/d/) c B | B (A/B/) A G |
+w: al o_ pa-zi ja tr_ če-ćeg,
+A (B/d/) c B | B (A/B/) A G |
+w: o-vo_ me-ni go-vo_ re-ćeg:
+% --- 5. dio
+(FG) A G | (FG) A G | F G A B |
+w: u_ sta-ni i_ sjaj-nih zvije-zda svje-tlost
+% --- 6. dio
+c2 d2 | c B A G | F4 |]
+w: mo-tri, ču-do je no-vo!

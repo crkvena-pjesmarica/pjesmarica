@@ -1,0 +1,49 @@
+%abc-2.1
+%
+% Kad Djeva milost dobila – napjev i tri kitice s pripjevom.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 233–234, br. 9
+% („Kad Djeva milost dobila.”, „(Cithara octochorda g. 1701.)”,
+% „Harm. Franjo Dugan.”, „Allegretto”). Prepisan je gornji glas
+% četveroglasnog stavka.
+% Pjesma počinje predtaktom; prvi slog svakog stiha pjeva se na posljednjoj
+% dobi prethodnog takta. Pripjev „Oj Djetešce milo” pjeva se nakon svake kitice.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Allegretto”).
+%
+X:1
+T:Kad Djeva milost dobila
+M:3/4
+L:1/4
+Q:1/4=120
+K:G
+% --- 1. stih
+G | G2 A | B2 c | (AG) A | B2 G |
+w: Kad Dje-va mi-lost do_ bi-la i
+w: Na zem-lju do-đe Bož_ ji Sin, taj
+w: Oj, svi Te hva-le, Dje_ te-šce, što
+% --- 2. stih
+G2 A | B2 c | (AG) A | B2 B |
+w: Bo-ga nam po-ro_ di-la, u
+w: nje-žni cvije-tak Ma_ ri-jin. Da
+w: spa-vaš ka-no ja_ nje-šce, u
+% --- 3. stih
+d2 c | B2 A | (BA) B | A2 B |
+w: ja-sle ga po-lo_ ži-la, u
+w: žr-tvom spa-se gre_ šni-ke, i
+w: šta-li-ci na sla_ mi-ci, i
+% --- 4. stih
+d2 c | B2 A | (BA) B | A2 D |
+w: pe-le-ne ga po_ vi-la. Oj
+w: za njih cvije-tak u_ ve-ne. Oj
+w: mo-le Ti se gre_ šni-ci. Oj
+% --- Pripjev
+"^Pripjev"E F G | G A B | A G A | G2 D |
+w: Dje-te-šce mi-lo, o I-su-se moj, o
+w: Dje-te-šce mi-lo, o I-su-se moj, o
+w: Dje-te-šce mi-lo, o I-su-se moj, o
+E F G | G A B | A G A | G2 |]
+w: Ma-ri-jo slat-ka, daj da bu-dem tvoj.
+w: Ma-ri-jo slat-ka, daj da bu-dem tvoj.
+w: Ma-ri-jo slat-ka, daj da bu-dem tvoj.

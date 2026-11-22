@@ -1,0 +1,170 @@
+{
+  "naslov": "Braćo, brata sprovodimo",
+  "pocetniStih": "Braćo, brata sprovodimo, za nj se Bogu pomolimo",
+  "teme": [
+    "pokojničke"
+  ],
+  "izvor": {
+    "naziv": "Tonći Ćićerić, Sprovodni napjev solinske Bratovštine, Tusculum 3 (prilog I., transkripcija T. Ćićerić)",
+    "mjesto": "Solin",
+    "godina": 2010,
+    "stranice": "155–159",
+    "skenovi": [
+      {
+        "oznaka": "Tusculum 3, str. 155–161 (PDF)",
+        "poveznica": "https://hrcak.srce.hr/file/87502"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Sprovodni napjev solinske Bratovštine, koji pjevaju solinski crkveni pučki pjevači. Snimio ga je i transkribirao Tonći Ćićerić u travnju 2010. Napjev je terenski potvrđen. Na nosaču zvuka „Pivači Salone pjevaju crkvene napjeve staroga Solina” (Solin 2002.) postoji i ranija, skraćena snimka. Četveroglasni muški zbor; prepisan je prvi tenor prve kitice.",
+      "poveznica": "https://hrcak.srce.hr/file/87502",
+      "oznakaPoveznice": "Ćićerić 2010."
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Srednjovjekovna sekvenca „Bratja, brata sprovodimo”. Najstariji zapis nalazi se u Pariškom kodeksu, koji je J. Hamm datirao u 1380. Pjesma je u glagoljskom zborniku HAZU IVa92 iz 15. stoljeća te u dubrovačkom zapisu iz 1520. Kasnije je tiskana u Hrvatskom bogoslužniku (1882.) i Vlašićevu Oficiju (1922.). Ovdje je solinska inačica iz 2010. (Ćićerić, prilog II.). Ona spaja kitice sekvence „Braćo, brata sprovodimo” (1.–10.) i „Promislimo, braćo, šta smo” (11.–14.).",
+      "poveznica": "https://hrcak.srce.hr/file/87502",
+      "oznakaPoveznice": "Ćićerić 2010., prilog II."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Ćićerić bilježi manje melodijske i ritamske razlike među kiticama (str. 155–159). Sve se kitice ovdje pjevaju prema napjevu prve."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Solinska inačica 2010. (Ćićerić, prilog II.), pod notama",
+      "tekst": [
+        "Braćo, brata sprovodimo,",
+        "za nj se Bogu pomolimo;",
+        "da mu kaznu s duše skine,",
+        "zasluženu za krivine."
+      ]
+    },
+    {
+      "izvor": "Solinska inačica 2010. (Ćićerić, prilog II.), pod notama",
+      "tekst": [
+        "Mi se, Bože, ne uzdamo",
+        "u zasluge što imamo,",
+        "neg u dobro srce Tvoje,",
+        "što stvorove ljubi svoje."
+      ]
+    },
+    {
+      "izvor": "Solinska inačica 2010. (Ćićerić, prilog II.), pod notama",
+      "tekst": [
+        "Slušaj, Oče, molbe smjerne,",
+        "što ti šalju duše vjerne;",
+        "po dobrom se srcu svomu",
+        "smiluj ovom pokojnomu."
+      ]
+    },
+    {
+      "izvor": "Solinska inačica 2010. (Ćićerić, prilog II.)",
+      "tekst": [
+        "Sve mu Tvojoj po milosti,",
+        "zaslužene kazne prosti;",
+        "u nebeski sjaj ga stavi,",
+        "da u raju Tebe slavi."
+      ]
+    },
+    {
+      "izvor": "Solinska inačica 2010. (Ćićerić, prilog II.)",
+      "tekst": [
+        "O, Isuse, svijeta spase,",
+        "kom dobrotu djela glase;",
+        "nek i sada, Božji Sine,",
+        "sjaj dobrote Tvoje sine."
+      ]
+    },
+    {
+      "izvor": "Solinska inačica 2010. (Ćićerić, prilog II.)",
+      "tekst": [
+        "I Tebi se, Djevo Sveta,",
+        "dobra Majko ovog svijeta,",
+        "svojom molbom obraćamo,",
+        "Tvoj zagovor zazivamo."
+      ]
+    },
+    {
+      "izvor": "Solinska inačica 2010. (Ćićerić, prilog II.)",
+      "tekst": [
+        "Majko Božja s velom moći,",
+        "naša nado i pomoći;",
+        "Ti što liječiš naše boli,",
+        "za našega brata moli."
+      ]
+    },
+    {
+      "izvor": "Solinska inačica 2010. (Ćićerić, prilog II.)",
+      "tekst": [
+        "Anđeoski sjajni kori",
+        "i svetaca slavni zbori,",
+        "mučenici, pokornici",
+        "i svi Božji uglednici!"
+      ]
+    },
+    {
+      "izvor": "Solinska inačica 2010. (Ćićerić, prilog II.)",
+      "tekst": [
+        "Vapaje nam poslušajte,",
+        "molbe svoje upravljajte,",
+        "Vječitomu Sudcu ljudi,",
+        "da nam brata blago sudi."
+      ]
+    },
+    {
+      "izvor": "Solinska inačica 2010. (Ćićerić, prilog II.)",
+      "tekst": [
+        "Dokle brata sprovodimo,",
+        "braćo, na to promislimo;",
+        "da nam svima jednom valja",
+        "doći na Sud Vječnog Kralja."
+      ]
+    },
+    {
+      "izvor": "Solinska inačica 2010. (Ćićerić, prilog II.)",
+      "tekst": [
+        "Promislimo, braćo, šta smo,",
+        "sjetimo se zemlja da smo,",
+        "da će i nas zemlja kriti",
+        "i da će nam tijelo zgnjiti."
+      ]
+    },
+    {
+      "izvor": "Solinska inačica 2010. (Ćićerić, prilog II.)",
+      "tekst": [
+        "Duša živa ostati će,",
+        "račun dati morati će;",
+        "od svakoga djela svoga",
+        "za života čitavoga."
+      ]
+    },
+    {
+      "izvor": "Solinska inačica 2010. (Ćićerić, prilog II.)",
+      "tekst": [
+        "Imajući na pameti",
+        "da nam s grijeha propast prijeti,",
+        "svih se grijeha ostavimo",
+        "i svoj život popravimo."
+      ]
+    },
+    {
+      "izvor": "Solinska inačica 2010. (Ćićerić, prilog II.)",
+      "tekst": [
+        "Po dobroti predubokoj,",
+        "daj nam bratu vječni pokoj,",
+        "a po smrti daj nam svima",
+        "stan u rajskim dvorovima."
+      ]
+    }
+  ],
+  "napomene": [
+    "Tenori su u izvoru zapisani violinskim ključem s osmicom, pa se pjeva oktavu niže od zapisa. Bas se pridružuje u drugom taktu. Prepisan je prvi tenor.",
+    "Ćićerić bilježi da na prvoj noti drugoga takta jedan tenor pjeva e, a ostali d. Nastali sekundni interval vrijedi kao pravilo u svakoj drugoj kitici. Ovdje je zapisan e.",
+    "Mjera se mijenja kao u izvoru: prvi takt kitice je u 8/8, a dalje se izmjenjuju 6/8 i 5/8. Tempo je kao u izvoru (osminka = 176). Ćićerić bilježi i postupno sniženje intonacije tijekom snimke; zapis zadržava prevladavajuću visinu."
+  ]
+}

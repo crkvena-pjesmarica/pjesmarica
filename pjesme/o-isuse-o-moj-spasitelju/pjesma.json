@@ -1,0 +1,87 @@
+{
+  "naslov": "O Isuse, o moj Spasitelju",
+  "pocetniStih": "O Isuse, o moj Spasitelju, ispuni mi srca vruću želju",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "139",
+    "broj": "14",
+    "skenovi": [
+      {
+        "oznaka": "str. 139",
+        "poveznica": "https://archive.org/details/KantualA4/page/n163/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi",
+      "podatak": "Ivan Evanđelist Šarić („Spjevao dr. Ivan Ev. Šarić.”, Kantual, str. 139)."
+    },
+    {
+      "uloga": "Napjev",
+      "podatak": "Zlatko Špoljar (Kantual, str. 139)."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 32 (ondje su prva dva dvostiha otisnuta kao jedna kitica), Božje dijete (1959.), Kruh nebeski (1961.) i Mali misal (2020.), S7, imaju istih pet kitica.",
+      "poveznica": "https://archive.org/download/bozje_dijete_molitvenik_1959-frano_kovacevic/bozje_dijete_molitvenik_1959-frano_kovacevic.pdf#page=132",
+      "oznakaPoveznice": "Božje dijete 1959."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 758, str. 678 („O Isuse”, Z. Špoljar), u istom tonalitetu (E-dur) i mjeri. Slijed tonova i ritam jednaki su u svih deset taktova. Ondje 4. kitica počinje „Smiluj mi se” (Kantual, stariji molitvenici i Mali misal: „Zagrli me”).",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=678",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 678"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 139 (pod notama)",
+      "tekst": [
+        "O Isuse, o moj Spasitelju,",
+        "ispuni mi srca vruću želju!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 139",
+      "tekst": [
+        "Pogledaj me iz Hostije svete,",
+        "da mi misli za Tobom polete."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 139",
+      "tekst": [
+        "Riječ ljubavi milo mi prozbori,",
+        "Srce svoje srcu mi otvori!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 139",
+      "tekst": [
+        "Zagrli me, o moj Spasitelju,",
+        "ispuni mi srca vruću želju!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 139",
+      "tekst": [
+        "Da ugledam Srca Tvoga plamen,",
+        "da Te ljubim u sve vijeke, amen!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Orguljski uvod i pratnja nisu prepisani.",
+    "Pod notama u Kantualu piše „iz-pu-ni”; u 4. kitici ondje je „Ispuni”, kao i u ostalim izvorima. Ovdje je „ispuni” u obje kitice.",
+    "Na predzadnji slog prvog stiha („te” u Spasitelju i odgovarajući slogovi ostalih kitica) pjevaju se dvije note pod lukom.",
+    "„Riječ” i „vijeke” pjevaju se tako da je „ije” jedan slog.",
+    "„amen” na kraju 5. kitice dio je stiha i pjeva se na posljednje dvije note.",
+    "Oznaka tempa u izvorniku: „Andante”. Snimka je izrađena u tempu od 96 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

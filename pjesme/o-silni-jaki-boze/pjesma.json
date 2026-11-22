@@ -1,0 +1,120 @@
+{
+  "naslov": "O silni, jaki Bože",
+  "pocetniStih": "O silni, jaki Bože, čuj molbe puka svog",
+  "teme": [
+    "misne"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "114–115",
+    "broj": "3",
+    "skenovi": [
+      {
+        "oznaka": "str. 114",
+        "poveznica": "https://archive.org/details/KantualA4/page/n138/mode/1up"
+      },
+      {
+        "oznaka": "str. 115",
+        "poveznica": "https://archive.org/details/KantualA4/page/n139/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Franjo pl. Lučić (Kantual, str. 114). Autor riječi nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Kantual ima pet kitica za dijelove mise (1., „Slava”, „Vjerovanje”, „Prikazanje”, „Svet”). Mali misal (2020.), R14, ima 1. i 4. kiticu; iste dvije donosi Pjevajte Gospodu br. 227."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 227, str. 207 („O silni, jaki Bože”, F. Lučić), u B-duru, cijeli ton niže. Mjera, ritam i slijed tonova jednaki su u svih 19 taktova, uključujući ponovljeni posljednji stih; ondje je dodan orguljski uvod i završetak.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=207",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 207"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 114–115 (pod notama)",
+      "tekst": [
+        "O silni, jaki Bože,",
+        "čuj molbe puka svog,",
+        "daj dostojno da može",
+        "proslavit Sina Tvog.",
+        "Za gorku smrt i muku,",
+        "što za naš podnje spas,",
+        "oprosti svome puku",
+        "milostivo dug vas."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 115",
+      "tekst": [
+        "Vijek slava na visini,",
+        "nebeski pjeva zbor;",
+        "vijek slava na nizini,",
+        "sad kliče svaki stvor.",
+        "A među nama tude",
+        "nek vlada mira raj,",
+        "da kršćaninu bude",
+        "spas duši život taj."
+      ],
+      "oznaka": "Slava"
+    },
+    {
+      "izvor": "Kantual 1934., str. 115",
+      "tekst": [
+        "U Tebe vjerujemo,",
+        "nebeski Oče blag,",
+        "svom dušom priznajemo,",
+        "da Spasitelj je drag",
+        "Tvoj pravi Sin od vijeka,",
+        "od kog ishodi nam",
+        "Duh Sveti, koj' čovjeka",
+        "za svoj odabra hram."
+      ],
+      "oznaka": "Vjerovanje"
+    },
+    {
+      "izvor": "Kantual 1934., str. 115",
+      "tekst": [
+        "O Bože, po milosti",
+        "na ovaj gledni dar,",
+        "svom narodu oprosti,",
+        "koj' snižen pred oltar",
+        "u skrušenosti pada,",
+        "da dragom žrtvom tom",
+        "namiri duge sada",
+        "po milosrđu Tvom."
+      ],
+      "oznaka": "Prikazanje"
+    },
+    {
+      "izvor": "Kantual 1934., str. 115",
+      "tekst": [
+        "Presveti jaki Bože,",
+        "svet od vjekova si:",
+        "svet klikni sve, što može,",
+        "Gospodin svet si Ti.",
+        "Nek slavom na visini",
+        "nebesa ore sva,",
+        "a ovdje na nizini",
+        "nek hvalu svak Ti da."
+      ],
+      "oznaka": "Svet"
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Posljednji stih kitice („milostivo dug vas”) pjeva se dvaput, drugi put niže, kako je otisnuto u izvoru; isto vrijedi za ostale kitice.",
+    "Kitice su u Kantualu označene prema dijelovima mise: 2. „Slava”, 3. „Vjerovanje”, 4. „Prikazanje”, 5. „Svet”.",
+    "Tekst 1. kitice: Kantual „što za naš podnje spas”, Mali misal „što za nas podnje Spas”; ovdje je Kantual.",
+    "Na pojedinim slogovima pjevaju se dvije osminke pod lukom, kako je otisnuto u izvoru.",
+    "Riječi „vijek” i „vijeka” pjevaju se kao jedan, odnosno dva sloga (vijek, vije-ka).",
+    "Oznaka tempa u izvorniku: „Andante”. Snimka je izrađena u tempu od 84 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

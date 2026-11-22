@@ -1,0 +1,47 @@
+%abc-2.1
+%
+% Ljiljane bijeli – napjev, tri kitice i pripjev.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 497–498, br. 17
+% („Majci Božjoj. (Hodočasnička.)”, „O. Anselmo Canjuga.”). Prepisan je
+% gornji glas četveroglasnog stavka.
+% U 1. stihu Kantual tiska „zagorskog” uz bilješku: „ili: slavonskog,
+% primorskog i t. d., ili općenito: nebeskog.” Ovdje je „nebeskog”, kao u
+% Malom misalu.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Tempo u izvoru nije naveden; Q: je izbor za učenje.
+%
+X:17
+T:Ljiljane bijeli
+M:C
+L:1/4
+Q:1/4=96
+K:C
+% --- 1. stih
+E2 C E | G2 (AB) | c2 B A | G2 E2 |
+w: Lji-lja-ne bije-li_ ne-be-skog kra-ja,
+w: Ču-de-snog ki-pa_ mi-lo-sti cvije-će
+w: Is-pred Tvog ki-pa_ dr-hta-vih gru-di,
+% --- 2. stih
+F2 D F | A2 ^G A | B2 c d | G4 |
+w: ljep-ši i dra-ži no su-naš-ca sjaj,
+w: Si-pa-la Ti si na hr-vat-ski dom,
+w: Ro-ne-ći su-ze mi va-pi-mo svi:
+% --- 3. stih
+G2 E G | c2 (cd) | e2 e d | c2 G2 |
+w: mi-ri-sni cvje-te_ vječ-no-ga ra-ja,
+w: Za-no-sno na-rod_ do Te-be kre-će
+w: Hva-la Ti Maj-ko_ od nas vijek bu-di,
+% --- 4. stih
+c2 B A | d2 (GA) | B2 B A | G4 ||
+w: Kra-lji-ce ne-ba,_ po-moć nam daj.
+w: Mo-leć se Te-bi_ i Sin-ku Tvom.
+w: Tko će nam po-moć,_ a-ko ne Ti?
+% --- Pripjev
+"^Pripjev"G2 B c | d2 c B | c2 B A | G4 |
+w: Maj-či-ce, čuj svo-je dje-či-ce glas,
+G2 B c | d2 c B | c2 c d | e4 |
+w: bra-ni i šti-ti nas, mo-li za nas,
+G2 d e | f2 e c | e2 e d | c4 |]
+w: bra-ni i šti-ti nas, mo-li za nas.

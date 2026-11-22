@@ -1,0 +1,43 @@
+%abc-2.1
+%
+% Djetešce nam se rodilo (napjev F. Pintarić) – osam kitica s pripjevom.
+%
+% Izvor: Pjevajte Gospodu pjesmu novu, Zagreb 2010., br. 829, str. 726
+% („Djetešce nam se rodilo”, „F. Pintarić”, „Harm: A. Klobučar”).
+% Prepisan je gornji glas. Prvi dio u izvoru ima znak ponavljanja i dva retka
+% teksta (ovdje ispisan dvaput); pripjev se ponavlja (znak ponavljanja).
+% Drukčiji napjev od zapisa u Hosanni 1911. (stranica „Djetešce nam se rodilo”).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Djetešce nam se rodilo (napjev F. Pintarić)
+M:6/8
+L:1/8
+Q:3/8=60
+K:C
+% --- 1. stih
+G G G (cB) A | G2 F E3 |
+w: Dje-te-šce nam_ se ro-di-lo,
+w: Sin Bo-ga O-_ca i Bog sam
+w: Či-sta ga Dje-_va ro-di-la
+w: I-sus mu i-_me O-tac da,
+w: On dije-li svije-_tu ra-do-sti,
+w: On vla-dar ne-_ba, zem-lje sve,
+w: Čast bu-di, di-_ka ma-le-nom
+w: Bu-di hva-la_ i Dje-vi-ci,
+% --- 2. stih
+G G G (cB) A | G2 F E3 ||
+w: u ja-sle se_ po-lo-ži-lo.
+w: s~ne-ba na zem-_lju si-đe k~nam.
+w: i svo-jim mlije-_kom do-ji-la.
+w: da nas ot-ku-_pi po-sla ga.
+w: da-ro-ve Bo-_žje mi-lo-sti.
+w: pod-no-si za_ nas ne-vo-lje.
+w: I-su-su za_ nas ro-đe-nom.
+w: pre-či-stoj Bo-_go-ro-di-ci.
+% --- pripjev (ponavlja se)
+|: E D E F G A | G2 F E3 | G G G (cB) A | G2 F E3 :|
+w: I-su-se mi-le-ni, Bo-že moj, sr-ce ti da_ jem da sam tvoj!
+

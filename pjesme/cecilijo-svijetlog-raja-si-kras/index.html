@@ -1,0 +1,75 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cecilijo, svijetlog raja si kras – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Cecilijo, svijetlog raja si kras – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 523, br. 10).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Cecilijo, svijetlog raja si kras</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/cecilijo-svijetlog-raja-si-kras.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 523, br. 10 (sken: <a href="https://archive.org/details/KantualA4/page/n547/mode/1up">str. 523</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Kantual 1934., str. 523</dd>
+          <dt>Napjev</dt><dd>S. Marija Tarzicija Fosić („Sv. Ceciliji.”, Kantual, str. 523).</dd>
+          <dt>Tekst</dt><dd>S. Marija Salezija („Spjevala S. Marija Salezija.”, Kantual, str. 523).</dd>
+          <dt>Kitice</dt><dd>Anđeosko cvijeće (1938.), br. 225, ima iste dvije kitice i upućuje na notne zapise u Svetoj Ceciliji 1914., sv. 6, i 1924., sv. 6, koji nisu u digitaliziranoj zbirci. <a href="https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n93/mode/1up">Anđeosko cvijeće, str. 172</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Naslov je prema prvom stihu. U Kantualu pjesma nosi naslov „Sv. Ceciliji” (br. 10).</li>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Svaki stih završava koronom.</li>
+          <li>Kantual pod notama ima „li-ljan”; Anđeosko cvijeće (1938.) ima „ljiljan”. Zadržan je Kantualov oblik.</li>
+          <li>Kantual piše „tvoj”, „tvog” i „se” malim slovom; Anđeosko cvijeće (1938.) ima „Tvoj”, „Tvog” i „Se”.</li>
+          <li>„svijetlog” i „prebijeli” pjevaju se tako da je „ije” jedan slog; „sijev” je jedan slog.</li>
+          <li>Kantual ne navodi oznaku tempa. Snimka je izrađena u tempu od 80 četvrtinki u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="cecilijo-svijetlog-raja-si-kras.abc">cecilijo-svijetlog-raja-si-kras.abc</a>. Snimka: <a href="zvuk/cecilijo-svijetlog-raja-si-kras.mp3">cecilijo-svijetlog-raja-si-kras.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

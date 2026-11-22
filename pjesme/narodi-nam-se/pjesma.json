@@ -1,0 +1,153 @@
+{
+  "naslov": "Narodi nam se",
+  "pocetniStih": "Narodi nam se Kralj nebeski",
+  "teme": [
+    "Božić",
+    "Bogojavljenje"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "252–253",
+    "broj": 22,
+    "skenovi": [
+      {
+        "oznaka": "str. 252",
+        "poveznica": "https://archive.org/details/KantualA4/page/n276/mode/1up"
+      },
+      {
+        "oznaka": "str. 253",
+        "poveznica": "https://archive.org/details/KantualA4/page/n277/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi",
+      "podatak": "Autor nije naveden u izvoru."
+    },
+    {
+      "uloga": "Napjev",
+      "podatak": "Drugi napjev pod ovim naslovom u Kantualu (br. 22)."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan, prema Kantualu (str. 252)."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Varaždinska biskupija. Melodijski slijed u kitici i pripjevu odgovara br. 22. Varaždinski zapis dijeli početni ton drugog stiha te označuje ponavljanje pripjeva.",
+      "poveznica": "https://glazba.biskupija-varazdinska.hr/userdocsimages/skladbe/Narodi%20nam%20se%20Kralj%20nebeski%20%28dionica%29.pdf",
+      "oznakaPoveznice": "Pjevačka dionica"
+    },
+    {
+      "uloga": "Usporedna obrada",
+      "podatak": "Anđelko Klobučar, br. 420. Isti se napjev prepoznaje i u drugom tonalitetu.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2019/11/Narodi-nam-se-A.-Klobu%C4%8Dar.pdf",
+      "oznakaPoveznice": "Notni zapis"
+    },
+    {
+      "uloga": "Usporedna izvedba",
+      "podatak": "Patria pjeva isti napjev. Početak kitice, silazak na „nebeski” i melodija pripjeva podudaraju se i u drugom tonalitetu.",
+      "poveznica": "https://vjeronaucni-portal.com/wp-content/uploads/2017/12/Narodi-nam-se-Patria.mp3",
+      "oznakaPoveznice": "Poslušaj izvedbu"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 252–253",
+      "tekst": [
+        "Narodi nam se Kralj nebeski",
+        "od Marije čiste Djevice.",
+        "Na tom mladom ljetu veselimo se,",
+        "mladoga Kralja mi molimo."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 253",
+      "tekst": [
+        "Po njemu slijedi sveti Stjepan,",
+        "Prvi mučenik Gospoda Boga.",
+        "Na tom mladom …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 253",
+      "tekst": [
+        "Sveti Ivan preljubljeni",
+        "Među apostoli preodabrani.",
+        "Na tom mladom …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 253",
+      "tekst": [
+        "Malu dječicu pomoriše",
+        "Za ime Božje kao ovčice.",
+        "Na tom mladom …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 253",
+      "tekst": [
+        "Toma biskup skupa mučenik,",
+        "Tomino ime to je blaženo.",
+        "Na tom mladom …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 253",
+      "tekst": [
+        "Silvestar papa k njim se pridruži,",
+        "Koga na nebesih okruniše.",
+        "Na tom mladom …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 253",
+      "tekst": [
+        "Obrezovanje što se govori,",
+        "Nama za spasenje imenuje se.",
+        "Na tom mladom …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 253",
+      "tekst": [
+        "Sveta tri kralja dare nose:",
+        "Tamjan i zlato, plemenitu mast.",
+        "Na tom mladom …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 253",
+      "tekst": [
+        "O mi svi Božji krštenici,",
+        "Mladome Kralju dare nosimo!",
+        "Na tom mladom …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 253",
+      "tekst": [
+        "Hvaljeno budi sveto Trojstvo,",
+        "Hvalu svi dajmo Gospodu Bogu!",
+        "Na tom mladom …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 253",
+      "tekst": [
+        "Daj nam Bog zdravlje, k tomu veselje,",
+        "I na mladom ljetu svega obilja!",
+        "Na tom mladom …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Svira pjevački glas iz Kantuala. Iza svake od jedanaest kitica dolazi pripjev, jedanput kako je zapisan pod br. 22.",
+    "U Kantualu je pod notama prva kitica. Ostale su otisnute ispod nota i ovdje su podložene istom napjevu.",
+    "Oznaka izvedbe u izvorniku je „Maestoso”. Za vježbu je odabran tempo od 56 polovinki u minuti."
+  ]
+}

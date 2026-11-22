@@ -1,0 +1,71 @@
+%abc-2.1
+%
+% Klanjam Ti se smjerno – napjev i sedam kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 425
+% („Adoro Te . . . (Himan.)”, „Harm. Franjo Dugan.”). Prepisan je gornji
+% glas četveroglasnog stavka. Pod notama su latinski tekst i hrvatska
+% 1. kitica; kitice 2–7 otisnute su ispod nota.
+% Nota u zagradama na trećem slogu latinskog teksta („A-dó-ro”) pjeva se
+% samo uz latinske riječi; hrvatski stihovi imaju slog manje pa ovdje
+% nije zapisana.
+% U izvoru u napjevu nema taktova; kratke okomite crte (na polovici i kraju
+% 1. i 3. stiha), crta na kraju retka (iza 2. stiha) i dvostruka crta prije
+% „Amen” ovdje su zapisane kao taktne crte. Nevidljiva crta [|] na polovici
+% 2. i 4. stiha nije u izvoru; na njoj se stih lomi na uskom zaslonu.
+% „Amen” se pjeva samo nakon 7. kitice (u ostalim kiticama w: *).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Klanjam Ti se smjerno
+M:none
+L:1/8
+Q:1/8=160
+K:Eb
+% --- 1. stih
+E G B B (Bc) B2 | A G F E E2 |
+w: Kla-njam Ti se smjer_ no, taj-ni Bo-že naš,
+w: Vid i o-pip, o_ kus va-ra-ju se tu,
+w: Sa-mo Bog na kri_ žu bje-še o-ku skrit,
+w: Ra-na ka-o To_ ma ja Ti ne vi-dim,
+w: U-spo-me-no smr_ ti Spa-sa pre-mi-log,
+w: Pe-li-ka-ne nje_ žni, Spa-si-te-lju moj,
+w: I-su-se, kog sad_ mi kri-je ve-o taj,
+% --- 2. stih
+E G B B (Bc) B2 [|] A G F E E2 |
+w: što pod pri-li-ka_ ma tim se sa-kri-vaš,
+w: al za čvr-stu vje_ ru do-sta je, što čuh;
+w: ov-dje je i čo_ vjek taj-nom o-ba-vit;
+w: i-pak Bo-gom svo_ jim pri-zna-jem Te s~njim;
+w: Ži-vi Kru-še, što_ si ži-vot pu-ka svog:
+w: bla-tna me u Kr_ vi u-mij pre-sve-toj:
+w: žar-ku že-lju, mo_ lim, Ti mi u-sli-šaj:
+% --- 3. stih
+B B (cd) e (ed) B2 | c B A G F2 |
+w: Sr-ce Ti_ se mo_ je cije-lo pre-da-je,
+w: Vje-ru-jem_ u sve_ mu Kri-stu Bo-gu svom,
+w: Vje-ru-jem_ u o_ ba, o-ba pri-zna-jem,
+w: Daj da vje_ ra mo_ ja u-vijek živ-lje sja,
+w: Daj, da sveđ_ od Te_ be i moj ži-vi duh,
+w: I kap nje_ na mo_ že svijet da spa-si cijel,
+w: Daj, da o_ tkri_ to Ti li-ce u-gle-dam
+% --- 4. stih
+G B A G (FE) F2 [|] G E F E E2 ||
+w: jer dok pro-ma-tra_ Te, svijest mu pre-sta-je.
+w: I-sti-ne nad o_ vom ne-ma I-sti-nom.
+w: s~raz-boj-ni-kom i_ sto skru-šen va-pi-jem.
+w: da se u-fam u_ Te, da Te lju-bim ja.
+w: do-kraj ži-ća bu_ di naj-sla-đi mu kruh.
+w: da bez lja-ge bu_ de, po-sve čist i bijel.
+w: i u sla-vi Tvo_ joj bla-žen u-ži-vam.
+% --- Amen (samo nakon 7. kitice)
+(EFE) (D2E2) |]
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: A-__men._

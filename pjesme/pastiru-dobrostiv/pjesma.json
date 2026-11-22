@@ -1,0 +1,75 @@
+{
+  "naslov": "Pastiru dobrostiv",
+  "pocetniStih": "Pastiru dobrostiv, Petre blaženi",
+  "teme": [
+    "svetačke"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "513–514",
+    "broj": "4",
+    "skenovi": [
+      {
+        "oznaka": "str. 513",
+        "poveznica": "https://archive.org/details/KantualA4/page/n537/mode/1up"
+      },
+      {
+        "oznaka": "str. 514",
+        "poveznica": "https://archive.org/details/KantualA4/page/n538/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "O. Anselmo Canjuga („Sv. Petru i Pavlu.”, Kantual, str. 513). Autor riječi nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 219, ima iste tri kitice i upućuje na notni zapis u Svetoj Ceciliji 1931., sv. 4, koji nije u digitaliziranoj zbirci.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n92/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće, str. 170"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 513–514 (pod notama)",
+      "tekst": [
+        "Pastiru dobrostiv, Petre blaženi,",
+        "poslušaj što smjerno molimo Te mi:",
+        "okove nam grijeha Ti porastrgaj,",
+        "koj' otvorit možeš i zatvorit raj."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 514",
+      "tekst": [
+        "Učitelju divni, ti, o Pavle svet,",
+        "uči nas, zanosi u nebeski svijet,",
+        "gdjeno vjera gasne poput zvijezdica,",
+        "a ko sunce vijekom samo ljubav sja."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 514",
+      "tekst": [
+        "Svevišnjemu Trojstvu, Bogu jedinom,",
+        "koji vlada nebom ko i zemljom svom,",
+        "neka bude slava, nek se ori poj",
+        "u sve vijeke vijeka po vasionoj. Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "Naslov je prema prvom stihu. U Kantualu pjesma nosi naslov „Sv. Petru i Pavlu”.",
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka.",
+    "Pod notama 1. kitice Kantual ima „te mi” i „ti porastrgaj” malim slovom; ovdje je, kao u Anđeoskom cvijeću (1938.), „Te” i „Ti” jer se odnose na sv. Petra.",
+    "Anđeosko cvijeće (1938.), br. 219, ima u 2. kitici „Gdjeno vjera glasno poput zvijezdica”; Kantual ima „gasne”.",
+    "Kantual na kraju 3. kitice ima „Amen.”, bez nota.",
+    "U 3. stihu napjev prolazi kroz h i cis (d-mol), a stih završava na cis.",
+    "„grijeha”, „svijet”, „zvijezdica”, „vijekom”, „vijeke” i „vijeka” pjevaju se tako da je „ije” jedan slog.",
+    "Oznaka tempa u izvorniku: „Con moto”. Snimka je izrađena u tempu od 56 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

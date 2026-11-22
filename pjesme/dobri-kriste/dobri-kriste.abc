@@ -1,0 +1,41 @@
+%abc-2.1
+%
+% Dobri Kriste – napjev i dvije kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 283, br. 7
+% („Dobri Kriste.”, „(Cithara octochorda g. 1701.)”, „Harm. dr. Vinko Žganec.”,
+% „Uvod. Dorski”). Prepisan je gornji glas četveroglasnog stavka; orguljski
+% uvod nije prepisan.
+% Drugi dio kitice („Tebe plače…”) u izvoru je između znakova ponavljanja,
+% s dva retka teksta; ovdje je ponavljanje ispisano.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje.
+%
+X:1
+T:Dobri Kriste
+M:C
+L:1/4
+Q:1/2=60
+K:Ddor
+% --- 1. stih
+D2 E2 | (GA) (AG) | A2 B2 | (cA) G2 |
+w: Do-bri Kri_ ste,_ Si-ne Bo_ žji,
+w: Pla-či te,_ sve_ maj-ke, gor_ ko
+B2 c2 | d2 (AG) | c2 B2 | A4 |
+w: za nas grije-šne_ pro-pe-ti!
+w: Si-na mo-ga_ je-di-nog,
+% --- 2. stih (1. put)
+A2 (A/B/c) | G2 E2 | F2 (DC) | D2 E2 |
+w: Te-be__ pla-če Dje-va_ Ma-ti
+w: Ras-pe__ ta na dr-vu_ kri-ža,
+D2 (DA) | (AGF) D | F2 E2 | D4 |
+w: lju-beć_ križ__ Tvoj pre-sve-ti,
+w: Spa-sa_ svo__ ga pre-mi-log,
+% --- 2. stih (ponavljanje)
+A2 (A/B/c) | G2 E2 | F2 (DC) | D2 E2 |
+w: na kom__ Ti si za spas_ svije-ta
+w: Va-šem__ sr-cu, va-šoj_ du-ši
+D2 (DA) | (AGF) D | F2 E2 | D4 |]
+w: Svo-ju_ kr__ vcu pro-li-o!
+w: tje-ši_ te__ lja do-bro-ga!

@@ -1,0 +1,36 @@
+%abc-2.1
+%
+% Spavaj, Sinko – napjev i četiri kitice s pripjevom.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 247–248, br. 18
+% („Spavaj, Sinko.”, „(Cithara octochorda g. 1723.)”, „Harm. Franjo Dugan.”,
+% „Allegretto”). Prepisan je gornji glas četveroglasnog stavka.
+% Pripjev „Hiljadni Tebi” je u izvoru između znakova ponavljanja (|: :|).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Allegretto”).
+%
+X:1
+T:Spavaj, Sinko
+M:2/4
+L:1/4
+Q:1/4=104
+K:Bb
+% --- 1. i 2. stih
+B F | G G | F E | (D/C/) B, | B A | G B | A3/2 B/ | c2 |
+w: Spa-vaj, Sin-ko, maj-ka pje_ va, spa-vaj je-dno-ro-đe-ni.
+w: Spa-vaj, mi-lje, pra-va sla_ sti, spa-vaj, mo-je sr-da-šce,
+w: Što-god že-liš, dat ću Te_ bi; spa-vaj, dra-go Dje-te-šce,
+w: Že-liš gla-zbe: sve pa_ sti-re hr-lo ću Ti do-zva-ti,
+% --- 3. i 4. stih
+c d | c A | G F | c c | c d | c B | A G | F2 |
+w: Spa-vaj, če-do, O-tac pjev-ka, spa-vaj, Sin-ko, ma-le-ni!
+w: Što-god ho-ćeš: bla-go, ča-sti, pro-sut ću u ja-sli-ce.
+w: Spa-vaj, Sin-ko, svje-tlo-sti mi, kro-tko mo-je ja-nje-šce.
+w: Pje-sma zvu-čna, što je po-ju, Te-be će u-spa-va-ti.
+% --- Pripjev (ponavlja se)
+|: "^Pripjev"B F/ F/ | G G | c G | A/ A/ A | d A | B (c/d/) | B A | B2 :|
+w: Hi-lja-dni Te-bi od nas hva-lo-spjev, od nas ja-sni_ pje-sme pjev.
+w: Hi-lja-dni Te-bi od nas hva-lo-spjev, od nas ja-sni_ pje-sme pjev.
+w: Hi-lja-dni Te-bi od nas hva-lo-spjev, od nas ja-sni_ pje-sme pjev.
+w: Hi-lja-dni Te-bi od nas hva-lo-spjev, od nas ja-sni_ pje-sme pjev.

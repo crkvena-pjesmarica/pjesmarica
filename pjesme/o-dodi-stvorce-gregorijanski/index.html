@@ -1,0 +1,71 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>O dođi, Stvorče, Duše Svet (gregorijanski napjev) – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="O dođi, Stvorče, Duše Svet (gregorijanski napjev) – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 410 (napjev i svih sedam hrvatskih kitica)).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>O dođi, Stvorče, Duše Svet (gregorijanski napjev)</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/o-dodi-stvorce-gregorijanski.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 410 (napjev i svih sedam hrvatskih kitica) (sken: <a href="https://archive.org/details/KantualA4/page/n434/mode/1up">str. 410</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Hrvatski crkveni kantual, 1934., str. 410</dd>
+          <dt>Napjev</dt><dd>Gregorijanski himan „Veni Creator Spiritus”, VIII. način. Hrvatski crkveni kantual donosi napjev s hrvatskim i latinskim tekstom, u harmonizaciji Franje Dugana.</dd>
+          <dt>Usporedni zapis</dt><dd>Graduale Romanum (1908.), str. 121*. Sve se neume četiriju stihova podudaraju s gornjim glasom u Kantualu. <a href="https://gregobase.selapa.net/chant.php?id=3431">Graduale Romanum, 1908.</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Melodija i raspored slogova prve kitice prepisani su iz gornjega glasa na str. 410. Sljedećih šest kitica otisnuto je na istoj stranici.</li>
+          <li>Osminke i četvrtinke prema Kantualu. Himan se pjeva u slobodnom ritmu; brzina snimke odabrana je za vježbu.</li>
+          <li>Amen prema završetku na str. 410, nakon sedme kitice.</li>
+          <li>Zapis u obliku ABC: <a href="o-dodi-stvorce-gregorijanski.abc">o-dodi-stvorce-gregorijanski.abc</a>. Snimka: <a href="zvuk/o-dodi-stvorce-gregorijanski.mp3">o-dodi-stvorce-gregorijanski.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

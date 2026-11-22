@@ -1,0 +1,209 @@
+{
+  "naslov": "Usta moja, opjevajte",
+  "napjev": "gregorijanski",
+  "pocetniStih": "Usta moja, opjevajte sretno svršen slavni boj",
+  "teme": [
+    "korizma"
+  ],
+  "izvor": {
+    "naziv": "Crkveni himni",
+    "mjesto": "Zagreb",
+    "godina": 1945,
+    "stranice": "65–68",
+    "skenovi": [
+      {
+        "oznaka": "str. 65–68 (prijevod Milana Pavelića)",
+        "poveznica": "https://archive.org/download/crkveni_himni-milan_pavelic/crkveni_himni-milan_pavelic.pdf#page=52"
+      },
+      {
+        "oznaka": "Hrvatski notni zapis, Varaždinska biskupija",
+        "poveznica": "https://glazba.biskupija-varazdinska.hr/userdocsimages/skladbe/Usta%20moja%2C%20opjevajte%20-%20gregorijanski%20himan.pdf"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Himan",
+      "podatak": "Sv. Venancije Fortunat, „Pange lingua gloriosi lauream certaminis”, himan o Kristovu križu. Hrvatski prijevod Milana Pavelića objavljen je u drugom izdanju zbirke Crkveni himni (1945.)."
+    },
+    {
+      "uloga": "Napjev",
+      "podatak": "Gregorijanski dorski napjev. Visine, skupine tonova po slogu i završni „Amen” prepisani su iz hrvatskoga notnog lista Varaždinske biskupije. Napjev je također u pjesmarici Pjevajte Gospodu pjesmu novu, br. 516.",
+      "poveznica": "https://glazba.biskupija-varazdinska.hr/userdocsimages/skladbe/Usta%20moja%2C%20opjevajte%20-%20gregorijanski%20himan.pdf",
+      "oznakaPoveznice": "Hrvatske note"
+    },
+    {
+      "uloga": "Latinski notni izvornik",
+      "podatak": "Graduale Romanum (Solesmes, 1961.), str. 232 i 236, donosi antifonu „Crux fidelis” i himan u I. načinu. Slijed visina svih šest stihova podudara se s hrvatskim notnim listom.",
+      "poveznica": "https://gregobase.selapa.net/chant.php?id=1128",
+      "oznakaPoveznice": "Graduale Romanum, str. 232 i 236 (sken)"
+    },
+    {
+      "uloga": "Veliki petak",
+      "podatak": "Missale Romanum (1962.), Feria VI in Passione et Morte Domini, Poklon križu, IV. Počinje cijela antifona, a zatim se njezina dva dijela izmjenjuju nakon kitica.",
+      "poveznica": "https://www.clerus.org/bibliaclerusonline/en/gmo.htm",
+      "oznakaPoveznice": "Misal iz 1962., odlomak 955"
+    },
+    {
+      "uloga": "Hrvatska obredna potvrda",
+      "podatak": "Pazinski list Gore srca! (1947., br. 7), u prikazu Velikoga petka, donosi početak himna i otpjev „Križu sveti”.",
+      "poveznica": "https://ino.unipu.hr/data/gore_srca/1947/7.pdf",
+      "oznakaPoveznice": "Gore srca!, 1947."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Pavelić 1945., str. 65–66 (otpjev na str. 68)",
+      "tekst": [
+        "Križu sveti, stablo svako",
+        "Zavidi ti čarni sjaj,",
+        "S takvim lišćem, cvijetom, plodom",
+        "Nikoji ga nema gaj:",
+        "Slatko drvo, slatki čavli",
+        "Nose teret slatki taj.",
+        "Usta moja, opjevajte",
+        "Sretno svršen slavni boj,",
+        "Znamen Križa proslavljajte",
+        "Uzdižući jasni poj,",
+        "Kako Isus žrtvova se,",
+        "Žrtvom spasi narod svoj:",
+        "Križu sveti, stablo svako",
+        "Zavidi ti čarni sjaj,",
+        "S takvim lišćem, cvijetom, plodom",
+        "Nikoji ga nema gaj:"
+      ]
+    },
+    {
+      "izvor": "Pavelić 1945., str. 66 (otpjev na str. 68)",
+      "tekst": [
+        "Višnji Stvorac žaleć bijedu",
+        "Adama zavedenog,",
+        "Kada taj se usmrtio",
+        "Voćem s drva zlokobnog,",
+        "Nađe drvo, što će platit",
+        "Silnu štetu drva tog.",
+        "Slatko drvo, slatki čavli",
+        "Nose teret slatki taj."
+      ]
+    },
+    {
+      "izvor": "Pavelić 1945., str. 66 (otpjev na str. 68)",
+      "tekst": [
+        "Trebalo je prema redu,",
+        "Postavljenom za naš spas,",
+        "Da omete mudrost varku,",
+        "Koju sprede zmijin glas,",
+        "I da otud lijek nam kane,",
+        "Odkle dušman rani nas.",
+        "Križu sveti, stablo svako",
+        "Zavidi ti čarni sjaj,",
+        "S takvim lišćem, cvijetom, plodom",
+        "Nikoji ga nema gaj:"
+      ]
+    },
+    {
+      "izvor": "Pavelić 1945., str. 66 (otpjev na str. 68)",
+      "tekst": [
+        "Kada vrijeme napuni se,",
+        "Da ta misô bude čin,",
+        "Krenu s grada Oca svoga",
+        "Stvorac svijeta, Božji Sin,",
+        "I u tijelu pojavi se",
+        "Kao sinak Djevičin.",
+        "Slatko drvo, slatki čavli",
+        "Nose teret slatki taj."
+      ]
+    },
+    {
+      "izvor": "Pavelić 1945., str. 66–67 (otpjev na str. 68)",
+      "tekst": [
+        "Plače Dijete položeno",
+        "Posred tijesnih jaslica,",
+        "Povojima povija mu",
+        "Tijelo Majka Djevica,",
+        "Ruke, noge Svevišnjemu",
+        "Usko steže vezica.",
+        "Križu sveti, stablo svako",
+        "Zavidi ti čarni sjaj,",
+        "S takvim lišćem, cvijetom, plodom",
+        "Nikoji ga nema gaj:"
+      ]
+    },
+    {
+      "izvor": "Pavelić 1945., str. 67 (otpjev na str. 68)",
+      "tekst": [
+        "Trideset kad minu ljeta,",
+        "Te mu kraju dođe put,",
+        "Dragovoljno Spas dobrostiv",
+        "Ispit htjede čemer ljut,",
+        "Pa ko janje na križ kruti",
+        "Bi za žrtvu uzdignut.",
+        "Slatko drvo, slatki čavli",
+        "Nose teret slatki taj."
+      ]
+    },
+    {
+      "izvor": "Pavelić 1945., str. 67 (otpjev na str. 68)",
+      "tekst": [
+        "Žuč mu daju i on gine,",
+        "Nježan lik mu presveti",
+        "Bodu trnje, čavli, koplje,",
+        "Krv i voda s boka vri:",
+        "O gle vrela, koje pere",
+        "Zemlju i svijet čitavi!",
+        "Križu sveti, stablo svako",
+        "Zavidi ti čarni sjaj,",
+        "S takvim lišćem, cvijetom, plodom",
+        "Nikoji ga nema gaj:"
+      ]
+    },
+    {
+      "izvor": "Pavelić 1945., str. 68 (otpjev na str. 68)",
+      "tekst": [
+        "Savij grane, stablo silno,",
+        "Mekšaj jezgru drvu svom,",
+        "Neka mine sva tvrdoća",
+        "Prirođena biću tvom,",
+        "Tijelu Kralja svevišnjega",
+        "Budi mekšom posteljom.",
+        "Slatko drvo, slatki čavli",
+        "Nose teret slatki taj."
+      ]
+    },
+    {
+      "izvor": "Pavelić 1945., str. 68 (otpjev na str. 68)",
+      "tekst": [
+        "Sâmo ti si bilo vrijedno",
+        "Žrtvu svijeta nositi,",
+        "Postat lađom, što će k luci",
+        "Potopljene voziti,",
+        "Koju svu će Jaganjčeva",
+        "Sveta Krv orositi.",
+        "Križu sveti, stablo svako",
+        "Zavidi ti čarni sjaj,",
+        "S takvim lišćem, cvijetom, plodom",
+        "Nikoji ga nema gaj:"
+      ]
+    },
+    {
+      "izvor": "Pavelić 1945., str. 67–68 (otpjev na str. 68)",
+      "tekst": [
+        "U sve vijeke budi slava",
+        "Trojici božanstvenoj,",
+        "Ocu, Sinu, Duhu Svetom,",
+        "Koji tješi narod svoj,",
+        "Nek se ime višnjeg Boga",
+        "Pjeva po vasionoj.",
+        "Amen.",
+        "Slatko drvo, slatki čavli",
+        "Nose teret slatki taj."
+      ]
+    }
+  ],
+  "napomene": [
+    "Na početku prve kitice pjeva se svih šest stihova antifone. Nakon neparnih kitica ponavljaju se prva četiri stiha („Križu sveti”), a nakon parnih zadnja dva („Slatko drvo”). Deseta kitica završava s „Amen” prije posljednjega otpjeva.",
+    "Pavelićev tekst na str. 65–68 tiskan je u dva dijela, za jutrenju i hvale, svaki sa završnom doksologijom. Za Veliki petak kitice su složene prema Rimskom misalu iz 1962., s jednom doksologijom na kraju.",
+    "Varaždinski notni list ima devet kitica. Peta kitica „Plače Dijete položeno” preuzeta je iz Pavelića i podložena istom napjevu prema broju slogova. Očuvani su i njegovi oblici „Postavljenom”, „Odkle”, „Nikoji ga nema gaj” i „Pjeva po vasionoj”.",
+    "Puls za vježbu je 150 osminki u minuti. Na prikazu skupine nota pod jednim slogom povezuju lukovi."
+  ]
+}

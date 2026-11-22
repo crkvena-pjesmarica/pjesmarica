@@ -1,0 +1,100 @@
+{
+  "naslov": "Majko Božja čudotvorna",
+  "pocetniStih": "Majko Božja čudotvorna, zdrava zvizdo velezorna",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah",
+    "mjesto": "Budim",
+    "godina": 1850,
+    "stranice": "76",
+    "broj": "V",
+    "skenovi": [
+      {
+        "oznaka": "str. 76",
+        "poveznica": "https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n94/mode/1up"
+      },
+      {
+        "oznaka": "kitice: Vinac 1852., str. 118",
+        "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n143/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Pisma V. (marijanska) u Jaićevim Napivima (1850.), dvoglasno s pratnjom orgulja. Autor nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Vinac bogoljubnih pisamah (1852.), str. 118, Pisma V, ima šest kitica s pripjevom „O Mario!”.",
+      "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n143/mode/1up",
+      "oznakaPoveznice": "Vinac 1852., str. 118"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Anđeosko cvijeće (1938.), br. 318, donosi pjesmu istoga početka s drukčijim tekstom ostalih kitica i upućuje na notne zapise u Svetoj Ceciliji (1910., sv. 6 i 1927., sv. 3)."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Jaić 1850., str. 76 (pod notama); Vinac 1852., str. 118",
+      "tekst": [
+        "Majko Božja čudotvorna, zdrava zvizdo velezorna;",
+        "Tvoje oči na nas vrzi, prošnje naše ne odvrzi;",
+        "Pripjev: O Mario! brani nas,",
+        "u bolesti, u žalosti, svaki čas!"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 118",
+      "tekst": [
+        "Milost tvoju k' nam obrati, budi vazda naša Mati,",
+        "kugu, vojsku, glad zabrani, u pokoju nas sahrani.",
+        "O Mario! …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 118",
+      "tekst": [
+        "Sjajnom krunom okrunjena, od Boga si nakićena;",
+        "moli za nas Sinka tvoga, za grih svita propetoga.",
+        "O Mario! …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 118",
+      "tekst": [
+        "Majko, vrutak od sladosti! Divičanski cvit radosti!",
+        "Daj nam vire dila slidit, u čistoći vazda živit.",
+        "O Mario! …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 118",
+      "tekst": [
+        "Kad svit nečist pamet smeta; daj nam pomoć, Divo sveta:",
+        "silu vražju svu satari; da dušice ne privari.",
+        "O Mario! …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 118",
+      "tekst": [
+        "Kad ostavi duša tilo, o Mario blago milo!",
+        "Ti nas onda blagoslovi i u krilo k' tebi zovi.",
+        "O Mario! …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji glas Jaićeva dvoglasnog zapisa; drugi glas i pratnja nisu prepisani.",
+    "Drugi dio kitice Jaić bilježi s ponavljanjem i oznakom „piano” (dva stiha pod notama), a pripjev oznakom „Tutti”. Ovdje je ponavljanje ispisano. Pripjev se pjeva iza svake kitice.",
+    "Na „je” (3. stih) tri osminke pjevaju se na jednu dobu (triola); Jaić ih bilježi pod jednom gredom bez broja 3.",
+    "Jaić pod notama ima „zdrava zvizdo vele-zorna” i u pripjevu „u bolesti, u žalosti”; Vinac (1852.) ima „bilozorna” i „U žalosti, u bolesti”. Zadržan je Jaić, jer su riječi otisnute uz napjev.",
+    "Kitice su prepisane iz Vinca (1852.) u suvremeni pravopis, uz zadržane ikavske i starije oblike („zvizdo”, „grih”, „svita”, „cvit”, „vire”, „dila”, „slidit”, „svit”, „tilo”). Vinac piše „verzi”, „neodverzi”, „Bogasi nakitjena”, „nam’”, „neprivari”; ovdje je „vrzi”, „ne odvrzi”, „Boga si nakićena”, „nam”, „ne privari”.",
+    "Vinac u 2. kitici ima „sarhani”, a u 6. „blagosovi”; to su tiskarske pogreške, pa je ovdje „sahrani” i „blagoslovi”.",
+    "Jaić ne navodi tempo za ovu pjesmu. Snimka je izrađena u tempu od 88 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

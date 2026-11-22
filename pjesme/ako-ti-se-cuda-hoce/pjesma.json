@@ -1,0 +1,79 @@
+{
+  "naslov": "Ako ti se čuda hoće",
+  "pocetniStih": "Ako ti se čuda hoće, eto bježe smrt, teškoće",
+  "teme": [
+    "svetačke"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "510–511",
+    "broj": "2",
+    "skenovi": [
+      {
+        "oznaka": "str. 510",
+        "poveznica": "https://archive.org/details/KantualA4/page/n534/mode/1up"
+      },
+      {
+        "oznaka": "str. 511",
+        "poveznica": "https://archive.org/details/KantualA4/page/n535/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Franjo pl. Lučić („Sv. Antunu Padovanskom.”, Kantual, str. 510). Autor riječi nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 217, ima iste tri kitice s pripjevom; br. 368/II (prema molitveniku Kruh nebeski, str. 296) ima Kantualov tekst pripjeva.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n91/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće, str. 168"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 510–511 (pod notama)",
+      "tekst": [
+        "Ako ti se čuda hoće,",
+        "eto bježe smrt, teškoće,",
+        "bludnja, guba, đavo hudi,",
+        "ozdravljaju bolni ljudi,",
+        "Pripjev: Morsku silu, ropske lance",
+        "kosi Svetac neprestance,",
+        "kad izgubi ud i stvari,",
+        "nađe mlad i čovjek stari."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 511",
+      "tekst": [
+        "Sve pogibli brzo ginu,",
+        "ljute bijede posvud minu,",
+        "pitat možeš dušu mnogu,",
+        "Padovanci reć ti mogu.",
+        "Morsku silu …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 511",
+      "tekst": [
+        "Vječna dika s hvalom smjernom",
+        "slavnom Trojstvu neizmjernom,",
+        "Ocu, Sinu, Duhu Svetom",
+        "nek se pjeva cijelim svijetom.",
+        "Morsku silu …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Naslov je prema prvom stihu. U Kantualu pjesma nosi naslov „Sv. Antunu Padovanskom”.",
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pripjev se pjeva nakon svake kitice („Morsku silu …”).",
+    "Pjesma je hrvatski prepjev responzorija „Si quaeris miracula”. Pjevajte Gospodu (2010.), br. 854, donosi isti responzorij s gregorijanskim napjevom („Ak’ čudesa tražiš”), pa nije usporedni zapis za Lučićev napjev.",
+    "Anđeosko cvijeće (1938.), br. 217, ima „ozdravljaju”, kao Kantual, ali u pripjevu „krši Svetac neprestance, / Izgubljeni ud i stvari / nađe mlad i starac stari”. Br. 368/II u istoj zbirci ima „ozdravljuju” i Kantualov tekst pripjeva.",
+    "„bijede”, „cijelim” i „svijetom” pjevaju se tako da je „ije” jedan slog.",
+    "Oznaka tempa u izvorniku: „Andante”. Snimka je izrađena u tempu od 80 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

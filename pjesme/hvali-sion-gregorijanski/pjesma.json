@@ -1,0 +1,262 @@
+{
+  "naslov": "Hvali, Sion, Spasitelja (gregorijanski napjev)",
+  "pocetniStih": "Hvali, Sion, Spasitelja, vođu svog i učitelja",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "414–420",
+    "skenovi": [
+      {
+        "oznaka": "str. 414",
+        "poveznica": "https://archive.org/details/KantualA4/page/n438/mode/1up"
+      },
+      {
+        "oznaka": "str. 415",
+        "poveznica": "https://archive.org/details/KantualA4/page/n439/mode/1up"
+      },
+      {
+        "oznaka": "str. 416",
+        "poveznica": "https://archive.org/details/KantualA4/page/n440/mode/1up"
+      },
+      {
+        "oznaka": "str. 417",
+        "poveznica": "https://archive.org/details/KantualA4/page/n441/mode/1up"
+      },
+      {
+        "oznaka": "str. 418",
+        "poveznica": "https://archive.org/details/KantualA4/page/n442/mode/1up"
+      },
+      {
+        "oznaka": "str. 419",
+        "poveznica": "https://archive.org/details/KantualA4/page/n443/mode/1up"
+      },
+      {
+        "oznaka": "str. 420",
+        "poveznica": "https://archive.org/details/KantualA4/page/n444/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Gregorijanska posljednica „Lauda Sion Salvatorem”, VII. način. Hrvatski i latinski tekst pod notama. Harmonizaciju potpisuje Franjo Dugan."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Graduale Romanum (1908.), str. 270.",
+      "poveznica": "https://gregobase.selapa.net/chant.php?id=1485",
+      "oznakaPoveznice": "Latinski koral, Graduale Romanum 1908."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 414 (pod notama)",
+      "tekst": [
+        "Hvali, Sion, Spasitelja,",
+        "Vođu svog i učitelja",
+        "Pjesmama i popijevkom."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 414 (pod notama)",
+      "tekst": [
+        "Uzdiži ga iznad svega,",
+        "Nećeš preveć hvalit Njega",
+        "Niti kojom pohvalom."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 415 (pod notama)",
+      "tekst": [
+        "Slava evo velika je:",
+        "Živi kruh, što život daje,",
+        "Častit nam je ovaj dan."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 415 (pod notama)",
+      "tekst": [
+        "Kruh, što bi kod svetog stola,",
+        "Među dvanaest apostola",
+        "Podijeljen i blagovan."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 415 (pod notama)",
+      "tekst": [
+        "Pojmo punom, jasnom riječi,",
+        "Neka milo klikće, ječi",
+        "Srdaca nam skladan glas."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 415 (pod notama)",
+      "tekst": [
+        "Blagdan slavni svetkujemo,",
+        "Ustanovu spominjemo",
+        "Gozbe, što je dade Spas."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 416 (pod notama)",
+      "tekst": [
+        "Novog Kralja stol je ovo,",
+        "Na njem evo Janje novo,",
+        "Starom Vazmu dođe kraj."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 416 (pod notama)",
+      "tekst": [
+        "Nesta slika toga trena,",
+        "Ispred zbilje minu sjena,",
+        "Tminu progna sunčan sjaj."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 416 (pod notama)",
+      "tekst": [
+        "Što sam stvori ono veče,",
+        "Krist to isto tvorit reče",
+        "Dovijeka na spomen svoj."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 416 (pod notama)",
+      "tekst": [
+        "Poučeni kako treba,",
+        "Prinosimo dare neba,",
+        "U žrtvi spasonosnoj."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 417 (pod notama)",
+      "tekst": [
+        "Nauke nam svete glase:",
+        "Kruh u Tijelo pretvara se,",
+        "Vino u Krv Gospodnju."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 417 (pod notama)",
+      "tekst": [
+        "Ne shvaćamo, ne gledamo,",
+        "al po jakoj vjeri znamo",
+        "što van reda biva tu."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 417 (pod notama)",
+      "tekst": [
+        "U dva lika tu se taje",
+        "Silne stvari, kojima je",
+        "Tek vanjština razlikom."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 417 (pod notama)",
+      "tekst": [
+        "Tijelo hrana, Krv je piće,",
+        "Kristovo je ipak biće",
+        "Sve pod svakom prilikom."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 417 (pod notama)",
+      "tekst": [
+        "Kad ga primaš, nije dio,",
+        "Nije kriška, nego cio",
+        "Ljudima se predaje."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 417 (pod notama)",
+      "tekst": [
+        "Jeo jedan, jelo trista,",
+        "Svaki prima svega Krista,",
+        "Nit ga jelom nestaje."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 418 (pod notama)",
+      "tekst": [
+        "Dobar, opak blaguju Ga,",
+        "Kob je ipak svakom druga:",
+        "Život ili smrtni mrak."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 418 (pod notama)",
+      "tekst": [
+        "Smrt je zlima, dobrim žiće,",
+        "Gledaj isti Kruh i Piće,",
+        "A plod tako nejednak."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 418 (pod notama)",
+      "tekst": [
+        "Kad je tajna razlomljena,",
+        "Znaj, da čest joj odijeljena",
+        "Ko cjelina vrijedi njena,",
+        "Jer u svakoj sav je dar."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 418 (pod notama)",
+      "tekst": [
+        "Nit se manje što pri tome",
+        "Stas il stanje sakritome,",
+        "Prilike se samo lome,",
+        "Ne trga se sama stvar."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 419 (pod notama)",
+      "tekst": [
+        "Anđeoske eto hrane,",
+        "Putnici se njome hrane:",
+        "To je kruh za odabrane,",
+        "Ne daje se svijetu zlom."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 419 (pod notama)",
+      "tekst": [
+        "Davno mu je spominjanje",
+        "Izakovo žrtvovanje,",
+        "Izraelskog Vazma janje,",
+        "Mana, hrana pustinjom."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 419–420 (pod notama)",
+      "tekst": [
+        "Dobar Pastir, pravo jelo,",
+        "Smiluj nam se, Janje bijelo,",
+        "Daj nam hranu, svoje tijelo,",
+        "Brani, vodi stado cijelo",
+        "K strani žića blaženog."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 419–420 (pod notama)",
+      "tekst": [
+        "Silni Bože, što nam jesi",
+        "Na zemaljskoj daješ cesti:",
+        "Daj nam gore s tobom sjesti,",
+        "Među svece Ti nas smjesti",
+        "U nebu kod stola svog.",
+        "Amen. Aleluja."
+      ]
+    }
+  ],
+  "napomene": [
+    "Jednoglasni pjevački zapis prema gornjem glasu Kantuala. Oznake Soli i Tutti u izvorniku odgovaraju neparnim i parnim kiticama.",
+    "Posljednja kitica zaključuje se riječima „Amen. Aleluja.” Slobodni je ritam za reprodukciju prikazan ujednačenim osnovnim trajanjem."
+  ]
+}

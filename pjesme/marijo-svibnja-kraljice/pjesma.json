@@ -1,0 +1,99 @@
+{
+  "naslov": "Marijo, svibnja kraljice",
+  "pocetniStih": "Marijo, svibnja kraljice, Ti Majko rajskog slavlja",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "490",
+    "broj": 12,
+    "skenovi": [
+      {
+        "oznaka": "str. 490",
+        "poveznica": "https://archive.org/details/KantualA4/page/n514/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "U Kantualu autor riječi i napjeva nije naveden (str. 490)."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu pod br. 615 donosi isti tekst na napjev A. Vidakovića.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=516",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 516"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 490 (pod notama)",
+      "tekst": [
+        "Marijo, svibnja kraljice,",
+        "Ti Majko rajskog slavlja!",
+        "Pred sliku Tvoju ružice",
+        "na pozdrav svibanj stavlja."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 490",
+      "tekst": [
+        "O, daj ga, daj blagoslovi",
+        "i sve nas, Majko, s njime,",
+        "Te srca naša prizovi,",
+        "da Tvoje slave ime."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 490",
+      "tekst": [
+        "Mi Tebi sve izručamo,",
+        "svu zelen, cvijeće tude;",
+        "Učini, što se ufamo,",
+        "da Tebi ures bude."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 490",
+      "tekst": [
+        "Oj, Majko Božje milosti,",
+        "vijek pomoć nama budi,",
+        "Da vijenac sviju krijeposti",
+        "nam svima resi grudi."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 490 (nema u Malom misalu)",
+      "tekst": [
+        "A srca hladna ledena",
+        "uspali svetim žarom,",
+        "Ti daj ih, Majko ljubljena,",
+        "nadari krasnim darom."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 490 (nema u Malom misalu)",
+      "tekst": [
+        "Da pjesma nam se izvine",
+        "ko uzdah k nebu gore,",
+        "Iz ove suzne doline",
+        "u rajske k Tebi dvore."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Drugi dio kitice (3. i 4. stih) ponavlja se s istim riječima, kao u izvoru (volte „I mo” i „II do”) i Malom misalu (|: :|). Prvi slog drugog dijela pjeva se na zadnjoj noti prije znaka ponavljanja i u prvoj volti.",
+    "Mali misal (2020., M12) ima prve četiri kitice; 4. kitica ondje glasi „da vijenac sviju kreposti” (Kantual „krijeposti”). Kitice 5 i 6 dodane su iz Kantuala.",
+    "Pjevajte Gospodu (2010., br. 615) ima prve četiri kitice na drugi napjev (A. Vidaković).",
+    "Oznaka tempa u izvorniku: „Umjereno”. Snimka je izrađena u tempu od 100 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

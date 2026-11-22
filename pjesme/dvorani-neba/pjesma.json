@@ -1,0 +1,84 @@
+{
+  "naslov": "Dvorani neba",
+  "pocetniStih": "Dvorani neba doniješe glase narodom",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "227–228",
+    "broj": 4,
+    "skenovi": [
+      {
+        "oznaka": "str. 227",
+        "poveznica": "https://archive.org/details/KantualA4/page/n251/mode/1up"
+      },
+      {
+        "oznaka": "str. 228",
+        "poveznica": "https://archive.org/details/KantualA4/page/n252/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Autor i podrijetlo nisu navedeni u Kantualu."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”, str. 227). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 407, str. 348 („HC Kantual”, harm. I. Špralja). Isti slijed tonova i ritam u oba dijela, uključujući ponavljanje drugog dijela; zapisano za cijeli ton niže (Es-dur).",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=348",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 348"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 227–228 (pod notama)",
+      "tekst": [
+        "Dvorani neba doniješe glase narodom:",
+        "Isus se rodi, spasenje plodi porodom, porodom."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 227–228",
+      "tekst": [
+        "Betlem je mjesto, u kome čisto djetešce",
+        "Rodi se za nas, otkupi da nas Janješce, Janješce."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 227–228",
+      "tekst": [
+        "Štalica prosta bi Njemu dosta prigodna;",
+        "O dobrog kralja, komu je štala ugodna, ugodna!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 227–228",
+      "tekst": [
+        "Ej stvore mali, k Betlemskoj štali sad hrli,",
+        "Isusa dragog ljubavlju žarkom prigrli, prigrli."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 227–228",
+      "tekst": [
+        "Dare Mu nosi i milost prosi nebesku,",
+        "Hvalu Mu podaj, slavu mu pjevaj anđelsku, anđelsku!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "U Kantualu je pod notama 1. kitica; kitice 2–5 otisnute su ispod nota. Drugi dio kitice ponavlja se.",
+    "Zadnja riječ kitice pjeva se dvaput („porodom, porodom”); u kiticama 2–5 Kantual je otisnuo jedanput, a ovdje je ponovljena kao u 1. kitici i u Malom misalu (B8).",
+    "Mali misal (2020., B8) donosi istih pet kitica.",
+    "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 58 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

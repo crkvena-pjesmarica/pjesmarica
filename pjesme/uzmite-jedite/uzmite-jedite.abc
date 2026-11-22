@@ -1,0 +1,44 @@
+%abc-2.1
+%
+% Uzmite, jedite – napjev i četiri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 129, br. 7
+% („Uzmite, jedite …”, „O. Anselmo Canjuga.”, „Moderato”). Prepisan je gornji
+% glas četveroglasnog stavka.
+% Takt 8: posljednja nota („je!”) otisnuta je ispod crtovlja bez pomoćne
+% crte, otprilike na mjestu h; prema stavku (završni D-dur akord) i prema
+% Pjevajte Gospodu br. 247 to je d1 (tonika), pa je ovdje d1.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Moderato”).
+%
+X:1
+T:Uzmite, jedite
+M:C
+L:1/4
+Q:1/4=88
+K:D
+% --- 1. stih
+F3/2 F/ F2 | A3/2 A/ A2 |
+w: U-zmi-te, je-di-te,
+w: Spa-si-telj re-če to,
+w: Da-nas, kroz vije-ko-ve,
+w: Ka-da nas ži-ća put
+% --- 2. stih
+B B/ B/ A G | (FG) E2 |
+w: mo-je vam tije-lo to_ je,
+w: nje-go-va riječ bi do_ sta;
+w: u Cr-kvi i-sto bi_ va;
+w: ho-će da ja-dom smr_ vi,
+% --- 3. stih
+A A/ A/ B c | d3 z |
+w: u-zmi-te, pij-te svi,
+w: Tije-lo i sve-ta krv
+w: međ na-ma, sre-tni smo,
+w: šti-ta gle Kri-sto-va:
+% --- 4. stih
+d B/ B/ (A/G/) (F/E/) | (FE) !fermata!D2 |]
+w: e-vo vam kr-_vi_ mo-_je!
+w: u taj čas na-_mah_ po-_sta.
+w: i-ma-mo Kri-_sta_ ži-_va!
+w: Tije-la mu, sve-_te_ kr-_vi!

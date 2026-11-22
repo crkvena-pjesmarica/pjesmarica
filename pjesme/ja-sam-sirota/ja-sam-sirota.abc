@@ -1,0 +1,31 @@
+%abc-2.1
+%
+% Ja sam sirota – pučki napjev, tri kitice; druga polovica kitice ponavlja se.
+%
+% Napjev: Tradicijske crkvene pučke pjesme na području Požeške biskupije,
+% Požega 2020., br. 138, str. 153 („Ja sam sirota”, mješovita skupina,
+% Nova Bukovica, 28. travnja 1996.; transkripcija M. Hadžihusejnović Valašek).
+% Prepisan je gornji glas dvoglasnog zapisa. Mjera 4/2 i ponavljanje
+% drugog dijela kao u izvoru.
+% Riječi: Mali misal 2020., M 18 (str. 236); vidi pjesma.json.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Ja sam sirota
+M:4/2
+L:1/4
+Q:1/2=56
+K:C
+% --- 1. i 2. stih
+G2 F3/2 E/ E2 D2 | A2 G2 F2 E2 | G2 F3/2 E/ E2 D2 | A2 G2 F2 E2 |
+w: Ja sam si-ro-ta, ne-vo-ljni stvor, al i-mam do-bru maj-či-cu gor,
+w: An-đe-la raj-skih sla-vi ju poj, sun-ce i mje-sec u-res su njoj.
+w: Ka-kav ću Te-bi ja da-ti dar, za ma-te-rin-ske lju-ba-vi žar?
+% --- 3. i 4. stih (ponavljaju se)
+|: G G (AG) (FE) D2 | F2 A2 (G2 E2) | G G (AG) (FE) D2 | G2 F2 E4 :|
+w: o-na me_ s~ne-_ba pra-ti svud,_ o-na mi_ mi-_ljem pu-ni grud.
+w: O-na je_ ne-_ba Kra-lji-ca,_ naj-lje-pša_ svije-_ta ru-ži-ca.
+w: Sr-ce Ti_ svo-_je da-jem ja,_ uz-mi ga,_ Maj-_ko, ču-vaj ga!
+

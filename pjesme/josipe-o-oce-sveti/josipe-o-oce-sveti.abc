@@ -1,0 +1,35 @@
+%abc-2.1
+%
+% Josipe, o oče sveti – napjev V. Mikulčića, četiri kitice.
+%
+% Izvor: Nova crkvena pjesmarica, Zagreb (Kršćanska sadašnjost) 1974.,
+% „Svetačka slavlja”, br. 232, str. 195 („Josipe, o oče sveti”, „N: V. Mikulčić”,
+% „Predigra, harm. i završetak: A. Klobučar”, „Umjereno”).
+% Prepisan je gornji glas pjevanog dijela. Predigra i završetak (orgulje,
+% 3/4) nisu prepisani. Mjera „3+2/4” kao u izvoru: taktovi od tri i dvije
+% četvrtinke izmjenjuju se. Drugi dio se ponavlja (znak ponavljanja u izvoru).
+% Usporedba: Pjevajte Gospodu pjesmu novu (2010.), br. 631, str. 532 – isti napjev.
+% Riječi: Mali misal 2020., R 18 (str. 244); vidi pjesma.json.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Umjereno”).
+%
+X:1
+T:Josipe, o oče sveti
+M:3+2/4
+L:1/8
+Q:1/4=92
+K:C
+% --- 1. i 2. stih
+GAGEFE | D2C2 | DEFEFG | A2G2 |
+w: Jo-si-pe, o o-če sve-ti, ču-vaj ku-ću i po-sve-ti.
+w: Ne-ka u njoj u-vijek cvje-ta na-za-ret-ska lju-bav pra-va.
+w: Daj u-pa-li sr-ca na-ša lju-bav-lju bo-žan-skog Kri-sta,
+w: Jo-si-pe, o o-če sve-ti, sve nas re-dom daj po-sve-ti,
+% --- 3. i 4. stih (ponavljaju se)
+|: AAccBA | G2E2 | EGFEFD | D2C2 :|
+w: Sva o-bi-telj da se slo-ži, lju-bav sve-ta da se mno-ži.
+w: Ti je ču-vaj od zla svije-ta, nek je u njoj te-bi sla-va!
+w: da nam u-vijek bu-de du-ša, Jo-si-pe, ko tvo-ja či-sta.
+w: sva-ko sr-ce nek ti kli-če, Jo-si-pe, o za-šti-tni-če.
+

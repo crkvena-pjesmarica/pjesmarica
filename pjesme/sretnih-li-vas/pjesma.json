@@ -1,0 +1,85 @@
+{
+  "naslov": "Sretnih li vas",
+  "pocetniStih": "Sretnih li vas, griješni ljudi",
+  "teme": [
+    "korizma"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "277–278",
+    "broj": 1,
+    "skenovi": [
+      {
+        "oznaka": "str. 277",
+        "poveznica": "https://archive.org/details/KantualA4/page/n301/mode/1up"
+      },
+      {
+        "oznaka": "str. 278",
+        "poveznica": "https://archive.org/details/KantualA4/page/n302/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Uz naslov u Kantualu stoji „(Cithara octochorda g. 1757.)” (str. 277). Autor nije naveden."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Vinko Žganec („Harm. V. Žganec.”, str. 277). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 463, str. 395 („Cithara octochorda, harm. A. Klobučar”). Zapis je u Es-duru, cijeli ton niže, u 4/2; slijed tonova i ritam jednaki su u svih sedam stihova. Ondje su prva dva stiha zapisana jednom sa znakom ponavljanja (za 3. i 4. stih), a u Kantualu su ispisana dvaput.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=395",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 395"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 277–278 (pod notama)",
+      "tekst": [
+        "Sretnih li vas, griješni ljudi!",
+        "Novi život sviće vam:",
+        "Ljubavlju za vama žudi",
+        "Na sud križa Višnji sam:",
+        "Vaše grijehe stavlja na Se,",
+        "Da vas digne, da vas spase",
+        "Sa Svog križa Bog vaš sam!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 278",
+      "tekst": [
+        "Kakove li trpi muke,",
+        "Kakav rug za čitav svijet!",
+        "Probijene noge, ruke;",
+        "Zlatna kruna trnov splet.",
+        "Još Mu više, još Mu jače",
+        "Duša trpi, duša plače,",
+        "Trpi, plače za sav svijet!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 278",
+      "tekst": [
+        "Ljubite Ga, braćo ljudi,",
+        "Ljubite Ga snagom svom!",
+        "Svaki odsad drugi budi",
+        "Svetom svojom odlukom!",
+        "On vam grijehe uze na Se,",
+        "On vas diže, On vas spase,",
+        "Ljubite Ga dušom svom!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Pod notama je 1. kitica; kitice 2 i 3 otisnute su na str. 278. Treći i četvrti stih pjevaju se na napjev prvoga i drugoga.",
+    "Mali misal (2020., K12) donosi iste tri kitice; razlike su pravopisne i u nekoliko riječi: „grešni” (Kantual „griješni”), „Kakove li trpi muke, kakav rug za čitav svijet!”, „vaše grijehe meće na se” (Kantual „stavlja na Se”), „sa svog križa Bog vaš sam”. Ovdje je zadržan tekst Kantuala.",
+    "Napjev je slogovni: na svaki slog dolazi jedna nota. Dvoglas „ije” pjeva se kao jedan slog (grije-šni, grije-he), a u 2. kitici „Pro-bi-je-ne” u četiri sloga, jer stih ima osam slogova.",
+    "Tempo u izvoru nije naveden. Snimka je izrađena u tempu od 66 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

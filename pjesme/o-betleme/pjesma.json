@@ -1,0 +1,96 @@
+{
+  "naslov": "O Betleme",
+  "pocetniStih": "O Betleme, grade slavni od Boga",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "235",
+    "broj": 10,
+    "skenovi": [
+      {
+        "oznaka": "str. 235",
+        "poveznica": "https://archive.org/details/KantualA4/page/n259/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Autor i podrijetlo nisu navedeni u Kantualu."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”, str. 235). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "5. kitica",
+      "podatak": "Kruh nebeski (1961.), božićne pjesme, 5. kitica; ista je u Malom misalu (2020., B5).",
+      "poveznica": "https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=199",
+      "oznakaPoveznice": "Kruh nebeski 1961."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 408, str. 349 („HC Kantual”, harm. I. Špralja). Isti slijed tonova i ritam u sva četiri stiha, uključujući h (u PG a) u 6. i 7. taktu i ponavljanje drugog dijela; zapisano za cijeli ton niže (Es-dur).",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=349",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 349"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 235 (pod notama)",
+      "tekst": [
+        "O Betleme, grade slavni od Boga,",
+        "Najveći si ti od grada svakoga,",
+        "Jer iz tebe nam izađe vojvoda,",
+        "Isus dragi Davidova poroda."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 235",
+      "tekst": [
+        "Marija Ga, djeva čista, porodi",
+        "I u jasle ona Njega položi,",
+        "Dostojno se ona Njemu poklanja",
+        "I s veseljem srca svoga pozdravlja:"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 235",
+      "tekst": [
+        "Zdrav mi bio, Sinko dragi, mileni,",
+        "Tu na slami plačeš slab od studeni.",
+        "Ti si nada, spas i sreća svijeta tog.",
+        "Ti si Sinak Oca vječnog, pravi Bog!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 235",
+      "tekst": [
+        "Radujmo se i mi dakle svi danas,",
+        "Jer se rodi Isus slatki i za nas.",
+        "Hajdmo, braćo, k slavnom gradu Betlemu,",
+        "Poklonit se Spasitelju našemu!"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., božićne pjesme – u Kantualu nije otisnuta",
+      "tekst": [
+        "Puni sreće i veselja pođimo,",
+        "Sa pastirim pred svog Boga dođimo!",
+        "Njemu svi poklonimo se duboko,",
+        "Jer Otajstvo to je sveto, veliko!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "U Kantualu je naslov „O Betleheme …”, a u prvom stihu „O Betleme”. Pod notama je 1. kitica; kitice 2–4 otisnute su ispod nota. 5. kitica nije u Kantualu; preuzeta je iz Kruha nebeskog (1961.), a ista je i u Malom misalu (B5).",
+    "Prva četiri takta pjevaju se dvaput (1. i 2. stih), a 3. i 4. stih ponavljaju se.",
+    "U 6. i 7. taktu stoji h (razrješnica); napjev se ondje spušta na c, a kitica završava na f.",
+    "Oznaka tempa u izvorniku: „Allegretto”. Snimka je izrađena u tempu od 100 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

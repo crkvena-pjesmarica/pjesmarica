@@ -1,0 +1,58 @@
+{
+  "naslov": "Istom poče ja najbolje spavati",
+  "pocetniStih": "Istom poče ja najbolje spavati, sanjati čudnovate sne",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Sveta Cecilija",
+    "svezak": "br. 6",
+    "mjesto": "Zagreb",
+    "godina": 1931,
+    "stranice": "204",
+    "skenovi": [
+      {
+        "oznaka": "str. 204",
+        "poveznica": "https://archive.org/download/sveta_cecilija_br_1922_1939/sveta_cecilija_br_6_1931_text.pdf#page=18"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Božićna pastirska pjesma Bunjevaca u Bačkoj, „jedna od najviše omiljelih”. Autor nije naveden."
+    },
+    {
+      "uloga": "Članak",
+      "podatak": "Bela Tumbas, „Božićne popijevke kod Bunjevaca”, Sveta Cecilija, br. 6 (1931.), str. 202–204. Pjesma je „proširena i po čitavoj Slavoniji”; tekst je i u molitveniku Lajče Budanovića „Velika slava Božja” (str. 469)."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Jaićevi Napivi (1850.), str. 44, Pisma XII, donose srodnu pjesmu s drukčijim napjevom i tekstom („sanjati mlogočudne sne … u srid šume zelene”). Vinac (1852.), str. 58–59, donosi njezine kitice. Tumbas navodi i Kindlein-Kolanderovu inačicu u Pjevniku (str. 181), s „nešto promijenjenim napjevom i s drugim kiticama”."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Sveta Cecilija 1931/6, str. 204 (pod notama)",
+      "tekst": [
+        "Istom poče ja najbolje spavati,",
+        "sanjati čudnovate sne",
+        "na travici ležeći",
+        "u srid ravne poljane;",
+        "al opazi ja trčećeg,",
+        "ovo meni govorećeg:",
+        "ustani i sjajnih zvijezda svjetlost motri,",
+        "čudo je novo!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Otisnuta je samo jedna kitica. Jaićeva inačica (Vinac 1852.) ima više kitica, ali drugog oblika i na drugi napjev, pa ovdje nisu dodane; ta se inačica može obraditi zasebno.",
+    "Na „spa-”, „sa-” i „le-” pjevaju se dvije osminke c – h (h s razrješilicom).",
+    "„sne” je polovinka b; završni „vo” polovinka f.",
+    "Srednji dio izvornik bilježi znakom ponavljanja s dva retka teksta („al opazi ja trčećeg, / ovo meni govorećeg”). Ovdje je ponavljanje ispisano i tako odsvirano.",
+    "Na „o-” (u „opazi”) i „vo-” (u „ovo”) pjevaju se dvije šesnaestinke h – d, a na „tr-” i „vo-” (u „govorećeg”) a – h.",
+    "„zvijezda” se pjeva tako da je „ije” jedan slog. Pravopis je prema članku („srid”, „trčećeg”).",
+    "Članak ne navodi tempo. Snimka je izrađena u tempu od 72 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

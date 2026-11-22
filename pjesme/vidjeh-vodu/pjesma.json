@@ -1,0 +1,61 @@
+{
+  "naslov": "Vidjeh vodu",
+  "pocetniStih": "Vidjeh vodu gdje izlazi iz hrama",
+  "teme": [
+    "Uskrs",
+    "misne"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "35–36",
+    "skenovi": [
+      {
+        "oznaka": "str. 35",
+        "poveznica": "https://archive.org/details/KantualA4/page/n59/mode/1up"
+      },
+      {
+        "oznaka": "str. 36",
+        "poveznica": "https://archive.org/details/KantualA4/page/n60/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Gregorijanska antifona „Vidi aquam” (Ant. VIII) s hrvatskim tekstom; pjeva se umjesto „Poškropi me” u vazmeno vrijeme, „Od Uskrsa do Duhova uključivo” (Kantual, str. 35)."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "O. Anselmo Canjuga (Kantual, str. 35). Četveroglasni stavak za orgulje ovdje nije preuzet."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Hrvatski tekst ima drukčiji broj slogova od latinske antifone „Vidi aquam”."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 35–36, pod notama",
+      "tekst": [
+        "Vidjeh vodu gdje izlazi iz hrama s desne strane, aleluja:",
+        "i spasiše se svi do kojih dođe ova voda,",
+        "i reći će, aleluja, aleluja.",
+        "Ps. 117: Hvalite Gospodina, jer je dobar:",
+        "jer je dovijeka milosrđe njegovo.",
+        "Slava Ocu i Sinu i Duhu Svetomu.",
+        "Kako bijaše na početku, tako i sada i vazda",
+        "i u vijeke vjekova. Amen.",
+        "(Ponovi se antifona do psalma.)"
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je prepisan iz Kantuala (1934.), slobodnog ritma i bez mjere; prepisan je gornji glas Canjugina stavka. Predznak ima dvije snizilice (b i es), pa su svi „e” i „h” u napjevu es i b; napjev završava na f.",
+    "„Vidjeh vodu” pjeva svećenik, nastavak zbor; stih psalma i „Slava Ocu” pjeva pjevač, a drugu polovicu zbor. Nakon „Slava Ocu” ponavlja se antifona do psalma.",
+    "Visine su očitane na trostruko uvećanom skenu uz crte crtovlja. Raspodjela slogova slijedi lukove i grede iz izvora te položaj teksta; duge melizme („hra-ma”, „do-đe”, „le-” u zadnjoj „aleluji”) slijede hrvatski tekst kako je otisnut. Na dva mjesta iznad nota stoji znak ukrasa (u retku „spa-si-še” i u zadnjoj „aleluji”); nije prepisan.",
+    "Mali misal (2020.) ima novi prijevod: „Vidjeh vodu gdje izlazi iz hrama s desne strane, aleluja; i svi do kojih stiže ova voda bijahu spašeni i reći će: aleluja, aleluja.” Ovdje je tekst iz Kantuala.",
+    "Snimka je izrađena u tempu od 160 osminki u minuti; izvor nema oznake tempa."
+  ]
+}

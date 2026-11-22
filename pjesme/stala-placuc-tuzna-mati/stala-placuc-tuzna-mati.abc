@@ -1,0 +1,662 @@
+%abc-2.1
+%
+% Stala plačuć tužna Mati (Stabat Mater) – pjevačka melodija i dvadeset kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 272–275 („Stabat Mater.
+% Sekvenca.”, „Harm. Franjo Dugan.”). Prepisan je gornji glas četveroglasnog stavka.
+% Kantual uz latinski tekst tiska hrvatski prijevod; svaki par kitica (1–2, 3–4 …)
+% ima svoj napjev, zapisan sa znakom ponavljanja. Ovdje je napjev svakoga para
+% zapisan jedanput, a „w: *” znači da kitica taj glazbeni redak ne pjeva.
+% Mjera u izvoru nije ispisana (M:none); svaki redak je jedan stih.
+% Nevidljiva crta [|] iza 4. sloga (cezura stiha) nije u izvoru; na njoj se stih
+% lomi na uskom zaslonu mobitela.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Tempo u izvoru nije naveden; Q: je izbor za učenje.
+%
+X:1
+T:Stala plačuć tužna Mati
+M:none
+L:1/8
+Q:1/8=168
+K:F
+% --- 1. i 2. kitica (Kantual str. 272)
+G F G (GA) [|] c B A G2 |
+w: Sta-la pla-čuć_ tu-žna Ma-ti,
+w: Du-šom nje-nom_ raz-bo-lje-nom,
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+B A G (GF) [|] G A G F2 |
+w: gle-da-la je,_ ka-ko pa-ti
+w: ras-tu-že-nom,_ ra-ža-lje-nom
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+A B A G [|] F G G2 |]
+w: Sin joj na križ uz-di-gnut.
+w: pro-la-zi-o mač je ljut.
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+% --- 3. i 4. kitica (Kantual str. 273)
+d B d (dc) [|] A B A G2 |
+w: *
+w: *
+w: O ko-li-ko_ u-cvi-lje-na
+w: Bol bo-lo-va_ sve to lju-ći
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+A B c (BA) [|] B A c d2 |
+w: *
+w: *
+w: bje-še o-na_ uz-vi-še-na
+w: bla-ga Ma-ti_ gle-da-ju-ći
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+d c B A [|] G F G2 |]
+w: *
+w: *
+w: Maj-ka Si-na je-di-nog.
+w: mu-ke slav-nog Če-da svog.
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+% --- 5. i 6. kitica (Kantual str. 273)
+G B c (BA) [|] G F G A2 |
+w: *
+w: *
+w: *
+w: *
+w: Ko-ji čo-vjek_ ne bi pla-ko
+w: Tko pro-tu-žit_ ne će s~Či-stom,
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+B A G (GF) [|] G F _E D2 |
+w: *
+w: *
+w: *
+w: *
+w: Maj-ku Bo-žju_ vi-deć ta-ko
+w: ka-da vi-di_ gdje za Kri-stom
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+G F A B [|] A G G2 |]
+w: *
+w: *
+w: *
+w: *
+w: u tje-sko-bi to-li-koj?
+w: raz-di-re se sr-ce njoj?
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+% --- 7. i 8. kitica (Kantual str. 273)
+G F D (GF) [|] A B A G2 |
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: Za-rad grje-ha_ svo-ga pu-ka
+w: Gle-da svo-ga_ mi-log Si-na
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+B d c (BA) [|] B A G F2 |
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: gle-da Nje-ga_ u-sred mu-ka,
+w: o-stav-lje-na_ sred gor-či-na,
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+A c A B [|] A G G2 |]
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: i gdje bi-čem bi-jen bi.
+w: gdje se s~du-šom po-dije-li.
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+% --- 9. i 10. kitica (Kantual str. 274)
+G G B (BA) [|] G A G F2 |
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: Vre-lo mi-lja,_ slat-ka Ma-ti,
+w: Ne-ka lju-bav_ sr-ca mo-ga
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+A A B (AG) [|] B c d d2 |
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: bol mi gor-ko_ o-sje-ća-ti
+w: go-ri sveđ za_ Kri-sta Bo-ga,
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+B B A G [|] F G G2 |]
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: daj, da s~to-bom pro-cvi-lim.
+w: da Mu u svem o-mi-lim.
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+% --- 11. i 12. kitica (Kantual str. 274)
+d c B (BA) [|] B A G F2 |
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: Ra-ne dra-ge,_ Maj-ko sve-ta,
+w: Ne-ka do-đu_ i na me-ne
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+A B c (BA) [|] c d B A2 |
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: Spa-sa za me_ ra-za-pe-ta
+w: pat-nje za me_ pod-ne-se-ne,
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+B A G A [|] B A G2 |]
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: ti-sni u-sred sr-ca mog.
+w: Si-na tvo-ga ra-nje-nog.
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+% --- 13. i 14. kitica (Kantual str. 274)
+G d d (cB) [|] d c B A2 |
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: Daj mi s~to-bom_ su-ze li-vat,
+w: U tvom dru-štvu_ uz križ sta-ti,
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+B A c (cB) [|] A B A G2 |
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: ras-pe-to-ga_ o-pla-ki-vat,
+w: s~to-bom ja-de_ ja-do-va-ti
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+F G A B [|] A G G2 |]
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: dok na svije-tu bu-dem ja.
+w: že-lja mi je je-di-na.
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+% --- 15. i 16. kitica (Kantual str. 275)
+B (Bc) d (dc) [|] d c B A2 |
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: Kru-no_ dje-va,_ Dje-vo div-na,
+w: Daj mi_ no-sit_ po sve da-ne
+w: *
+w: *
+w: *
+w: *
+B c B (BA) [|] B A G F2 |
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: bu-di me-ni_ mi-lo-sti-vna,
+w: I-su-so-vu_ smrt i ra-ne,
+w: *
+w: *
+w: *
+w: *
+A c A B [|] A G G2 |]
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: daj mi s~to-bom dije-lit plač.
+w: o-sje-ća-ti mu-ka mač.
+w: *
+w: *
+w: *
+w: *
+% --- 17. i 18. kitica (Kantual str. 275)
+G B A (AB) [|] c B A G2 |
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: Ne-ka ra-ne_ iz-ra-ne me,
+w: Ti na su-du_ za me zbo-ri,
+w: *
+w: *
+F B c (cB) [|] A B c d2 |
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: ne-ka sve-ga_ o-po-je me
+w: Dje-vo sve-ta,_ da ne mo-ri
+w: *
+w: *
+B A G F [|] A G G2 |]
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: Si-na tvo-ga križ i krv.
+w: pa-kle-ni me vječ-ni crv.
+w: *
+w: *
+% --- 19. i 20. kitica (Kantual str. 275)
+B G G (GF) [|] G A B A2 |
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: Kad mi do-đu_ smrt-ni ča-si,
+w: Kad mi ze-mlja_ tije-lo pri-mi,
+B d d (dc) [|] d B A G2 |
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: Kri-ste Bo-že,_ nek me spa-si
+w: du-šu on-da_ u-zmi ti mi
+F G A c [|] B A G2 |]
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: maj-ke tvo-je za-go-vor.
+w: u ne-be-ski bla-žen dvor.

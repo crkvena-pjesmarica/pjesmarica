@@ -1,0 +1,115 @@
+{
+  "naslov": "Klanjam Ti se smjerno",
+  "pocetniStih": "Klanjam Ti se smjerno, tajni Bože naš",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "425",
+    "skenovi": [
+      {
+        "oznaka": "str. 425",
+        "poveznica": "https://archive.org/details/KantualA4/page/n449/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Gregorijanski napjev himna „Adoro te devote” sv. Tome Akvinskoga („Adoro Te . . . (Himan.)”, Kantual, str. 425; harm. Franjo Dugan). Prevoditelj hrvatskih kitica nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Srce Isusovo (1932.), br. 83, Anđeosko cvijeće (1938.), br. 155, i Mali misal (2020.), S12, imaju istih sedam kitica.",
+      "poveznica": "https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=255",
+      "oznakaPoveznice": "Srce Isusovo 1932."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Liber Usualis (1961.), str. 1855 („Adoro te devote”, 5. modus, kvadratna notacija), u F-duru, cijeli ton više. Slijed tonova jednak je u sva četiri stiha, i nota uz latinski slog „A-dó-ro”; neume od dviju nota odgovaraju Kantualovim osminkama pod gredom, a točke na kraju polustihova Kantualovim četvrtinkama. „Amen” ondje nije notiran.",
+      "poveznica": "https://archive.org/details/TheLiberUsualis1961/page/n2098/mode/1up",
+      "oznakaPoveznice": "Liber Usualis 1961, str. 1855"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 425 (pod notama)",
+      "tekst": [
+        "Klanjam Ti se smjerno, tajni Bože naš,",
+        "što pod prilikama tim se sakrivaš,",
+        "Srce Ti se moje cijelo predaje,",
+        "jer dok promatra Te, svijest mu prestaje."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 425",
+      "tekst": [
+        "Vid i opip, okus varaju se tu,",
+        "al za čvrstu vjeru dosta je, što čuh;",
+        "Vjerujem u svemu Kristu Bogu svom,",
+        "Istine nad ovom nema Istinom."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 425",
+      "tekst": [
+        "Samo Bog na križu bješe oku skrit,",
+        "ovdje je i čovjek tajnom obavit;",
+        "Vjerujem u oba, oba priznajem,",
+        "s razbojnikom isto skrušen vapijem."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 425",
+      "tekst": [
+        "Rana kao Toma ja Ti ne vidim,",
+        "ipak Bogom svojim priznajem Te s njim;",
+        "Daj da vjera moja uvijek življe sja,",
+        "da se ufam u Te, da Te ljubim ja."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 425",
+      "tekst": [
+        "Uspomeno smrti Spasa premilog,",
+        "Živi Kruše, što si život puka svog:",
+        "Daj, da sveđ od Tebe i moj živi duh,",
+        "dokraj žića budi najslađi mu kruh."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 425",
+      "tekst": [
+        "Pelikane nježni, Spasitelju moj,",
+        "blatna me u Krvi umij presvetoj:",
+        "I kap njena može svijet da spasi cijel,",
+        "da bez ljage bude, posve čist i bijel."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 425",
+      "tekst": [
+        "Isuse, kog sad mi krije veo taj,",
+        "žarku želju, molim, Ti mi uslišaj:",
+        "Daj, da otkrito Ti lice ugledam",
+        "i u slavi Tvojoj blažen uživam.",
+        "Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Napjev je zapisan bez taktova. Kratke okomite crte iz izvora zapisane su kao taktne crte; nevidljiva crta na polovici 2. i 4. stiha služi samo za lom retka na uskom zaslonu.",
+    "Nota u zagradama nad latinskim slogom „ro” (A-dó-ro) u Kantualu pjeva se samo uz latinske riječi; hrvatski stihovi imaju jedan slog manje pa ona ovdje nije zapisana.",
+    "Na peti slog 1. i 2. stiha te na treći i peti slog 3. stiha pjevaju se dvije note pod lukom; u 4. stihu dvije note ima peti slog.",
+    "Pod notama u Kantualu u 3. i 4. stihu 1. kitice stoji „ti” i „te” malim slovom; ovdje je „Ti” i „Te”, kao u ostalim kiticama Kantuala i u Malom misalu.",
+    "U 4. kitici Kantual piše „nè vidim” (naglasak); ovdje „ne vidim”.",
+    "U 6. kitici Kantual i Srce Isusovo (1932.) imaju „umij presvetoj”, Mali misal „peri Presvetoj”. Zadržan je Kantual.",
+    "„cije-lo”, „u-vijek”, „svijet”, „cijel”, „bijel” i „svijest” pjevaju se tako da je „ije” jedan slog; „kri-je” (krije) ima dva sloga.",
+    "„Amen” se pjeva samo nakon 7. kitice.",
+    "Izvor nema oznake tempa. Snimka je izrađena u tempu od 160 osminki u minuti, a za vježbu se može usporiti."
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "naslov": "Zdravo budi, Marijo, prejasna Zornice",
+  "pocetniStih": "Zdravo budi, Marijo, prejasna Zornice",
+  "teme": [
+    "došašće",
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah",
+    "mjesto": "Budim",
+    "godina": 1850,
+    "stranice": "81",
+    "broj": "VII",
+    "skenovi": [
+      {
+        "oznaka": "napjev: Jaić 1850., str. 81",
+        "poveznica": "https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n99/mode/1up"
+      },
+      {
+        "oznaka": "usporedno: Novak, br. 21, str. 20–21",
+        "poveznica": "https://glazba.biskupija-varazdinska.hr/UserDocsImages/file/Pjesmarica_Vilka_Novaka.pdf#page=18"
+      },
+      {
+        "oznaka": "tekst: Anđeosko cvijeće 1938., br. 257",
+        "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n107/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Pisma VII. Adventska u Jaićevim Napivima (1850.), dvoglasno s pratnjom („Zdrava budi Mario prijasna Zornice”). Autor nije naveden."
+    },
+    {
+      "uloga": "Tekst",
+      "podatak": "Anđeosko cvijeće (1938.), br. 257, sa svih pet kitica; ondje se navodi „Novak 20, Mag. 22”. U skenu Crkvene pjesmarice Vilka Novaka (Ured za crkvenu glazbu Varaždinske biskupije, bez naslovne stranice; Klobučar navodi izdanje iz 1909.) pjesma je br. 21, otisnute str. 20–21, i ima prve tri kitice. Jaićev stariji tekst (Vinac 1852., str. 131) bitno je drukčiji i ima više kitica.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n107/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće, str. 200"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "(1) Prijepis A. Klobučara (napjev iz 1850., tekst iz 1909., harmonizacija Klobučar), u A-duru i mjeri 4/4: isti slijed tonova pola stepena niže; ponovljeni drugi dio ispisan je (taktovi 9–14 jednaki taktovima 3–8). (2) Pjevajte Gospodu pjesmu novu (2010.), br. 763 („V. Novak”), u G-duru i 4/4: isti slijed tonova mala terca niže, drugi dio sa znakom ponavljanja. (3) Novak, br. 21 (četveroglasno, A-dur, 4/4): u prva tri retka sopran ima isti slijed tonova kao Jaić, pola stepena niže, s ritmom kao u Klobučara; u zadnjem retku („Za radost puka svog”) sopran ide tercu iznad napjeva i završava na cis². Razlike u ritmu navedene su u napomenama.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2020/03/Zdravo-budi-Marijo-prejasna-Zornice-Napivi-bogoljubnih-cerkvenih-pisamah-1850.-A.-Klobu%C4%8Dar.pdf",
+      "oznakaPoveznice": "Klobučarov prijepis (PDF)"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Anđeosko cvijeće 1938., br. 257; ista kitica u Novakovoj pjesmarici, br. 21 (razlike u napomenama)",
+      "tekst": [
+        "Zdravo budi, Marijo!",
+        "Prejasna zornice,",
+        "istočnog bez grijeha",
+        "začeta Djevice!",
+        "Jer Tebe vječni Bog",
+        "odabra od vijeka",
+        "za radost puka svog."
+      ]
+    },
+    {
+      "izvor": "Anđeosko cvijeće 1938., br. 257; ista kitica u Novakovoj pjesmarici, br. 21 (razlike u napomenama)",
+      "tekst": [
+        "Začeće bezgrešno",
+        "Tvoje mi štujemo,",
+        "buduć da utješno",
+        "od Crkve čujemo:",
+        "da Ti si jedina",
+        "od sveg svijeta ljudi",
+        "začeta nevina."
+      ]
+    },
+    {
+      "izvor": "Anđeosko cvijeće 1938., br. 257; ista kitica u Novakovoj pjesmarici, br. 21 (razlike u napomenama)",
+      "tekst": [
+        "S nebesa je anđeo",
+        "Božji doletio,",
+        "pozdravio Tebe:",
+        "„Zdravo, o Marijo,",
+        "preblažena si Ti;",
+        "vrhu sviju žena",
+        "Gospod Te uzvisi!”"
+      ]
+    },
+    {
+      "izvor": "Anđeosko cvijeće 1938., br. 257 (i Klobučarov prijepis; nema je u Novakovu br. 21)",
+      "tekst": [
+        "Začeti ćeš Sina",
+        "Isusa zvanoga,",
+        "s nebeskih visina",
+        "svem svijetu danoga.",
+        "On će sve spasiti,",
+        "rastjerati tmine,",
+        "ljude prosvijetliti.”"
+      ]
+    },
+    {
+      "izvor": "Anđeosko cvijeće 1938., br. 257 (nema je u Novakovu br. 21 ni u Klobučara)",
+      "tekst": [
+        "Božja milost blaga",
+        "Tebe je opsjala,",
+        "kad si, Majko draga,",
+        "te riječi kazala:",
+        "„Prosta sam Djevica,",
+        "hoću da sam Božja",
+        "vazda službenica!”"
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je prepisan iz Jaića (1850.), u izvornom B-duru i mjeri 2/4; prepisan je gornji glas dvoglasnog zapisa. Jaić drugi dio pjesme („prijasna Zornice …”) bilježi sa znakom ponavljanja i dvama redcima teksta; ovdje je ispisan dvaput, kako ga ispisuje i Klobučar. Mali misal taj dio također označuje znakom ponavljanja.",
+    "Usporedba taktova 9–14 Klobučarova prijepisa (ponovljeni drugi dio) s Jaićem: slijed tonova je isti, pola stepena niže. Razlike su u ritmu, i jednake su kao u prvom prolazu (taktovi 3–8): Jaić na „ja-sna” ima osminku s točkom i osminku (c – a), Klobučar dvije četvrtinke; na „vije-ka” / „grije-ha” Jaić ima dvije polovinke (b, f), Klobučar polovinku i četvrtinku sa stankom; na „za” Jaić ima dvije četvrtinke na istom tonu (g – g), Klobučar i Pjevajte Gospodu jednu polovinku.",
+    "Na kraju prvog retka („Marijo!”) i iza „Zornice” Jaić ima koronu. Iza „Zornice” slijedi kratak prijelaz u osminkama bez teksta (pratnja); nije prepisan.",
+    "Novakov br. 21 (str. 20–21) ima ritam kao Klobučar: „ja-sna” dvije četvrtinke, „za” polovinka, „grije-ha” / „vije-ka” polovinka i četvrtinka sa stankom. Nema korona; iza „Marijo!” i „zornice” stoji četvrtinska stanka. Luk iznad „Ma-ri-” ne mijenja visinu tona, a slogovi su pod zasebnim notama. U posljednjem retku Novakov sopran ide usporedno tercu iznad Jaićeva napjeva. Ovdje je prepisan Jaićev napjev.",
+    "Tekst kitica prema Anđeoskom cvijeću (1938.), koje navodi Novakovu pjesmaricu. U 3. kitici Klobučarov prijepis i Mali misal imaju „preblažena ti si”, Anđeosko cvijeće „Preblažena si Ti”; u 5. kitici Mali misal ima „Ponizna Djevica”, Anđeosko cvijeće „Prosta sam Djevica”. Klobučar ima samo prve četiri kitice i piše „bezgrješno”.",
+    "Novak (br. 21) ima samo prve tri kitice i ove oblike: „Zdrava budi, Marijo!”, „Tvoje svi štujemo”, „Budući da utješno”, „Pozdravio Tebe: Zdravo, o Marijo” i „Preblažena Ti si, vrhu sviju žena”. Na idućoj stranici je drugi Novakov napjev (br. 22, „Zdrava budi, Marijo, prejasna ti zornice”), s drukčijim tekstom i dvije kitice.",
+    "„grijeha”, „vijeka”, „svijeta”, „svijetu”, „riječi” i „prosvijetliti” pjevaju se tako da je „ije” jedan slog.",
+    "Jaić ne navodi tempo. Snimka je izrađena u tempu od 84 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

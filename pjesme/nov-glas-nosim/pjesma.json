@@ -1,0 +1,109 @@
+{
+  "naslov": "Nov glas nosim",
+  "pocetniStih": "Nov glas nosim vami, pastiri",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah",
+    "mjesto": "Budim",
+    "godina": 1850,
+    "stranice": "42",
+    "broj": "V",
+    "skenovi": [
+      {
+        "oznaka": "str. 42",
+        "poveznica": "https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n60/mode/1up"
+      },
+      {
+        "oznaka": "kitice: Vinac 1852., str. 51–52",
+        "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n76/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Pisma V. Božićna u Jaićevim Napivima (1850.), dvoglasno s pratnjom orgulja. Autor nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Vinac bogoljubnih pisamah (1852.), str. 51–52, Pisma V, ima pet kitica.",
+      "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n77/mode/1up",
+      "oznakaPoveznice": "Vinac 1852., str. 52"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Jaić 1850., str. 42 (pod notama); Vinac 1852., str. 51–52",
+      "tekst": [
+        "Nov glas nosim vami, pastiri,",
+        "stojte, prosim, stalni u viri;",
+        "noćas se je zgodilo, nebo se otvorilo.",
+        "A! a! a! za Boga, a! a! a! dragoga!",
+        "Što će biti od toga, mog' viđenja mlogoga?",
+        "A! a! a! od toga, a! a! a! svitloga,",
+        "što će bit' od nebesah, vide mi se čudesa!"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 52",
+      "tekst": [
+        "U Betlemu hodte motriti",
+        "i golemu svitlost viditi,",
+        "poklonte se Divici, ka rodi u štalici.",
+        "E! e! e! Ditešce, e! e! e! Sunašce,",
+        "dal pričudne Divice, jer rodi brez krivice.",
+        "E! e! e! jaslice, e! e! e! slamice,",
+        "i još dvi živinice griju Sina Divice."
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 52",
+      "tekst": [
+        "Navistitelj Anđeo navisti,",
+        "da Spasitelj rodi se isti",
+        "po pričistoj Divici, i leži na slamici.",
+        "I! i! i! na slami, i! i! i! drag nami,",
+        "lipši jest od svih ljudih, jaga darom ponudi!",
+        "I! i! i! dojiti, i! i! i! poviti",
+        "po pričistoj Divici mil Sinak u štalici."
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 52",
+      "tekst": [
+        "Sin Marije Isus nazva se,",
+        "naše grihe sve primi na se,",
+        "on hoti se roditi, nas s' Bogom sjediniti.",
+        "O! o! o! pridrago, o! o! o! svim blago,",
+        "Bog se je ponizio, čovik pak uzvisio,",
+        "O! o! o! priželjno, o! o! o! temeljno,",
+        "sviju ljudih veselje, sad pristante, sve želje."
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 52",
+      "tekst": [
+        "Rad nas kada jest se rodio",
+        "i nas sada već pohodio,",
+        "dajmo mu slava diku u našemu svem viku.",
+        "U! u! u! činjenju, u! u! u! mišlenju!",
+        "Da mi Otkupitelju damo i Spasitelju,",
+        "U! u! u! molenju, u! u! u! hotenju,",
+        "dademo i potpunu, dobijemo svi krunu."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji glas Jaićeva dvoglasnog zapisa; drugi glas, pratnja, orguljski uvod („Cadenzen”) i međuigre (male note) nisu prepisani.",
+    "Jaić bilježi prvi dio s ponavljanjem (1. i 2. stih), a dio od „A! a! a!” do kraja također s ponavljanjem (s drugim riječima). Ovdje su ponavljanja ispisana i tako odsvirana.",
+    "Prvi stih silazi ljestvicom (a – gis – fis – e – d – cis) do malog cis na „sim”; nakon stanke, u kojoj orgulje sviraju kratak prijelaz, napjev nastavlja oktavu više na „va-mi”. Tako je otisnuto.",
+    "Na „od to-ga” (7. stih) je dis (povisilica u izvorniku).",
+    "Na kraju 6. stiha („dra-go-ga!”) Jaić ima četvrtinku i orguljski prijelaz, a na kraju 4. stiha („za Bo-ga!”) polovinku.",
+    "Kitice su prepisane iz Vinca (1852.) u suvremeni pravopis, uz zadržane ikavske i starije oblike („pastiri”, „viri”, „svitloga”, „mlogoga”, „brez”, „dvi”, „ljudih”, „hoti se”, „pristante”). Vinac piše „Bethlemu”, „Angjeo”, „Marie”, „Sviu”, „Odkupitelju”, „podpunu” i „dobiemo”; ovdje je „Betlemu”, „Anđeo”, „Marije”, „sviju”, „Otkupitelju”, „potpunu” i „dobijemo”.",
+    "„Anđeo” u 3. kitici pjeva se kao dva sloga (An-đeo).",
+    "U 1. kitici Jaić pod notama ima „vi-dje-nja”, Vinac „vidjenja” (= viđenja).",
+    "Usklici „A! a! a!”, „E! e! e!” itd. mijenjaju samoglasnik od kitice do kitice, kako je u Vincu."
+  ]
+}

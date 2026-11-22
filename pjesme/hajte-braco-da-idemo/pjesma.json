@@ -1,0 +1,98 @@
+{
+  "naslov": "Hajte braćo da idemo",
+  "pocetniStih": "Hajte braćo da idemo, da darove ponesemo",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Sveta Cecilija",
+    "svezak": "br. 6",
+    "mjesto": "Zagreb",
+    "godina": 1931,
+    "stranice": "203",
+    "skenovi": [
+      {
+        "oznaka": "str. 203",
+        "poveznica": "https://archive.org/download/sveta_cecilija_br_1922_1939/sveta_cecilija_br_6_1931_text.pdf#page=17"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Bunjevačka božićna pjesma iz Bačke. Autor nije naveden."
+    },
+    {
+      "uloga": "Članak",
+      "podatak": "Bela Tumbas, „Božićne popijevke kod Bunjevaca”, Sveta Cecilija, br. 6 (1931.), str. 202–204. Pjesmu navodi među pjesmama božićnoga kućnog običaja, uz „Ustante pastiri!”."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Prema bilješci uz članak, pjesma je s manjim izmjenama tiskana i u molitveniku Lajče Budanovića „Velika slava Božja u molitvama i pismama”, str. 467."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Sveta Cecilija 1931/6, str. 203 (pod notama)",
+      "tekst": [
+        "Hajte braćo da idemo, da darove ponesemo,",
+        "Malenomu Kraljiću, našem dragom Božiću."
+      ]
+    },
+    {
+      "izvor": "Sveta Cecilija 1931/6, str. 203",
+      "tekst": [
+        "Što ćeš ponet, brato Mato, što li dati, sestro Kato?",
+        "Na put nama u torbu jednu kokoš na čorbu."
+      ]
+    },
+    {
+      "izvor": "Sveta Cecilija 1931/6, str. 203",
+      "tekst": [
+        "Ja ću uzet frišak sirac i kajmaka puni lonac,",
+        "I još dva tri plećeta i čuturu šerbeta."
+      ]
+    },
+    {
+      "izvor": "Sveta Cecilija 1931/6, str. 203",
+      "tekst": [
+        "Svaki štogod nek govori, Kralja novog razgovori,",
+        "Jer je ovo Ditešce pravo Božje janješce."
+      ]
+    },
+    {
+      "izvor": "Sveta Cecilija 1931/6, str. 203",
+      "tekst": [
+        "Pivaj, Mišo, ti pismice, gudeć milo u guslice,",
+        "Lipo tiho pogudi, neka čuju svi ljudi!"
+      ]
+    },
+    {
+      "izvor": "Sveta Cecilija 1931/6, str. 203",
+      "tekst": [
+        "Andro, uzmi tvoje gajde, tere brzo s nama hajde,",
+        "I posviraj veselo, neka igra sve selo!"
+      ]
+    },
+    {
+      "izvor": "Sveta Cecilija 1931/6, str. 203",
+      "tekst": [
+        "Mato, uzmi tamburice i zategni nove žice,",
+        "Da s' ne budu kidati, kad počnemo igrati."
+      ]
+    },
+    {
+      "izvor": "Sveta Cecilija 1931/6, str. 203",
+      "tekst": [
+        "Sada glasno popivajmo, tere Bogu hvalu dajmo,",
+        "Na tolikoj ljubavi, jer nas od zla izbavi!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Bilješka uz članak kaže: „Napjev te pjesme vrlo je običan i nije naš.” Zapis je ovdje prenesen kako je otisnut.",
+    "Kitice su u članku otisnute u dva stupca; ovdje su poredane najprije lijevi pa desni stupac, tako da je pjesma „Sada glasno popivajmo” posljednja.",
+    "Sačuvani su bunjevački ikavski i stariji oblici („Ditešce”, „pivaj”, „pismice”, „lipo”, „plećeta”, „šerbeta”, „s' ne budu”).",
+    "Članak ne navodi tempo. Snimka je izrađena u tempu od 104 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

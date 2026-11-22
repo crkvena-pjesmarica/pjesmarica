@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Čuj nas, Majko – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Čuj nas, Majko – note i zvuk za učenje pjevanja (Pjevajte Gospodu pjesmu novu, Zagreb 2010., str. 689, br. 773).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Čuj nas, Majko</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/cuj-nas-majko.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Pjevajte Gospodu pjesmu novu</cite>, Zagreb 2010., str. 689, br. 773 (sken: <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=689">str. 689</a>)</dd>
+          <dt>1. kitica</dt><dd>Kruh nebeski 1961., str. 434 (= Mali misal)</dd>
+          <dt>2. kitica</dt><dd>Kruh nebeski 1961., str. 434–435</dd>
+          <dt>3. kitica</dt><dd>Kruh nebeski 1961., str. 435</dd>
+          <dt>Riječi i napjev</dt><dd>U Pjevajte Gospodu i Kruhu nebeskom autor nije naveden. Prema Hrvatskoj katoličkoj mreži autor riječi i napjeva je Mihovil Čurković (1852.–1936.). <a href="https://hkm.hr/glazba/saznajte-vise-o-autoru-omiljene-pucke-pjesme-cuj-nas-majko-nado-nasa/">HKM</a></dd>
+          <dt>Harmonizacija</dt><dd>Anđelko Klobučar („Harm: A. Klobučar”). Stavak ovdje nije preuzet.</dd>
+          <dt>Riječi (izvor kitica)</dt><dd>Kruh nebeski, Zagreb 1961., str. 434–435 (Pjesme Bl. Dj. Mariji, III.), tri kitice s pripjevom. <a href="https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=223">Kruh nebeski 1961.</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas stavka iz Pjevajte Gospodu (2010.). To je zasad jedini dostupni notni zapis.</li>
+          <li>U izvoru se 1. i 2. stih pjevaju na isti napjev, a razlikuju se samo završeci (volte); isto vrijedi za dva stiha pripjeva. Ovdje su oba prolaza ispisana redom.</li>
+          <li>Kitice su prema Kruhu nebeskom (1961.), gdje su tri kao u Malom misalu. Pjevajte Gospodu dodaje kiticu „Iz nebeskih sjajnih dvora” koja u starijim izvorima nije pronađena, pa nije uvrštena.</li>
+          <li>Razlike u tekstu: Mali misal „Svak Ti srce”, „koj Te hoće”, „Majko zlata”, „kad nam je s tog svijeta poć” (Kruh nebeski: „Svak&#39; ti srca”, „tko te hoće”, „Majko slatka”, „kad nam s tog je svijeta poć”). Mali misal uz pripjev ima oznaku „2x”; ovdje se pripjev pjeva jednom, kao u Pjevajte Gospodu.</li>
+          <li>Tempo u izvoru nije naveden; snimka je izrađena u tempu od 100 četvrtinki u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="cuj-nas-majko.abc">cuj-nas-majko.abc</a>. Snimka: <a href="zvuk/cuj-nas-majko.mp3">cuj-nas-majko.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+%abc-2.1
+%
+% O Isuse izranjeni – napjev Franje pl. Lučića, pjevačka melodija i osam kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 279–280, br. 4
+% („O Isuse izranjeni.”, „Franjo pl. Lučić.”). Prepisan je gornji glas
+% četveroglasnog stavka. Pod notama je 1. kitica; kitice 2–8 otisnute su
+% ispod nota. Treći stih kitice pjeva se dvaput (drugi put s drukčijim
+% završetkom), kako je u izvoru zapisano notama.
+% Kantual na str. 281–282 (br. 6) ima i drugi napjev (O. Anselmo Canjuga).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Tempo u izvoru nije naveden; Q: je izbor za učenje.
+%
+X:4
+T:O Isuse izranjeni
+M:C|
+L:1/4
+Q:1/2=60
+K:Cm
+% --- 1. stih
+G2 c2 | B2 G2 | B2 A2 | G2 F2 |
+w: O I-su-se iz-ra-nje-ni,
+w: Od lju-ba-vi pre-ve-li-ke
+w: Pu-stit ni-gda Te-be ne ću,
+w: Lju-ba-vlju ću lju-bav vra-ćat,
+w: Daj da ra-do sva-gda sno-sim
+w: Daj da svo-je sve kri-vi-ne,
+w: Da ži-vo-ta i-mam tri-sta,
+w: Ka-da ku-cnu za-dnji ča-si,
+% --- 2. stih
+G2 F2 | B2 A2 | G2 A2 | F2 E2 |
+w: dr-vu kri-ža pri-bi-je-ni,
+w: za sve lju-de nas gre-šni-ke
+w: nit svog sr-ca vrije-đat sre-ću,
+w: za sve bo-li vijek ću pla-ćat
+w: križ i mu-ke, pa Te pro-sim,
+w: pri-je neg' mi ži-vot mi-ne,
+w: rad bi da-o sve za Kri-sta,
+w: Ti me, do-bri Kri-ste, spa-si,
+% --- 3. stih
+G2 E2 | C2 (CD) | E2 (EF) | F3 z |
+w: du-šu si is-_pu-sti-_o,
+w: Ah, da Te ne_ lju-bim_ ja?
+w: Ni-kad vi-še_ grije-si-_ma!
+w: Sla-tkom Te-bi_ u-tje-_hom.
+w: Daj mi za to_ mi-lo-_sti.
+w: Od sveg sr-ca_ o-ka-_jem.
+w: Sa-mo o-vo_ va-pi-_jem:
+w: Ne-moj me o-_su-di-_ti!
+% --- 3. stih ponovljen, sa završetkom
+G2 E2 | C2 (CD) | E2 D2 | C3 z |]
+w: du-šu si is-_pu-sti-o,
+w: Ah, da Te ne_ lju-bim ja?
+w: Ni-kad vi-še_ grije-si-ma!
+w: Sla-tkom Te-bi_ u-tje-hom.
+w: Daj mi za to_ mi-lo-sti.
+w: Od sveg sr-ca_ o-ka-jem.
+w: Sa-mo o-vo_ va-pi-jem:
+w: Ne-moj me o-_su-di-ti!

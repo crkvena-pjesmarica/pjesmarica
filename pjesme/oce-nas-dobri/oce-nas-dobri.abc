@@ -1,0 +1,37 @@
+%abc-2.1
+%
+% Oče naš dobri – napjev i tri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 113, br. 2
+% („Oče naš dobri …”, „(Cithara octochorda g. 1701.)”, „Harm. Franjo Dugan.”,
+% „Andante”). Prepisan je gornji glas četveroglasnog stavka.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Andante”).
+%
+X:1
+T:Oče naš dobri
+M:C
+L:1/4
+Q:1/4=84
+K:F
+% --- 1. stih
+F2 E F | G2 G2 | G A B A | G2 F2 |
+w: O-če naš do-bri, u Te vje-ru-je-mo,
+w: Mi Tvo-ji slu-ge stvo-re-ni od Te-be,
+w: Od svi-ju za-la Ti nas, Bo-že, bra-ni,
+% --- 2. stih
+c2 B c | d2 c2 | G A B A | G2 F2 |
+w: koj' si na ne-bu ka-o i na zem-lji:
+w: po Tvom smo Si-nu spa-se-ni od pa-kla,
+w: vo-di nas sta-zom kre-po-snog ži-vo-ta,
+% --- 3. stih
+G2 G B | A2 F2 | A B c B | A2 G2 |
+w: je-dan u Boš-tvu, a troj si u Troj-stvu,
+w: od Sve-tog Du-ha kr-stom po-sve-će-ni
+w: k~ne-be-skoj sla-vi daj nam do-ći svi-ma
+% --- 4. stih
+c2 B A | G2 F2 |]
+w: sav na svem svije-tu.
+w: za dje-cu Tvo-ju.
+w: ži-vje-ti s~To-bom!

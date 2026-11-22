@@ -1,0 +1,94 @@
+{
+  "naslov": "O Isuse, ja spoznajem",
+  "pocetniStih": "O Isuse, ja spoznajem, da sam Tebi zgriješio",
+  "teme": [
+    "korizma"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "280–281",
+    "broj": 5,
+    "skenovi": [
+      {
+        "oznaka": "str. 280",
+        "poveznica": "https://archive.org/details/KantualA4/page/n304/mode/1up"
+      },
+      {
+        "oznaka": "str. 281",
+        "poveznica": "https://archive.org/details/KantualA4/page/n305/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Uz naslov u Kantualu stoji „(Cithara octochorda g. 1757.)” (str. 280). Autor nije naveden."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”, str. 280). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 455, str. 390 („Cithara octochorda, harm. A. Klobučar”). Isti tonalitet (F-dur) i isti slijed tonova i ritam u sva četiri stiha, uključujući ponavljanje zadnjeg stiha s dvjema voltama; ondje je zapisan u 4/2, s orguljskim uvodom.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=390",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 390"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 280–281 (pod notama)",
+      "tekst": [
+        "O Isuse, ja spoznajem,",
+        "Da sam Tebi zgriješio,",
+        "Teškim grijehom, jadnik, Tvoju",
+        "Ljubav sam izgubio!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 281",
+      "tekst": [
+        "S Judom sam i Kajfom Tebi",
+        "Svjedočio, sudio,",
+        "Te s Herodom i Pilatom",
+        "Tebi smrt dosudio."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 281",
+      "tekst": [
+        "Izdjelao križ sam Tebi,",
+        "Oštru krunu spleo Ti,",
+        "Bičem sam te bičevao,",
+        "Drznuh Te se probosti."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 281",
+      "tekst": [
+        "Ja sam uzrok Tvojoj smrti,",
+        "Da se lila sveta krv,",
+        "Dionik sam raspinjanja,",
+        "O ja jadni zemski crv!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 281",
+      "tekst": [
+        "O Isuse, ja se kajem;",
+        "Griješnom meni milost daj,",
+        "Da Ti služim sve do smrti",
+        "I da stečem vječni raj!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Pod notama je 1. kitica; kitice 2–5 otisnute su ispod nota. Zadnji stih ponavlja se u svakoj kitici (1. i 2. volta), kao u izvoru i u Malom misalu.",
+    "Mali misal (2020., K11) donosi istih pet kitica; razlike su pravopisne (npr. „grešnom”, „O, ja jadni”). Ovdje je zadržan tekst Kantuala.",
+    "Dvoglas „ije” pjeva se kao jedan slog (zgrije-ši-o, grije-hom, Grije-šnom).",
+    "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 60 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

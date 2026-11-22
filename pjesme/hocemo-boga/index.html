@@ -1,0 +1,71 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hoćemo Boga – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Hoćemo Boga – note i zvuk za učenje pjevanja (Subotička Danica, Hoćemo Boga! (Međunarodna katolička himna), Subotica 1926., str. 31).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Hoćemo Boga</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/hocemo-boga.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Subotička Danica, Hoćemo Boga! (Međunarodna katolička himna)</cite>, Subotica 1926., str. 31 (sken: <a href="https://zkvh.org.rs/storage/app/media/digital/periodika/danica/danica_1926.pdf#page=33">Danica 1926., str. 31, devet kitica i pripjev</a>, <a href="https://www.scribd.com/document/516203692/Ho%C4%87emo-Boga-2">Hoćemo Boga, hrvatski notni zapis</a>, <a href="https://gallica.bnf.fr/ark:/12148/bpt6k8586591/f2.item">Moreau, autorsko izdanje, Tours 1885., str. 2</a>, <a href="https://stin.hr/wp-content/uploads/2021/06/CD-34-5.ogg">Lanišće, 1957., snimka 34/5 u fonoteci Staroslavenskog instituta</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Subotička Danica, 1926., str. 31</dd>
+          <dt>Napjev</dt><dd>François-Xavier Moreau, Nous voulons Dieu, za hodočašće u Lourdes 1882. Hrvatski notni list izrijekom navodi francuski predložak.</dd>
+          <dt>Hrvatski prepjev</dt><dd>Branko Storov, na poticaj Ivana Merza. <a href="https://www.glas-koncila.hr/mercev-studijski-kolega-31-svibnja-1899-roden-hrvatski-knjizevnik-branko-storov/">Glas Koncila o hrvatskom prepjevu</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Hrvatski tekst svih devet kitica i pripjeva otisnut je 1926. pod podnaslovom „Međunarodna katolička himna”. Mali misal iz 2020. odabire prvu, drugu, treću i šestu kiticu.</li>
+          <li>Za izvedbu je uzeta melodija Moreauova četvrtog izdanja iz 1885., prenesena iz G-dura u F-dur i podložena hrvatskim slogovima uz usporedbu s hrvatskim notnim listom. U završnom je akordu odabrana niža tonika. Podjela duljih nota prilagođena je broju slogova pojedine kitice. Tempo je urednički.</li>
+          <li>Staroslavenski institut čuva i zasebnu istarsku izvedbu „Djevice dobra (Hoćemo Boga)”, koju je Vinko Žganec snimio u Lanišću 10. i 11. studenoga 1957.</li>
+          <li>Zapis u obliku ABC: <a href="hocemo-boga.abc">hocemo-boga.abc</a>. Snimka: <a href="zvuk/hocemo-boga.mp3">hocemo-boga.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

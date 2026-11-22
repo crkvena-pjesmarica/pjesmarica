@@ -1,0 +1,84 @@
+{
+  "naslov": "S rajskih visina",
+  "pocetniStih": "S rajskih visina evo Te k nama",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "122–123",
+    "broj": "2",
+    "skenovi": [
+      {
+        "oznaka": "str. 122",
+        "poveznica": "https://archive.org/details/KantualA4/page/n146/mode/1up"
+      },
+      {
+        "oznaka": "str. 123",
+        "poveznica": "https://archive.org/details/KantualA4/page/n147/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Zlatko Špoljar (Kantual, str. 122). Autor riječi nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Iste tri kitice s pripjevom imaju Srce Isusovo – spasenje naše (1932.), br. 101, Anđeosko cvijeće (1938.), br. 21 i Mali misal (2020.), R8.",
+      "poveznica": "https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=258",
+      "oznakaPoveznice": "Srce Isusovo 1932."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Virgini Matri (1921.), str. 20, br. 9 („S rajskih visina”, Zlatko Špoljar – Franjo Dugan), u G-duru, za veliku sekundu više. Slijed tonova jednak je u kitici i pripjevu, uključujući cis2 (ondje dis2) u pripjevu („Te-bi”); na kraju 2. i 4. stiha ondje je polovinka s točkom i stanka umjesto cijele note. Pjevajte Gospodu pjesmu novu (2010.) ovu pjesmu nema.",
+      "poveznica": "https://archive.org/details/virgini_matri_crkvena_pjesmarica_za_dvo_i_troglasni_zenski_zbor_uz_pratnju_orgulja_1921/page/n15/mode/1up",
+      "oznakaPoveznice": "Virgini Matri, str. 20"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 122–123 (pod notama)",
+      "tekst": [
+        "S rajskih visina evo Te k nama,",
+        "cijeli Te narod pozdravlja Tvoj!",
+        "Radost, veselje neka Ti reče",
+        "pjesme sad naše zanosni poj!",
+        "Pripjev: Hosana Tebi, Isuse Kriste,",
+        "u slici svete Hostije!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 123",
+      "tekst": [
+        "Koje li čudo pred nama biva!",
+        "Isus gle rajski ostavlja kras:",
+        "ljubav na zemlju k nama ga vodi,",
+        "ljubav i skrb za vječni naš spas.",
+        "Hosana Tebi …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 123",
+      "tekst": [
+        "Nekad na križu za nas se dade,",
+        "ljude za griješne sveti naš Bog.",
+        "Sad na oltaru žrtvuje žrtvu,",
+        "Krvi i Tijela svetoga svog.",
+        "Hosana Tebi …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Pripjev se pjeva jedanput, kao u Kantualu; Mali misal uz pripjev ima „2x”.",
+    "Kantual pod notama piše „Hosana”, a ispod 2. i 3. kitice „Hosanna”; ovdje je „Hosana” (= Mali misal).",
+    "Virgini Matri 1921. ima nekoliko razlika u tekstu (2. kitica „pred nama puca”, „k nam ga dovede”; 3. kitica „presvetog svog”); ovdje je tekst Kantuala.",
+    "U predlogu „S” (S rajskih) i „k” (k nama) pjevaju se zajedno sa sljedećim slogom.",
+    "Riječi „griješne” i „Tijela” pjevaju se dvosložno (grije-šne, Tije-la).",
+    "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 100 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

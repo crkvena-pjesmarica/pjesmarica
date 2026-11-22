@@ -1,0 +1,77 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Veseli se, o Mario – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Veseli se, o Mario – note i zvuk za učenje pjevanja (Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah, Budim 1850., str. 71, br. II).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Veseli se, o Mario</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/veseli-se-o-mario.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah</cite>, Budim 1850., str. 71, br. II (sken: <a href="https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n89/mode/1up">str. 71</a>, <a href="https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n122/mode/1up">kitice: Vinac 1852., str. 97–98</a>)</dd>
+          <dt>1. kitica</dt><dd>Jaić 1850., str. 71 (pod notama); Vinac 1852., str. 97</dd>
+          <dt>Kitice 2–10</dt><dd>Vinac bogoljubnih pisamah, 1852., str. 97</dd>
+          <dt>Kitice 11–13</dt><dd>Vinac bogoljubnih pisamah, 1852., str. 98</dd>
+          <dt>Riječi i napjev</dt><dd>Pisma II. Uskrsnja u Jaićevim Napivima (1850.), dvoglasno s pratnjom orgulja. Autor nije naveden. Jaić bilježi da se na isti napjev može pjevati i III. uskrsna pjesma („Opet Sunce svitlost steče”).</dd>
+          <dt>Kitice</dt><dd>Vinac bogoljubnih pisamah (1852.), str. 97–98, Pisma II, ima trinaest dvostiha; uz rub stoji „Alleluja”. <a href="https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n123/mode/1up">Vinac 1852., str. 98</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji glas Jaićeva dvoglasnog zapisa; drugi glas i pratnja nisu prepisani. Pjesma je u C-duru, u mjeri 3/8, s predtaktom od jedne osminke.</li>
+          <li>Svaki se poluredak kitice pjeva na svoj dio napjeva, a iza svakoga dvaput „Alleluja”, kako je otisnuto pod notama 1. kitice. Vinac to označuje riječju „Alleluja” uz rub svih kitica.</li>
+          <li>Jaić pod notama ima „Ve-se-li-se oh Ma-ri-o”; Vinac „Veselise o Mario!”. Oblik imena „Mario” je zadržan, kako traži popis pjesama.</li>
+          <li>Kitice su prepisane iz Vinca (1852.) u suvremeni pravopis, uz zadržane ikavske i starije oblike („mlikom”, „odoila”, „doisto”, „usto”, „pridobi”, „vični”, „unići”, „dojdemo”, „grihe”, „falu”, „mlogu”). Vinac piše „kogasi”, „tvoi”, „smèrti”, „Uskèrsnuo”, „Dabi”, „Isukèrste”, „Otcu”, „Troistvu”; ovdje je „koga si”, „tvoj”, „smrti”, „Uskrsnuo”, „Da bi”, „Isukrste”, „Ocu”, „Trojstvu”.</li>
+          <li>„tvoi” (3. kitica) pjeva se kao jedan slog (tvoj), da broj slogova odgovara napjevu.</li>
+          <li>U kiticama se na kraju retka zbog sažetosti piše samo „Alleluja …”; pjeva se kao u 1. kitici.</li>
+          <li>Jaić ne navodi tempo za ovu pjesmu. Snimka je izrađena u tempu od 50 udaraca u minuti (jedan udarac traje cijeli takt od 3/8), a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="veseli-se-o-mario.abc">veseli-se-o-mario.abc</a>. Snimka: <a href="zvuk/veseli-se-o-mario.mp3">veseli-se-o-mario.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

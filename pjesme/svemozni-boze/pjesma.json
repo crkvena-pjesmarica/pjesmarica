@@ -1,0 +1,96 @@
+{
+  "naslov": "Svemožni Bože",
+  "pocetniStih": "Svemožni Bože, milosti vrelo",
+  "teme": [
+    "misne"
+  ],
+  "izvor": {
+    "naziv": "Hosanna, crkvena pjesmarica (S. Hadrović)",
+    "mjesto": "Zagreb",
+    "godina": 1911,
+    "stranice": "193–194",
+    "broj": "6",
+    "skenovi": [
+      {
+        "oznaka": "str. 193",
+        "poveznica": "https://archive.org/details/crkvena_pjesmarica_hosanna-stjepan_hadrovic/page/n100/mode/1up"
+      },
+      {
+        "oznaka": "str. 194",
+        "poveznica": "https://archive.org/details/crkvena_pjesmarica_hosanna-stjepan_hadrovic/page/n101/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "U Hosanni skladatelj nije naveden. Novakova pjesmarica isti napjev pripisuje F. Rusanu. Autor riječi nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 252 (uz upute „SC 1908, sv. 1, Novak 8, Virgini 17, Mag. 403–405”), Kruh nebeski (1941.) i Mali misal (2020.), R15, imaju iste četiri kitice, bez ponavljanja posljednjeg stiha.",
+      "poveznica": "https://archive.org/download/KruhNebeskiCrkveniMolitvenik1941/kruh%20nebeski%20crkveni%20molitvenik%201941.pdf#page=183",
+      "oznakaPoveznice": "Kruh nebeski 1941."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Novak, Crkvena pjesmarica za ženska srednja učilišta (oko 1900.), str. 8, br. 4 („Umjereno”, F. Rusan), troglasno, u istom tonalitetu (D-dur) i mjeri. Gornji glas jednak je u svih 24 takta, uključujući ponavljanja na kraju. Ondje je druga inačica teksta („Svemožni Bože, izvor milosti, pogledj iz dike svoje na nas …”, završetak „Tebi ov čas, o Oče naš!”) i korona na posljednjoj noti.",
+      "poveznica": "https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n9/mode/1up",
+      "oznakaPoveznice": "Novak, str. 8"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Hosanna 1911., str. 193–194 (pod notama)",
+      "tekst": [
+        "Svemožni Bože, milosti vrelo,",
+        "iz dike svoje pogledaj nas.",
+        "Pogledaj žrtvu: Krv svetu, Tijelo,",
+        "što žrtvujemo mi za svoj spas,",
+        "mi za svoj spas, o Oče naš!",
+        "Mi za svoj spas, o Oče naš!"
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 193–194 (pod notama)",
+      "tekst": [
+        "Primi od svoga skrušenog puka",
+        "tu žrtvu čistu, spomen presvet",
+        "trpljenih za nas pregorkih muka,",
+        "što ih podnese Spasitelj naš,",
+        "Spasitelj naš, o Oče naš!",
+        "Spasitelj naš, o Oče naš!"
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 193–194 (pod notama)",
+      "tekst": [
+        "Daj nam podijeli, Oče naš blagi,",
+        "da prestav grijehom Te vrijeđati,",
+        "budemo Tebi mili i dragi,",
+        "vijek vjerna djeca, Ti Otac naš,",
+        "Ti Otac naš, o Oče naš!",
+        "Ti Otac naš, o Oče naš!"
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 193–194 (pod notama)",
+      "tekst": [
+        "Za muke Sina preteške Tvoga,",
+        "usliši, Oče, Ti bijedne nas:",
+        "nakon života zemaljskog toga",
+        "daj radost vječnu skrušenima,",
+        "skrušenima, o Oče naš!",
+        "Skrušenima, o Oče naš!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je u izvoru jednoglasan.",
+    "Kraj kitice ponavlja se kako je ispisano u izvoru: „mi za svoj spas, mi za svoj spas, o Oče naš! Mi za svoj spas, o Oče naš!” Anđeosko cvijeće i Mali misal donose samo „mi za svoj spas, o Oče naš!”.",
+    "U 16. taktu (1. „spas”) izvor iza polovinke ima polovinsku stanku; ovdje je četvrtinska, da takt ima tri doba, kao u ostalim taktovima i u Novakovu zapisu.",
+    "Hosanna piše ikavsko-ijekavske oblike s izostavnikom (t'jelo, gr'jehom, vr'jegjati, b'jedne, po d'jeli); ovdje su napisani suvremeno (Tijelo, grijehom, vrijeđati, bijedne, podijeli), a izgovaraju se dvosložno, odnosno jednosložno kako ih bilježi izvor (Tije-lo, grije-hom, vrije-đa-ti, bije-dne, po-dije-li).",
+    "Tekst: 4. kitica u Hosanni završava „skrušenima”, a u Malom misalu „skrušenim nam”; ovdje je Hosanna. U 1. kitici Hosanna piše „krv svetu, t'jelo”, a Anđeosko cvijeće i Mali misal „Krv svetu, Tijelo”.",
+    "Tempo u izvoru nije naveden. Snimka je izrađena u tempu od 104 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

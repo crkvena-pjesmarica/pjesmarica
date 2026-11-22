@@ -1,0 +1,90 @@
+{
+  "naslov": "Spasitelju, dobri Isukrste",
+  "pocetniStih": "Spasitelju, dobri Isukrste, Ti si dobar pastir stada svog",
+  "teme": [
+    "Srce Isusovo"
+  ],
+  "izvor": {
+    "naziv": "Hosanna, crkvena pjesmarica",
+    "mjesto": "Zagreb",
+    "godina": 1911,
+    "stranice": "194–195",
+    "broj": 7,
+    "skenovi": [
+      {
+        "oznaka": "str. 194–195",
+        "poveznica": "https://archive.org/details/crkvena_pjesmarica_hosanna-stjepan_hadrovic/page/n101/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Autor nije naveden u izvoru. Anđeosko cvijeće 1938. (br. 251) za note upućuje na „Novak 10, Mag. 429”."
+    },
+    {
+      "uloga": "Pjesmarica",
+      "podatak": "Sastavio Stjepan Hadrović, kanonik vrhbosanski (Zagreb: tisak Antuna Scholza, 1911.)."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 859, str. 755 („Spasitelju, dobri Isukrste”, „Pjesmarica V. Novaka”). Isti tonalitet (G-dur) i isti slijed tonova u sva četiri stiha; ondje su sve vrijednosti upola kraće (osminke i četvrtinke u pravilnoj 4/4 mjeri), a stanke na kraju 1. i 3. stiha su četvrtinke.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=755",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 755"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Hosanna 1911., str. 194–195 (pod notama)",
+      "tekst": [
+        "Spasitelju, dobri Isukrste,",
+        "Ti si dobar pastir stada svog,",
+        "Ti nad njime lebdiš, bdiješ, paziš,",
+        "da ga ništa ne zadesi zlog."
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 194–195",
+      "tekst": [
+        "I ja hoću biti ovca Tvoja,",
+        "vjerno ići za Tobom ću svud;",
+        "glas ću slušat premili Tvoj vazda,",
+        "nit od Tebe ja ću ići kud."
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 194–195",
+      "tekst": [
+        "Zapovijedi Tvoje svete Crkve",
+        "vršiti ću od sveg srca rad;",
+        "volim trpjet sve zlo na tom svijetu,",
+        "no uvrijedit grijehom Tebe kad."
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 194–195",
+      "tekst": [
+        "Isukrste, moj pastiru dobri,",
+        "koj se brineš i za mene vijek,",
+        "čuvaj, pazi, vodi, ravnaj mene,",
+        "dok nastupi vječnosti mi tijek."
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 194–195",
+      "tekst": [
+        "Pa kad jednom bude Božja volja,",
+        "da sa drugim zamijenim taj svijet,",
+        "daj da k svetim u raj tada dođem,",
+        "s njima budem po sve vijeke svet!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je u izvoru jednoglasan; prepisan je bez promjena. Svih pet kitica otisnuto je pod notama.",
+    "Taktovi u izvoru nisu jednake duljine; ovdje su ostavljeni kako su otisnuti.",
+    "Pravopis je prilagođen: „gj” → „đ”, „zam’jenim” → „zamijenim”, „v’jek” → „vijek” i sl.; dvoglas „ije” pjeva se kao jedan slog. Hosanna u 3. kitici ima „Zapo-v’jedi” (četiri sloga), ovdje „Zapovijedi” s „ije” kao jednim slogom.",
+    "Mali misal (2020., R1) ima istih pet kitica i ponavlja posljednji stih svake kitice (|: :|). U Hosanni i Pjevajte Gospodu ponavljanja nema, pa ga nema ni ovdje. Anđeosko cvijeće 1938. (br. 251) ima isti tekst.",
+    "Tempo u izvoru nije naveden; snimka je izrađena u tempu od 104 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

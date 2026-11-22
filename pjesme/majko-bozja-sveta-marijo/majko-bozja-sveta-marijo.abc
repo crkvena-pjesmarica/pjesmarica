@@ -1,0 +1,65 @@
+%abc-2.1
+%
+% Majko Božja, sveta Marijo – napjev i pet kitica s pripjevom.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 479, br. 4
+% („Majko Božja, sveta Marijo.”, „(Cithara octochorda g. 1701.)”,
+% „Harm. Franjo Dugan.”). Prepisan je gornji glas četveroglasnog stavka.
+% Prvih osam taktova pjeva se dvaput (u Kantualu znak ponavljanja i dva
+% retka riječi); ovdje je ponavljanje ispisano. Pripjev („Milost Božju”)
+% slijedi nakon svake kitice.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Majko Božja, sveta Marijo
+M:3/4
+L:1/4
+Q:1/4=108
+K:F
+% --- 1. i 2. stih
+A2 B | c2 A | c2 c | B2 A | F2 z |
+w: Maj-ko Bo-žja, sve-ta Ma-ri-jo,
+w: Maj-ko Bo-žja, lju-pko skro-vi-šte
+w: Maj-ko Bo-žja, Ti si o-bra-na
+w: Maj-ko Bo-žja, smjer-ne mo-li-tve
+w: Maj-ko Bo-žja, čast i hva-la Ti
+A2 B | A2 G | F2 z |
+w: taj-na ru-ži-ce,
+w: sva-ke kre-po-sti,
+w: pu-ka kr-šćan-skog,
+w: na-še u-sli-šaj,
+w: bu-di do-vije-ka
+% --- 3. i 4. stih (isti napjev)
+A2 B | c2 A | c2 c | B2 A | F2 z |
+w: Što nam pro-cva pu-na mi-lo-sti,
+w: Sve-tog Du-ha či-sta po-su-do,
+w: Ti si ja-kost, Ti si u-fa-nje
+w: S~dra-gim Si-nom vaz-da sa ne-ba
+w: na svem o-nom, što za smrt-no-ga
+A2 B | A2 G | F2 z |
+w: div-na Dje-vi-ce.
+w: kru-no sve-to-sti.
+w: ro-da hr-vat-skog.
+w: nas bla-go-si-vaj.
+w: či-niš čo-vje-ka.
+% --- Pripjev
+"^Pripjev"A2 G | c2 c | A2 G | F2 G |
+w: Mi-lost Bo-žju na nas ro-si,
+w: Mi-lost Bo-žju na nas ro-si,
+w: Mi-lost Bo-žju na nas ro-si,
+w: Mi-lost Bo-žju na nas ro-si,
+w: Mi-lost Bo-žju na nas ro-si,
+A2 B | A2 G | F2 z |
+w: Vre-lo mi-li-ne,
+w: Vre-lo mi-li-ne,
+w: Vre-lo mi-li-ne,
+w: Vre-lo mi-li-ne,
+w: Vre-lo mi-li-ne,
+A2 B | A2 G | F2 z |]
+w: zvije-zdo s~vi-si-ne.
+w: zvije-zdo s~vi-si-ne.
+w: zvije-zdo s~vi-si-ne.
+w: zvije-zdo s~vi-si-ne.
+w: zvije-zdo s~vi-si-ne.

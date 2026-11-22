@@ -1,0 +1,109 @@
+{
+  "naslov": "Isukerste moj propeti",
+  "pocetniStih": "Isukrste moj propeti, tvojih sedam ričih svetih",
+  "teme": [
+    "korizma"
+  ],
+  "izvor": {
+    "naziv": "Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah",
+    "mjesto": "Budim",
+    "godina": 1850,
+    "stranice": "50",
+    "broj": "VII",
+    "skenovi": [
+      {
+        "oznaka": "str. 50",
+        "poveznica": "https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n68/mode/1up"
+      },
+      {
+        "oznaka": "kitice: Vinac 1852., str. 76–77",
+        "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n101/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Pisma VII. „Od sedam ričih Isusovih” u Jaićevim Napivima (1850.), prvi od dvaju napjeva, dvoglasno s pratnjom orgulja. Autor nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Vinac bogoljubnih pisamah (1852.), str. 76–77, Pisma korizmena VII, ima osam kitica.",
+      "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n102/mode/1up",
+      "oznakaPoveznice": "Vinac 1852., str. 77"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Jaić 1850., str. 50 (pod notama); Vinac 1852., str. 76",
+      "tekst": [
+        "Isukrste moj propeti, tvojih sedam ričih svetih,",
+        "koje s' križa ti izusti, prie nego duh ispusti,",
+        "ovd' pobožno promišljajem."
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 76",
+      "tekst": [
+        "Daj da prostim uvriđenja, zarad tvoga izrečenja:",
+        "Otče mili, ti jim prosti sva zločinstva iz milosti,",
+        "ne znaju bo što sad čine."
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 76",
+      "tekst": [
+        "Daj da k' tebi dojdem gori, za rič koju progovori!",
+        "Razbojniku govoreći: Još ćeš danas nebo steći,",
+        "za skrušeno tvoje srdce."
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 76",
+      "tekst": [
+        "Daj da tvojoj ja omilim, Majki, kojoj glasom milim",
+        "reče: Ženo, evot' sinka, davši njoje učenika,",
+        "a učniku milu Majku."
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 76",
+      "tekst": [
+        "Bože, mene ne ostavi i od sveg me zla izbavi",
+        "za rič što si izustio: Bože! Zašt' me zapustio",
+        "jesi, ovdi trpećega."
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 76",
+      "tekst": [
+        "Zarad svete riči tvoje: Žeđam spasit ljude moje;",
+        "daj za tobom men' žeđati, želju tebi ugađati",
+        "i u vik' te uživati."
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 76",
+      "tekst": [
+        "Za rič: Otče, ja u tvoju ruku dajem dušu moju,",
+        "daj da m' u raj duša dojde, kad s' ovoga svita pojde",
+        "na pravedni sud poslidnji."
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 77",
+      "tekst": [
+        "Za rič sedmu: Svršeno je! Molim primi molbe moje:",
+        "da tvoj čujem glas: Hod' k' meni, život živit sad blaženi,",
+        "trudovi su svi svršeni."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji glas prvog Jaićeva napjeva (dvoglasni zapis s pratnjom); drugi glas i pratnja nisu prepisani. Drugi napjev s iste stranice („Drugi Napiv od Pisme VII.”, C-dur) ovdje nije prepisan.",
+    "Posljednji stih kitice pjeva se dvaput (Jaić ga bilježi s ponavljanjem, Vinac piše „rep.”). Ovdje je ponavljanje ispisano i tako odsvirano.",
+    "Na „pe-” i „u-” (1. i 3. stih) je cis, na „sve-” i „pu-” fis. U pretposljednjem taktu („šlja-”) Jaić nema povisilice, pa je f.",
+    "Kitice su prepisane iz Vinca (1852.) u suvremeni pravopis, uz zadržane ikavske i starije oblike („ričih”, „prie”, „uvriđenja”, „dojdem”, „evot'”, „njoje”, „učniku”, „vik'”, „svita”, „poslidnji”). Vinac piše „Isukèrste”, „izpusti”, „uvridjenja”, „Neznaju”, „Jošćeš”, „sèrdce”, „svegme”, „žedjam”, „ugadjati”, „dam'u raj”, „sveršeno”; ovdje je „Isukrste”, „ispusti”, „uvriđenja”, „ne znaju”, „Još ćeš”, „srdce”, „sveg me”, „žeđam”, „ugađati”, „da m' u raj”, „svršeno”. Naslov je ostavljen kako ga navodi Jaić („Isukerste”).",
+    "Oznaka tempa u izvorniku: „Andante”. Snimka je izrađena u tempu od 66 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

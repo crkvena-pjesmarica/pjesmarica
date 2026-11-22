@@ -1,0 +1,49 @@
+%abc-2.1
+%
+% Marijo, svibnja kraljice – napjev i šest kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 490, br. 12
+% („Harm. Franjo Dugan.”, „Umjereno”). Prepisan je gornji glas
+% četveroglasnog stavka. Drugi dio kitice ponavlja se s istim riječima,
+% s voltama kao u izvoru („I mo”, „II do”).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Umjereno”).
+%
+X:12
+T:Marijo, svibnja kraljice
+M:3/4
+L:1/4
+Q:1/4=100
+K:Bb
+% --- 1. stih
+F | d2 c | B2 G | F2 E | D2
+w: Ma-ri-jo, svib-nja kra-lji-ce,
+w: O, daj ga, daj bla-go-slo-vi
+w: Mi Te-bi sve iz-ru-ča-mo,
+w: Oj, Maj-ko Bo-žje mi-lo-sti,
+w: A sr-ca hla-dna le-de-na
+w: Da pje-sma nam se iz-vi-ne
+% --- 2. stih
+B | c2 B | A2 F | d3 | B2
+w: Ti Maj-ko raj-skog slav-lja!
+w: i sve nas, Maj-ko, s~nji-me,
+w: svu ze-len, cvije-će tu-de;
+w: vijek po-moć na-ma bu-di,
+w: us-pa-li sve-tim ža-rom,
+w: ko uz-dah k~ne-bu go-re,
+% --- 3. i 4. stih (ponavljaju se)
+B |: B2 A | (cB) G | G2 F | B2
+w: Pred sli-ku Tvo-_ju ru-ži-ce
+w: Te sr-ca na-_ša pri-zo-vi,
+w: U-či-ni, što_ se u-fa-mo,
+w: Da vije-nac svi-_ju krije-po-sti
+w: Ti daj ih, Maj-_ko lju-blje-na,
+w: Iz o-ve su-_zne do-li-ne
+F | F2 B | d2 c | c3 |1 B2 B :|2 B3 |]
+w: na po-zdrav svi-banj sta-vlja. Pred vlja.
+w: da Tvo-je sla-ve i-me. Te me.
+w: da Te-bi u-res bu-de. U de.
+w: nam svi-ma re-si gru-di. Da di.
+w: na-da-ri kra-snim da-rom. Ti rom.
+w: u raj-ske k~Te-bi dvo-re. Iz re.

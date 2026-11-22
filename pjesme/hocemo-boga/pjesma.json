@@ -1,0 +1,185 @@
+{
+  "naslov": "Hoćemo Boga",
+  "pocetniStih": "Hoćemo Boga, Djevice sveta",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Subotička Danica, Hoćemo Boga! (Međunarodna katolička himna)",
+    "mjesto": "Subotica",
+    "godina": 1926,
+    "stranice": "31",
+    "skenovi": [
+      {
+        "oznaka": "Danica 1926., str. 31, devet kitica i pripjev",
+        "poveznica": "https://zkvh.org.rs/storage/app/media/digital/periodika/danica/danica_1926.pdf#page=33"
+      },
+      {
+        "oznaka": "Hoćemo Boga, hrvatski notni zapis",
+        "poveznica": "https://www.scribd.com/document/516203692/Ho%C4%87emo-Boga-2"
+      },
+      {
+        "oznaka": "Moreau, autorsko izdanje, Tours 1885., str. 2",
+        "poveznica": "https://gallica.bnf.fr/ark:/12148/bpt6k8586591/f2.item"
+      },
+      {
+        "oznaka": "Lanišće, 1957., snimka 34/5 u fonoteci Staroslavenskog instituta",
+        "poveznica": "https://stin.hr/wp-content/uploads/2021/06/CD-34-5.ogg"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "François-Xavier Moreau, Nous voulons Dieu, za hodočašće u Lourdes 1882. Hrvatski notni list izrijekom navodi francuski predložak."
+    },
+    {
+      "uloga": "Hrvatski prepjev",
+      "podatak": "Branko Storov, na poticaj Ivana Merza.",
+      "poveznica": "https://www.glas-koncila.hr/mercev-studijski-kolega-31-svibnja-1899-roden-hrvatski-knjizevnik-branko-storov/",
+      "oznakaPoveznice": "Glas Koncila o hrvatskom prepjevu"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Subotička Danica, 1926., str. 31",
+      "tekst": [
+        "Hoćemo Boga Djevice sveta",
+        "O slušaj Majko, vjere nam glas",
+        "Naša se molba diže i sreta",
+        "Na svome putu Tebe, svoj spas!",
+        "O, Majko blagoslovi",
+        "Žive nam vjere jek.",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!"
+      ]
+    },
+    {
+      "izvor": "Subotička Danica, 1926., str. 31",
+      "tekst": [
+        "Hoćemo Boga, dušmani brojni",
+        "Protiva Bogu podižu bijes;",
+        "I protiv Krista u red su bojni",
+        "Stali i pale idolu krijes!",
+        "O, Majko blagoslovi",
+        "Žive nam vjere jek.",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!"
+      ]
+    },
+    {
+      "izvor": "Subotička Danica, 1926., str. 31",
+      "tekst": [
+        "Hoćemo Boga u svoje škole",
+        "Nek blista Križa presveti trak;",
+        "Hoćemo djecu koja se mole",
+        "Kršćansku kuću, kršćanski brak!",
+        "O, Majko blagoslovi",
+        "Žive nam vjere jek.",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!"
+      ]
+    },
+    {
+      "izvor": "Subotička Danica, 1926., str. 31",
+      "tekst": [
+        "Hoćemo mladež iskrenu smjelu",
+        "Nek djevu resi ljiljana čar;",
+        "Hoćemo Boga pri svome djelu",
+        "Hoćemo žive muževnosti žar!",
+        "O, Majko blagoslovi",
+        "Žive nam vjere jek.",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!"
+      ]
+    },
+    {
+      "izvor": "Subotička Danica, 1926., str. 31",
+      "tekst": [
+        "Hoćemo Boga, tamo gdje sude;",
+        "Neka nam zakon prodahne On;",
+        "Gdje je vjenčanje, neka ga bude,",
+        "I kada zadnje zazvoni zvon!",
+        "O, Majko blagoslovi",
+        "Žive nam vjere jek.",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!"
+      ]
+    },
+    {
+      "izvor": "Subotička Danica, 1926., str. 31",
+      "tekst": [
+        "Hoćemo Boga i Crkvu svetu",
+        "Nek satre vraga istine glas;",
+        "Nek Jedna vlada po cijelom svi’etu",
+        "Jedino po njoj vječni je spas.",
+        "O, Majko blagoslovi",
+        "Žive nam vjere jek.",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!"
+      ]
+    },
+    {
+      "izvor": "Subotička Danica, 1926., str. 31",
+      "tekst": [
+        "Hoćemo Boga, kada se zmije",
+        "Podigne izrod lažan i ljut.",
+        "Katolik dušom, srcem se bije",
+        "Kad rimski papa kazuje put.",
+        "O, Majko blagoslovi",
+        "Žive nam vjere jek.",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!"
+      ]
+    },
+    {
+      "izvor": "Subotička Danica, 1926., str. 31",
+      "tekst": [
+        "Hoćemo da nas presvetog Hljeba",
+        "Okr’jepi često nebeska slast!",
+        "Isusu Kristu pričesnom treba,",
+        "Da se kod ljudi pribavi čast.",
+        "O, Majko blagoslovi",
+        "Žive nam vjere jek.",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!"
+      ]
+    },
+    {
+      "izvor": "Subotička Danica, 1926., str. 31",
+      "tekst": [
+        "Hoćemo Boga, zavjere stare",
+        "Presadi, Majko, na sveto tlo;",
+        "Hoćemo Boga, Tvoje oltare,",
+        "Djevice sveta, Bog hoće to!",
+        "O, Majko blagoslovi",
+        "Žive nam vjere jek.",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!",
+        "Hoćemo Boga za Oca svoga,",
+        "Hoćemo Boga za kralja vjek!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Hrvatski tekst svih devet kitica i pripjeva otisnut je 1926. pod podnaslovom „Međunarodna katolička himna”. Mali misal iz 2020. odabire prvu, drugu, treću i šestu kiticu.",
+    "Za izvedbu je uzeta melodija Moreauova četvrtog izdanja iz 1885., prenesena iz G-dura u F-dur i podložena hrvatskim slogovima uz usporedbu s hrvatskim notnim listom. U završnom je akordu odabrana niža tonika. Podjela duljih nota prilagođena je broju slogova pojedine kitice. Tempo je urednički.",
+    "Staroslavenski institut čuva i zasebnu istarsku izvedbu „Djevice dobra (Hoćemo Boga)”, koju je Vinko Žganec snimio u Lanišću 10. i 11. studenoga 1957."
+  ]
+}

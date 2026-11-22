@@ -1,0 +1,55 @@
+%abc-2.1
+%
+% Stala Majka pod raspelom – pjevačka melodija i deset kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 284, br. 8
+% („Stala Majka.”, „Harm. Franjo Dugan.”, Andante). Prepisan je gornji glas
+% četveroglasnog stavka. Pod notama je 1. kitica; kitice 2–10 otisnute su
+% ispod nota. Treći stih se ponavlja (1. i 2. volta), kao u izvoru.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje.
+%
+X:8
+T:Stala Majka pod raspelom
+M:C|
+L:1/4
+Q:1/2=56
+K:Eb
+% --- 1. stih
+B2 B2 | c2 B2 | (BA) (GA) | (BA) !fermata!G2 |
+w: Sta-la Maj-ka pod_ ras-_pe-_lom,
+w: Kan' da du-šu tu-_gu-_ju-_ću,
+w: Tu-ro-bna i ra-_ža-_lje-_na
+w: Ka-da jau-čuć i_ cvi-_le-_ći
+w: Tko tu ne će pro-_pla-_ka-_ti,
+w: Tko da s~njom se ne_ ra-_ža-_li
+w: Vi-dje-la Ga, gdje_ se_ po-_da
+w: Sin joj mi-li, Sin_ joj_ slav-_ljen
+w: Mi-la Maj-ko, nje-_ge_ vre-_lo,
+w: Plam u-že-zi sr-_ca_ mo-_ga
+% --- 2. stih
+B2 B2 | c2 B2 | (BA) (GA) | (BA) !fermata!G2 |
+w: Pod ras-pe-tim Sin-_ka_ tije-_lom
+w: Ras-cvi-lje-nu, stra-_da-_ju-_ću,
+w: Bje-še Maj-ka pre-_bla-_že-_na,
+w: Vi-dje dra-gu kr-_vcu_ te-_ći
+w: Vi-deć, ka-ko bo-_žja_ Ma-_ti
+w: Gle-da-juć je u_ pe-_ča-_li
+w: Za po-gre-ške svog_ na-_ro-_da
+w: Na u-mo-ru sam_ o-_stav-_ljen
+w: Daj stra-da-nje tvo-_je_ cije-_lo
+w: Svo-ga lju-bit Kri-_sta_ Bo-_ga,
+% --- 3. stih, ponavlja se
+|: B2 A2 | G2 A2 | (FE) F2 |1 G3 z :|2 G3 z |]
+w: Za-pla-ka-la gor-_ki plač, plač,
+w: Pro-bo-de joj bri-_tki mač. mač.
+w: Maj-ka Si-na je-_di-nog. nog.
+w: I po-gu-bu če-_da svog. svog.
+w: Gi-ne s~bije-de to-_li-ke? ke?
+w: S~mu-ke Si-na ve-_li-ke? ke?
+w: Pod bič lju-tom kr-_vni-ku. ku.
+w: Du-šu pu-sti ve-_li-ku. ku.
+w: Da me s~To-bom ras-_cvi-li. li.
+w: Da se me-ni o-_mi-li. li.
+

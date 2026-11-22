@@ -1,0 +1,113 @@
+{
+  "naslov": "Usta moja, uzdižite (gregorijanski napjev)",
+  "pocetniStih": "Usta moja, uzdižite k preslavnomu Tijelu glas",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Liber usualis",
+    "mjesto": "Tournai",
+    "godina": 1961,
+    "stranice": "957–959",
+    "skenovi": [
+      {
+        "oznaka": "Liber usualis 1961., str. 957–959 (izvori i prijepis)",
+        "poveznica": "https://gregobase.selapa.net/chant.php?id=1310"
+      },
+      {
+        "oznaka": "Crkveni himni 1945., str. 94–95",
+        "poveznica": "https://archive.org/download/crkveni_himni-milan_pavelic/crkveni_himni-milan_pavelic.pdf#page=67"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Latinski himan",
+      "podatak": "Sv. Toma Akvinski, Pange lingua gloriosi Corporis mysterium za Tijelovo."
+    },
+    {
+      "uloga": "Hrvatski prepjev",
+      "podatak": "Milan Pavelić, Crkveni himni (Zagreb, 1945.), str. 94–95."
+    },
+    {
+      "uloga": "Hrvatski notni zapis za usporedbu",
+      "podatak": "Pjevajte Gospodu pjesmu novu, br. 264 (str. 233), „Usta moja, uzdižite”, koral, harmonizacija A. Milanovića. U prijepisu je samo napjev, u istoj visini kao u hrvatskim notama.",
+      "poveznica": "https://glazba.biskupija-varazdinska.hr/userdocsimages/skladbe/Usta_moja_GK_PGPN_264.pdf",
+      "oznakaPoveznice": "Notni zapis, br. 264"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Milan Pavelić, Crkveni himni (Zagreb, 1945.), str. 94–95",
+      "tekst": [
+        "Usta moja, uzdižite",
+        "K preslavnomu Tijelu glas",
+        "I Krv dragu proslavite,",
+        "Što je proli za sve nas",
+        "Čedo majke plemenite,",
+        "Ljudskog roda Kralj i Spas."
+      ]
+    },
+    {
+      "izvor": "Milan Pavelić, Crkveni himni (Zagreb, 1945.), str. 94–95",
+      "tekst": [
+        "Dan je svima smrtnicima,",
+        "Djeva nam ga pòrodi,",
+        "I On prođe sijuć tlima",
+        "Zrnje riječî Božijih,",
+        "A na kraju vjernicima",
+        "Divan spomen ostavi."
+      ]
+    },
+    {
+      "izvor": "Milan Pavelić, Crkveni himni (Zagreb, 1945.), str. 94–95",
+      "tekst": [
+        "Kad je s braćom večerao",
+        "Spas na gozbi posljednjoj,",
+        "Sav je zakon obdržao",
+        "On u hrani vàzmenoj,",
+        "I ko hranu tad je dao",
+        "Sama sebi družbi svoj."
+      ]
+    },
+    {
+      "izvor": "Milan Pavelić, Crkveni himni (Zagreb, 1945.), str. 94–95",
+      "tekst": [
+        "Gospod zbori i kruh biva",
+        "Svetim tijelom njegovim,",
+        "Likom vina krv se skriva,",
+        "Okom toga ne vidim,",
+        "Ali sama vjera živa",
+        "Kazuje bezazlenim."
+      ]
+    },
+    {
+      "izvor": "Milan Pavelić, Crkveni himni (Zagreb, 1945.), str. 94–95",
+      "tekst": [
+        "Divnoj dakle Tajni ovoj",
+        "Klanjajmo se smjerno mi,",
+        "Stari zakon žrtvi novoj",
+        "Nek se sada ukloni,",
+        "Vjera duši čovjekovoj",
+        "Nek spoznanje dopuni."
+      ]
+    },
+    {
+      "izvor": "Milan Pavelić, Crkveni himni (Zagreb, 1945.), str. 94–95",
+      "tekst": [
+        "Bogu Ocu, Bogu Sinu",
+        "Hvala s pjesmom radosnom,",
+        "Slavimo im veličinu,",
+        "Častimo ih dušom svom,",
+        "K Duhu Svetom nek se vinu",
+        "Glasi s dikom jednakom.",
+        "Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "U četvrtoj kitici sačuvano je Pavelićevo „Okom toga ne vidim”, a u trećoj „Sama sebi družbi svoj”. Naglasci su preneseni iz izdanja 1945.",
+    "Završni „Amen” dodan je uz posljednju kiticu prema gregorijanskom notnom izvoru. U Pavelićevu izdanju nakon šestoga stiha odmah slijedi potpis sv. Tome Akvinca.",
+    "Pjesma se pjeva u slobodnom ritmu. U zapisu za vježbu produljene su note označene točkom u koralnom predlošku."
+  ]
+}

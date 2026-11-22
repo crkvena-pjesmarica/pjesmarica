@@ -1,0 +1,82 @@
+{
+  "naslov": "Božanskog Srca",
+  "pocetniStih": "Božanskog Srca svet slušam glas",
+  "teme": ["Srce Isusovo"],
+  "izvor": {
+    "naziv": "Maja Milošević Carić, Katalog muzikalija u arhivu Dominikanskog samostana sv. Petra Mučenika u Starome Gradu na Hvaru",
+    "mjesto": "Split",
+    "godina": 2017,
+    "stranice": "122 (notni početak VII.190/d)",
+    "skenovi": [
+      {
+        "oznaka": "Šibenski rukopis VII.190/d iz 1933., str. 122",
+        "poveznica": "https://www.gidal.org/katalog/KatalogDsSG2017.pdf#page=133"
+      },
+      {
+        "oznaka": "Rukopis VII.279/a, str. 185",
+        "poveznica": "https://www.gidal.org/katalog/KatalogDsSG2017.pdf#page=196"
+      },
+      {
+        "oznaka": "Družba sestara Presvetoga Srca Isusova, Slaviti srcem, str. 29",
+        "poveznica": "https://www.sestre-scj.hr/site/documents/devetnicapsi/Slaviti_srcem.pdf#page=29"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "U četveroglasnom rukopisu prepisanom u Šibeniku 1933. početak napjeva stoji u G-duru, s istim slijedom tonova i punktiranim ritmom. Ovdje je prepisana cijela gornja dionica iz četveroglasnoga notnog lista u G-duru bez naznačenog autora i godine."
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Tri kitice prema riječima pod notama. Družba sestara Presvetoga Srca Isusova donosi sve tri i bilježi inačice „tu stan je ljubavi” i „dok dođe smrtni san” te isti pripjev uz svaku kiticu.",
+      "poveznica": "https://www.sestre-scj.hr/site/documents/devetnicapsi/Slaviti_srcem.pdf#page=29",
+      "oznakaPoveznice": "Slaviti srcem, str. 29"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Božanskog Srca svet slušam glas, tekst pod notama",
+      "tekst": [
+        "Božanskog Srca svet slušam glas,",
+        "iz hrama kako zove sve nas!",
+        "Gle Srca ovog znak krvavi,",
+        "tu stan vam ljubavi.",
+        "Slava Kriste Srcu svetom Tvom,",
+        "vjera kliče Ti u srcu mom:",
+        "Isuse mili, pohodi me,",
+        "u raj svoj vodi me."
+      ]
+    },
+    {
+      "izvor": "Božanskog Srca svet slušam glas, tekst pod notama",
+      "tekst": [
+        "Iz Srca krv nam donijela spas,",
+        "o čujte, čujte, moj tihi glas.",
+        "U njemu neka vam bude stan",
+        "dok dođe smrtni čas.",
+        "Slava, slava, Spasitelju moj,",
+        "kličemo Ti noseć barjak Tvoj.",
+        "Isuse mili, pohodi me,",
+        "u raj svoj vodi me."
+      ]
+    },
+    {
+      "izvor": "Božanskog Srca svet slušam glas, tekst pod notama",
+      "tekst": [
+        "Božansko Srce, čuj molbe sad,",
+        "Tebi vijek služit mi smo svi rad.",
+        "I s tobom živjet u dane te,",
+        "to su nam želje sve.",
+        "Slava Kriste Srcu svetom Tvom,",
+        "vjera kliče Ti u srcu mom:",
+        "Isuse mili, pohodi me,",
+        "u raj svoj vodi me."
+      ]
+    }
+  ],
+  "napomene": [
+    "Pripjev se pjeva dvaput. U drugoj kitici ima početak „Slava, slava, Spasitelju moj”, a zadnja dva stiha jednaka su u svim kiticama.",
+    "U drugoj kitici notni list daje i riječi „vam” umjesto „nam” i „spas” umjesto „stan”. Na jednom se tonu pjevaju „nije” u „donijela” i „vijek” u trećoj kitici."
+  ]
+}

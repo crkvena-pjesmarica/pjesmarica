@@ -1,0 +1,83 @@
+%abc-2.1
+%
+% Kakvo čudo – napjev i pet kitica.
+%
+% Izvor napjeva: Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah, Budim
+% 1850., str. 41, Pisma III. Božićna („Kakvo čudo” — „Na listu 45.”).
+% Prepisan je gornji glas dvoglasnog zapisa s pratnjom; orguljski uvod
+% nije prepisan. Prvi dio Jaić bilježi s ponavljanjem (dva stiha pod
+% notama); ovdje je ponavljanje ispisano.
+% Kitice: Vinac bogoljubnih pisamah, 1852., str. 50–51, Pisma III.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Moderato” uz orguljski uvod).
+%
+X:1
+T:Kakvo čudo
+M:2/4
+L:1/8
+Q:1/4=80
+K:G
+% --- 1. stih
+G3 D | B3 G | dB cA | G2 D2 |
+w: Ka-kvo ču-do do_ go_ di se,
+w: Što pa-sti-ri kad_ vi_ di-še,
+w: Svi se sku-pa za_ ču_ di-še,
+w: O I-su-se! o_ U_ fa-nje!
+w: Sla-va Bo-gu na_ vi_ si-ni,
+% --- 2. stih
+G3 D | B3 G | d2 ^c2 | !fermata!d4 |
+w: no-ćas gra-du Bet-le-mu!
+w: ka-kvoj' ču-do re-ko-še!
+w: gle-deć mi-lo Di-teš-ce,
+w: Ti se za nas u-pu-ti:
+w: ko-i tvo-ri sva o-va;
+% --- 3. stih (ponavljanje prvog dijela)
+G3 D | B3 G | dB cA | G2 D2 |
+w: Bog i čo-vik po_ ro_ di se,
+w: Hi-tro sta-do po_ ve_ do-še,
+w: po-ni-zno se po_ klo_ ni-še,
+w: Ti si pra-vo Bo_ žje_ Ja-nje,
+w: da po Sin-ku nas_ po_ si-ni
+% --- 4. stih
+G3 D | B3 G | d2 ^c2 | !fermata!d4 |
+w: sla-va Bo-gu viš-nje-mu!
+w: ter gra-du po-te-ko-še,
+w: jer O-taj-stvo vi-di-še;
+w: od gri-hah nas ot-ku-pi;
+w: i gri-šne po-mi-lo-va.
+% --- 5. stih
+GA Bc | d2 d2 | cB AB | G2 D2 |
+w: A_ mir_ ljud-ma do_ bre_ vo-lje,
+w: I_ naj_ do-še u_ šta_ li-ci
+w: Su_ ze_ ro-ne od_ ve_ se-lja,
+w: Čin'_ da_ sr-dca na_ ša_ go-re
+w: Sla_ va_ Bo-gu i_ Čo_ vi-ku,
+% --- 6. stih
+GA Bc | d2 d2 | cB AB | G4 |
+w: svi_ An_ đe-li pi_ va_ še,
+w: no_ vog_ Kra-lja ro_ đe_ nog,
+w: jer_ je_ I-sus svih_ že_ lja!
+w: og_ njem_ tvo-je lju_ ba_ vi,
+w: koi_ nas_ gri-šne po_ ho_ di:
+% --- 7. stih
+GA Bc | d2 d2 | cB AB | G2 D2 |
+w: pro_ svit_ li se tav_ no_ po-lje,
+w: le_ že_ će-ga na_ sla_ mi-ci,
+w: Po_ ni_ zno se njem'_ kla_ nja-ju,
+w: O_ sjaj_ no-sti vič_ ne_ zo-re,
+w: Sla_ va_ Du-hu u_ svem_ vi-ku:
+% --- 8. stih
+c2 A2 | B2 G2 | A2 D2 | !fermata!d4 |
+w: sva ne-be-sa si-va-še,
+w: svog Me-si-ju pri-želj-nog,
+w: jer i Bo-ga spo-zna-ju,
+w: sve nas od zla iz-ba-vi,
+w: I-sus nam se po-ro-di!
+% --- 9. stih (ponavljanje 8. stiha)
+c2 A2 | B2 G2 | Ac AF | G2 z2 |]
+w: sva ne-be-sa si_ va_ še.
+w: svog Me-si-ju pri_ želj_ nog.
+w: jer i Bo-ga spo_ zna_ ju.
+w: sve nas od zla iz_ ba_ vi.
+w: I-sus nam se po_ ro_ di!

@@ -1,0 +1,129 @@
+{
+  "naslov": "Kraljice svete krunice",
+  "pocetniStih": "Kraljice svete krunice, beskrajne sreće more",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "498–499",
+    "broj": 18,
+    "skenovi": [
+      {
+        "oznaka": "str. 498",
+        "poveznica": "https://archive.org/details/KantualA4/page/n522/mode/1up"
+      },
+      {
+        "oznaka": "str. 499",
+        "poveznica": "https://archive.org/details/KantualA4/page/n523/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi",
+      "podatak": "Velimir Deželić st. („Spjevao dr. Velimir Deželić st.”, Kantual, str. 498)."
+    },
+    {
+      "uloga": "Napjev",
+      "podatak": "O. Jordan Viculin O. P. („O. Jordan Viculin O. P.”, Kantual, str. 498)."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 612, str. 514 („Kraljice svete krunice”, J. Viculin). Zapis je u F-duru, cijeli ton niže; slijed tonova, ritam i lukovi jednaki su u svih 16 taktova kitice i 8 taktova pripjeva, a pripjev se i ondje ponavlja. Ondje je dodan orguljski završetak.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=514",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 514"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 498 (pod notama)",
+      "tekst": [
+        "Kraljice svete krunice,",
+        "beskrajne sreće more!",
+        "Tebi se puci klanjaju,",
+        "anđeli Tebi dvore.",
+        "Pripjev: Kraljice krunice, moli za nas!",
+        "Kraljice krunice, budi nam spas!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 498–499 (pod notama)",
+      "tekst": [
+        "Divno si čudo stvorila,",
+        "krunicu kad si dala,",
+        "nebo i zemlja pjevaju:",
+        "bila Ti čast i hvala!",
+        "Kraljice …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 499",
+      "tekst": [
+        "Zrncima svete krunice",
+        "cvatu nam bijele ruže,",
+        "Nose ih k Tvome prijestolju",
+        "Anđeli, što te kruže.",
+        "Kraljice …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 499",
+      "tekst": [
+        "Ruže te divno mirišu,",
+        "radost su vječnog raja,",
+        "Svaka ta ruža čudesna",
+        "Nebo sa zemljom spaja.",
+        "Kraljice …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 499 (nema u Malom misalu)",
+      "tekst": [
+        "Drhću na svakoj ruži toj",
+        "suze nam crnih dana.",
+        "Neka Te, Majko, sjećaju",
+        "Krvavih naših rana.",
+        "Kraljice …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 499 (nema u Malom misalu)",
+      "tekst": [
+        "Križeve teške nosimo,",
+        "okovi sve nas tište,",
+        "Svi smo mi sužnji nevoljni,",
+        "Svaki Te pomoć ište.",
+        "Kraljice …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 499 (nema u Malom misalu)",
+      "tekst": [
+        "Tko će nam, Majko, pomoći,",
+        "ako ne Ti s visina?",
+        "Kraljice svega svemira,",
+        "Kraljuješ srcem Sina.",
+        "Kraljice …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 499 (nema u Malom misalu)",
+      "tekst": [
+        "Posljednji kad nam smrači vid,",
+        "prekrije smrti tama,",
+        "Majčice, dođi, moli, daj",
+        "Krunicu zadnju s nama!",
+        "Kraljice …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Pripjev se ponavlja, kao u izvoru (znak ponavljanja) i Malom misalu („2x”).",
+    "Mali misal (2020., M13) ima prve četiri kitice; kitice 5–8 dodane su iz Kantuala. Pjevajte Gospodu ima svih osam.",
+    "Oznaka tempa u izvorniku: „Umjereno”. Snimka je izrađena u tempu od 66 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

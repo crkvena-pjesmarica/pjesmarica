@@ -1,0 +1,123 @@
+{
+  "naslov": "Trinaestog se svibnja",
+  "pocetniStih": "Trinaestog se svibnja u doli Irija",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Mali misal (tekst); napjev: Ave de Fátima, notni list Svetišta u Fatimi",
+    "mjesto": "Zagreb",
+    "godina": 2020,
+    "stranice": "237",
+    "broj": "M 22",
+    "skenovi": [
+      {
+        "oznaka": "napjev: Ave de Fátima (CF001, PDF)",
+        "poveznica": "https://www.fatima.pt/en/download?file=http%3A%2F%2Fwww.fatima.pt%2Ffiles%2Fupload%2Fcanticos_de_fatima%2FCF001_Ave+de+Fatima.pdf"
+      },
+      {
+        "oznaka": "tekst: Mali misal 2020., str. 237",
+        "poveznica": "https://github.com/crkvena-pjesmarica/crkvena-pjesmarica.github.io/blob/main/izvori/Mali-misal-2020-napjevi.pdf"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "„Ave de Fátima”, fatimska procesijska pjesma; službeni notni list Svetišta (kitica i pripjev „Ave, Maria”, F-dur, 3/4). Godina nastanka napjeva i autor nisu navedeni na notnom listu."
+    },
+    {
+      "uloga": "Tekst",
+      "podatak": "Hrvatski tekst prema Malom misalu (2020.), M 22, sa svih deset kitica i pripjevom."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Mali misal 2020., M 22",
+      "tekst": [
+        "Trinaestog se svibnja u doli Irija",
+        "ukazala dječici Djeva Marija.",
+        "Pripjev: Ave, ave, ave, Maria!",
+        "Ave, ave, ave, Maria!"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M 22",
+      "tekst": [
+        "Svibanjski je podnevni sunčani sjaj",
+        "obasjao čitavi fatimski kraj.",
+        "Ave, ave …"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M 22",
+      "tekst": [
+        "Sijevnula je munja, zagrmio grom,",
+        "pastiri pohite da stignu u dom.",
+        "Ave, ave …"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M 22",
+      "tekst": [
+        "U trenu se nad njima otvori Raj,",
+        "a nebeski bljesak rasvijetlio kraj.",
+        "Ave, ave …"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M 22",
+      "tekst": [
+        "Kraljica je nebeska stala pred njih",
+        "i molitvu žarku zatraži od svih.",
+        "Ave, ave …"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M 22",
+      "tekst": [
+        "Pastirići kleče, u čudu su svi,",
+        "jer poruku primaju s neba za mir.",
+        "Ave, ave …"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M 22",
+      "tekst": [
+        "„Trpite i molite s ljubavlju vi",
+        "da grešnici svijeta se obrate svi.”",
+        "Ave, ave …"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M 22",
+      "tekst": [
+        "„Pohitite brzo u Srca mog Raj",
+        "da ne vlada u vama pakleni zmaj.”",
+        "Ave, ave …"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M 22",
+      "tekst": [
+        "Kraljicu od Krunice molimo mi,",
+        "jer njezinu pomoć mi trebamo svi.",
+        "Ave, ave …"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M 22",
+      "tekst": [
+        "U Bezgrešnom Srcu sav blista se Raj,",
+        "tko u njemu živi taj spašen je, znaj.",
+        "Ave, ave …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je prepisan iz službenog notnog lista Svetišta u Fatimi (F-dur, 3/4): kitica od dva stiha s predtaktom i pripjev „Ave, Maria” s predtaktom.",
+    "Portugalski stihovi imaju po dvanaest slogova (ženski završetak). Hrvatska prva kitica također ima dvanaest slogova po stihu („Tri-nae-stog” s tri sloga), a ostale kitice po jedanaest (muški završetak: „sjaj”, „kraj”, „grom”, „dom” …). U tim se kiticama zadnji slog stiha pjeva na dvije note.",
+    "„s ljubavlju” i „s neba” pjevaju se kao jedan slog s idućim; „ije” u „sijevnula”, „rasvijetlio” i „svijeta” je jedan slog.",
+    "Snimka je izrađena u tempu od 120 četvrtinki u minuti; izvor nema oznake tempa."
+  ]
+}

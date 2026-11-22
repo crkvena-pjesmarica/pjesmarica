@@ -1,0 +1,75 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Spavaj, Sinko – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Spavaj, Sinko – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 247–248, br. 18).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Spavaj, Sinko</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/spavaj-sinko.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 247–248, br. 18 (sken: <a href="https://archive.org/details/KantualA4/page/n271/mode/1up">str. 247</a>, <a href="https://archive.org/details/KantualA4/page/n272/mode/1up">str. 248</a>)</dd>
+          <dt>1. kitica</dt><dd>Kantual 1934., str. 247–248</dd>
+          <dt>Kitice 2–4</dt><dd>Kantual 1934., str. 248</dd>
+          <dt>Napjev</dt><dd>Cithara octochorda, 1723. (prema Kantualu, str. 247; harm. Franjo Dugan).</dd>
+          <dt>Kitice</dt><dd>Anđeosko cvijeće (1938.), br. 80, i Pjevajte Gospodu pjesmu novu (2010.), br. 807, imaju iste četiri kitice s pripjevom. <a href="https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n30/mode/1up">Anđeosko cvijeće 1938.</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu (2010.), br. 807, str. 711 („Spavaj, sinko”, Cithara octochorda, harm. F. Dugan), u istom tonalitetu (B-dur) i mjeri. Slijed tonova i ritam jednaki su u šesnaest taktova kitice i u osam taktova pripjeva, i ponavljanje pripjeva. <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=711">Pjevajte Gospodu, str. 711</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.</li>
+          <li>Pripjev „Hiljadni Tebi” u izvoru je između znakova ponavljanja i pjeva se dvaput nakon svake kitice.</li>
+          <li>Na sedmi slog prvog stiha („pje” u pjeva i odgovarajući slogovi ostalih kitica) i na „sni” u pripjevu pjevaju se dvije osminke pod lukom.</li>
+          <li>U 3. kitici Kantual ima „Tebi” i „janješce”, Pjevajte Gospodu „tebi” i „janješce”; Anđeosko cvijeće (1938.) „Janješce”. Zadržan je Kantual.</li>
+          <li>Oznaka tempa u izvorniku: „Allegretto”. Snimka je izrađena u tempu od 104 četvrtinke u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="spavaj-sinko.abc">spavaj-sinko.abc</a>. Snimka: <a href="zvuk/spavaj-sinko.mp3">spavaj-sinko.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

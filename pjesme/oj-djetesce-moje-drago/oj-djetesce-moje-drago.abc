@@ -1,0 +1,49 @@
+%abc-2.1
+%
+% Oj, Djetešce moje drago – napjev i četiri kitice.
+%
+% Napjev: Karlo Kindlein i Vatroslav Kolander, Pjevnik – Kantuale crkvenih
+% popievaka, Zagreb 1895., str. 176, „Oj djetešce.” („Veselo.”), G-dur, alla
+% breve. Prepisan je gornji glas četveroglasnog stavka. Prvi dio Kolander
+% bilježi sa znakom ponavljanja i dvama redcima teksta; ovdje je ispisan dvaput.
+% Tekst: Kolander 1895., str. 176 (prva kitica pod notama, ostale ispod).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor ima samo oznaku „Veselo.”).
+%
+X:1
+T:Oj, Djetešce moje drago
+M:C|
+L:1/4
+Q:1/2=60
+K:G
+% --- 1. i 2. stih (prvi dio)
+D G G G | G d B G | F c A F | G2 z2 |
+w: Oj dje-teš-ce mo-je dra-go, ve-se-la sam Ti,
+w: Te-be O-tac lju-bi, sla-vi vr-hu svih lju-di;
+w: Lju-be-zan je Sin moj dra-gi u pe-le-ni-cah,
+w: Oj pa-sti-ri, svu noć bde-ći, go-ri sta-ni-te,
+% --- 3. i 4. stih (prvi dio ponovljen)
+D G G G | G d B G | F c A F | G2 z2 |
+w: Ti si mo-je mi-lo bla-go, spa-va-lo bi Ti.
+w: jer-bo si mu Si-nak pra-vi, i nit-ko dru-gi.
+w: ka-ko kro-tko spa-va bla-gi sad u ja-sli-cah.
+w: mla-dom Kra-lju pri-ho-de-ći da-re no-si-te!
+% --- 5. i 6. stih
+B d d c | B B B c | d e d c | B2 A2 |
+w: Si-nak mi-li, moj lju-blje-ni, nu-der za-spi Ti,_
+w: Lije-pa mo-ja Ti ru-ži-ce, mi-li Si-nak moj!_
+w: Na ne-be-sih sve zvije-zdi-ce Kra-lju sje-va-ju,_
+w: Oj pa-sti-ri, Kralj se va-mi mla-di ra-du-je,_
+% --- 7. i 8. stih
+D G G G | G d B G | F c A F | G B d B |
+w: oj go-lu-be moj mi-le-ni, sve mo-je si Ti,_ _ _
+w: Mi-ri-sa-va lju-bi-či-ce, želj-ni go-lub moj,_ _ _
+w: i ve-se-lo svud pti-či-ce Nje-mu pje-va-ju,_ _ _
+w: ni-ti ma-ri da giz-da-mi Nje-ga svijet štu-je,_ _ _
+% --- 8. stih ponovljen
+F c A F | G2 z2 |]
+w: sve mo-je si Ti.
+w: želj-ni go-lub moj!
+w: Nje-mu pje-va-ju.
+w: Nje-ga svijet štu-je.

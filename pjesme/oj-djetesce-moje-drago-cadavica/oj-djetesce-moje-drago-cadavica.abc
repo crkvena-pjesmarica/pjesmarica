@@ -1,0 +1,33 @@
+%abc-2.1
+%
+% Oj, Djetešce moje drago (Čađavica) – napjev s pripjevom „Gloria” i četiri kitice.
+%
+% Napjev i tekst: Ivan Sučić, Narodne pjesme iz Čađavice (1953.–1957.), rukopis
+% IEF N 152, br. 33 (zapisano 7. ožujka 1953.), prema izdanju Tradicijske crkvene
+% pučke pjesme Požeške biskupije, Požega 2020., br. 41, str. 54.
+% Oba dijela zapisana su sa znakom ponavljanja; prvi je ovdje ispisan dvaput.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Oj, Djetešce moje drago (Čađavica)
+M:2/4
+L:1/4
+Q:1/4=96
+K:Gm
+% --- 1. i 2. stih
+G G | A A | B B | c c | B B | A B | G2 |
+w: Oj Dje-teš-ce mo-je dra-go, ve-se-la sam ti.
+w: Si-nak mi-li moj lju-blje-ni, nu-der za-spi ti,
+w: Te-be o-tac lju-bi, sla-vi od svi-ju lju-di,
+w: Lije-pa mo-ja ti ru-ži-ce, mi-li Si-nak moj,
+% --- 3. i 4. stih (ponovljen napjev)
+G G | A A | B B | c c | B B | A B | G2 |
+w: Ti si mo-je mi-lo bla-go, spa-va-lo bi ti.
+w: oj go-lu-be moj mi-le-ni, sve mo-je si ti.
+w: jer-bo si mu si-nak pra-vi i nit-ko dru-gi.
+w: mi-ri-sa-va lju-bi-či-ce, želj-ni go-lub moj.
+% --- Pripjev (ponavlja se)
+|: "^Pripjev"B2 | A G | e2 | d c | B B | c B | A G :|
+w: Glo-ri-a, glo-ri-a, in ex-cel-sis De-o.

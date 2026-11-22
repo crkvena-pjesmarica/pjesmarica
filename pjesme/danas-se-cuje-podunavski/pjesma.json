@@ -1,0 +1,90 @@
+{
+  "naslov": "Danas se čuje (podunavski napjev)",
+  "pocetniStih": "Danas se čuje događaj novi",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Pjevajte Gospodu pjesmu novu",
+    "mjesto": "Zagreb",
+    "godina": 2013,
+    "stranice": "713",
+    "broj": "810",
+    "skenovi": [
+      {
+        "oznaka": "str. 713",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=713"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Podrijetlo napjeva",
+      "podatak": "Kantual navodi Podunavlje. Varaždinska biskupija isti napjev donosi s uputnicom na Pjevnik. Kantuale crkvenih popievaka (Zagreb, 1895.).",
+      "poveznica": "https://glazba.biskupija-varazdinska.hr/userdocsimages/skladbe/Dionice%20bo%C5%BEi%C4%87nih%20pjesama%20za%20pjeva%C4%8De.pdf#page=2",
+      "oznakaPoveznice": "Dionice božićnih pjesama za pjevače, str. 2 PDF-a"
+    },
+    {
+      "uloga": "Harmonizacija u kantualu",
+      "podatak": "Anđelko Klobučar. Za pjevanje je prepisana gornja melodija."
+    },
+    {
+      "uloga": "Drugi notni zapis",
+      "podatak": "U notnom arhivu Hrvatskoga društva crkvenih glazbenika sačuvan je i zborski zapis Vilka Novaka s istim napjevom. Ondje posljednji ton na riječima „pohitite” i „vidite” traje četvrtinku, nakon koje slijedi stanka.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2016/02/Danas-se-%C4%8Duje.pdf",
+      "oznakaPoveznice": "Hrvatske narodne božićne popijevke"
+    },
+    {
+      "uloga": "Zvučna usporedba",
+      "podatak": "Isti napjev izvode tamburaši crkve sv. Mihalja u Gračanima. U njihovoj se snimci melodija trećeg i četvrtog stiha i pripjeva podudara s ovim zapisom.",
+      "poveznica": "https://music.apple.com/us/album/danas-se-%C4%8Duje/490634524?i=490634550",
+      "oznakaPoveznice": "Poslušaj ulomak izvedbe"
+    },
+    {
+      "uloga": "Tekst",
+      "podatak": "Kruh nebeski, Zagreb 1961., str. 382, br. IV.",
+      "poveznica": "https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=197",
+      "oznakaPoveznice": "str. 382"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kruh nebeski (1961.), str. 382, br. IV",
+      "tekst": [
+        "Danas se čuje događaj novi,",
+        "U zemlji našoj i jeste ovi:",
+        "Braćo pastiri, pohitite",
+        "K betlemskoj štali i vidite:",
+        "Jedno nebesko Djetešce",
+        "U krilu Majke Djevice."
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski (1961.), str. 382, br. IV",
+      "tekst": [
+        "To vam se danas sreća dogodi,",
+        "Što vam se Janje nebesko rodi:",
+        "Ovo je Janje ono milo,",
+        "Koje je sav svijet izbavilo:",
+        "Jedno nebesko Djetešce",
+        "U krilu Majke Djevice."
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski (1961.), str. 382, br. IV",
+      "tekst": [
+        "Zato svi dare njemu nosimo",
+        "I milost ovu od njeg' prosimo:",
+        "Neka nam grijehe sve oprosti,",
+        "Rajske nam dade sad radosti:",
+        "Jedno nebesko Djetešce",
+        "U krilu Majke Djevice."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prva se dva stiha pjevaju istom melodijom, kao i treći i četvrti. Ponavljanja su ovdje ispisana s pripadnim riječima. Pripjev se pjeva kroz oba završetka iz kantuala.",
+    "U starijem Jaićevu zapisu (1850.) melodija je u G-duru, u mjeri 2/4. Ovaj je napjev u D-duru, u mjeri 4/4, i razlikuje se u kitici i u pripjevu.",
+    "U 2. i 3. kitici zadržan je red riječi iz Kruha nebeskog. Tempo za vježbu je 100 četvrtinki u minuti."
+  ]
+}

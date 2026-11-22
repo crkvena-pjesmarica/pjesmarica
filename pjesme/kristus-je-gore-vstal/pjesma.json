@@ -1,0 +1,105 @@
+{
+  "naslov": "Kristuš je gore vstal",
+  "pocetniStih": "Kristuš je gore vstal, smert je dole poteptal",
+  "teme": [
+    "Uskrs"
+  ],
+  "izvor": {
+    "naziv": "Cithara octochorda",
+    "mjesto": "Zagreb",
+    "godina": 1757,
+    "stranice": "166–167",
+    "skenovi": [
+      {
+        "oznaka": "str. 166",
+        "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n174/mode/1up"
+      },
+      {
+        "oznaka": "str. 167",
+        "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n175/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Kajkavska uskrsna pjesma; u Cithari octochordi (1757.) bez imena autora."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu pod br. 556 donosi „Krist iz groba ustade” na drugi napjev (Cithara, harm. A. Canjuga)."
+    },
+    {
+      "uloga": "Provjera napjeva",
+      "podatak": "Nina Vojtek, Glazbena i književnopovijesna analiza kajkavskih popijevki u liturgijskom priručniku Cithara octochorda (Zagreb, 2020.), str. 69, br. 36. Analiza potvrđuje početni ton a, završni d, opseg od c do višega d i dorski način.",
+      "poveznica": "https://drma.muza.unizg.hr/theses/muza%3A2036/show-file/0",
+      "oznakaPoveznice": "Diplomski rad"
+    },
+    {
+      "uloga": "Melodija i tekst",
+      "podatak": "Nina Vojtek Šabić, „(Ne)povezanost melodija i tekstova popijevki u zborniku crkvenih napjeva Cithara octochorda”, Arti musices 52/1 (2021.), str. 139. Autorica opisuje uspon melodije u prvom polustihu i silazak u drugom.",
+      "poveznica": "https://hrcak.srce.hr/261054",
+      "oznakaPoveznice": "Članak"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Cithara octochorda 1757., str. 166 (pod notama) (= Mali misal 2020., U4)",
+      "tekst": [
+        "Kristuš je gore vstal,",
+        "smert je dole poteptal:",
+        "i vraga je obladal,",
+        "orsag mu je razmetal.",
+        "Pripjev: Kyrie eleison, alleluja."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda 1757., str. 166 (= Mali misal 2020., U4)",
+      "tekst": [
+        "Serdu Oca je vtišil,",
+        "i milošću nam sprosil:",
+        "kaj je Adam pogubil,",
+        "to je Kristuš vse dobil.",
+        "Kyrie eleison …"
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda 1757., str. 167 (= Mali misal 2020., U4)",
+      "tekst": [
+        "Terpe muke velike,",
+        "za nas tužne grešnike:",
+        "razpet vumre na križu,",
+        "pokopan be vu grobu.",
+        "Kyrie eleison …"
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda 1757., str. 167 (= Mali misal 2020., U4)",
+      "tekst": [
+        "Da križ njegov i muku",
+        "nesli bumo vu žitku:",
+        "ar tak Vuzem nam vesel,",
+        "Kristuš bu otkupitel.",
+        "Kyrie eleison …"
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda 1757., str. 167 (= Mali misal 2020., U4)",
+      "tekst": [
+        "Veselmo se na zemlje,",
+        "vu popevke vuzmene:",
+        "pohvalemo Kristuša,",
+        "i rečemo vsi skupa:",
+        "Kyrie eleison …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Cithara bilježi napjev rombovima na četiri crte, s C-ključem na gornjoj crti, bez taktova i bez oznake trajanja. Ovdje je prepisan s c2 na gornjoj crti, svaki romb kao četvrtinka. Okomite crte u izvoru (na kraju polustiha i stiha) ovdje su četvrtinske stanke za dah.",
+    "Napjev ima D kao završni ton (dorski način); u njemu nema tona h ni b.",
+    "Prvi polustih 1. kitice („Kri-stuš je go-re vstal”) ima šest slogova, a u kiticama 2–5 sedam. Zato je prvi ton podijeljen na dvije osminke: u 1. kitici „Kri-” se pjeva na obje, a u ostalim kiticama svaka osminka ima svoj slog.",
+    "Kitice su iz Malog misala (2020., U4), u njegovu suvremenom kajkavskom pravopisu; svih pet nalazi se u Cithari (1., 2., 3., 17. i 18. kitica). Razlika: 2. kitica u Cithari „vtiſſil” (ovdje „vtišil”), u Malom misalu „stišil”.",
+    "Cithara ima 18 kitica. Kitice 4–16 („Stupi z dušum na pekle …”, „Zpelja Oce z limbuša …”, „Navernu se z milošćum v žarki Purgatorium …” i dalje) ovdje nisu uvrštene jer im se broj slogova razlikuje od nota.",
+    "Tempo u izvoru nije naveden. Snimka je izrađena u tempu od 108 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

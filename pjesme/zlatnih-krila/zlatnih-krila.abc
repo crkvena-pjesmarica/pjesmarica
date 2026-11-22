@@ -1,0 +1,51 @@
+%abc-2.1
+%
+% Zlatnih krila – pjevačka melodija i šest kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 191, br. 1
+% („Cithara octochorda g. 1723 str. 388.”, „Harm. Franjo Dugan.”).
+% Prepisan je gornji glas četveroglasnog stavka. Pod notama je 1. kitica;
+% kitice 2–6 otisnute su ispod nota. Druga polovica kitice ponavlja se
+% (|: :|) s istim tekstom.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Oznaka tempa u izvorniku: „Moderato”; Q: je izbor za učenje.
+%
+X:1
+T:Zlatnih krila
+M:C|
+L:1/4
+Q:1/2=60
+K:F
+% --- 1. stih
+F2 A2 | (cB) A2 | d2 c2 | B2 A2 |
+w: Zla-tnih kri-_la an-đe-la si,
+w: Hva-la, Viš-_nji, Te-bi hva-la
+w: Ja se kla-_njam ka-o cvije-tak,
+w: U-sred tra-_ve, si-tne tra-ve,
+w: Al Ti, Viš-_nji, Ti si u-bro
+w: Slu-šaj sr-_ce, pje-vaj sr-ce,
+% --- 2. stih
+c2 d2 | c2 B2 | A2 G2 | G3 z |
+w: Bo-že, k~me-ni po-sla-o.
+w: za tu mi-lost to-li-ku,
+w: što pod ve-čer mi-lo-tni
+w: taj-no mi-ri lju-bi-ca,
+w: ru-kom svo-jom lju-bi-cu,
+w: do-brom Kra-lju svo-je-mu,
+% --- 3. stih
+|: A2 B2 | c2 c2 | G2 A2 | B2 B2 |
+w: An-đe-o me sve-tom rije-či
+w: A u su-zi u mom o-ku
+w: Skla-nja gla-vu hva-leć Te-bi
+w: Nad njom cva-te di-vna ru-ža,
+w: Ti si, Kra-lju, skrom-nu Dje-vu
+w: Pje-vaj vije-kom pje-smu lije-pu,
+% --- 4. stih
+F2 G2 | A2 B2 | A2 G2 | !fermata!F3 z :|
+w: Maj-kom Bo-žjom pro-zva-o.
+w: či-taj lju-bav ve-li-ku!
+w: za svoj u-kras di-vo-tni.
+w: di-vna ka-o kra-lji-ca.
+w: u-ze-o za kra-lji-cu.
+w: pje-smu svo-ju za-hval-nu!

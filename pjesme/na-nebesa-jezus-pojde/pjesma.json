@@ -1,0 +1,127 @@
+{
+  "naslov": "Na nebesa Jezuš pojde",
+  "pocetniStih": "Na nebesa Jezuš pojde, aleluja.",
+  "teme": [
+    "Uzašašće"
+  ],
+  "izvor": {
+    "naziv": "Pavlinski zbornik",
+    "mjesto": "rukopis, NSK, Zagreb",
+    "godina": 1644,
+    "stranice": "fol. 129v–131r",
+    "skenovi": [
+      {
+        "oznaka": "napjev I, prvi dio",
+        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=320"
+      },
+      {
+        "oznaka": "napjev I, nastavak i drugi napjev",
+        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=321"
+      },
+      {
+        "oznaka": "pjesma za Spasovo",
+        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=322"
+      },
+      {
+        "oznaka": "nastavak",
+        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=323"
+      },
+      {
+        "oznaka": "Barle, Sv. Cecilija 1917., str. 47, prvi latinski napjev",
+        "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5070341"
+      },
+      {
+        "oznaka": "Barle, Sv. Cecilija 1917., str. 88, pjesma za Spasovo",
+        "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5070404"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Dva napjeva uz „Surrexit Christus hodie” prethode hrvatskom tekstu označenom „ad notam praecedentis”. Izabran je prvi. Janko Barle objavio je njegov notni prijepis u Sv. Ceciliji 1917., str. 47, a uputu uz hrvatski tekst tumači na str. 88.",
+      "poveznica": "https://www.dlib.si/details/URN:NBN:SI:DOC-UECCMSVG",
+      "oznakaPoveznice": "Barle, 1917."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Pavlinski zbornik 1644., fol. 130v",
+      "tekst": [
+        "Na nebesa Jezuš pojde. Aleluja.",
+        "Den veseli nam vsem dojde. Aleluja.",
+        "Da nam vrata rajska otvori. Aleluja.",
+        "Greh Adamov da zatvori. Aleluja."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644., fol. 130v",
+      "tekst": [
+        "Jezuš Božji Sin deneska. Aleluja.",
+        "Otvori nam vrata nebeska. Aleluja.",
+        "Na pekel zajde doleka. Aleluja.",
+        "Ter izpelja svete Otce. Aleluja."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644., fol. 130v",
+      "tekst": [
+        "Denes s njimi gore zide. Aleluja.",
+        "I na desno Bogu sede. Aleluja.",
+        "Da nam sveta Duha pošle. Aleluja.",
+        "I za nas Boga Otca moli. Aleluja."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644., fol. 130v",
+      "tekst": [
+        "Z Olivecke Jezuš gore. Aleluja.",
+        "Na nebeska pojde dvore. Aleluja.",
+        "Da put k nebu nam pokaže. Aleluja.",
+        "Da ljubimo njega bolje. Aleluja."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644., fol. 130v–131r",
+      "tekst": [
+        "Apoštoli i Marija. Aleluja.",
+        "Slatko Jezuša gledahu. Aleluja.",
+        "Na nebesa kada pride. Aleluja.",
+        "Pojuč z kori angelskemi. Aleluja."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644., fol. 131r",
+      "tekst": [
+        "Nebesa se prestrašiše. Aleluja.",
+        "Jezuša kada videše. Aleluja.",
+        "Z tolikum dikum da idoše. Aleluja.",
+        "Sveteh Otcu šereg vodjaše. Aleluja."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644., fol. 131r",
+      "tekst": [
+        "Duhi angelski ztojahu. Aleluja.",
+        "Sunce zvezde čudno zrahu. Aleluja.",
+        "Ovu pesem sad angeli. Aleluja.",
+        "Začinjahu vsi veseli. Aleluja."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644., fol. 131r",
+      "tekst": [
+        "Kralj zmožni ino Gospodin. Aleluja.",
+        "Z veseljem zda v nebo ide. Aleluja.",
+        "Hvala je tebe kralj Jezuš. Aleluja.",
+        "Ki sediš Otcu na desno. Aleluja."
+      ]
+    }
+  ],
+  "napomene": [
+    "Tekst je čitljivo prenesen iz stare kajkavske grafije. Rukopis ispisuje Aleluja do riječi „gledahu”. U preostalim se stihovima u ovoj pjevačkoj inačici poklik ponavlja na istim mjestima. Posljednja je kratica A.",
+    "Rukopis daje note s latinskim riječima. Za hrvatski je tekst ovdje odabran prvi napjev. Gdje stih ima dodatan slog, jedan se ton razdjeljuje na dvije jednake vrijednosti. Tempo i podjela na glazbene retke urednički su.",
+    "Rukopis obojenim inicijalima razdvaja 16 dvostiha. Barle (1917., str. 88) izričito navodi prva dva dvostiha kao jednu kiticu. Po toj je razdiobi ovdje osam kitica. Cijeli se napjev u svakoj kitici pjeva dva puta.",
+    "U prvom zazivu „Aleluja” završna je nota običan znak bez vrata, a na kraju cijeloga napjeva stoji drukčiji završni znak. Barle ga prikazuje kao brevis. Ovdje je trajanje drugoga završetka dvostruko dulje od prvoga. Audio ponavlja rukopisni redoslijed visina oktavu niže od tiska iz 1917."
+  ]
+}

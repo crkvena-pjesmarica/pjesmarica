@@ -1,0 +1,166 @@
+{
+  "naslov": "Marijo, Marijo, ti mila ljubice",
+  "pocetniStih": "Marijo, Marijo, ti mila ljubice",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Tradicijske crkvene pučke pjesme na području Požeške biskupije (snimka: ženska skupina, Slavonski Kobaš 2003.)",
+    "mjesto": "Požega",
+    "godina": 2020,
+    "stranice": "167",
+    "broj": 152,
+    "skenovi": [
+      {
+        "oznaka": "str. 167",
+        "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=168"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Marijanska hodočasnička pučka pjesma. Snimljena 13. veljače 2003. u Slavonskom Kobašu (ženska skupina, dvoglasno), a snimke postoje i iz Golobrdaca i Jasenovca. Snimila i transkribirala Miroslava Hadžihusejnović Valašek; zbirka, Požega 2020., br. 152, str. 167. Prepisan je gornji glas.",
+      "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=168",
+      "oznakaPoveznice": "zbirka, str. 167"
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Autor nije naveden. Prve dvije pjevane kitice zapisane su prema živoj izvedbi. Ostatak teksta zapisao je Antun Baćo, predsjednik KUD-a „Matija Gubec” iz Slavonskog Kobaša.",
+      "poveznica": "https://hrcak.srce.hr/en/file/110143",
+      "oznakaPoveznice": "Kanižlić i Jaić"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Prema zbirci, pjesmarica Magnifikat (1931.), br. 252 i 253, ima dvije pjesme s istim početkom, ali s drukčijim napjevima. Magnifikat ovdje nije bio dostupan."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Slavonski Kobaš 2003. (zbirka 2020., br. 152, pod notama)",
+      "tekst": [
+        "Marijo, Marijo, ti mila ljubice,",
+        "Pripjev: O Marijo, čuj naš glas, ne ostavi, Majko, nas,",
+        "ne ostavi, Majko, nas, sada i na smrtni čas,",
+        "ne ostavi nikoga, sve nas vodi pred Boga."
+      ]
+    },
+    {
+      "izvor": "Slavonski Kobaš 2003. (zbirka 2020., br. 152; 2. pjevana kitica)",
+      "tekst": [
+        "Marijo, Marijo, ti divna ružice,",
+        "O Marijo, čuj naš glas …"
+      ]
+    },
+    {
+      "izvor": "Slavonski Kobaš 2003. (zbirka 2020., br. 152; zapisao A. Baćo)",
+      "tekst": [
+        "Marijo, Marijo, bez trnja svakoga,",
+        "O Marijo, čuj naš glas …"
+      ]
+    },
+    {
+      "izvor": "Slavonski Kobaš 2003. (zbirka 2020., br. 152; zapisao A. Baćo)",
+      "tekst": [
+        "Marijo, Marijo, raj ti se veseli,",
+        "O Marijo, čuj naš glas …"
+      ]
+    },
+    {
+      "izvor": "Slavonski Kobaš 2003. (zbirka 2020., br. 152; zapisao A. Baćo)",
+      "tekst": [
+        "Marijo, Marijo, sa cvijeta takvoga,",
+        "O Marijo, čuj naš glas …"
+      ]
+    },
+    {
+      "izvor": "Slavonski Kobaš 2003. (zbirka 2020., br. 152; zapisao A. Baćo)",
+      "tekst": [
+        "Marijo, Marijo, od snijega čistija,",
+        "O Marijo, čuj naš glas …"
+      ]
+    },
+    {
+      "izvor": "Slavonski Kobaš 2003. (zbirka 2020., br. 152; zapisao A. Baćo)",
+      "tekst": [
+        "Marijo, Marijo, od zvijezda sjajnija,",
+        "O Marijo, čuj naš glas …"
+      ]
+    },
+    {
+      "izvor": "Slavonski Kobaš 2003. (zbirka 2020., br. 152; zapisao A. Baćo)",
+      "tekst": [
+        "Marijo, Marijo, radosna Danice,",
+        "O Marijo, čuj naš glas …"
+      ]
+    },
+    {
+      "izvor": "Slavonski Kobaš 2003. (zbirka 2020., br. 152; zapisao A. Baćo)",
+      "tekst": [
+        "Marijo, Marijo, suncem ogrnjena,",
+        "O Marijo, čuj naš glas …"
+      ]
+    },
+    {
+      "izvor": "Slavonski Kobaš 2003. (zbirka 2020., br. 152; zapisao A. Baćo)",
+      "tekst": [
+        "Marijo, Marijo, zvijezdom okrunjena,",
+        "O Marijo, čuj naš glas …"
+      ]
+    },
+    {
+      "izvor": "Slavonski Kobaš 2003. (zbirka 2020., br. 152; zapisao A. Baćo)",
+      "tekst": [
+        "Marijo, Marijo, nebeska Kraljice,",
+        "O Marijo, čuj naš glas …"
+      ]
+    },
+    {
+      "izvor": "Slavonski Kobaš 2003. (zbirka 2020., br. 152; zapisao A. Baćo)",
+      "tekst": [
+        "Marijo, Marijo, tko te u nemoći,",
+        "O Marijo, čuj naš glas …"
+      ]
+    },
+    {
+      "izvor": "Slavonski Kobaš 2003. (zbirka 2020., br. 152; zapisao A. Baćo)",
+      "tekst": [
+        "Marijo, Marijo, moleći pomoći,",
+        "O Marijo, čuj naš glas …"
+      ]
+    },
+    {
+      "izvor": "Slavonski Kobaš 2003. (zbirka 2020., br. 152; zapisao A. Baćo)",
+      "tekst": [
+        "Marijo, Marijo, ufano pozdravlja,",
+        "O Marijo, čuj naš glas …"
+      ]
+    },
+    {
+      "izvor": "Slavonski Kobaš 2003. (zbirka 2020., br. 152; zapisao A. Baćo)",
+      "tekst": [
+        "Marijo, Marijo, i tebe zaziva,",
+        "O Marijo, čuj naš glas …"
+      ]
+    },
+    {
+      "izvor": "Slavonski Kobaš 2003. (zbirka 2020., br. 152; zapisao A. Baćo)",
+      "tekst": [
+        "Marijo, Marijo, zavjet prikaziva,",
+        "O Marijo, čuj naš glas …"
+      ]
+    },
+    {
+      "izvor": "Slavonski Kobaš 2003. (zbirka 2020., br. 152; zapisao A. Baćo)",
+      "tekst": [
+        "Marijo, Marijo, od boli ozdravlja,",
+        "O Marijo, čuj naš glas …"
+      ]
+    }
+  ],
+  "napomene": [
+    "U svakoj kitici ponavlja se sve osim druge polovice prvog stiha. Pripjev u izvoru stoji jednom, sa znakom ponavljanja i trima redcima teksta, a ovdje je ispisan triput.",
+    "U pripjevu se na „čuj naš” pjeva gis–f (povećana sekunda), kako je zapisano u izvoru. U sljedećem taktu vraćaju se g i fis.",
+    "Prepisan je gornji glas dvoglasnog zapisa. Snimka je izrađena u tempu od 100 četvrtinki u minuti."
+  ]
+}

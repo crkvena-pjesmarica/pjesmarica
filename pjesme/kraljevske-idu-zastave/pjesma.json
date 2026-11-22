@@ -1,0 +1,99 @@
+{
+  "naslov": "Kraljevske idu zastave",
+  "pocetniStih": "Kraljevske idu zastave",
+  "teme": [
+    "korizma"
+  ],
+  "izvor": {
+    "naziv": "Cithara octochorda",
+    "mjesto": "Zagreb",
+    "godina": 1757,
+    "stranice": "144–145",
+    "skenovi": [
+      {
+        "oznaka": "str. 144",
+        "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n152/mode/1up"
+      },
+      {
+        "oznaka": "str. 145",
+        "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n153/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Prema kajkavskom tekstu i notama iz trećeg izdanja Cithare octochorde (1757.)."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 144–145.",
+      "tekst": [
+        "Kraljevske idu zastave,",
+        "na njih se sveti križni kip,",
+        "na kom je sveta Stvoritel",
+        "za grešnike smert preterpel."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 144–145.",
+      "tekst": [
+        "K tomu je ranjen sulicum,",
+        "z ostrem je mečem preboden,",
+        "da bi nas grehov mentuval,",
+        "kerv je z vodum z persi točil."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 144–145.",
+      "tekst": [
+        "Nut ovo je vse zpunjeno,",
+        "kaj David be profetuval,",
+        "vsem govoreči narodom,",
+        "od križa je Bog kraljuval."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 144–145.",
+      "tekst": [
+        "O drevo lepo i sveto,",
+        "z Božjum kervjum nakinčeno,",
+        "međ jezero izebrano,",
+        "Božje si telo nosilo."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 144–145.",
+      "tekst": [
+        "O blaženo, na kojem je",
+        "vse svecko blago viselo,",
+        "vagum si Božjum postalo,",
+        "ves pekel si obladalo."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 144–145.",
+      "tekst": [
+        "O Križ, jedino ufanje,",
+        "vu ovom teškom vremenu,",
+        "povekšaj dobrem pravicu,",
+        "operi grešnem krivicu."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 144–145.",
+      "tekst": [
+        "Vsi sveci, Trojstvu svetomu",
+        "davajte hvalu na nebu,",
+        "da nas po križu zveliči,",
+        "po kom ste ov svet premogli.",
+        "Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "Kajkavski himan o Križu otisnut je sa svojim četverocrtnim notnim zapisom. Skupine tonova pod istim slogom ostaju zajedno. Duljine i tempo za vježbanje urednički su izbor.",
+    "Svih sedam kitica iz izdanja 1757. preneseno je u suvremeni slovopis. Završni „Amen” otisnut je iza zadnje kitice bez zasebnih nota."
+  ]
+}

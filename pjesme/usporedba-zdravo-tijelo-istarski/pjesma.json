@@ -1,0 +1,148 @@
+{
+  "naslov": "Zdravo Tijelo Isusovo",
+  "napjev": "iz Kastva, zapis 1934.",
+  "pocetniStih": "Zdravo Tijelo Isusovo, na oltaru posvećeno",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "124–126",
+    "broj": 4,
+    "skenovi": [
+      {
+        "oznaka": "pjevani dio, str. 125",
+        "poveznica": "https://archive.org/details/KantualA4/page/n149/mode/1up"
+      },
+      {
+        "oznaka": "kitice, str. 126",
+        "poveznica": "https://archive.org/details/KantualA4/page/n150/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "U izvoru je označen kao „Istarska”. Harmonizaciju za orgulje napisao je Franjo Dugan."
+    },
+    {
+      "uloga": "Usporedba zapisa",
+      "podatak": "Kantual iz 1934. bilježi isti slijed tonova za oba stiha cijelu veliku sekundu više od kastavskog zapisa u pjesmarici Pjevajte Gospodu. U oba zapisa pjeva se silazni ukras na završetku riječi „oltaru”.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=225",
+      "oznakaPoveznice": "Usporedi note"
+    },
+    {
+      "uloga": "Srodna živa izvedba",
+      "podatak": "Zbirka Požeške biskupije na str. 27 bilježi pjevanje u Voćinu kao inačicu kastavskog i samoborskog napjeva.",
+      "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=28",
+      "oznakaPoveznice": "Notni zapis iz Voćina"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Hrvatski crkveni kantual (1934.), str. 125–126.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo!",
+        "na oltaru posvećeno!"
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual (1934.), str. 125–126.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo!",
+        "svetim Duhom upućeno!"
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual (1934.), str. 125–126.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo!",
+        "od Djevice porođeno!"
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual (1934.), str. 125–126.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo!",
+        "u jaslice položeno!"
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual (1934.), str. 125–126.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo!",
+        "velegorko izmučeno!"
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual (1934.), str. 125–126.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo!",
+        "za nas na križ pribijeno!"
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual (1934.), str. 125–126.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo!",
+        "po svem svijetu proslavljeno!"
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual (1934.), str. 125–126.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo!",
+        "mrtvo u grob sahranjeno!"
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual (1934.), str. 125–126.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo!",
+        "treći danak uskrsnulo!"
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual (1934.), str. 125–126.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo!",
+        "na nebesa uzneseno!"
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual (1934.), str. 125–126.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo!",
+        "s desne Oca posađeno!"
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual (1934.), str. 125–126.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo!",
+        "nam za hranu svima dano!"
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual (1934.), str. 125–126.",
+      "tekst": [
+        "Tebi hvala, Tebi dika,",
+        "Tebi slava prevelika!"
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual (1934.), str. 125–126.",
+      "tekst": [
+        "O Isuse budi hvaljen",
+        "po sve vijeke vijeka. Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "Pjeva se gornji glas. Orguljska predigra, međuigra i završetak iz tiskanog Kantuala izostavljeni su u snimci za pjevanje.",
+    "U 14. kitici riječi „po sve vijeke vijeka. Amen.” podložene su prema kastavskom zapisu koji ispisuje podlogu posljednje kitice."
+  ],
+  "uzPjesmu": "zdravo-tijelo-isusovo-kastav"
+}

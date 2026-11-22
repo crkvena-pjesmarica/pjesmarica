@@ -1,0 +1,38 @@
+%abc-2.1
+%
+% Zdravo budi, mladi Kralju – pjevačka melodija i sedam kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 245–247, br. 17
+% („Zdrav Kralj mladi.”, „(Dekanovci.)”, „Harm. dr. Vinko Žganec.”).
+% U Kantualu kiticu najprije pjeva dvoglasni ženski zbor, a zatim je ponavljaju
+% svi četveroglasno („Tutti”). Gornji glas je u oba dijela isti, pa je ovdje
+% prepisan jednom i zapisan s ponavljanjem (|: :|). Pod notama je 1. kitica;
+% kitice 2–7 otisnute su na str. 247.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Oznaka tempa u izvorniku nije navedena; Q: je izbor za učenje.
+%
+X:17
+T:Zdravo budi, mladi Kralju
+M:5/8
+L:1/8
+Q:1/8=176
+K:E
+% --- 1. stih (taktovi 1–4)
+|: B B c B2 | B G A G2 | G B A G2 | F F E3 |
+w: Zdra-vo bu-di, mla-di Kra-lju, u šta-li-ci ro-đe-ni,
+w: Ze-mlju, mo-re i ne-be-sa si-lan Ti na-di-la-ziš,
+w: O Ti dra-go Ja-nje Bo-žje u toj hla-dnoj šta-li-ci,
+w: Dr-šćeš za-to, da svog sr-ca lju-ba-vlju nas o-gri-ješ,
+w: Za tu lju-bav, mi-lo Dije-te, što da Te-bi da-mo mi?
+w: Pu-na sre-će do-la-ze Ti, le-te s~pje-smom ra-do-snom:
+w: Hva-ljen, sla-vljen od svih bi-o na ne-bu i ze-mlji svoj,
+% --- 2. stih (taktovi 5–8); cijela se kitica ponavlja
+G B A G2 | B B A G2 | G B A G2 | F F E3 :|
+w: i od maj-ke, Dje-ve či-ste, u ja-sli-ce stav-lje-ni!
+w: a sad me-đu vo-lom, o-slom, ma-le-šan se na-la-ziš.
+w: ka-ko dr-šćeš, ka-ko pla-češ le-že-ći na sla-mi-ci!
+w: pla-češ za-to, da nas njo-me ka-o zla-tom o-dje-neš.
+w: Sr-da-ca Ti na-ših e-vo, o I-su-se, pri-mi ih!
+w: s~O-cem, s~Du-hom sla-va Te-bi mla-dom Kra-lju pre-mi-lom!
+w: sav svijet va-zda za-hva-lji-vo Maj-ci Tvo-joj pre-či-stoj!

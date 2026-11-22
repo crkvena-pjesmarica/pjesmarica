@@ -1,0 +1,51 @@
+%abc-2.1
+%
+% Ovoga vremena – pučki napjev iz Sinja, šest kitica.
+%
+% Izvor: Pjevajte Gospodu pjesmu novu, Zagreb 2010., br. 814, str. 716
+% („Ovoga vremena”, „Sinj”, „Harm: A. Milanović”). Prepisan je gornji glas.
+% Mjera se mijenja (C – 3/4 – C) kao u izvoru; posljednji se stih ponavlja.
+% Riječi: fra Paškal Jukić (1802.), u obliku iz istoga izdanja; vidi pjesma.json.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Ovoga vremena
+M:C
+L:1/8
+Q:1/4=104
+K:F
+% --- 1. i 2. stih
+c2 d B A2 G F | G2 A B (AG) F2 | c2 d B A2 G F | G2 F E F4 |
+w: O-vo-ga vre-me-na če-sti-ta lju_ dem, ra-do-sna an-đe-la za-o-ri glas,
+w: Ma-lah-ni Dje-ti-ćak Dje-vi-ce plod_ ne do-ne-se ra-do-sni čo-vje-ku god.
+w: Čo-ba-ni bla-že-ni s~Kra-ljim do-ho_ de, u-god-ni slu-ša-ju pje-va-ti slog:
+w: Le-de-na gri-ju sad ži-vi-ne mi_ le u špi-lji pu-sto-šnoj ro-đe-na tam:
+w: Mu-ke te če-ka-ju, gor-či-ne jo_ šte prije-ći će ne-mi-lo u do-ba tad;
+w: I-su-se ro-đe-ni, smi-luj se na_ ma, ko-ji si ho-ti-o lju-be-zan sav
+% --- 3. i 4. stih
+A2 G A B2 A B | G2 F G (AG) F2 | c2 d B A2 G F | G2 F E F4 |
+w: ro-đe-nu Dje-ti-ću pje-va-mo slat_ ko, pje-va-ti Dje-ti-ću sa-da je čas.
+w: Si-nak Pre-vi-so-kog ve-se-le no_ ći k~do-li-ni gor-ko-sti u-pra-vi hod:
+w: po-mi-ri čo-vje-ka sr-di-ti Stvo_ rac, dav-ši mu je-di-nog Sin-či-ća svog.
+w: na-sto-ji Dje-vi-ca hra-ni-ti glad_ na, pi-ta ga, lju-lja ga, že-li mu san:
+w: al' ni-je vre-me-na mi-sli-ti na_ to, i-stom si ma-le-šan ze-nu-o sad:
+w: tr-pje-ti u-bo-štvo, kri-vi-ne gr_ dne, sa-mo da na put nas iz-ve-deš prav:
+% --- 5.–8. stih
+[M:3/4] F4 C2 | D4 C2 | D4 E2 | G2 F4 | F4 C2 | D4 C2 | D4 E2 | G2 F4 |
+w: K~nje-mu te-ci, ter mu re-ci: Bo-žji Si-nu, koj' pro-si-nu,
+w: prem-da cvi-li on u špi-lji, di-že ža-lost, no-si ra-dost,
+w: An-đel pje-va, mir na-zi-va, tje-ši Dje-va i cje-li-va
+w: spa-vaj, sin-ko, raj-ska di-ko, već ne cvi-li u toj špi-lji
+w: nu po-či-vaj i u-ži-vaj na to sla-me, po-kraj ma-me,
+w: pru-ži ru-ku mi-lom pu-ku, bla-go-slo-vi kra-lju no-vi
+% --- 9. stih (ponavlja se)
+[M:C] c2 d B A2 G F | G2 F E F4 | c2 d B A2 G F | G2 F E F4 |]
+w: ti si Bog pre-do-bri ro-đen za nas, ti si Bog pre-do-bri ro-đen za nas.
+w: svo-jim bo po-ro-dom u-tje-ši nas, svo-jim bo po-ro-dom u-tje-ši nas.
+w: Dje-ti-ća ro-đe-na jur za naš spas, Dje-ti-ća ro-đe-na jur za naš spas.
+w: ko-ju si ho-ti-o o-da-brat sam, ko-ju si ho-ti-o o-da-brat sam.
+w: ro-đe-ni ljud-sko-ga spa-se-nja rad, ro-đe-ni ljud-sko-ga spa-se-nja rad.
+w: čo-vje-ka skru-še-na kod te-be sad! čo-vje-ka skru-še-na kod te-be sad!
+

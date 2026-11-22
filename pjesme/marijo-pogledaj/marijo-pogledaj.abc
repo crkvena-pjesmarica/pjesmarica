@@ -1,0 +1,68 @@
+%abc-2.1
+%
+% Marijo, pogledaj – napjev i pet kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 487–489, br. 11
+% („Marijo, pogledaj.”, „(Iz zbirke Gjure Vejkovića iz god. 1816.)”,
+% „Harm. Franjo Dugan.”, „Sostenuto”). Prepisan je gornji glas
+% četveroglasnog stavka; orguljski uvod, međuigra i svršetak nisu
+% prepisani.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Sostenuto”).
+%
+X:1
+T:Marijo, pogledaj
+M:3/4
+L:1/4
+Q:1/4=72
+K:D
+% --- 1. stih
+[M:3/4] B ^A B | c d (c/B/) | [M:2/4] B A | (B/A/) G | F2- | F z |
+w: Ma-ri-jo, po-gle-daj_ na nas s~vi_ si-na,_
+w: Lije-pa li i dra-ga_ mje-sta i_ kra-ja!_
+w: K~su-na-šcu ne-bes-kom_ di-že se_ cvije-će,_
+w: Bez-broj nas pri-ti-šte_ bo-li i_ ja-da,_
+w: Iz tih, gle, ja-da svih,_ kras-na li_ cvije-ta:_
+% --- 2. stih
+[M:3/4] B ^A B | c d (c/B/) | [M:2/4] B A | (B/A/) G | F2- | F z |
+w: ve-li-ka do-đe nas_ k~Te-bi mno_ ži-na,_
+w: Ka-ko se sja-je od_ raj-sko-ga_ sja-ja:_
+w: k~Te-bi se, o Maj-ko,_ po-gled naš_ skre-će:_
+w: za-to gle k~Te-bi sad_ sta-ra i_ mla-da,_
+w: za-vje-ta sa-da nam_ po-bož-na,_ sve-ta:_
+% --- 3. stih
+[M:3/4] B A B | (B A) G | F3 |
+w: da Te svi sla_ vi-mo,
+w: tvo-ji su o_ bra-zi
+w: k~Te-bi da po_ đe-mo,
+w: svat-ko nas mo_ li Te:
+w: sve Ti žr-tvo_ va-ti,
+% --- 4. stih
+B A B | (B A) G | F3 |
+w: da Te svi mo_ li-mo.
+w: sun-ča-ni o_ dra-zi,
+w: k~Te-bi da do_ đe-mo,
+w: ski-ni nam bo_ li te,
+w: do-vijek Te što_ va-ti,
+% --- 5. stih
+(F/E/) F G | A B z |
+w: Sla_ va Ti bu-di
+w: ne_ ka nam si-ju,
+w: na_ ša je ve-lja
+w: ja_ de u-ta-ži,
+w: i_ po-ći a-mo,
+% --- 6. stih
+(F/E/) F G | A B z |
+w: od_ svi-ju lju-di,
+w: ne_ ka nas gri-ju,
+w: je_ di-na že-lja,
+w: bri_ ge u-bla-ži,
+w: čast_ da Ti da-mo,
+% --- 7. stih
+[M:2/4] (B/A/) (G/F/) | (G F) | E2- | E z |]
+w: o_ Ma_ ri_ jo!_
+w: o_ Ma_ ri_ jo!_
+w: o_ Ma_ ri_ jo!_
+w: o_ Ma_ ri_ jo!_
+w: o_ Ma_ ri_ jo!_

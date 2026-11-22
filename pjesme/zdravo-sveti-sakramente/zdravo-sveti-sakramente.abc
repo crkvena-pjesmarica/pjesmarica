@@ -1,0 +1,28 @@
+%abc-2.1
+%
+% Zdravo, sveti Sakramente – napjev i tri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 433–434, br. 2
+% („Zdravo, sveti Sakramente.”, „Harm. V. Žganec.”, „Polagano”). Prepisan je
+% gornji glas četveroglasnog stavka. Druga polovica kitice je između znakova
+% ponavljanja i pjeva se dvaput.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Polagano”).
+%
+X:1
+T:Zdravo, sveti Sakramente
+M:C|
+L:1/4
+Q:1/2=56
+K:A
+% --- 1. i 2. stih
+A2 G2 | c2 B2 | (c B) A2 | G2 F2 | A2 G2 | c2 B2 | (c B) A2 | G2 F2 |
+w: Zdra-vo, sve-ti Sa_ kra-men-te, slat-ka taj-no vje_ re sve-te;
+w: Ti nas krije-pi sa_ ol-ta-ra, Kru-še ži-vi, sva_ kog da-na;
+w: Zdra-vo, sve-ti Sa_ kra-men-te, kla-nja-mo se Te_ bi sa-da;
+% --- 3. i 4. stih (ponavljaju se)
+|: B2 B2 | B2 A2 | c2 B2 | A2 G2 | G2 A2 | B2 c2 | B2 A2 | G4 | F4 :|
+w: Te-bi um naš kla-nja sad se, di-ve Ti se raj-ske če-te.
+w: daj nam ku-šat sla-sti taj-ne, što ih raj-ska da-je ma-na.
+w: svak od nas Ti lju-bav da-je i pre-da Te ni-ce pa-da.

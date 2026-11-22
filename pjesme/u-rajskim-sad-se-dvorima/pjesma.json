@@ -1,0 +1,61 @@
+{
+  "naslov": "U rajskim sad se dvorima",
+  "pocetniStih": "U rajskim sad se dvorima na molbu našu ozrite",
+  "teme": [
+    "svetačke"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "515–516",
+    "broj": "5",
+    "skenovi": [
+      {
+        "oznaka": "str. 515",
+        "poveznica": "https://archive.org/details/KantualA4/page/n539/mode/1up"
+      },
+      {
+        "oznaka": "str. 516",
+        "poveznica": "https://archive.org/details/KantualA4/page/n540/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Franjo Dugan („Sv. Ćirilu i Metodiju.”, Kantual, str. 515). Autor riječi nije naveden."
+    },
+    {
+      "uloga": "Tekst",
+      "podatak": "Anđeosko cvijeće (1938.), br. 220, ima isti tekst bez ponavljanja posljednjeg stiha.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n92/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće, str. 171"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 515–516 (pod notama)",
+      "tekst": [
+        "U rajskim sad se dvorima",
+        "na molbu našu ozrite:",
+        "Slavenstvu štitom budite,",
+        "uz Višnjeg sveđ da ostane,",
+        "Jedincat Kristov ovčinjak",
+        "nek sakupi zalutale,",
+        "da nasljedujuć djedove",
+        "u vjeri uvijek cvjetaju,",
+        "u vjeri uvijek cvjetaju!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Naslov je prema prvom stihu. U Kantualu pjesma nosi naslov „Sv. Ćirilu i Metodiju” (br. 5). Na str. 517 Kantual pod br. 6 donosi drugu pjesmu istog naslova, Taclikovu „Vi krasne zvijezde doma svog”.",
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pjesma je prokomponirana i ima jednu kiticu; posljednji se stih ponavlja s drugim završetkom.",
+    "Slogovi su podloženi kako su otisnuti pod notama. Na četiri mjesta Kantualov luk ne odgovara podloženom slogu: na „dvo-ri-ma” luk spaja d i c, a „ri” stoji pod c (pjeva se c–h); na „o-sta-ne” i „ov-či-njak” luk spaja polovinku s idućom notom, a drugi slog stoji pod notom s dvjema točkama; na kraju „cvje-ta-ju!” slog „ta” stoji između a s dvjema točkama i osminke g. Ovdje su lukovi postavljeni prema slogovima.",
+    "Na „Je-din-cat Kri-stov ov-či-njak” napjev ide preko cis i ais (h-mol), a na „le, da” preko dis.",
+    "Kantual pod notama ima „nasljedujuč”; ovdje je „nasljedujuć”, kao u Anđeoskom cvijeću (1938.).",
+    "„vjeri” i „uvijek” pjevaju se tako da je „vje”, odnosno „vijek”, jedan slog.",
+    "Kantual ne navodi oznaku tempa. Snimka je izrađena u tempu od 56 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Majko Božja čudotvorna – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Majko Božja čudotvorna – note i zvuk za učenje pjevanja (Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah, Budim 1850., str. 76, br. V).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Majko Božja čudotvorna</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/majko-bozja-cudotvorna.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah</cite>, Budim 1850., str. 76, br. V (sken: <a href="https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n94/mode/1up">str. 76</a>, <a href="https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n143/mode/1up">kitice: Vinac 1852., str. 118</a>)</dd>
+          <dt>1. kitica</dt><dd>Jaić 1850., str. 76 (pod notama); Vinac 1852., str. 118</dd>
+          <dt>Kitice 2–6</dt><dd>Vinac bogoljubnih pisamah, 1852., str. 118</dd>
+          <dt>Riječi i napjev</dt><dd>Pisma V. (marijanska) u Jaićevim Napivima (1850.), dvoglasno s pratnjom orgulja. Autor nije naveden.</dd>
+          <dt>Kitice</dt><dd>Vinac bogoljubnih pisamah (1852.), str. 118, Pisma V, ima šest kitica s pripjevom „O Mario!”. <a href="https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n143/mode/1up">Vinac 1852., str. 118</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Anđeosko cvijeće (1938.), br. 318, donosi pjesmu istoga početka s drukčijim tekstom ostalih kitica i upućuje na notne zapise u Svetoj Ceciliji (1910., sv. 6 i 1927., sv. 3).</dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji glas Jaićeva dvoglasnog zapisa; drugi glas i pratnja nisu prepisani.</li>
+          <li>Drugi dio kitice Jaić bilježi s ponavljanjem i oznakom „piano” (dva stiha pod notama), a pripjev oznakom „Tutti”. Ovdje je ponavljanje ispisano. Pripjev se pjeva iza svake kitice.</li>
+          <li>Na „je” (3. stih) tri osminke pjevaju se na jednu dobu (triola); Jaić ih bilježi pod jednom gredom bez broja 3.</li>
+          <li>Jaić pod notama ima „zdrava zvizdo vele-zorna” i u pripjevu „u bolesti, u žalosti”; Vinac (1852.) ima „bilozorna” i „U žalosti, u bolesti”. Zadržan je Jaić, jer su riječi otisnute uz napjev.</li>
+          <li>Kitice su prepisane iz Vinca (1852.) u suvremeni pravopis, uz zadržane ikavske i starije oblike („zvizdo”, „grih”, „svita”, „cvit”, „vire”, „dila”, „slidit”, „svit”, „tilo”). Vinac piše „verzi”, „neodverzi”, „Bogasi nakitjena”, „nam’”, „neprivari”; ovdje je „vrzi”, „ne odvrzi”, „Boga si nakićena”, „nam”, „ne privari”.</li>
+          <li>Vinac u 2. kitici ima „sarhani”, a u 6. „blagosovi”; to su tiskarske pogreške, pa je ovdje „sahrani” i „blagoslovi”.</li>
+          <li>Jaić ne navodi tempo za ovu pjesmu. Snimka je izrađena u tempu od 88 četvrtinki u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="majko-bozja-cudotvorna.abc">majko-bozja-cudotvorna.abc</a>. Snimka: <a href="zvuk/majko-bozja-cudotvorna.mp3">majko-bozja-cudotvorna.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

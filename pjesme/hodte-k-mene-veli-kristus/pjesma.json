@@ -1,0 +1,220 @@
+{
+  "naslov": "Hodte k mene, veli Kristuš",
+  "pocetniStih": "Hodte k mene, veli Kristuš, vi vsi grehi oteršeni",
+  "teme": [
+    "korizma"
+  ],
+  "izvor": {
+    "naziv": "Pavlinski zbornik",
+    "mjesto": "rukopis, NSK, Zagreb",
+    "godina": 1644,
+    "stranice": "fol. 146r–147v",
+    "skenovi": [
+      {
+        "oznaka": "fol. 146r",
+        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=351"
+      },
+      {
+        "oznaka": "fol. 146v",
+        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=352"
+      },
+      {
+        "oznaka": "fol. 147r",
+        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=353"
+      },
+      {
+        "oznaka": "fol. 147v",
+        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=354"
+      },
+      {
+        "oznaka": "Barle, Sv. Cecilija 1917., str. 123, početak napjeva",
+        "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5070524"
+      },
+      {
+        "oznaka": "Barle, Sv. Cecilija 1917., str. 124, nastavak napjeva",
+        "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5070527"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Anonimni jednoglasni napjev u rukopisu. Janko Barle donosi ga pod br. 45, na str. 31 izdanja Pavlinska pjesmarica iz godine 1644. (Zagreb, 1917.).",
+      "poveznica": "https://www.dlib.si/details/URN:NBN:SI:DOC-UECCMSVG",
+      "oznakaPoveznice": "Barle, 1917."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Pavlinski zbornik, fol. 146r–v",
+      "tekst": [
+        "Hodte k mene, veli Kristuš,",
+        "vi vsi grehi oteršeni,",
+        "vsi ljude, stari i mladi,",
+        "ja vam ču dati kaj imam.",
+        "Ufajte se tverdo vu me,",
+        "ču vam zvračiti betege."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik, fol. 146v",
+      "tekst": [
+        "Moj je jarem kruto sladek,",
+        "moje je breme lahehno,",
+        "kteri je nosi za menom,",
+        "te bude pekla mentuvan,",
+        "od mene bude daruvan,",
+        "imel bu vu nebe svoj stan."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik, fol. 146v–147r",
+      "tekst": [
+        "Kaj sem terpel ino činil,",
+        "Otcu sem volju napunil,",
+        "tako vi ravno činete,",
+        "z rečjum, z delam, z vsum močjum,",
+        "po moje volje živete,",
+        "tako vi ravno činete."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik, fol. 147r",
+      "tekst": [
+        "Kad bi te svet zveličen bil,",
+        "da križa neče nositi,",
+        "neče nevolje terpeti,",
+        "kerščenici zato terpe,",
+        "Božji križ ime nositi,",
+        "ki hoče peklu vragu vujti."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik, fol. 147r",
+      "tekst": [
+        "Nam vse stvari to svedoče,",
+        "ke živu h vode, v oblakeh,",
+        "da herlo minu te muke.",
+        "Što nešče za ime Božje,",
+        "mora potlam ztrahom vražim,",
+        "z tešku mislju vsaki vmreti."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik, fol. 147r",
+      "tekst": [
+        "Denes je človek lep mladehen,",
+        "zutra bu na smert betežen,",
+        "ne mre se smerti vugnuti,",
+        "glih kako rosa na polju,",
+        "tako te človek lepi mora",
+        "vu herlom hipu zginuti."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik, fol. 147r",
+      "tekst": [
+        "Nikomur blago ne hasni,",
+        "gizda mladosti ne hasni,",
+        "ar mi moramo vsi vmreti.",
+        "Da bi dal zlato i srebro,",
+        "ino vsakojačkovo blago,",
+        "vu zemlju pojti moramo."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik, fol. 147r",
+      "tekst": [
+        "Mudrih mudrost ne obrani,",
+        "ni svecka dika ne hasni,",
+        "ar mi moramo vsi vmreti.",
+        "Ki za Jezuša ne terpi",
+        "doklam je v njega milosti,",
+        "vsegdar mu je mertvu biti."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik, fol. 147r–v",
+      "tekst": [
+        "Te smerti se ves svet ztraši,",
+        "da počne muke terpeti,",
+        "teda če dober postati.",
+        "Te tako mni drugi drugo,",
+        "a on sam sebe celo zabi,",
+        "kak je na tom svete živil."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik, fol. 147v",
+      "tekst": [
+        "Gda ne mre duže terpeti,",
+        "počne se kruto tužiti,",
+        "teda če Bogu prav biti.",
+        "Ale se bojim, milost ta",
+        "prek bude od njega vzeta,",
+        "dalko mu bu vuhajala."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik, fol. 147v",
+      "tekst": [
+        "Merkajte se, sinove dragi,",
+        "ki ste se Bogu podali,",
+        "te muke žal vam ne budi.",
+        "Božje reči se deržete,",
+        "vu njoj se najviše radujte,",
+        "od Boga plaču vzemete."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik, fol. 147v",
+      "tekst": [
+        "Ne činte huda za hudo,",
+        "živete Bogu vugodno,",
+        "gnevu se v ruke ne dajte,",
+        "volju na Boga slonete,",
+        "po vuske steze hodete,",
+        "Bog te svet kaštigal bude."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik, fol. 147v",
+      "tekst": [
+        "Ako vam je te križ žuhkek,",
+        "zmislete se na ogen žarek,",
+        "kam bu moral te svet pojti,",
+        "z dušum, z telom tam terpeti,",
+        "ino nigdar vun ne priti,",
+        "onde bu moral goreti."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik, fol. 147v",
+      "tekst": [
+        "Vi pak po sem sega bute",
+        "imali dušno veselje,",
+        "kamo misliti imate,",
+        "nijeden jezik ne more",
+        "zgovoriti časti Božije,",
+        "kum vas Gospon Bog daruje."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik, fol. 147v",
+      "tekst": [
+        "Kaj nam je vekovečni Bog",
+        "obečal po svojem Sine,",
+        "prisegel v svojem imene,",
+        "to nam istino on vse da,",
+        "pripelja nas vu nebesa,",
+        "po Jezuše Kristuše. Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "Rukopis naslovom „Venite ad me omnes” upućuje na Mt 11,28. Na fol. 146r–147v inicijali razdvajaju 15 kitica, od „Hodte” do „Kaj nam je vekovečni Bog”. Barle (1917., str. 124) navodi jedanaest. Završno „Amen” u rukopisu stoji izvan notnoga zapisa.",
+    "Peta kitica ima dva teško čitljiva mjesta. Oblik „h vode” ostavljen je prema rukopisu. Čitanje „ztrahom vražim” (strahom vražjim) urednička je pretpostavka poduprta pisanjem „ztraši” na istom listu. U trinaestoj kitici zadržan je oblik „žuhkek” (gorak).",
+    "Rukopis ima jednak osnovni notni znak kroz šest stihova i poseban završni znak. Barle prvih 47 tonova prenosi jednakom vrijednošću, a posljednji dvostrukom. Takav je i omjer u ovoj izvedbi. Tempo je urednički.",
+    "Samo je prva kitica podložena notama u rukopisu. U ostalima se prema broju slogova razdjeljuje nota ili više tonova pjeva na jednom slogu."
+  ]
+}

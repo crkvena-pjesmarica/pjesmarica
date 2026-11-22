@@ -1,0 +1,102 @@
+{
+  "naslov": "Visom leteć",
+  "pocetniStih": "Visom leteć ptice male",
+  "teme": [
+    "došašće"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "195–196",
+    "broj": 5,
+    "skenovi": [
+      {
+        "oznaka": "str. 195",
+        "poveznica": "https://archive.org/details/KantualA4/page/n219/mode/1up"
+      },
+      {
+        "oznaka": "str. 196",
+        "poveznica": "https://archive.org/details/KantualA4/page/n220/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "„Stara hrvatska adventska popijevka; uzeta iz rukopisne pjesmarice Kamila Kumpfa” (bilješka, Kantual str. 195)."
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "„Tekst priredio Milan Pavelić, D. I.” (ista bilješka)."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Rudolf Taclik („Harm. Rudolf Taclik.”, str. 195). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 366, str. 308 („Pjesmarica KUMPF, harm. A. Klobučar”). Isti slijed tonova i ritam u oba stiha i u pripjevu, uključujući koronu na kraju; zapisano za malu tercu niže (D-dur).",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=308",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 308"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 195–196 (pod notama)",
+      "tekst": [
+        "Visom leteć ptice male",
+        "Našem domu zapjevale:",
+        "Srca gore, evo zore!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 196",
+      "tekst": [
+        "Kore one lijene ljude,",
+        "Dozivlju ih, od sna bude:",
+        "Srca gore, evo zore!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 196",
+      "tekst": [
+        "Grijehe svoje oplačimo,",
+        "Dušu lijepo očistimo:",
+        "Srca gore, evo zore!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 196",
+      "tekst": [
+        "Kraj nek bude svakoj zloći,",
+        "Sin će Božji k nama doći:",
+        "Srca gore, evo zore!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 196",
+      "tekst": [
+        "Već ga nosi mila Mati,",
+        "Ona će ga nama dati:",
+        "Srca gore, evo zore!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 196",
+      "tekst": [
+        "Zdravo, puna svih milina,",
+        "Kličimo joj iz nizina:",
+        "Srca gore, evo zore!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "U Kantualu je pod notama 1. kitica s pripjevom „Srca gore, evo zore!”; kitice 2–6 otisnute su ispod nota (str. 196) i ovdje su podložene pod istu melodiju. Pripjev se pjeva iza svake kitice.",
+    "Mali misal (2020., A3) donosi istih šest kitica; uz pripjev ondje stoji „2x”, a ovdje se, kao u Kantualu, pjeva jedanput.",
+    "Božje dijete (1959., str. 237) donosi isti tekst; Kruh nebeski (1961., adventske pjesme, III.) u 1. kitici ima „Hrvatskoj su zapjevale” umjesto „Našem domu zapjevale”. Ovdje je zadržan tekst Kantuala.",
+    "Korona na zadnjoj noti u snimci je produljena za pola trajanja note.",
+    "Tempo u izvoru nije naveden; snimka je izrađena u tempu od 92 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

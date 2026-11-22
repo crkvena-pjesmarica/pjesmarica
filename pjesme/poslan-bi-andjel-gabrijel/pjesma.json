@@ -1,0 +1,109 @@
+{
+  "naslov": "Poslan bi anđel Gabrijel",
+  "pocetniStih": "Poslan bi anđel Gabrijel od Boga u grad Nazaret",
+  "teme": [
+    "došašće",
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "193–194",
+    "broj": 3,
+    "skenovi": [
+      {
+        "oznaka": "str. 193",
+        "poveznica": "https://archive.org/details/KantualA4/page/n217/mode/1up"
+      },
+      {
+        "oznaka": "str. 194",
+        "poveznica": "https://archive.org/details/KantualA4/page/n218/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi",
+      "podatak": "Autor nije naveden u izvoru."
+    },
+    {
+      "uloga": "Napjev",
+      "podatak": "Kantual navodi „Cithara Octochorda 1701.” (str. 193)."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”, str. 193). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 368, str. 312 („Cithara octochorda, Harm: A. Klobučar”). Napjev je isti, ali u F-duru (ovdje G-dur prema Kantualu), s orguljskim uvodom i završetkom. Br. 369 na str. 313 drugi je napjev, iz Omišlja.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=312",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 312"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 193–194 (pod notama)",
+      "tekst": [
+        "Poslan bi anđel Gabrijel",
+        "Od Boga u grad Nazaret",
+        "K jednoj poniznoj Djevici,",
+        "I k pravoj Božjoj službenici."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 194",
+      "tekst": [
+        "Kad Mariji on doteče,",
+        "Ponizno joj ovo reče:",
+        "Oj zdravo puna milosti,",
+        "Djevice, kruno svetosti."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 194",
+      "tekst": [
+        "Veselje sad će početi,",
+        "Sina ćeš Božjeg začeti,",
+        "Bog Duh će Sveti s tobom bit",
+        "I ove riječi ispunit."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 194",
+      "tekst": [
+        "Sina ćeš ti poroditi,",
+        "Isus će se nazivati,",
+        "A plod Tvoj bit će Božji Sin",
+        "I pravi Bog i Gospodin."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 194",
+      "tekst": [
+        "Oj kršćani svikolici,",
+        "Zahvalimo toj Djevici!",
+        "Lijepo je svi uprosimo,",
+        "S anđelom je pozdravimo:"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 194",
+      "tekst": [
+        "Oj zdravo, Djevo izabrana,",
+        "Od sviju svetih štovana,",
+        "Grešnima bud milostiva,",
+        "Majka nam sveđ dobrostiva!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "U Kantualu je pod notama 1. kitica; kitice 2–6 otisnute su ispod nota (str. 194) i ovdje su podložene pod istu melodiju.",
+    "Kitice nemaju jednak broj slogova. U 4. stihu 1. kitica ima devet slogova, a ostale osam; u njima se predzadnji slog („sve-to-sti”, „is-pu-nit”, „Go-spo-din”, „poz-dra-vi-mo”, „do-bro-sti-va”) pjeva na tri note (a–g–a). U 1. stihu 6. kitice („Oj zdravo, Djevo izabrana”, devet slogova) dvije note pod lukom u 2. taktu pjevaju se na dva sloga.",
+    "Mali misal (2020., A4) donosi prve četiri kitice; razlike su sitne (npr. „Bog, Duh će Sveti s Tobom bit”, „Sina ćeš Ti poroditi”). Ovdje je zadržan tekst Kantuala sa svih šest kitica.",
+    "Oznaka tempa u izvorniku: „Lagano”. Snimka je izrađena u tempu od 88 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}
+

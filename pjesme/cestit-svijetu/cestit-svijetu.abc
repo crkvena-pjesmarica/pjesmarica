@@ -1,0 +1,78 @@
+%abc-2.1
+%
+% Čestit svijetu – pjevačka melodija, deset kitica i pripjev.
+%
+% Izvor napjeva: Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah, Budim 1850.,
+% str. 45, Pisma XIV. Božićna („Čestit svitu danak.”, Andante). Prepisan je gornji
+% glas (prim) dvoglasnog zapisa s pratnjom. Pripjev („Puk.”) pjeva puk.
+% U Jaića je 1. stih zapisan sa znakom ponavljanja i dva retka teksta; ovdje je
+% ispisan dvaput, jer se drugi put pjeva drugi stih kitice.
+% Kitice: Kruh nebeski 1961., str. 381 (br. I, deset kitica); kitice 1–3 jednake
+% su u Malom misalu (B15). Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Mjera u izvoru nije ispisana; taktovi imaju po dvije četvrtinke (2/4).
+% Oznaka tempa u izvorniku: „Andante”; Q: je izbor za učenje.
+%
+X:14
+T:Čestit svijetu
+M:2/4
+L:1/8
+Q:1/4=76
+K:G
+% --- 1. stih (taktovi 1–4)
+(GA) (Bc) | d2 (BG) | (Ac) (AF) | G2 D2 |
+w: Če-_stit_ svije-tu_ da-_nak_ sve-mu,
+w: Do-_ša-_o je_ uz-_di-_sa-ni
+w: Dje-_va,_ Maj-ka_ svije-_tu_ sve-mu,
+w: U_ po_ no-ći_ to_ se_ zgo-di,
+w: U_ to_ s~raj-skih_ le-_te_ dvo-ra
+w: A_ pa-_sti-ri_ vjer-_ni_ bdje-še,
+w: Hi-_te_ k~šta-li_ pu-_ni_ že-lje,
+w: Na-_đu_ Dije-te_ pre-_mi-_le-no,
+w: Po-_ste-_lja mu_ o-_štra_ sla-ma
+w: O_ Dje-_te-šce_ bo-_žan-_stve-no!
+% --- 2. stih (isti napjev; u izvoru znak ponavljanja)
+(GA) (Bc) | d2 (BG) | (Ac) (AF) | G2 D2 |
+w: jer_ o-_gra-nu_ sun-_ce_ nje-mu;
+w: i_ od_ Bo-ga_ o-_be-_ća-ni,
+w: ne-_ma_ mje-sta_ u_ Be-_tle-mu,
+w: ka-_da_ Dje-va-_Maj-_ka_ ro-di
+w: an-_đe-_o-skih_ če-_te_ zbo-ra,
+w: od_ an-_đe-la_ ra-_zu-_mje-še
+w: hi-_te_ vi-djet_ to_ ve-_se-lje,
+w: u_ ja-_sli-cam_ po-_vi-_je-no;
+w: me-_đu_ dvje-ma_ ži-_vi-_na-ma.
+w: O_ Dje-_te-šce_ pre-_lju-_blje-no!
+% --- 3. stih (taktovi 5–8)
+d2 g2 | (fe) d2 | (ef) (ge) | !fermata!d4 |
+w: tu-žni mrak_ je pro-_ša-_o,
+w: že-ljni svi-_ju Spa-_si-_telj,
+w: za stan na-_đe šta-_li-_cu,
+w: sa-da Si-_na svo-_je-_ga,
+w: Kra-lja svo-_ga po-_zna-_ju,
+w: ču-do Bo-_žje mi-_lo-_sti,
+w: i-du k~ču-_dnoj svje-_tlo-_sti
+w: Bo-ga u_ njem spo-_zna-_ju,
+w: E-vo ču-_da no-_vo-_ga:
+w: Tko te ne_ bi lju-_bi-_o,
+% --- 4. stih (taktovi 9–12)
+(cc) (cA) | (Bd) (BG) | (Ac) (AF) | !fermata!G4 |
+w: Sun-_ce_ I-_sus_ do-_ša-_o.
+w: svije-_ta_ raz-_ve-_se-_li-_telj.
+w: za_ po-_ste-_lju_ sla-_mi-_cu.
+w: vije-_kom_ Si-_na_ Bo-_žje-_ga.
+w: smjer-_no_ mu_ se_ kla-_nja-_ju.
+w: i-_zvor_ sva-_ke_ ra-_do-_sti.
+w: sa_ ne-_be-_ske_ vi-_so-_sti.
+w: da-_re_ nje-_mu_ da-_va-_ju.
+w: vi-_djet_ Bo-_ga_ u-_bo-_ga.
+w: sr-_ca_ ne_ bi_ i-_ma-_o.
+% --- Pripjev („Puk.”, taktovi 13–28), isti za sve kitice
+"^Pripjev"A2 (FG) | A2 A2 | A2 (Bd) | (c/A/) B3 |
+w: Za-pje-_vaj-mo ma-le-_no-_mu,
+A2 (FG) | A2 A2 | A2 (Bd) | c2 B2 |
+w: Kra-lju_ da-nas ro-đe-_no-mu:
+d2 (dc) | (BA) G2 | e2 e2 | d4 |
+w: Sla-va_ Bo-_gu vi-šnje-mu,
+c2 A2 | B2 G2 | (Ac) (AF) | G4 |]
+w: a mir ljud-ma po_ nje-_mu!

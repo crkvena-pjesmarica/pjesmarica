@@ -1,0 +1,77 @@
+{
+  "naslov": "O Srce Sina Božjega",
+  "pocetniStih": "O Srce Sina Božjega, o slava Ti i čast",
+  "teme": [
+    "Srce Isusovo"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "454–455",
+    "skenovi": [
+      {
+        "oznaka": "str. 454",
+        "poveznica": "https://archive.org/details/KantualA4/page/n478/mode/1up"
+      },
+      {
+        "oznaka": "str. 455",
+        "poveznica": "https://archive.org/details/KantualA4/page/n479/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Zlatko Špoljar („Zlatko Špoljar.”, Kantual, str. 454). Autor riječi nije naveden."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 175, str. 155 („O Srce, Sina Božjega”, Z. Špoljar). Isti tonalitet (F-dur), mjera i slijed tonova u kitici i pripjevu. Ondje se pripjev ponavlja bez volti, a na kraju je dodan orguljski završetak.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=155",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 155"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 454 (pod notama)",
+      "tekst": [
+        "O Srce Sina Božjega,",
+        "o slava Ti i čast,",
+        "Dobrote Ti si izvor čist",
+        "i rajska naša slast.",
+        "Pripjev: U Tebi nam je radost sva,",
+        "u Tebi nam je nada sva,",
+        "u Tebi žića kras,",
+        "u Tebi vječni spas! (2x)"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 454–455",
+      "tekst": [
+        "U Tebi ljubav gori, sja",
+        "ko sjajnog sunca žar.",
+        "O kako divan taj je sjaj",
+        "i kakav li mu čar!",
+        "U Tebi nam …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 454–455",
+      "tekst": [
+        "I nas učini, Isuse,",
+        "po svetom Srcu svom,",
+        "da srce naše misli vijek,",
+        "što godi Srcu Tvom.",
+        "U Tebi nam …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Pripjev se ponavlja, kao u izvoru (znak ponavljanja s voltama) i Malom misalu („2x”). Prvi put završava predtaktom „U” za ponavljanje.",
+    "Na slogu „va” (o sla-va), „u” (pred trećim „u Tebi”) i odgovarajućim slogovima ostalih kitica pjevaju se dvije osminke pod lukom.",
+    "Mali misal (2020., R3) ima iste tri kitice.",
+    "Oznaka tempa u izvorniku: „Allegro non troppo”. Snimka je izrađena u tempu od 108 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

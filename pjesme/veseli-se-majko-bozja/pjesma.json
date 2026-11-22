@@ -1,0 +1,131 @@
+{
+  "naslov": "Veseli se, Majko Božja",
+  "pocetniStih": "Veseli se, Majko Božja, puna milosti",
+  "teme": [
+    "Božić",
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Mirko Jankov, Nekoliko crkvenih pučkih napjeva iz Solina, Tusculum 6, prilog 3 (napjev iz Solina prema Petru Kneževiću)",
+    "mjesto": "Solin",
+    "godina": 2013,
+    "stranice": "170",
+    "skenovi": [
+      {
+        "oznaka": "napjev: Jankov 2013., prilog 3",
+        "poveznica": "https://hrcak.srce.hr/en/file/156889#page=14"
+      },
+      {
+        "oznaka": "usporedno: Bersa, Makarska 1906. (Martinić 2012., napjev 8)",
+        "poveznica": "https://hrcak.srce.hr/file/143783#page=13"
+      },
+      {
+        "oznaka": "tekst: Anđeosko cvijeće 1938., br. 266, str. 204",
+        "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n109/mode/1up"
+      },
+      {
+        "oznaka": "Ocvirkov zapis, Sveta Cecilija (1923.), glazbeni prilog, str. 4",
+        "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5072687"
+      },
+      {
+        "oznaka": "Pjevajte Gospodu pjesmu novu (2013.), br. 812, str. 714",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=714"
+      },
+      {
+        "oznaka": "Canjugin zapis, Sveta Cecilija (1914.), str. 22",
+        "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5069417"
+      },
+      {
+        "oznaka": "Canjugin zapis, Sveta Cecilija (1914.), str. 23",
+        "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5069419"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Pučki dalmatinski napjev; Jankov ga, prema predaji i rukopisima, pripisuje Petru Kneževiću (1702.–1768.). Ista melodija s drugim Kneževićevim tekstom („Danas osmi časni dan je posli Božića”) zapisana je u omiškom rukopisu (Knjižnica Franjevačkog samostana Gospe Karmelske, Mapa VI/324A, str. 40; Jankov, sl. 8), ali s drukčijim drugim dijelom. Ovdje je prepisan gornji glas (prvi tenor) Jankovljeve transkripcije solinske izvedbe iz 2013.",
+      "poveznica": "https://hrcak.srce.hr/en/file/156889#page=14",
+      "oznakaPoveznice": "Jankov 2013. (PDF)"
+    },
+    {
+      "uloga": "Tekst",
+      "podatak": "Petar Knežević, Pisme duhovne razlike (1765., str. 43–45; jedanaest strofa). Prema Jankovu, s malim izmjenama prvi ga je tiskao Petar Jurić 1763.; Martinić navodi i Čulićevu zbirku iz 1805. Ovdje četiri kitice prema Anđeoskom cvijeću (1938.), br. 266, koje za note upućuje na Svetu Ceciliju 1914., sv. 6, i 1923., sv. 1.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n109/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće, str. 204"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "(1) Vladoje Bersa, Makarska 1906., prema pjevanju Marije Riboli (r. 1852.) i Emilije Rocco (r. 1894.) (Bersa 1944., str. 57; pretisnuto u J. Martinić, Slovo 62, 2012., napjev 8), dvoglasno, G-dur, 3/4: isti slijed tonova pola stepena niže u prvom dijelu, osim „pu-na” (Bersa 3. i 4. stupanj, Jankov dvaput 4.), i u završnom dijelu, koji Bersa bilježi u triolama (prvo „-ga” samo na 3. stupnju, Jankov 3.–4.–5.). Ritam je u istom omjeru (Bersa polovinka i četvrtinka, Jankov četvrtinka i osminka). U „Jer si noćas …” prvi i treći takt imaju isti slijed tonova (Bersa s punktiranim ritmom); u drugom i četvrtom („po-ro-di-la”, „za-do-ji-la”) Bersa ima ukrašen tijek s povisilicom (cis²) i šesnaestinkama, a na dostupnom skenu (150 ppi) visina sloga „di” / „ji” i znak ispred šesnaestinke nisu pouzdano čitljivi. (2) Martinić 2012., napjev 6 (Kaštel Stari, snimak 1975.): solistička izvedba slobodnog ritma; zbog male razlučivosti nije uspoređena nota po nota.",
+      "poveznica": "https://hrcak.srce.hr/file/143783#page=13",
+      "oznakaPoveznice": "Martinić 2012. (PDF)"
+    },
+    {
+      "uloga": "Dalmatinski napjev",
+      "podatak": "Ivan Ocvirk harmonizirao je pučki napjev za četiri glasa. U Svetoj Ceciliji objavljen je s podnaslovom „Božićna iz Dalmacije”. Ovdje se pjeva gornji glas.",
+      "oznakaPoveznice": "Sveta Cecilija (1923.), glazbeni prilog br. 1, str. 4",
+      "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5072687"
+    },
+    {
+      "uloga": "Današnji napjev",
+      "podatak": "U pjesmarici Pjevajte Gospodu pjesmu novu, br. 812, zapisan je dalmatinski napjev u harmonizaciji Izaka Špralje. Kad se dovedu u isti tonalitet, Ocvirkov i Špraljin zapis imaju isti slijed tonova u prva dva stiha i na riječima „Boga našega”. Na „jer si noćas” Ocvirk četiri puta ponavlja isti ton, a u današnjem se napjevu melodija podiže na slogu „no-” i vraća na početni ton.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=714",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu, br. 812"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Anđeosko cvijeće 1938., br. 266",
+      "tekst": [
+        "Veseli se, Majko Božja, puna milosti,",
+        "veseli se, raduj nam se, rajska svjetlosti,",
+        "jer si noćas porodila,",
+        "u jaslice položila",
+        "Boga našega, Boga našega!"
+      ]
+    },
+    {
+      "izvor": "Anđeosko cvijeće 1938., br. 266",
+      "tekst": [
+        "Veseli se, kako vazda Ti si želila",
+        "i rad šta si svoga Boga sveđer molila:",
+        "Djevicom si vazda bila,",
+        "Djevicom si porodila",
+        "Boga našega, Boga našega!"
+      ]
+    },
+    {
+      "izvor": "Anđeosko cvijeće 1938., br. 266",
+      "tekst": [
+        "Vesel'te se, svi anđeli, koji pjevaste,",
+        "koji: „Slava Bogu, a mir ljudem” nazvaste.",
+        "Sada Bog se rodi svima,",
+        "k nama dođe nevoljnima",
+        "svojom milosti, svojom milosti!"
+      ]
+    },
+    {
+      "izvor": "Anđeosko cvijeće 1938., br. 266, str. 205",
+      "tekst": [
+        "Vesel'mo se i mi, braćo, sad svi zajedno,",
+        "al' veselje naše neka bude pravedno:",
+        "grijeha sad se ostavimo,",
+        "a svi žarko uzljubimo",
+        "Boga našega, Boga našega!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je prepisan iz Jankovljeve transkripcije (As-dur, 6/8). U solinskoj izvedbi pjesmu započinje prvi tenor, a pridružuju mu se drugi tenor (uglavnom tercu niže) te baritoni i basovi; prepisan je gornji glas.",
+    "Riječi su prema Anđeoskom cvijeću (1938.). Pod notama Jankov ima solinske riječi 1. kitice („raduj se”, „pak i mlikom zadojila”, „Boga malahna”), Bersa „i raduj se”, „slavnim mlikom zadojila”, „Boga našega”, a Mali misal (B9) „svojim mlijekom zadojila”, „Boga malahna”. Druga kitica Malog misala odgovara drugoj u AC; treća („Vesel'mo se i mi, braćo, ovdje zajedno … Bogu rođenu”) prerađena je četvrta kitica AC. Treće kitice AC („Vesel'te se, svi anđeli”) u Malom misalu nema.",
+    "Završni stih pjeva se dvaput, kako ga ponavljaju Bersa, Jankov i Mali misal; Anđeosko cvijeće ga ispisuje jednom.",
+    "„svjetlosti” i „grijeha” pjevaju se tako da je „je” / „ije” jedan slog; „k nama” ima dva sloga. Apostrofi („Vesel'te”, „al'”) kao u izvoru.",
+    "Snimka je izrađena u tempu od 56 punktiranih četvrtinki u minuti („Andantino con moto”)."
+  ],
+  "usporedba": {
+    "prvi": "Solinski napjev (zapis Mirka Jankova, 2013.)",
+    "drugi": "Dalmatinski napjev (zapis Ivana Ocvirka, 1923.)",
+    "mapa": "usporedba-veseli-se-majko-bozja-ocvirk",
+    "razlika": "U solinskom napjevu oba sloga riječi „puna” pjevaju se na istom tonu. U Ocvirkovu zapisu melodija se na drugom slogu penje, kao i u današnjoj pjesmarici Pjevajte Gospodu pjesmu novu (br. 812)."
+  }
+}

@@ -1,0 +1,81 @@
+%abc-2.1
+%
+% Isukerste moj propeti – prvi napjev i osam kitica.
+%
+% Izvor napjeva: Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah, Budim
+% 1850., str. 50, Pisma VII. („Isukerste moj propeti.” — „Na listu 74.”,
+% Andante). Prepisan je gornji glas dvoglasnog zapisa s pratnjom. Na istoj
+% stranici Jaić donosi i drugi napjev („Drugi Napiv od Pisme VII.”), koji
+% ovdje nije prepisan. Posljednji stih Jaić bilježi s ponavljanjem
+% (Vinac: „rep.”); ovdje je ponavljanje ispisano.
+% Kitice: Vinac bogoljubnih pisamah, 1852., str. 76–77, Pisma korizmena VII.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Andante”).
+%
+X:1
+T:Isukerste moj propeti
+M:2/4
+L:1/8
+Q:1/4=66
+K:Gm
+% --- 1. stih
+G2 G2 | B3 A | G3 d | ^c4 | !fermata!d2 z2 |
+w: I-su-ker-ste moj pro-pe-ti,
+w: Daj da pro-stim u-vri-đe-nja
+w: Daj da k'~te-bi doj-dem go-ri
+w: Daj da tvo-joj ja o-mi-lim
+w: Bo-že, me-ne ne o-sta-vi
+w: Za-rad sve-te ri-či tvo-je:
+w: Za rič: Ot-če, ja u tvo-ju
+w: Za rič sed-mu: svr-še-no je!
+% --- 2. stih
+c2 dc | B2 cB | A2 BA | G^F !fermata!G2 |
+w: tvo-jih_ se-dam_ ri-čih_ sve_ tih,
+w: za-rad_ tvo-ga_ iz-re_ če_ nja:
+w: za rič_ ko-ju_ pro-go_ vo_ ri!
+w: Maj-ki,_ ko-joj_ gla-som_ mi_ lim;
+w: i od_ sveg me_ zla iz_ ba_ vi
+w: Že-đam_ spa-sit_ lju-de_ mo_ je;
+w: ru-ku_ da-jem_ du-šu_ mo_ ju,
+w: Mo-lim_ pri-mi_ mol-be_ mo_ je:
+% --- 3. stih
+G3 D | B3 A | G3 d | ^c4 | !fermata!d2 z2 |
+w: ko-je s'~kri-ža ti iz-u-sti,
+w: Ot-če mi-li, ti jim pro-sti
+w: Raz-boj-ni-ku go-vo-re-ći:
+w: re-če: Že-no, e-vot' sin-ka,
+w: za rič što si iz-u-sti-o:
+w: daj za to-bom men' že-đa-ti,
+w: daj da m'~u raj du-ša doj-de,
+w: da tvoj ču-jem glas: Hod' k'~me-ni,
+% --- 4. stih
+e2 dc | d2 cB | c2 BA | G2 ^F2 | G2 z2 |
+w: pri-e_ ne-go_ duh iz_ _ pu-sti,
+w: sva zlo_ čin-stva_ iz mi_ _ lo-sti,
+w: Još ćeš_ da-nas_ ne-bo_ _ ste-ći,
+w: dav-ši_ njo-je_ u-če_ _ ni-ka,
+w: Bo-že!_ Zašt' me_ za-pu_ _ sti-o
+w: že-lju_ te-bi_ u-ga_ _ đa-ti
+w: kad s'~o_ vo-ga_ svi-ta_ _ poj-de
+w: ži-vot_ ži-vit_ sad bla_ _ že-ni,
+% --- 5. stih
+G3 D | B3 A | G2 A2 | G4 | F4 | G4 |
+w: ovd' po-bož-no pro-mi-šlja_ jem.
+w: ne zna-ju bo što sad či_ ne.
+w: za skru-še-no tvo-je sr_ dce.
+w: a uč-ni-ku mi-lu Maj_ ku.
+w: je-si, ov-di tr-pe-će_ ga.
+w: i u vik' te u-ži-va_ ti.
+w: na pra-ved-ni sud po-slid_ nji.
+w: tru-do-vi su svi svr-še_ ni.
+% --- 5. stih (ponavljanje)
+G3 D | B3 A | G2 A2 | G4 | F4 | G4 |]
+w: ovd' po-bož-no pro-mi-šlja_ jem.
+w: ne zna-ju bo što sad či_ ne.
+w: za skru-še-no tvo-je sr_ dce.
+w: a uč-ni-ku mi-lu Maj_ ku.
+w: je-si, ov-di tr-pe-će_ ga.
+w: i u vik' te u-ži-va_ ti.
+w: na pra-ved-ni sud po-slid_ nji.
+w: tru-do-vi su svi svr-še_ ni.

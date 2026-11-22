@@ -1,0 +1,91 @@
+{
+  "naslov": "Radujte se, narodi",
+  "pocetniStih": "Radujte se, narodi, kad čujete glas",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "227",
+    "broj": 3,
+    "skenovi": [
+      {
+        "oznaka": "str. 227",
+        "poveznica": "https://archive.org/details/KantualA4/page/n251/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi",
+      "podatak": "Autor nije naveden u izvoru."
+    },
+    {
+      "uloga": "Napjev",
+      "podatak": "Podrijetlo napjeva nije navedeno u Kantualu. Jaić (Napivi, Budim 1850., str. 44) donosi zapis pod istim naslovom."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”, str. 227). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 402, str. 343 („HC Kantual, Harm: I. Špralja”). Napjev je isti, u Es-duru (ovdje G-dur). Ondje je dodana druga volta za 2.–5. kiticu s drugim tekstom.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=343",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 343"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 227 (pod notama)",
+      "tekst": [
+        "Radujte se, narodi, kad čujete glas,",
+        "Da se Isus porodi u blaženi čas.",
+        "Svaki narod čuj, čuj, i Betlemu pristupljuj, pristupljuj!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 227",
+      "tekst": [
+        "Vidi Božje Otajstvo u podrtoj štalici",
+        "I tko trpi uboštvo na toj tvrdoj slamici.",
+        "To Otajstvo čuj, čuj! i k jaslicam pristupljuj!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 227",
+      "tekst": [
+        "Raduje se Marija s Josipom gledeći,",
+        "Anđeo pjeva »Gloria« po zraku leteći",
+        "I ti svijete čitavi, Spasitelja pozdravi!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 227",
+      "tekst": [
+        "Pođi i ti narode, k betlehemskom dvoru,",
+        "Pridruži se klanjajuć anđeoskom koru,",
+        "Lijepe dare daj, daj, pa mu lijepo zapjevaj!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 227",
+      "tekst": [
+        "Zdravo, mali Isuse, koji sad nas pohodi!",
+        "Tebe sav puk uznosi, nas u slavu vodi Ti!",
+        "Sveto Tvoje rođenje bilo svim na spasenje!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana. Bilješka u Kantualu predlaže da puk pjesmu pjeva jedan ton dublje; snimka je u otisnutom tonalitetu (G-dur), a za dublje pjevanje može se usporiti ili otpjevati niže.",
+    "Prva četiri takta pjevaju se dvaput (dva stiha), a pripjev od 5. takta ponavlja se s istim tekstom.",
+    "U Kantualu je zadnja riječ pripjeva u kiticama 2–5 otisnuta jedanput; u 9.–10. taktu ovdje se ponavlja kao u 1. kitici i u Malom misalu (B1): „pristupljuj”, „pozdravi”, „zapjevaj”, „spasenje”.",
+    "Kitice nemaju jednak broj slogova. Gdje kitica ima više slogova, dvije note pod lukom pjevaju se na dva sloga (npr. „Ma-ri-ja s Jo-si-pom”). U 2. i 5. kitici (14 slogova u stihu) raspored je izabran prema naglasku riječi: „O-taj-stvo u | po-dr-toj” i „I-su-se, ko-ji | sad nas po-ho-di”.",
+    "U 2. stihu 3. kitice „Anđeo” se pjeva na dvije note (An-đeo), a „Gloria” na tri (Glo-ri-a).",
+    "Mali misal (2020., B1) donosi istih pet kitica; u 2. kitici ondje stoji „To otajstvo štuj, štuj”, a u Kantualu „čuj, čuj”. Ovdje je zadržan tekst Kantuala.",
+    "Oznaka tempa u izvorniku: „Andante”. Snimka je izrađena u tempu od 88 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "naslov": "Kako krasno svršuje se",
+  "pocetniStih": "Kako krasno svršuje se, o Isuse, život Tvoj",
+  "teme": [
+    "Uskrs"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "387–388",
+    "skenovi": [
+      {
+        "oznaka": "str. 387",
+        "poveznica": "https://archive.org/details/KantualA4/page/n411/mode/1up"
+      },
+      {
+        "oznaka": "str. 388",
+        "poveznica": "https://archive.org/details/KantualA4/page/n412/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Franjo Dugan (Kantual, str. 387). Pjesma za Uzašašće (Spasovo); autor riječi nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 563, ima iste četiri kitice.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=470",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 470"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 563, str. 470 („Kako krasno svršuje se”, F. Dugan), cijeli ton niže (g-mol), u mjeri 4/2. Slijed tonova, trajanja i lukovi jednaki su u cijelom napjevu.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=470",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 470"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 387–388 (pod notama)",
+      "tekst": [
+        "Kako krasno svršuje se,",
+        "o Isuse, život Tvoj;",
+        "preobražen vraćaš nam se",
+        "na nebeski prijesto svoj,",
+        "da od onud svaki čas",
+        "u životu braniš nas."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 388",
+      "tekst": [
+        "Kano kad se dobri otac",
+        "na daleki sprema put,",
+        "skuplja tužnu djecu svoju",
+        "oko sebe zadnji put,",
+        "da se od njih rastavi",
+        "u očinskoj ljubavi."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 388",
+      "tekst": [
+        "I Ti skupiv učenike,",
+        "vjernu svoju dječicu,",
+        "izvede ih tad iz grada",
+        "na Maslinsku goricu,",
+        "pun dobrote, milosti",
+        "tu se s njima oprosti."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 388",
+      "tekst": [
+        "Blagoslov i nauk dade",
+        "posljednji im u čas taj,",
+        "podiže se u visine",
+        "k višnjem Ocu — u svoj raj, —",
+        "kog na zemlji proslavi,",
+        "a rod ljudski izbavi."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Orguljski uvod i pratnja nisu prepisani.",
+    "Kantual na str. 387 ima taktove od četiri polovinke (kao Pjevajte Gospodu, 4/2), a na str. 388 od dviju; ovdje su svi taktovi od dviju polovinki. Trajanja nota nisu mijenjana.",
+    "Na nekoliko slogova pjevaju se dvije četvrtinke pod lukom (npr. „šu”, „I”, „su”, „ži” u 1. kitici); podloga ostalih kitica slijedi isti raspored.",
+    "„prijesto” se pjeva dvosložno (prije-sto), „dječicu” trosložno.",
+    "Oznaka tempa u izvorniku: „Veličanstveno”. Snimka je izrađena u tempu od 60 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

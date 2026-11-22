@@ -1,0 +1,106 @@
+{
+  "naslov": "O, detece mê predrago",
+  "pocetniStih": "O, detece mê predrago, vesela sem ti",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Cithara octochorda",
+    "mjesto": "Zagreb",
+    "godina": 1757,
+    "stranice": "127–128",
+    "skenovi": [
+      {
+        "oznaka": "str. 127, napjev i kitice 1–4",
+        "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n135/mode/1up"
+      },
+      {
+        "oznaka": "str. 128, kitice 5–6",
+        "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n136/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev i tekst",
+      "podatak": "Kajkavska božićna uspavanka. Ivan Zvonar navodi prva tri izdanja Cithare, a za prvo izdanje (Beč, 1701.) daje str. 155–156.",
+      "poveznica": "https://kaj-spravisce.hr/wp-content/uploads/2023/12/Kaj-3-4-2023-puni-opseg.pdf",
+      "oznakaPoveznice": "I. Zvonar, Kaj, 2023., rasprava o pjesmi"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Tihomir Prša obradio je napjev prema Cithari iz 1701. U njegovu gornjem glasu napjev počinje f–f–b–b, za čistu kvartu više od zapisa iz 1757. Od Prše su preuzeti četveročetvrtinska mjera, trajanja i zapisana stanka.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2019/02/O-Detece-me-predrago-Full-Score.pdf",
+      "oznakaPoveznice": "Pršina obrada"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Cithara octochorda (Zagreb, 1757.), str. 127–128",
+      "tekst": [
+        "O, detece mê predrago,",
+        "vesela sem ti,",
+        "ti si mene vse mê blago,",
+        "spevala bi ti,",
+        "spevala bi ti."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda (Zagreb, 1757.), str. 127–128",
+      "tekst": [
+        "Sinek, sinek moj ljubljeni,",
+        "zavusni mi ti,",
+        "o, golubek moj serčeni,",
+        "vse moje si ti,",
+        "vse moje si ti."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda (Zagreb, 1757.), str. 127–128",
+      "tekst": [
+        "Tebe Otec ljubi, slavi",
+        "ober vseh ljudih,",
+        "ar si njegov sinek pravi,",
+        "nijeden drugi,",
+        "nijeden drugi."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda (Zagreb, 1757.), str. 127–128",
+      "tekst": [
+        "Nunaj, nunaj mili sinek,",
+        "vzemi pokoj tvoj,",
+        "jur dohaja tihi senek,",
+        "ti si sokol moj,",
+        "ti si sokol moj."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda (Zagreb, 1757.), str. 127–128",
+      "tekst": [
+        "Lepa moja ti rožica,",
+        "mili sinek moj,",
+        "kot dišeča fiolica,",
+        "dragi golub moj,",
+        "dragi golub moj."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda (Zagreb, 1757.), str. 127–128",
+      "tekst": [
+        "Moj lilium lepi beli,",
+        "vesel mi budi,",
+        "o, ti klinčec moj zeleni,",
+        "slatko zavusni,",
+        "slatko zavusni.",
+        "Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "C-ključ na drugoj crti odozdo određuje visinu u izdanju 1757. Napjev počinje c¹–c¹–f¹–f¹. Dvije završne fraze u tisku imaju iste tonove e¹–d¹–e¹–d¹–c¹.",
+    "Pjevaju se svih šest kitica redom kako su otisnute u Cithari. Zadnjih se pet slogova svake kitice ponavlja.",
+    "Stari slovopis prenesen je današnjim slovima. U drugoj kitici sačuvano je tiskano „ſzercheni” (serčeni). U četvrtoj je oštećeni oblik „szkol” dopunjen kao „sokol”, da se otpjeva svih pet slogova u završnoj frazi.",
+    "Tiskani „Amen” na kraju šeste kitice nema posebnih nota pa je naveden uz tekst za čitanje."
+  ]
+}

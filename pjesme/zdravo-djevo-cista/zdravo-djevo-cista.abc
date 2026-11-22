@@ -1,0 +1,42 @@
+%abc-2.1
+%
+% Zdravo, Djevo čista – napjev i četiri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 491, br. 13
+% („Cithara octochorda g. 1701.”, „Harm. Franjo Dugan.”, „Gipko”).
+% Prepisan je gornji glas četveroglasnog stavka; orguljski uvod nije prepisan.
+% Napjev završava na drugom stupnju ljestvice (fis1), kao u izvoru.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Gipko”).
+%
+X:13
+T:Zdravo, Djevo čista
+M:C
+L:1/4
+Q:1/4=104
+K:E
+% --- 1. stih
+F E F G | A2 G2 |
+w: Zdra-vo, Dje-vo či-sta,
+w: Puk Tvoj k~Te-bi hr-li,
+w: Po-ni-zno Te mo-li:
+w: Već da sr-ca či-sta
+% --- 2. stih
+G B c B | A2 G2 |
+w: mi-lo-sti svih pu-na!
+w: Maj-ku bla-gu gle-da,
+w: ču-vaj ga i bra-ni,
+w: svije-tom o-vim bro-di,
+% --- 3. stih
+G c B A | G2 F2 |
+w: Zdra-vo, Maj-ko Kri-sta,
+w: Gdje-no Sin-ka gr-li
+w: Zlo-ći da o-do-li,
+w: Daj, o Maj-ko Kri-sta,
+% --- 4. stih
+G F B A | G2 F2 |]
+w: sla-ve raj-ske kru-na.
+w: I za spas naš pre-da.
+w: Da ga grijeh ne ra-ni.
+w: Ti ga bri-žno vo-di!

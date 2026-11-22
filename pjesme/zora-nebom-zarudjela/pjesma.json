@@ -1,0 +1,99 @@
+{
+  "naslov": "Zora nebom zarudjela",
+  "pocetniStih": "Zora nebom zarudjela, pjesme svud se ore sada",
+  "teme": [
+    "Uskrs"
+  ],
+  "izvor": {
+    "naziv": "Hosanna, crkvena pjesmarica",
+    "mjesto": "Zagreb",
+    "godina": 1911,
+    "stranice": "237",
+    "broj": 4,
+    "skenovi": [
+      {
+        "oznaka": "str. 237",
+        "poveznica": "https://archive.org/details/crkvena_pjesmarica_hosanna-stjepan_hadrovic/page/n122/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Autor nije naveden u izvoru."
+    },
+    {
+      "uloga": "Pjesmarica",
+      "podatak": "Sastavio Stjepan Hadrović, kanonik vrhbosanski (Zagreb: tisak Antuna Scholza, 1911.)."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Anđeosko cvijeće (1938.), br. 287, upućuje na „Novak 38” i „Mag. 116 i 117”. U pregledanoj Novakovoj pjesmarici pod naslovom „Zora nebom” (br. 40, str. 55) otisnut je drugi napjev (B-dur, 4/4) s drukčijim tekstom („a zrakom se pjesme ore”).",
+      "poveznica": "https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n56/mode/1up",
+      "oznakaPoveznice": "Novak, str. 55"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Hosanna 1911., str. 237",
+      "tekst": [
+        "Zora nebom zarudjela,",
+        "Pjesme svud se ore sada;",
+        "Sv’jet je radost obuzela,",
+        "A u paklu strava vlada."
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 237",
+      "tekst": [
+        "Evo slavan kralj pobjede",
+        "Groba tamnog iz dubine,",
+        "Na slobodu sv’jet izvede",
+        "Iz te gr’ješne guste tmine."
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 237",
+      "tekst": [
+        "Grob kamenit danju noću",
+        "Čuvali su zalud ljudi,",
+        "On iz groba svojom moću",
+        "Uskrsnu, da smrti sudi."
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 237",
+      "tekst": [
+        "Anđeo nam pjeva mio:",
+        "Dosta jada, dosta suza,",
+        "Isus vas je izbavio",
+        "Iz đavolskih strašnih uza."
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 237",
+      "tekst": [
+        "Pobjedniče Kralju, Kriste,",
+        "V’jek nam budi u pomoći;",
+        "Sačuvaj nam duše čiste,",
+        "Ah oprosti našoj zloći."
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 237",
+      "tekst": [
+        "Slava Ocu svih stvorova,",
+        "Slava Sinu, Spasu ljudi,",
+        "Po sve v’jeke svih vjekova",
+        "Slava Duhu svetom budi."
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je u izvoru jednoglasan, u ¢ (dvije polovinke u taktu); prepisan je bez promjena. Svih šest kitica otisnuto je pod notama.",
+    "Pravopis je prilagođen: „Angjeo” → „Anđeo”, „djavolskih” → „đavolskih”. Oblici „sv’jet”, „gr’ješne”, „v’jek” i „v’jeke” zadržani su kako su otisnuti. Interpunkcija na kraju nekih stihova dopunjena je prema Kruhu nebeskom 1961.",
+    "Mali misal (2020., U9) donosi istih šest kitica s nekoliko razlika i nakon svake kitice dodaje „Aleluja, aleluja!”: 1. „svijet je radost obuzela, strah u paklu silan vlada”; 2. „Eto slavan Kralj pobjede … na nov život u visine”; 6. „slava Sinu od svih ljudi”. Kruh nebeski 1961. (str. 412–413) ima isti tekst kao Mali misal, ali samo kitice 1–5, s jednim „Aleluja!” i 2. i 3. kiticom zamijenjenim mjestima. Za „Aleluja” u Hosanni nema nota, pa ovdje nije uvršten.",
+    "Anđeosko cvijeće 1938. (br. 287) ima treću inačicu teksta (npr. 3. „zalud straže i vojaci”, 4. „Svijetu kliče anđeo milo”).",
+    "Tempo u izvoru nije naveden; snimka je izrađena u tempu od 72 polovinke u minuti, a za vježbu se može usporiti."
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "naslov": "Zdravo Tijelo Isusovo",
+  "napjev": "iz Kastva",
+  "pocetniStih": "Zdravo Tijelo Isusovo, na oltaru posvećeno",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Pjevajte Gospodu pjesmu novu",
+    "mjesto": "Zagreb",
+    "godina": 2013,
+    "stranice": "225",
+    "broj": 248,
+    "skenovi": [
+      {
+        "oznaka": "str. 225, br. 248",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=225"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Kastavski pučki napjev. Harmonizaciju u ovom izdanju potpisuje Izak Špralja."
+    },
+    {
+      "uloga": "Usporedba zapisa",
+      "podatak": "Kantual iz 1934. bilježi isti slijed tonova za oba stiha cijelu veliku sekundu više od kastavskog zapisa u pjesmarici Pjevajte Gospodu. U oba zapisa pjeva se silazni ukras na završetku riječi „oltaru”.",
+      "poveznica": "https://archive.org/details/KantualA4/page/n149/mode/1up",
+      "oznakaPoveznice": "Usporedi note"
+    },
+    {
+      "uloga": "Srodna živa izvedba",
+      "podatak": "Zbirka Požeške biskupije na str. 27 bilježi pjevanje u Voćinu kao inačicu kastavskog i samoborskog napjeva.",
+      "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=28",
+      "oznakaPoveznice": "Notni zapis iz Voćina"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), str. 225, br. 248.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "na oltaru posvećeno."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), str. 225, br. 248.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "svetim Duhom upućeno."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), str. 225, br. 248.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "od Djevice porođeno."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), str. 225, br. 248.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "u jaslice položeno."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), str. 225, br. 248.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "velegorko izmučeno."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), str. 225, br. 248.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "za nas na križ pribijeno."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), str. 225, br. 248.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "mrtvo u grob sahranjeno."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), str. 225, br. 248.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "treći danak uskrsnulo."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), str. 225, br. 248.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "na nebesa uzneseno."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), str. 225, br. 248.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "po svem svijetu proslavljeno."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), str. 225, br. 248.",
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "nam za hranu svima dano."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), str. 225, br. 248.",
+      "tekst": [
+        "Zdrav’ od meda slađi kruše,",
+        "kim se hrane vjerne duše."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), str. 225, br. 248.",
+      "tekst": [
+        "Zdravo Trojstvo u jedinstvu,",
+        "zdrav Isuse u Božanstvu."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), str. 225, br. 248.",
+      "tekst": [
+        "Tebi hvala, tebi dika,",
+        "tebi slava prevelika."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), str. 225, br. 248.",
+      "tekst": [
+        "O Isuse, budi hvaljen,",
+        "po sve vijeke vijeka. Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "Pjeva se gornji glas, bez orguljskog uvoda i pratnje.",
+    "Svaki prozor donosi redoslijed i broj kitica iz svojega izvora."
+  ],
+  "usporedba": {
+    "prvi": "Kastavski zapis · Pjevajte Gospodu",
+    "drugi": "Istarski zapis · Kantual 1934.",
+    "mapa": "usporedba-zdravo-tijelo-istarski",
+    "razlika": "U zapisu iz 1934. riječi „Tijelo” i „Isusovo” te završni slog kitice dulje se drže. Napjev je zapisan za cijeli ton više."
+  }
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hodte k mene, veli Kristuš – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Hodte k mene, veli Kristuš – note i zvuk za učenje pjevanja (Pavlinski zbornik, rukopis, NSK, Zagreb 1644., str. fol. 146r–147v).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Hodte k mene, veli Kristuš</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/hodte-k-mene-veli-kristus.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Pavlinski zbornik</cite>, rukopis, NSK, Zagreb 1644., str. fol. 146r–147v (sken: <a href="https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=351">fol. 146r</a>, <a href="https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=352">fol. 146v</a>, <a href="https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=353">fol. 147r</a>, <a href="https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=354">fol. 147v</a>, <a href="https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&amp;pi=5070524">Barle, Sv. Cecilija 1917., str. 123, početak napjeva</a>, <a href="https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&amp;pi=5070527">Barle, Sv. Cecilija 1917., str. 124, nastavak napjeva</a>)</dd>
+          <dt>1. kitica</dt><dd>Pavlinski zbornik, fol. 146r–v</dd>
+          <dt>2. kitica</dt><dd>Pavlinski zbornik, fol. 146v</dd>
+          <dt>3. kitica</dt><dd>Pavlinski zbornik, fol. 146v–147r</dd>
+          <dt>Kitice 4–8</dt><dd>Pavlinski zbornik, fol. 147r</dd>
+          <dt>9. kitica</dt><dd>Pavlinski zbornik, fol. 147r–v</dd>
+          <dt>Kitice 10–15</dt><dd>Pavlinski zbornik, fol. 147v</dd>
+          <dt>Napjev</dt><dd>Anonimni jednoglasni napjev u rukopisu. Janko Barle donosi ga pod br. 45, na str. 31 izdanja Pavlinska pjesmarica iz godine 1644. (Zagreb, 1917.). <a href="https://www.dlib.si/details/URN:NBN:SI:DOC-UECCMSVG">Barle, 1917.</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Rukopis naslovom „Venite ad me omnes” upućuje na Mt 11,28. Na fol. 146r–147v inicijali razdvajaju 15 kitica, od „Hodte” do „Kaj nam je vekovečni Bog”. Barle (1917., str. 124) navodi jedanaest. Završno „Amen” u rukopisu stoji izvan notnoga zapisa.</li>
+          <li>Peta kitica ima dva teško čitljiva mjesta. Oblik „h vode” ostavljen je prema rukopisu. Čitanje „ztrahom vražim” (strahom vražjim) urednička je pretpostavka poduprta pisanjem „ztraši” na istom listu. U trinaestoj kitici zadržan je oblik „žuhkek” (gorak).</li>
+          <li>Rukopis ima jednak osnovni notni znak kroz šest stihova i poseban završni znak. Barle prvih 47 tonova prenosi jednakom vrijednošću, a posljednji dvostrukom. Takav je i omjer u ovoj izvedbi. Tempo je urednički.</li>
+          <li>Samo je prva kitica podložena notama u rukopisu. U ostalima se prema broju slogova razdjeljuje nota ili više tonova pjeva na jednom slogu.</li>
+          <li>Zapis u obliku ABC: <a href="hodte-k-mene-veli-kristus.abc">hodte-k-mene-veli-kristus.abc</a>. Snimka: <a href="zvuk/hodte-k-mene-veli-kristus.mp3">hodte-k-mene-veli-kristus.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

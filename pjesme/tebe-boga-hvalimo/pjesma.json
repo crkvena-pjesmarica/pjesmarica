@@ -1,0 +1,103 @@
+{
+  "naslov": "Tebe Boga hvalimo",
+  "pocetniStih": "Tebe Boga hvalimo, vjerno ispovijedamo",
+  "teme": [
+    "misne"
+  ],
+  "izvor": {
+    "naziv": "Virgini Matri: crkvena pjesmarica za dvo- i troglasni ženski zbor uz pratnju orgulja",
+    "godina": 1921,
+    "stranice": "123",
+    "broj": "4",
+    "skenovi": [
+      {
+        "oznaka": "str. 123",
+        "poveznica": "https://archive.org/details/virgini_matri_crkvena_pjesmarica_za_dvo_i_troglasni_zenski_zbor_uz_pratnju_orgulja_1921/page/n66/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Napjev njemačke pjesme „Großer Gott, wir loben dich” (Beč, 18. st.), harm. Franjo Dugan (Virgini Matri, str. 123). Prevoditelj nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 230, ima pet kitica (uz upute „Hrv. Crkv. Kantual 556, HCP 132, Virgini 123, Novak 89, Vilhar 73, Mag. 438”); Virgini Matri pod notama i ispod njih ima četiri, bez kitice „Svijet i nebo prepuno”. Mali misal (2020.), R11, ima istih pet kitica kao Anđeosko cvijeće.",
+      "poveznica": "https://archive.org/download/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/aneosko%20cvijece%20crkvena%20pjesmarica%201938%20-%20franjo%20perse.pdf#page=99",
+      "oznakaPoveznice": "Anđeosko cvijeće 1938."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Novak, Crkvena pjesmarica za ženska srednja učilišta (oko 1900.), str. 95, br. 70 („Veličanstveno”), u G-duru, cijeli ton više. Slijed tonova i lukovi jednaki su u svih 16 taktova; ondje 1. i 5. stih završavaju polovinkom i stankom (ovdje polovinka s točkom), a 2. stih polovinkom (ovdje dvije četvrtinke pod lukom). Tekst je ondje drukčiji („vjerno ispovijedajuć”, „u nebu Te anđeli vijek štuju s arkanđeli”).",
+      "poveznica": "https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n96/mode/1up",
+      "oznakaPoveznice": "Novak, str. 95"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Virgini Matri 1921., str. 123 (pod notama)",
+      "tekst": [
+        "Tebe Boga hvalimo,",
+        "vjerno ispovijedamo.",
+        "Vječnog Oca slavimo,",
+        "složnim glasom pjevamo:",
+        "na nebes'ma anđeli",
+        "štuju Te s arkanđeli."
+      ]
+    },
+    {
+      "izvor": "Virgini Matri 1921., str. 123 (pod notama)",
+      "tekst": [
+        "Kerubini složno svi",
+        "duboko se klanjaju,",
+        "Serafini smjerno Ti",
+        "jednoglasno pjevaju:",
+        "Svet, svet, svet je Gospod Bog,",
+        "kralj preslavni puka svog!"
+      ]
+    },
+    {
+      "izvor": "Anđeosko cvijeće 1938., br. 230, 3. kitica (= Mali misal 2020., R11)",
+      "tekst": [
+        "Svijet i nebo prepuno",
+        "veličanstva Tvojega;",
+        "apostoli potpuno",
+        "hvale Boga svojega;",
+        "proroci gospodstvu Tvom",
+        "klanjaju se vječitom."
+      ]
+    },
+    {
+      "izvor": "Virgini Matri 1921., str. 123 (3. kitica ispod nota)",
+      "tekst": [
+        "Mučenici hvale Te",
+        "s Crkvom Boga pravoga,",
+        "neprestano slave Te,",
+        "Oca svoga dobroga,",
+        "Sina, Duha Svetoga,",
+        "Trojstvo, Boga jednoga."
+      ]
+    },
+    {
+      "izvor": "Virgini Matri 1921., str. 123 (4. kitica ispod nota); „oprav” prema Anđeoskom cvijeću 1938.",
+      "tekst": [
+        "Isus slavni kralj i Bog,",
+        "rođeni od Djevice,",
+        "Sin od vijeka Oca svog,",
+        "oprav naše krivice,",
+        "silu pakla obori,",
+        "i nam nebo otvori."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji glas. Donji glasovi i pratnja orgulja nisu prepisani.",
+    "Popis Malog misala za R11 upućuje na Kantual 1934., str. 559; ondje je prozni „Tebe Boga hvalimo” (Te Deum, „Svećenik intonira … a kor nastavi pjevanjem”) s drugim tekstom i napjevom. Stranica 556 koju navodi Anđeosko cvijeće u Kantualu 1934. je prazna (početak Dodatka). Zato je napjev ove pjesme prepisan iz Virgini Matri.",
+    "Prvih osam taktova u izvoru se ponavlja s drugim tekstom; ovdje su ispisani dvaput. Na kraju 2. i 4. stiha u izvoru su dvije četvrtinke iste visine pod lukom; ovdje su zapisane kao polovinka.",
+    "Tekst: Virgini Matri ima „Na nebes'ma anđeli”, a Anđeosko cvijeće i Mali misal „na nebesih anđeli”; ovdje je Virgini Matri. U 5. kitici Virgini Matri ima „oprao naše krivice” (osam slogova), a Anđeosko cvijeće i Mali misal „oprav naše krivice” (sedam slogova, kao napjev); ovdje je „oprav”.",
+    "Riječ „ispovijedamo” pjeva se s „vije” u jednom slogu (i-spo-vije-da-mo), kako je podloženo u izvoru; isto „vijeka” (vije-ka).",
+    "Na pojedinim slogovima pjevaju se dvije note pod lukom, kako je otisnuto u izvoru.",
+    "Tempo u izvoru nije naveden. Snimka je izrađena u tempu od 96 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

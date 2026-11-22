@@ -1,0 +1,42 @@
+%abc-2.1
+%
+% Veseli se, Majko Božja – napjev i četiri kitice.
+%
+% Napjev: Mirko Jankov, „Nekoliko crkvenih pučkih napjeva iz Solina”, Tusculum 6
+% (2013.), prilog 3: „Veseli se, Majko Božja. Napjev iz Solina (prema Petru
+% Kneževiću). Transkripcija: Mirko Jankov (2013.)”, As-dur, 6/8, „Andantino con
+% moto”. Prepisan je gornji glas (prvi tenor) četveroglasnog zapisa.
+% Usporedno: V. Bersa, Makarska 1906. (Martinić 2012., napjev 8).
+% Tekst: Anđeosko cvijeće, Zagreb 1938., br. 266, str. 204–205.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+X:1
+T:Veseli se, Majko Božja
+M:6/8
+L:1/8
+Q:3/8=56
+K:Ab
+% --- 1. stih
+c2 d e2 f | e2 d c2 B | d2 d e2 d | c6 |
+w: Ve-se-li se, Maj-ko Bož-ja, pu-na mi-lo-sti,
+w: Ve-se-li se, ka-ko vaz-da Ti si že-li-la
+w: Ve-sel'-te se, svi an-đe-li, ko-ji pje-va-ste,
+w: Ve-sel'-mo se i mi, bra-ćo, sad svi za-je-dno,
+% --- 2. stih
+c2 d e2 f | e2 d c2 B | d2 d e2 d | c6 |
+w: ve-se-li se, ra-duj nam se, raj-ska svje-tlo-sti,
+w: i rad šta si svo-ga Bo-ga sve-đer mo-li-la:
+w: ko-ji: „Sla-va Bo-gu, a mir lju-dem” na-zva-ste.
+w: al' ve-se-lje na-še ne-ka bu-de pra-ve-dno:
+% --- 3. i 4. stih
+f2 f g f2 | e2 d f e2 | f2 f g f2 | e2 d f e2 |
+w: jer si no-ćas po-ro-di-la, u ja-sli-ce po-lo-ži-la
+w: Dje-vi-com si vaz-da bi-la, Dje-vi-com si po-ro-di-la
+w: Sa-da Bog se ro-di svi-ma, k~na-ma do-đe ne-volj-ni-ma
+w: grije-ha sad se o-sta-vi-mo, a svi žar-ko u-zlju-bi-mo
+% --- 5. stih (pjeva se dvaput)
+(ed) c (dc) B | (c2 d e2) z | (ed) c (dc) B | c6 |]
+w: Bo_ ga na_ še ga,_ _ Bo_ ga na_ še ga!
+w: Bo_ ga na_ še ga,_ _ Bo_ ga na_ še ga!
+w: svo_ jom mi_ lo sti,_ _ svo_ jom mi_ lo sti!
+w: Bo_ ga na_ še ga,_ _ Bo_ ga na_ še ga!

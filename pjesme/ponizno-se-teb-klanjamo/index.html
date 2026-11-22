@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ponizno se Teb&#39; klanjamo – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Ponizno se Teb&#39; klanjamo – note i zvuk za učenje pjevanja (Sveta Cecilija, br. 3, Zagreb 1932., str. 104–105).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Ponizno se Teb&#39; klanjamo</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/ponizno-se-teb-klanjamo.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Sveta Cecilija</cite>, br. 3, Zagreb 1932., str. 104–105 (sken: <a href="https://archive.org/download/sveta_cecilija_br_1922_1939/sveta_cecilija_br_3_1932_text.pdf#page=26">str. 104</a>, <a href="https://archive.org/download/sveta_cecilija_br_1922_1939/sveta_cecilija_br_3_1932_text.pdf#page=27">str. 105</a>)</dd>
+          <dt>1. kitica</dt><dd>Sveta Cecilija 1932/3, str. 104 (prva dva stiha pod notama)</dd>
+          <dt>Kitice 2–3</dt><dd>Sveta Cecilija 1932/3, str. 104</dd>
+          <dt>Kitice 4–5</dt><dd>Sveta Cecilija 1932/3, str. 105</dd>
+          <dt>Napjev</dt><dd>Pučki napjev iz Kreševa. „Sve ove napjeve zapisao je veleč. fra Mladen Momčinović u Kreševu” (bilješka 1, str. 104).</dd>
+          <dt>Članak</dt><dd>fra Augustin Kristić, „Pučki crkveni napjevi u Kreševu”, Sveta Cecilija, br. 3 (1932.), str. 103–106. Pjesmu „puk pjeva na mlade nedjelje mjesto »Zdravo Tijelo«”, kod izlaganja Presvetoga Sakramenta.</dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Pod notama su prva dva stiha; treći i četvrti stih svake kitice pjevaju se na isti napjev. Ovdje je napjev za svaku kiticu ispisan dvaput.</li>
+          <li>Napjev je u F-duru, u mjeri 3/4; na kraju svake polovice napjeva je korona.</li>
+          <li>Riječi su podložene prema položaju slogova pod notama. U 4. taktu („kla-nja-mo”) luk spaja b i a, ali je svaki od tri sloga otisnut pod svojom notom; ovdje je tako i podloženo.</li>
+          <li>U 5. kitici, koja ponavlja prvu, članak ima „Lice zemlji prigibamo” (bez „k”).</li>
+          <li>U 3. kitici „neoskvrnjene” se pjeva s četiri sloga (neo-skvr-nje-ne), da broj slogova odgovara napjevu.</li>
+          <li>Oznaka tempa u izvorniku: „Dostojanstveno”. Snimka je izrađena u tempu od 76 četvrtinki u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="ponizno-se-teb-klanjamo.abc">ponizno-se-teb-klanjamo.abc</a>. Snimka: <a href="zvuk/ponizno-se-teb-klanjamo.mp3">ponizno-se-teb-klanjamo.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

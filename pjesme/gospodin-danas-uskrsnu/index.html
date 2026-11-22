@@ -1,0 +1,74 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gospodin danas uskrsnu – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Gospodin danas uskrsnu – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 375, br. 2).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Gospodin danas uskrsnu</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/gospodin-danas-uskrsnu.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 375, br. 2 (sken: <a href="https://archive.org/details/KantualA4/page/n399/mode/1up">str. 375</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Kantual 1934., str. 375</dd>
+          <dt>Riječi i napjev</dt><dd>Uz naslov u Kantualu stoji „(Cithara octochorda g. 1757.)” (str. 375). Autor nije naveden.</dd>
+          <dt>Harmonizacija</dt><dd>Franjo Dugan („Harm. Franjo Dugan.”, str. 375). Četveroglasni stavak ovdje nije preuzet.</dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu (2010.), br. 555, str. 464 („Gospodin slavno uskrsnu”, Cithara octochorda, harm. F. Dugan). Isti tonalitet (C-dur) i isti slijed tonova u cijeloj kitici; zapisan je u 6/8, pa je omjer duge i kratke note (polovinka i četvrtinka u 3/4) ondje četvrtinka i osminka. Razlika: u 1. stihu ondje „slav-no” umjesto „da-nas”, pa je podloga slogova u 2. i 3. taktu malo drukčija. <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=464">Pjevajte Gospodu, str. 464</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.</li>
+          <li>Pod notama je 1. kitica; kitice 2–5 otisnute su ispod nota (s „Aleluja …” na kraju svakog stiha).</li>
+          <li>Mali misal (2020., U2) donosi istih pet kitica s naslovom „Gospodin slavno uskrsnu” i napomenom da se na Uskrs pjeva „danas uskrsnu”. Ovdje je, kao u Kantualu, „danas”. Ostale razlike su pravopisne; u 5. kitici Mali misal ima „spašenom”, a Kantual „spasenom”.</li>
+          <li>Napjev počinje predtaktom („Go-”).</li>
+          <li>Oznaka tempa u izvorniku: „Allegretto”. Snimka je izrađena u tempu od 132 četvrtinke u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="gospodin-danas-uskrsnu.abc">gospodin-danas-uskrsnu.abc</a>. Snimka: <a href="zvuk/gospodin-danas-uskrsnu.mp3">gospodin-danas-uskrsnu.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

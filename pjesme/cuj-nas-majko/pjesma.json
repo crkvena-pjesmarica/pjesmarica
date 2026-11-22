@@ -1,0 +1,72 @@
+{
+  "naslov": "Čuj nas, Majko",
+  "pocetniStih": "Čuj nas, Majko, nado naša, k tebi vapimo mi svi",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Pjevajte Gospodu pjesmu novu",
+    "mjesto": "Zagreb",
+    "godina": 2010,
+    "stranice": "689",
+    "broj": 773,
+    "skenovi": [
+      {
+        "oznaka": "str. 689",
+        "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=689"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "U Pjevajte Gospodu i Kruhu nebeskom autor nije naveden. Prema Hrvatskoj katoličkoj mreži autor riječi i napjeva je Mihovil Čurković (1852.–1936.).",
+      "poveznica": "https://hkm.hr/glazba/saznajte-vise-o-autoru-omiljene-pucke-pjesme-cuj-nas-majko-nado-nasa/",
+      "oznakaPoveznice": "HKM"
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Anđelko Klobučar („Harm: A. Klobučar”). Stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Riječi (izvor kitica)",
+      "podatak": "Kruh nebeski, Zagreb 1961., str. 434–435 (Pjesme Bl. Dj. Mariji, III.), tri kitice s pripjevom.",
+      "poveznica": "https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=223",
+      "oznakaPoveznice": "Kruh nebeski 1961."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kruh nebeski 1961., str. 434 (= Mali misal)",
+      "tekst": [
+        "Čuj nas, Majko, nado naša, k tebi vapimo mi svi,",
+        "Svak' ti srca sad iznaša, srce puno ljubavi.",
+        "Pripjev: Primi, primi, mila Majko, naša srdašca,",
+        "To je sve, što mogu dati tvoja dječica."
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 434–435",
+      "tekst": [
+        "Sretan onaj, tko te hoće svojom zvati majčicom,",
+        "Jer od svake ti ćeš zloće zaštitom ga branit svom.",
+        "Primi, primi …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 435",
+      "tekst": [
+        "Brani i nas, Majko slatka, budi nama u pomoć,",
+        "A najvećma onog sata, kad nam s tog je svijeta poć.",
+        "Primi, primi …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas stavka iz Pjevajte Gospodu (2010.). To je zasad jedini dostupni notni zapis.",
+    "U izvoru se 1. i 2. stih pjevaju na isti napjev, a razlikuju se samo završeci (volte); isto vrijedi za dva stiha pripjeva. Ovdje su oba prolaza ispisana redom.",
+    "Kitice su prema Kruhu nebeskom (1961.), gdje su tri kao u Malom misalu. Pjevajte Gospodu dodaje kiticu „Iz nebeskih sjajnih dvora” koja u starijim izvorima nije pronađena, pa nije uvrštena.",
+    "Razlike u tekstu: Mali misal „Svak Ti srce”, „koj Te hoće”, „Majko zlata”, „kad nam je s tog svijeta poć” (Kruh nebeski: „Svak' ti srca”, „tko te hoće”, „Majko slatka”, „kad nam s tog je svijeta poć”). Mali misal uz pripjev ima oznaku „2x”; ovdje se pripjev pjeva jednom, kao u Pjevajte Gospodu.",
+    "Tempo u izvoru nije naveden; snimka je izrađena u tempu od 100 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

@@ -1,0 +1,38 @@
+%abc-2.1
+%
+% Kristuš je gore vstal – napjev i pet kitica.
+%
+% Izvor: Cithara octochorda, Zagreb 1757., str. 166–167 („Kristus je gore vztal”).
+% Napjev je otisnut rombovima na četiri crte s C-ključem na gornjoj crti,
+% bez taktova i bez oznake trajanja. Ovdje je prepisan s c2 na gornjoj crti,
+% svaki romb kao četvrtinka; okomite crte u izvoru (stanke za dah) zapisane
+% su kao četvrtinske stanke.
+% Prvi polustih 1. kitice ima šest slogova, a u ostalim kiticama sedam:
+% zato je prvi ton podijeljen na dvije osminke (u 1. kitici „Kri-” na obje).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje.
+%
+X:1
+T:Kristuš je gore vstal
+M:none
+L:1/4
+Q:1/4=108
+K:Ddor
+% --- 1. redak (dva polustiha)
+A/A/ G A c d A z | A G A F E F D z |
+w: Kri-_stuš je go-re vstal, smert je do-le po-tep-tal:
+w: Ser-du O-ca je vti-šil, i mi-lo-šću nam spro-sil:
+w: Ter-pe mu-ke ve-li-ke, za nas tuž-ne gre-šni-ke:
+w: Da križ nje-gov i mu-ku ne-sli bu-mo vu žit-ku:
+w: Ve-sel-mo se na zem-lje, vu po-pev-ke vuz-me-ne:
+% --- 2. redak
+G G D C F G A z | A G A F E F D z |
+w: i vra-ga je ob-la-dal, or-sag mu je raz-me-tal.
+w: kaj je A-dam po-gu-bil, to je Kri-stuš vse do-bil.
+w: raz-pet vu-mre na kri-žu, po-ko-pan be vu gro-bu.
+w: ar tak Vu-zem nam ve-sel, Kri-stuš bu ot-ku-pi-tel.
+w: po-hva-le-mo Kri-stu-ša, i re-če-mo vsi sku-pa:
+% --- Kyrie eleison, alleluja (isti za sve kitice)
+"^Pripjev"C D D D E D D z | C D E D z |]
+w: Ky-ri-e e-le-i-son, Al-le-lu-ja.

@@ -1,0 +1,52 @@
+%abc-2.1
+%
+% Isus je uskrsnuo – napjev i pet kitica s pripjevom.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 376, br. 3
+% („Isus je uskrsnuo.”, „(Cithara octochorda g. 1757.)”, „Harm. Franjo Dugan.”,
+% „Umjereno i pobožno”). Prepisan je gornji glas četveroglasnog stavka.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Umjereno i pobožno”).
+%
+X:1
+T:Isus je uskrsnuo
+M:C|
+L:1/4
+Q:1/2=60
+K:D
+% --- 1. stih
+B2 B2 | A2 B2 | d2 e2 | B3 z |
+w: I-sus je us-kr-snu-o,
+w: Vra-ta ra-ja o-tvo-ri,
+w: Kli-ca-o je raj-ski dvor
+w: Po-pa-daj-mo i mi svi
+w: Hva-la Te-bi, Ja-ganj-če,
+% --- 2. stih
+B2 A2 | B2 G2 | F2 G2 | E3 z |
+w: od smr-ti nas spa-si-o.
+w: ta-ko želj-no če-ka-nog,
+w: pun ve-se-lja, ra-do-sti,
+w: U-skr-slo-me I-su-su,
+w: ne-vin za nas pre-da-ni,
+% --- 3. stih
+B2 B2 | A2 B2 | d2 e2 | B3 z |
+w: Đa-vla je nad-vla-da-o,
+w: ra-do-sno tad ja-vi se
+w: za-dr-hta-o pa-kla zbor
+w: i u žar-koj lju-ba-vi
+w: sla-va Ti, što u-skr-se,
+% --- 4. stih
+B2 A2 | B2 G2 | F2 G2 | E3 z |
+w: si-lu nje-gvu slo-mi-o.
+w: u-sred dvo-ra ne-bes-kog.
+w: u go-le-moj ne-vo-lji.
+w: pje-smu poj-mo ve-se-lu:
+w: Spa-si-te-lju pre-slav-ni!
+% --- Pripjev
+"^Pripjev"D2 E2 | E2 E2 | (F2 E2) | E3 z | D2 E2 | F4 | E4- | E2 z2 |]
+w: Sla-va Te-bi, Kri_ ste. A-le-lu-ja._
+w: Sla-va Te-bi, Kri_ ste. A-le-lu-ja._
+w: Sla-va Te-bi, Kri_ ste. A-le-lu-ja._
+w: Sla-va Te-bi, Kri_ ste. A-le-lu-ja._
+w: Sla-va Te-bi, Kri_ ste. A-le-lu-ja._

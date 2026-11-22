@@ -1,0 +1,75 @@
+{
+  "naslov": "O mladice",
+  "pocetniStih": "O mladice, Djevo Marijo",
+  "teme": [
+    "došašće"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "201",
+    "broj": "10",
+    "skenovi": [
+      {
+        "oznaka": "str. 201",
+        "poveznica": "https://archive.org/details/KantualA4/page/n225/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Cithara octochorda, 1701. (prema Kantualu, str. 201; harm. Franjo Dugan)."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 53, i Virgini Matri (1921.), str. 29, imaju iste tri kitice.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n23/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće 1938."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Virgini Matri (1921.), str. 29, br. 5 („O mladice”, „Cithara octochorda g. 1704.”, harm. F. Dugan), mala terca više (c-mol). Slijed tonova i ritam jednaki su u svih šesnaest taktova osim 4. takta: na slogu „ri” (Marijo) ondje je povišen ton (h, što odgovara gis prema ovom zapisu), a u Kantualu g.",
+      "poveznica": "https://archive.org/details/virgini_matri_crkvena_pjesmarica_za_dvo_i_troglasni_zenski_zbor_uz_pratnju_orgulja_1921/page/n19/mode/1up",
+      "oznakaPoveznice": "Virgini Matri, str. 29"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 201 (pod notama)",
+      "tekst": [
+        "O mladice, Djevo Marijo,",
+        "divan li je cvijetak tvoj!",
+        "Nema nigdje ljepšega",
+        "tu na zemlji toj!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 201",
+      "tekst": [
+        "To rosica na te pala je,",
+        "kojom rosi samo raj.",
+        "K njemu doć i mirit ga",
+        "daj nam, Djevo, daj!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 201",
+      "tekst": [
+        "Ko pčelice čiste, brižljive",
+        "evo k njemu rado nas,",
+        "u njem nam je slatki med,",
+        "u njem nam je spas."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Napjev nema predznaka i završava na d (dorski obris), kao u Kantualu. Na prvom slogu i na slogovima „van” i „tvoj” gornji glas pjeva u uglasju s altom (jedna nota s vratom prema dolje).",
+    "U 4. taktu („Ma-ri-jo”) Kantual ima g, a Virgini Matri (1921.) povišeni ton (prema ovom zapisu gis). Zadržan je Kantual.",
+    "Kantual zamjenicu za Mariju piše malim slovom („tvoj”, „na te”); Anđeosko cvijeće (1938.) i Virgini Matri pišu „Tvoj”, „na Te”. Zadržan je Kantual.",
+    "„cvijetak” se pjeva tako da je „ije” jedan slog.",
+    "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 60 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

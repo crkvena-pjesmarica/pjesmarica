@@ -1,0 +1,92 @@
+{
+  "naslov": "Ja se kajem",
+  "pocetniStih": "Ja se kajem, Bože mili",
+  "teme": [
+    "korizma"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "286",
+    "broj": 10,
+    "skenovi": [
+      {
+        "oznaka": "str. 286",
+        "poveznica": "https://archive.org/details/KantualA4/page/n310/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Pučka pjesma; uz naslov u Kantualu stoji „(Dalmacija.)” (str. 286). Autor nije naveden."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Ivan Ocvirk („Harm. Ivan Ocvirk.”, str. 286). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 457, str. 391 („Dalmacija, harm. A. Klobučar”). Isti tonalitet (Es-dur) i isti slijed tonova u sva četiri stiha; zapis je u 3/4, 5/4 i 4/4 s dvostruko duljim vrijednostima. Razlika: na „ka-jem” i „sr-ce” Kantual ima g1 s točkom i b1 (osminka s točkom i šesnaestinka), a Pjevajte Gospodu polovinku g1 i b1 kao predudar.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=391",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 391"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 286 (pod notama)",
+      "tekst": [
+        "Ja se kajem, Bože mili,",
+        "Od svakoga grijeha moga,",
+        "Moje srce gorko cvili,",
+        "Jer uvrijedih Tebe Boga."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 286",
+      "tekst": [
+        "Milosrđe Tvoje veće,",
+        "Nego moje sve krivine;",
+        "Tvoja milost pustit ne će,",
+        "Skrušen grešnik da pogine."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 286",
+      "tekst": [
+        "Ja Te ljubim, dobri Bože,",
+        "Iz dna srca ljubim Tebe —",
+        "Što mi više duša može,",
+        "Više nego samog sebe."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 286",
+      "tekst": [
+        "Ja sam spravan svekoliko",
+        "Izgubiti i umrijeti,",
+        "Nego Tebe, rajska diko,",
+        "Unapredak uvrijediti."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 286",
+      "tekst": [
+        "Grijehe svoje i prikore",
+        "Namjesniku Tvom otkrit ću,",
+        "I štogod mi da pokore,",
+        "Bogoljubno izvršit ću."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "U Kantualu je pod notama 1. kitica; kitice 2–5 otisnute su ispod nota.",
+    "Mali misal (2020., K2) donosi prve četiri kitice i ponavlja drugu polovicu kitice (|: :|). Kantual i Pjevajte Gospodu kiticu pjevaju bez ponavljanja, pa je tako i ovdje. Peta kitica („Grijehe svoje i prikore”) je samo u Kantualu.",
+    "Razlike u tekstu prema Malom misalu: 2. kitica „pustit neće” (Kantual „ne će”) i „skrušen grešnik”. Ovdje je zadržan tekst Kantuala.",
+    "Mjera se mijenja kao u izvoru: taktovi 7, 8 i 14 su u 4/8, ostali u 3/8. U 8. taktu („Mo-je”) je triola šesnaestinki. Korona na zadnjoj noti u snimci je produljena za pola trajanja note.",
+    "Iza 5. kitice Kantual ima „Amen.” s notama; ovdje nije prepisan.",
+    "Oznaka tempa u izvorniku: „Allegretto”. Snimka je izrađena u tempu od 126 osminki u minuti, a za vježbu se može usporiti."
+  ]
+}

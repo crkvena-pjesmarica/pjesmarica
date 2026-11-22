@@ -1,0 +1,109 @@
+{
+  "naslov": "O rumena zoro",
+  "pocetniStih": "O rumena zoro jasna",
+  "teme": [
+    "došašće",
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "202",
+    "broj": 11,
+    "skenovi": [
+      {
+        "oznaka": "str. 202",
+        "poveznica": "https://archive.org/details/KantualA4/page/n226/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi",
+      "podatak": "Prema varaždinskom izdanju tekst je priredio Ferdo Rožić."
+    },
+    {
+      "uloga": "Napjev",
+      "podatak": "Kantual navodi „Cithara octochorda g. 1701.” (str. 202)."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan”, str. 202). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Kajkavska inačica",
+      "podatak": "Cithara octochorda, Zagreb 1757., str. 55: „O rumena prelepa zorja” (drukčiji tekst).",
+      "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n63/mode/1up"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu, str. 316. Br. 373 donosi isti slijed tonova u drugom tonalitetu. Na istoj stranici br. 374 donosi drugi napjev, potpisan N. Dujić.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=316",
+      "oznakaPoveznice": "Usporedi oba napjeva"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Varaždinska biskupija. Melodija je zapisana cijeli ton niže nego u Kantualu. Podudaraju se sve tri fraze, uključujući pripjev.",
+      "poveznica": "https://glazba.biskupija-varazdinska.hr/userdocsimages/skladbe/O%2C%20rumena%20zoro%20jasna.pdf",
+      "oznakaPoveznice": "Pjevačka dionica"
+    },
+    {
+      "uloga": "Usporedna izvedba",
+      "podatak": "Cantores sancti Marci, Rosite nebesa. U snimci se mogu usporediti početak kitice i pripjev.",
+      "poveznica": "https://www.youtube.com/watch?v=8D85Rc8eOfc",
+      "oznakaPoveznice": "Poslušaj zbor"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 202 (pod notama)",
+      "tekst": [
+        "O rumena zoro jasna,",
+        "Božjeg Sina Majko časna!",
+        "Zdravo budi, Djevo Marijo!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 202",
+      "tekst": [
+        "Zvijezdo morska čista sjaja,",
+        "Stazo naša do sred raja.",
+        "Zdravo budi, Djevo Marijo!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 202",
+      "tekst": [
+        "Milostima urešena,",
+        "Od anđela pozdravljena.",
+        "Zdravo budi, Djevo Marijo!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 202",
+      "tekst": [
+        "Nebeskoga diko dvora,",
+        "Anđeoskog slavo kora,",
+        "Zdravo budi, Djevo Marijo!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 202",
+      "tekst": [
+        "Darovima nadarena,",
+        "Svakom slavom proslavljena,",
+        "Zdravo budi, Djevo Marijo!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "U Kantualu je pod notama 1. kitica; kitice 2–5 otisnute su ispod nota i ovdje su podložene pod istu melodiju. Svaka kitica završava stihom „Zdravo budi, Djevo Marijo!”.",
+    "U 7. taktu stoji b (B snižen), a u 12. taktu ponovno h (B bez predznaka).",
+    "Korona na kraju 1. stiha („jasna”) u snimci je produljena za pola trajanja note.",
+    "U Malom misalu (2020.) ova pjesma nije otisnuta.",
+    "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 60 polovinki u minuti, a za vježbu se može usporiti."
+  ],
+  "napjev": "Cithara octochorda"
+}

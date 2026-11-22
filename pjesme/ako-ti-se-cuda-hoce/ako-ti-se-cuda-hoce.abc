@@ -1,0 +1,47 @@
+%abc-2.1
+%
+% Ako ti se čuda hoće – napjev, tri kitice i pripjev.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 510–511, br. 2
+% („Sv. Antunu Padovanskom.”, „Franjo pl. Lučić.”, „Andante”).
+% Prepisan je gornji glas četveroglasnog stavka. Pripjev („Morsku
+% silu …”) pjeva se nakon svake kitice.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Andante”).
+%
+X:1
+T:Ako ti se čuda hoće
+M:C
+L:1/4
+Q:1/4=80
+K:Eb
+% --- 1. stih
+G B A G | F C E D |
+w: A-ko ti se ču-da ho-će,
+w: Sve po-gi-bli br-zo gi-nu,
+w: Vječ-na di-ka s~hva-lom smjer-nom
+% --- 2. stih
+G G G F | G E D C |
+w: e-to bje-že smrt, teš-ko-će,
+w: lju-te bije-de po-svud mi-nu,
+w: slav-nom Troj-stvu ne-iz-mjer-nom,
+% --- 3. stih
+G3/2 E/2 A F | B (A/G/) c c |
+w: blud-nja, gu-ba, đa-vo_ hu-di,
+w: pi-tat mo-žeš du-šu_ mno-gu,
+w: O-cu, Si-nu, Du-hu_ Sve-tom
+% --- 4. stih
+G G G F | G E D C |
+w: o-zdrav-lja-ju bol-ni lju-di,
+w: Pa-do-van-ci reć ti mo-gu.
+w: nek se pje-va cije-lim svije-tom.
+% --- Pripjev (isti za sve kitice)
+"^Pripjev"B3/2 B/2 c d | e3/2 G/2 A B |
+w: Mor-sku si-lu, rop-ske lan-ce
+c3/2 c/2 B A | G E F F |
+w: ko-si Sve-tac ne-pre-stan-ce,
+A3/2 A/2 G F | G A B B |
+w: kad iz-gu-bi ud i stva-ri,
+c3/2 d/2 e B | (c/B/) (A/G/) F E |]
+w: na-đe mlad i čo_ vjek_ sta-ri.

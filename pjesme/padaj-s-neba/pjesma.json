@@ -1,0 +1,115 @@
+{
+  "naslov": "Padaj s neba",
+  "pocetniStih": "Padaj s neba, roso sveta",
+  "teme": [
+    "došašće"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "197–198",
+    "broj": 7,
+    "skenovi": [
+      {
+        "oznaka": "str. 197",
+        "poveznica": "https://archive.org/details/KantualA4/page/n221/mode/1up"
+      },
+      {
+        "oznaka": "str. 198",
+        "poveznica": "https://archive.org/details/KantualA4/page/n222/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi",
+      "podatak": "Autor nije naveden u izvoru."
+    },
+    {
+      "uloga": "Napjev",
+      "podatak": "Uz naslov u Kantualu stoji „Vallinger.” (str. 197); ime i godina nisu navedeni."
+    },
+    {
+      "uloga": "3. kitica",
+      "podatak": "Potvrđena prije Koncila: Božje dijete (molitvenik, 1959.), str. 234, „Slava b)”; Kruh nebeski (1961.), str. 376, 3. kitica; ista je u Malom misalu (2020.), A9. U Kantualu nije otisnuta.",
+      "poveznica": "https://archive.org/download/bozje_dijete_molitvenik_1959-frano_kovacevic/bozje_dijete_molitvenik_1959-frano_kovacevic.pdf#page=118",
+      "oznakaPoveznice": "Božje dijete 1959."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 362, str. 305 („J. Vallinger, harm. M. Lešćan”). Isti tonalitet (D-dur) i isti slijed tonova u sva četiri stiha, uključujući ponavljanje i završnu kadencu. Razlike: taktne crte pomaknute su za dvije osminke (bez predtakta), a zadnji ton 1. i 2. stiha produljen je za osminu.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=305",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 305"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 197–198 (pod notama)",
+      "tekst": [
+        "Padaj s neba, roso sveta, padaj s rajske visine!",
+        "Vapijahu starog svijeta duše čiste pravedne.",
+        "Otvori se, zemljo mila, da iz plodnog tvoga krila",
+        "u taj sretan blažen čas svemu svijetu nikne spas."
+      ]
+    },
+    {
+      "oznaka": "Na Slavu",
+      "izvor": "Kantual 1934., str. 198",
+      "tekst": [
+        "Već se bliži vrijeme blago, već se bliži onaj čas,",
+        "Kad će izić sunce drago, svanut svemu svijetu spas.",
+        "Svani, dane, i noć skrati, sini sunce, i povrati",
+        "Bogu čast na visini, svijetu mir na nizini!"
+      ]
+    },
+    {
+      "izvor": "Božje dijete 1959., str. 234 („Slava b)”) i Kruh nebeski 1961., str. 376 – u Kantualu nije otisnuta",
+      "tekst": [
+        "Uzraduj se, srce moje, svetom, čistom radosti",
+        "jer usliši molbe tvoje Otac vječne milosti.",
+        "Već je blizu onoj noći u kojoj će na svijet doći",
+        "Spasitelj i Gospod tvoj da izbavi narod svoj!"
+      ]
+    },
+    {
+      "oznaka": "Na vjerovanje",
+      "izvor": "Kantual 1934., str. 198",
+      "tekst": [
+        "Svijetlo Božje, daru lijepi siđi s Božjeg krila dol’,",
+        "Um prosvijetli, volju krijepi, liječi duše tešku bol.",
+        "Jači u nas vjeru svetu, koju Isus donije svijetu,",
+        "Svaki da to djeluje, što u srcu vjeruje."
+      ]
+    },
+    {
+      "oznaka": "Na prikazanje",
+      "izvor": "Kantual 1934., str. 198",
+      "tekst": [
+        "Sve na svijetu, Bože blagi, dare Ti prikazuje,",
+        "Primi i taj dar predragi, koji puk Tvoj žrtvuje:",
+        "Pod prilikom kruha, vina, krv i tijelo Tvoga Sina,",
+        "Neizmjerne cijene dar, stavlja Tebi na oltar."
+      ]
+    },
+    {
+      "oznaka": "Na Svet",
+      "izvor": "Kantual 1934., str. 198",
+      "tekst": [
+        "Složi glas svoj, dušo moja, sa nebeskim četama,",
+        "Pjevajte Mu, usta moja, koji je nad zvijezdama!",
+        "Sve, što biješe i sve, što je, sve je puno slave Tvoje,",
+        "Sve Te diči i slavi, Oče vječne ljubavi!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "U Kantualu je pod notama samo 1. kitica; ostale su otisnute ispod nota s oznakama dijelova mise i ovdje su podložene pod istu melodiju.",
+    "Redoslijed i broj kitica kao u Božjem djetetu (1959., str. 234), Kruhu nebeskom (1961., str. 376) i Malom misalu (2020., A9): šest kitica, 3. kitica je druga kitica „na Slavu”. Kantualove kitice razlikuju se od Malog misala samo pravopisno (npr. Svijetlo/Svjetlo, dol’/dol, biješe/bješe, krv i tijelo / Krv i Tijelo).",
+    "Zadnji stih se ponavlja. U 1. volti pjevaju se kraj stiha i dva sloga koja vode u ponavljanje (u 1. kitici „spas, u taj”), u 2. volti samo zadnji slog.",
+    "Dvoglas „ije” pjeva se kao jedan slog (npr. svije-ta, vrije-me, do-nije).",
+    "Kratke okomite crtice iznad crtovlja u izvorniku (taktovi 1, 2, 5, 6, 10 i 12) nisu prepisane.",
+    "Oznaka tempa u izvorniku: „Umjereno”. Snimka je izrađena u tempu od 96 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

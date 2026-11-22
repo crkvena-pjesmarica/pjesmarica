@@ -1,0 +1,73 @@
+{
+  "naslov": "Raduj se, grade Nazaret",
+  "pocetniStih": "Raduj se, grade Nazaret, u tebi niknu krasan cvijet",
+  "teme": [
+    "došašće",
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "196–197",
+    "broj": 6,
+    "skenovi": [
+      {
+        "oznaka": "str. 196",
+        "poveznica": "https://archive.org/details/KantualA4/page/n220/mode/1up"
+      },
+      {
+        "oznaka": "str. 197",
+        "poveznica": "https://archive.org/details/KantualA4/page/n221/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi",
+      "podatak": "Autor nije naveden u izvoru."
+    },
+    {
+      "uloga": "Napjev",
+      "podatak": "Kantual navodi „Cithara octochorda 1701.” (str. 196)."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Harmonizator nije naveden uz notni zapis. Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 371, str. 314 („HC Kantual, Harm: M. Lešćan”). Slijed tonova je isti, u D-duru (ovdje F-dur). Zapisan je u mjeri 6/8, s upola kraćim trajanjima i s jednim taktom 3/8.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=314",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 314"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 196–197 (pod notama)",
+      "tekst": [
+        "Raduj se, grade Nazaret,",
+        "U tebi niknu krasan cvijet,",
+        "O Nazaret, svem ljudma sretni vrt.",
+        "Dođe nam iz tebe spas."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 196–197 (pod notama)",
+      "tekst": [
+        "Preskromni cvijete anđelski,",
+        "Uresu pravi nebeski.",
+        "O Marijo, Majko preblaga,",
+        "Mati dobra budi nam!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Obje kitice otisnute su pod notama. U 3. stihu 2. kitice („O Marijo, Majko preblaga”) slog „bla” pjeva se na dvije note, kako je podloženo u izvoru.",
+    "U 5. i 7. taktu stoji h (razrješnica ispred note).",
+    "Iste dvije kitice donose Božje dijete (1959., str. 237), Kruh nebeski (1961., adventske pjesme, II.) i Mali misal (2020., A5). Razlike: u 3. stihu 1. kitice ondje stoji „svem ljudstvu” (Mali misal „svim ljud’ma”), u 4. stihu Božje dijete ima „Iz tebe nam dođe Spas”, a u 4. stihu 2. kitice „Budi mati dobra nam”. Ovdje je zadržan tekst Kantuala.",
+    "Oznaka tempa u izvorniku: „Umjereno”. Snimka je izrađena u tempu od 96 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}
+

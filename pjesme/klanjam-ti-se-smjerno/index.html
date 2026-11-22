@@ -1,0 +1,79 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Klanjam Ti se smjerno – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Klanjam Ti se smjerno – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 425).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Klanjam Ti se smjerno</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/klanjam-ti-se-smjerno.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 425 (sken: <a href="https://archive.org/details/KantualA4/page/n449/mode/1up">str. 425</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Kantual 1934., str. 425</dd>
+          <dt>Napjev</dt><dd>Gregorijanski napjev himna „Adoro te devote” sv. Tome Akvinskoga („Adoro Te . . . (Himan.)”, Kantual, str. 425; harm. Franjo Dugan). Prevoditelj hrvatskih kitica nije naveden.</dd>
+          <dt>Kitice</dt><dd>Srce Isusovo (1932.), br. 83, Anđeosko cvijeće (1938.), br. 155, i Mali misal (2020.), S12, imaju istih sedam kitica. <a href="https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=255">Srce Isusovo 1932.</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Liber Usualis (1961.), str. 1855 („Adoro te devote”, 5. modus, kvadratna notacija), u F-duru, cijeli ton više. Slijed tonova jednak je u sva četiri stiha, i nota uz latinski slog „A-dó-ro”; neume od dviju nota odgovaraju Kantualovim osminkama pod gredom, a točke na kraju polustihova Kantualovim četvrtinkama. „Amen” ondje nije notiran. <a href="https://archive.org/details/TheLiberUsualis1961/page/n2098/mode/1up">Liber Usualis 1961, str. 1855</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.</li>
+          <li>Napjev je zapisan bez taktova. Kratke okomite crte iz izvora zapisane su kao taktne crte; nevidljiva crta na polovici 2. i 4. stiha služi samo za lom retka na uskom zaslonu.</li>
+          <li>Nota u zagradama nad latinskim slogom „ro” (A-dó-ro) u Kantualu pjeva se samo uz latinske riječi; hrvatski stihovi imaju jedan slog manje pa ona ovdje nije zapisana.</li>
+          <li>Na peti slog 1. i 2. stiha te na treći i peti slog 3. stiha pjevaju se dvije note pod lukom; u 4. stihu dvije note ima peti slog.</li>
+          <li>Pod notama u Kantualu u 3. i 4. stihu 1. kitice stoji „ti” i „te” malim slovom; ovdje je „Ti” i „Te”, kao u ostalim kiticama Kantuala i u Malom misalu.</li>
+          <li>U 4. kitici Kantual piše „nè vidim” (naglasak); ovdje „ne vidim”.</li>
+          <li>U 6. kitici Kantual i Srce Isusovo (1932.) imaju „umij presvetoj”, Mali misal „peri Presvetoj”. Zadržan je Kantual.</li>
+          <li>„cije-lo”, „u-vijek”, „svijet”, „cijel”, „bijel” i „svijest” pjevaju se tako da je „ije” jedan slog; „kri-je” (krije) ima dva sloga.</li>
+          <li>„Amen” se pjeva samo nakon 7. kitice.</li>
+          <li>Izvor nema oznake tempa. Snimka je izrađena u tempu od 160 osminki u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="klanjam-ti-se-smjerno.abc">klanjam-ti-se-smjerno.abc</a>. Snimka: <a href="zvuk/klanjam-ti-se-smjerno.mp3">klanjam-ti-se-smjerno.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

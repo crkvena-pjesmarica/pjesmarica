@@ -1,0 +1,69 @@
+%abc-2.1
+%
+% Prosti, moj Bože – pjevačka melodija, osam kitica i pripjev.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 287, br. 11
+% („Prosti, moj Bože.”, „(Dalmacija.)”, „Harm. Ivan Ocvirk.”, Moderato).
+% Prepisan je gornji glas četveroglasnog stavka. U Kantualu su 1. kitica i
+% pripjev podloženi pod iste note, sa znakom ponavljanja: najprije se pjeva
+% kitica, zatim pripjev na isti napjev. Kitice 2–8 otisnute su ispod nota.
+% Mjera se mijenja (4/4 i 3/4), kao u izvoru.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje.
+%
+X:11
+T:Prosti, moj Bože
+M:C
+L:1/4
+Q:1/4=88
+K:F
+% --- 1. stih kitice
+[M:C] A2 G (A/c/) | [M:3/4] (c3/2 B/ A) | G3 |
+w: Pro-sti, moj_ Bo-__že,
+w: Bez bro-ja_ da-__re
+w: Mi-lost mi_ Tvo-__ja
+w: Ne-ma mi_ mi-__ra,
+w: O-dav-no_ ve-__će
+w: Di-goh se_ na__ Te
+w: Za-slu-žih_ pa-__ko
+w: Mr-zim na_ grije-__he,
+% --- 2. stih kitice
+[M:C] d2 c (B/d/) | [M:3/4] (c2 B) | A3 |
+w: ka-jem se,_ pro-_sti:
+w: Me-ni si_ da-_o,
+w: Pre-če-sto_ si-_nu,
+w: Prem-no-ge_ da-_ne
+w: Cr-nu mi_ pa-_kost,
+w: S~pa-kle-nim_ zma-_jem,
+w: Mno-go već_ pu-_ta,
+w: O-pra-ti_ že-_lim
+% --- 3. stih kitice
+[M:C] A2 G (A/c/) | [M:3/4] (c3/2 B/ A) | G3 |
+w: Gle, u ža-_lo-__sti
+w: A ja sam,_ ja-__o,
+w: A-li je_ ri-__nuh
+w: Pe-ku me_ ra-__ne,
+w: Lu-du mi_ mla-__kost
+w: Ka-jem se,_ ka-__jem,
+w: Lu-do od-_lu-__tah
+w: Su-za-ma_ vre-__lim
+% --- 4. stih kitice
+[M:C] d2 c B | !fermata!A3 z |
+w: sr-ce mi mre.
+w: Ne-har-ni stvor.
+w: Od se-be ja.
+w: U-bog sam, nag.
+w: Pod-no-siš Ti.
+w: I-su-se moj!
+w: Od Te-be ja.
+w: Sva-ki im trag.
+% --- Pripjev: isti napjev
+[M:C] "^Pripjev"A2 G (A/c/) | [M:3/4] (c3/2 B/ A) | G3 |
+w: Pro-sti, moj_ Bo-__že,
+[M:C] d2 c (B/d/) | [M:3/4] (c2 B) | A3 |
+w: mo-je sla-_bo-_će,
+[M:C] A2 G (A/c/) | [M:3/4] (c3/2 B/ A) | G3 |
+w: Pa-ko-sne_ zlo-__će
+[M:C] d2 c B | !fermata!A3 z |]
+w: Pro-sti mi blag!

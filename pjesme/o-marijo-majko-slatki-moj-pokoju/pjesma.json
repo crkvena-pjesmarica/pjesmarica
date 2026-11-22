@@ -1,0 +1,89 @@
+{
+  "naslov": "O Marijo, Majko, slatki moj pokoju",
+  "pocetniStih": "O Marijo, Majko, slatki moj pokoju, Tebe, Majku svoju, ja ću vazda zvat",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Tradicijske crkvene pučke pjesme Požeške biskupije (zapis Ivana Sučića, Čađavica 1953.–1957.)",
+    "mjesto": "Požega",
+    "godina": 2020,
+    "stranice": "175",
+    "broj": 160,
+    "skenovi": [
+      {
+        "oznaka": "str. 175",
+        "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=176"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Pučki napjev. Zapisao Ivan Sučić u Čađavici (Narodne pjesme iz Čađavice, 1953.–1957., rukopis IEF N 152, br. 97). Prema zbirci, inačica napjeva i teksta objavljena je u pjesmarici Magnifikat (1931.), br. 274; taj zapis nije dostupan."
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Autor nije naveden. Anđeosko cvijeće (Zagreb 1938., br. 331, str. 230) donosi tri dvostiha i za note upućuje na Svetu Ceciliju 1925., sv. 5.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n122/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće, str. 230"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Ista zbirka, br. 159, str. 174 (živa izvedba, Bušetina 2015., D-dur, 6/8): prvi takt jednak, nastavak je druga inačica (npr. „Maj-ko” a1–fis1 umjesto g1–fis1–e1). Anđeosko cvijeće upućuje i na Magnificat (1931., br. 274) i Svetu Ceciliju (1925., sv. 5).",
+      "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=175",
+      "oznakaPoveznice": "zbirka, str. 174"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Anđeosko cvijeće 1938., br. 331 (= Mali misal)",
+      "tekst": [
+        "O Marijo, Majko, slatki moj pokoju,",
+        "Tebe, Majku svoju, ja ću vazda zvat."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M14 (2. kitica)",
+      "tekst": [
+        "Zvat ću Tebe, Majko, Ti ćeš me pomoći",
+        "i mojoj slaboći Ti ćeš jakost dat."
+      ]
+    },
+    {
+      "izvor": "Anđeosko cvijeće 1938., br. 331 (nema u Malom misalu)",
+      "tekst": [
+        "Marijo, Marijo! Tvoje slatko Ime",
+        "Meni po sve vrijeme u srcu će bit’."
+      ]
+    },
+    {
+      "izvor": "Anđeosko cvijeće 1938., br. 331 (= Mali misal)",
+      "tekst": [
+        "Ti si Majka mila, Ti moje ufanje,",
+        "Duši uživanje, obrana i štit."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M14 (4. kitica)",
+      "tekst": [
+        "Ah, da bih na smrti tako sretan bio:",
+        "„Isuse, Marijo!” da bih mogo reć."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M14 (5. kitica)",
+      "tekst": [
+        "Kad s ovoga svijeta moja duša pođe,",
+        "Majko, daj da dođe među svetih broj."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji glas dvoglasnog terenskog zapisa (Sučić, 1953.–1957.), objavljenog 2020.",
+    "Mjera u izvoru nije ispisana; taktovi imaju sedam, šest i osam osminki, pa je mjera izostavljena (M:none).",
+    "Svaka kitica je jedan dvostih (12 + 11 slogova) i pjeva se na oba retka napjeva. Mali misal ponavlja drugi stih svake kitice (|: :|); u Sučićevu zapisu ponavljanja nema, pa ga nema ni ovdje.",
+    "Kitice 1, 3 i 4 su prema Anđeoskom cvijeću 1938. (3. kitice nema u Malom misalu); 2., 5. i 6. kitica prema Malom misalu (M14, 2., 4. i 5. kitica). Mali misal u 1. kitici ima „Tebe, Majku moju” (Anđeosko cvijeće: „svoju”). U Sučićevu zapisu pod notama je „Tebe, Majku svoju ja ću rado zvat”.",
+    "Tempo u izvoru nije naveden; snimka je izrađena u tempu od 168 osminki u minuti, a za vježbu se može usporiti."
+  ]
+}

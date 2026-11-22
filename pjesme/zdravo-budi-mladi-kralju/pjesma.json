@@ -1,0 +1,102 @@
+{
+  "naslov": "Zdravo budi, mladi Kralju",
+  "pocetniStih": "Zdravo budi, mladi Kralju, u štalici rođeni",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "245–247",
+    "broj": 17,
+    "skenovi": [
+      {
+        "oznaka": "str. 245",
+        "poveznica": "https://archive.org/details/KantualA4/page/n269/mode/1up"
+      },
+      {
+        "oznaka": "str. 246",
+        "poveznica": "https://archive.org/details/KantualA4/page/n270/mode/1up"
+      },
+      {
+        "oznaka": "str. 247",
+        "poveznica": "https://archive.org/details/KantualA4/page/n271/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Pučka pjesma; uz naslov „Zdrav Kralj mladi.” u Kantualu stoji „(Dekanovci.)” (str. 245), selo u Međimurju. Autor nije naveden."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Vinko Žganec („Harm. dr. Vinko Žganec.”, str. 245). Dvoglasni i četveroglasni stavak ovdje nisu preuzeti."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 406, str. 347 („Zdravo budi, mladi Kralju / Zdrav Kralj mladi”, Međimurje, harm. I. Špralja). Zapis je u D-duru, cijeli ton niže; intervali i ritam jednaki su u svih osam taktova. Ondje se kitica ne ponavlja, a uz štokavski tekst otisnut je i kajkavski („Zdrav Kralj mladi, Jezuš dragi”).",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=347",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 347"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 245–246 (pod notama)",
+      "tekst": [
+        "Zdravo budi, mladi Kralju, u štalici rođeni,",
+        "I od majke, Djeve čiste, u jaslice stavljeni!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 247",
+      "tekst": [
+        "Zemlju, more i nebesa silan Ti nadilaziš,",
+        "A sad među volom, oslom, malešan se nalaziš."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 247",
+      "tekst": [
+        "O Ti drago Janje Božje u toj hladnoj štalici,",
+        "Kako dršćeš, kako plačeš ležeći na slamici!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 247",
+      "tekst": [
+        "Dršćeš zato, da svog srca ljubavlju nas ogriješ,",
+        "Plačeš zato, da nas njome kao zlatom odjeneš."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 247",
+      "tekst": [
+        "Za tu ljubav, milo Dijete, što da Tebi damo mi?",
+        "Srdaca Ti naših evo, o Isuse, primi ih!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 247",
+      "tekst": [
+        "Puna sreće dolaze Ti, lete s pjesmom radosnom:",
+        "S Ocem, s Duhom slava Tebi mladom Kralju premilom!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 247",
+      "tekst": [
+        "Hvaljen, slavljen od svih bio na nebu i zemlji svoj,",
+        "Sav svijet vazda zahvaljivo Majci Tvojoj prečistoj!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji glas. U Kantualu kiticu najprije pjeva dvoglasni ženski zbor, a zatim je ponavljaju svi četveroglasno („Tutti”). Gornji je glas u oba dijela isti, pa se ovdje kitica pjeva dvaput, kao u Kantualu.",
+    "Mjera je 5/8: u svakom taktu tri osminke i četvrtinka, a u 4. i 8. taktu dvije osminke i četvrtinka s točkom.",
+    "Mali misal (2020., B14) donosi istih sedam kitica bez ponavljanja; razlike su samo u pravopisu i interpunkciji. Iza 7. kitice u Kantualu stoji „Amen.”, bez nota.",
+    "Naslov je u Kantualu „Zdrav Kralj mladi.” (prema kajkavskom početku pjesme); ovdje je naveden prvim stihom, kao u Malom misalu.",
+    "Tempo u izvoru nije naveden (u Pjevajte Gospodu: „Smireno”). Snimka je izrađena u tempu od 176 osminki u minuti, a za vježbu se može usporiti."
+  ]
+}

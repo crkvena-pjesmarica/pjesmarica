@@ -1,0 +1,75 @@
+%abc-2.1
+%
+% Zanatlijo tihi – napjev i šest kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 509–510, br. 1
+% („Sv. Josipu.”, „O. Anselmo Canjuga.”, „Allegretto”). Prepisan je gornji
+% glas četveroglasnog stavka. Orguljski uvod i međuigra nisu prepisani.
+% Posljednji stih („o Josipe svet”) pjeva se dvaput, kako je otisnuto.
+% Taktovi prelaze preko granica redaka (predtakt na kraju retka).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Allegretto”).
+%
+X:1
+T:Zanatlijo tihi
+M:3/8
+L:1/8
+Q:1/8=150
+K:C
+% --- 1. stih
+G | D E F | E F
+w: Za-na-tli-jo ti-hi,
+w: Du-šma-na nas tam-nih
+w: Za-u-zmi se za nas
+w: Do-pu-sti-ti ne-moj,
+w: Za po-sljed-nju bor-bu
+w: Sa O-cem i Du-hom
+% --- 2. stih
+G | A B c | c2
+w: ko o-ca Te svog
+w: sa-le-ti-o roj,
+w: mi-lo-sr-dan, jak,
+w: da sle-di nas hlad
+w: nek I-su-sov kruh
+w: nek u sav se glas
+% --- 3. stih
+G | G F E | D2
+w: po-šti-va-o Bog,
+w: na-vije-sti-o boj;
+w: da ve-li-ki mrak
+w: i u-mo-ri glad;
+w: o-ja-ča nam duh,
+w: uz-vi-su-je Spas;
+% --- 4. stih
+(D/E/) | F E F | D E
+w: Ti_ za-ru-čnik Dje-vin,
+w: u_ grije-si-ma ho-će
+w: ra-_za-sja nam I-sus
+w: na_ sve-to-sti go-ru
+w: i_ la-ko će bi-ti
+w: nek_ sla-vi ih sr-ce
+% --- 5. stih
+F | G F G | E2
+w: Ti lji-lja-nov cvijet,
+w: da u-to-pi svijet,
+w: i ra-na mu pet,
+w: naš u-pra-vi let,
+w: po-bje-dit i mrijet,
+w: i sva-ki nam kret,
+% --- 6. stih
+(G/A/) | B A B | c2
+w: o_ Jo-si-pe svet,
+w: o_ Jo-si-pe svet,
+w: o_ Jo-si-pe svet,
+w: o_ Jo-si-pe svet,
+w: o_ Jo-si-pe svet,
+w: o_ Jo-si-pe svet,
+% --- 7. stih
+(c/d/) | e c d | !fermata!c2 |]
+w: o_ Jo-si-pe svet!
+w: o_ Jo-si-pe svet!
+w: o_ Jo-si-pe svet!
+w: o_ Jo-si-pe svet!
+w: o_ Jo-si-pe svet!
+w: o_ Jo-si-pe svet!

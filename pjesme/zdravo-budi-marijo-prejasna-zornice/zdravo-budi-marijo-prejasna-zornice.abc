@@ -1,0 +1,70 @@
+%abc-2.1
+%
+% Zdravo budi, Marijo, prejasna Zornice – napjev i pet kitica.
+%
+% Napjev: Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah, Budim 1850.,
+% str. 81, Pisma VII. Adventska („Zdrava budi Mario prijasna Zornice”,
+% „Na listu 131.”). Prepisan je gornji glas dvoglasnog zapisa. Jaić drugi
+% dio bilježi s ponavljanjem (dva retka teksta); ovdje je ispisan dvaput.
+% Tekst: Anđeosko cvijeće (1938.), br. 257 („Novak 20”); prve tri kitice i u
+% Crkvenoj pjesmarici Vilka Novaka, br. 21, str. 20–21. Usporedno: prijepis
+% A. Klobučara.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Zdravo budi, Marijo, prejasna Zornice
+M:2/4
+L:1/4
+Q:1/4=84
+K:Bb
+% --- 1. stih
+B B | G G | A A | !fermata!B z |
+w: Zdra-vo bu-di, Ma-ri-jo,
+w: Za_ če-će bez-gre-šno
+w: S~ne-be-sa je an-đe-o
+w: Za-če-ti ćeš Si_ na,
+w: Bož-ja mi-lost bla_ ga
+% --- 2. stih
+d2 | c3/2 A/2 | B G | !fermata!F z |
+w: pre-ja-sna Zor-ni-ce,
+w: tvo-je mi štu-je-mo,
+w: Bo-žji do-le-ti-o,
+w: I-su-sa zva-no-ga,
+w: Te-be je op-sja-la,
+% --- 3. stih
+F F | G A | B2 | F2 |
+w: i-stoč-nog bez grije-ha
+w: bu-duć da u-tje-šno
+w: poz-dra-vi-o Te-be:
+w: s~ne-be-skih vi-si-na
+w: kad si, Maj-ko dra-ga,
+% --- 4. stih
+G G | F B | c A | B2 |
+w: za_ če-ta Dje-vi-ce!
+w: od_ Cr-kve ču-je-mo:
+w: „Zdra_ vo, o Ma-ri-jo,
+w: svem_ svije-tu da-no-ga.
+w: te_ rije-či ka-za-la:
+% --- 5. stih (drugi dio ponovno)
+d2 | c3/2 A/2 | B G | !fermata!F z |
+w: Jer Te-be vječ-ni Bog
+w: da Ti si je-di-na
+w: pre-bla-že-na si Ti,
+w: On će sve spa-si-ti,
+w: „Pro-sta sam Dje-vi-ca,
+% --- 6. stih
+F F | G A | B2 | F2 |
+w: o-da-bra od vije-ka
+w: od sveg svije-ta lju-di
+w: vr-hu svi-ju že-na
+w: ras-tje-ra-ti tmi-ne,
+w: ho-ću da sam Bo-žja
+% --- 7. stih
+G G | F B | c A | B2 |]
+w: za_ ra-dost pu-ka svog.
+w: za_ če-ta ne-vi-na.
+w: Go_ spod Te uz-vi-si!”
+w: lju_ de pro-svije-tli-ti.
+w: vaz_ da slu-žbe-ni-ca!”

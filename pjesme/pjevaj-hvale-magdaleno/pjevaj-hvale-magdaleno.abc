@@ -1,0 +1,58 @@
+%abc-2.1
+%
+% Pjevaj hvale, Magdaleno – napjev, šest kitica i pripjev.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 378–379, br. 5
+% („Cithara octochorda g. 1757.”, „Harm. V. Žganec.”, „Moderato”).
+% Prepisan je gornji glas četveroglasnog stavka; orguljski uvod (str. 378)
+% nije prepisan.
+% U izvoru se napjev 1. i 2. stiha ponavlja (znak ponavljanja) za 3. i 4. stih.
+% Budući da ponovljeni dio ima drugi tekst, ovdje je ispisan dvaput.
+% Pripjev se ponavlja s istim tekstom (znak ponavljanja kao u izvoru).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Moderato”).
+%
+X:5
+T:Pjevaj hvale, Magdaleno
+M:C|
+L:1/4
+Q:1/2=72
+K:Am
+% --- 1. stih
+A2 E2 | A2 B2 | c2 (BA) | (AG) E2 |
+w: Pje-vaj hva-le, Mag-da-_le-_no,
+w: Svr-ši-la se kr-vna_ žr-_tva,
+w: Svim us-kr-snu ži-vot_ du-_še,
+w: Su-za sre-će nek ti_ re-_če,
+w: Sr-ce ljud-sko, go-re,_ go-_re,
+w: Si-nu du-ši us-kr-_snu-_će,
+% --- 2. stih
+F2 D2 | (EG) (F/E/D) | C2 D2 | E4 |
+w: jer us-kr-_snu_ _ Ja-nje-šce,
+w: Krist po-bije-_di_ _ svije-ta grijeh;
+w: U-sta Gos-_pod,_ _ mi-ra car;
+w: Mag-da-le-_no,_ _ s~o-ka tvog,
+w: Jer us-kr-_snu_ _ I-sus spas,
+w: Kri-ste, daj_ nam_ _ žr-tve plod,
+% --- 3. stih (isti napjev kao 1. stih)
+A2 E2 | A2 B2 | c2 (BA) | (AG) E2 |
+w: tr-gnu iz sna ljud-stvo_ sne-_no,
+w: Ob-no-vi nam car-stva_ mr-_tva,
+w: Po-to-ci se kr-vi_ su-_še,
+w: U-sta Gos-pod ka-ko_ re-_če
+w: Nek u Njeg-ve raj-ske_ dvo-_re,
+w: O is-pu-ni to če-_znu-_će:
+% --- 4. stih (isti napjev kao 2. stih)
+F2 D2 | (EG) (F/E/D) | C2 D2 | E4 ||
+w: svla-da tmi-_ne_ _ mo-ći zle.
+w: Pa-de pa-_kla_ _ bijes i smijeh.
+w: Ot-kad gri-_je_ _ Nje-gov žar.
+w: U-sta s~gro-_ba_ _ vel-ji Bog.
+w: Na-še pje-_sme_ _ do-pre glas!
+w: O us-kr-_sni_ _ ljud-ski rod!
+% --- Pripjev (ponavlja se)
+|: "^Pripjev"C2 E2 | G2 E2 | (Ac) (BA) | ^G2 E2 |
+w: Zdra-vo, zdra-vo, Spa-_sa_ cije-no,
+e2 B2 | c2 B2 | A2 E2 | ^G4 | A4 :|
+w: Zdra-vo Ja-nje po-mir-be-no!

@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Moj Isuse – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Moj Isuse – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 123–124, br. 3).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Moj Isuse</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/moj-isuse.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 123–124, br. 3 (sken: <a href="https://archive.org/details/KantualA4/page/n147/mode/1up">str. 123</a>, <a href="https://archive.org/details/KantualA4/page/n148/mode/1up">str. 124</a>)</dd>
+          <dt>Kitice 1–3</dt><dd>Kantual 1934., str. 124</dd>
+          <dt>4. kitica</dt><dd>Kantual 1934., str. 124 (otisnuta kao „3.”)</dd>
+          <dt>Napjev</dt><dd>Vinko Žganec („V. Žganec.”, Kantual, str. 123). Autor riječi nije naveden.</dd>
+          <dt>Kitice</dt><dd>Srce Isusovo (1932.), br. 91, Kruh nebeski (1941.), br. X, i Mali misal (2020.), S4, imaju iste četiri kitice. <a href="https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=256">Srce Isusovo 1932.</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu (2010.), br. 245, str. 222 („Moj Isuse”, V. Žganec; harm. prilagodio dvoglasju A. Klobučar), polustepen niže (Es-dur). Slijed tonova i ritam jednaki su u svih deset taktova; jednaka je i podjela slogova („prije-sto-lje”, „zvije-zdo”, „svije-tli”). Ondje je orguljski uvod drukčiji i dodan je završni orguljski dio. <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=222">Pjevajte Gospodu, str. 222</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Orguljska predigra (str. 123) i pratnja nisu prepisane.</li>
+          <li>U Kantualu je posljednja kitica pogreškom označena brojem 3; ovdje je četvrta, kao u Srcu Isusovu (1932.) i Malom misalu.</li>
+          <li>Riječi „prijestolje”, „zvijezdo” i „svijetli” pjevaju se tako da je „ije” jedan slog (prije-sto-lje, zvije-zdo, svije-tli), kao u Pjevajte Gospodu (2010.).</li>
+          <li>Kantual u 3. kitici piše „Prijestolje” velikim slovom na početku stiha; ovdje je malim slovom, kao u ostalim kiticama i u Malom misalu. Kruh nebeski (1941.) ondje ima „Prestolje”.</li>
+          <li>Zarez iza „zvijezdo moja” dodan je prema Srcu Isusovu (1932.) i Malom misalu.</li>
+          <li>Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 92 četvrtinke u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="moj-isuse.abc">moj-isuse.abc</a>. Snimka: <a href="zvuk/moj-isuse.mp3">moj-isuse.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+%abc-2.1
+%
+% Stipan jur blaženi – pučki napjev iz Solina, prva kitica.
+%
+% Izvor: Mirko Jankov, Nekoliko crkvenih pučkih napjeva iz Solina,
+% Tusculum 6 (2013.), prilog 7, str. 186–187 (transkripcija M. Jankov, 2013.;
+% „Maestoso, ma poco allegro (Festoso)”). Troglasni muški zbor.
+% Prepisan je vodeći glas: prvi tenor u taktovima 1–16 i 21–24, a u
+% srednjem dijelu (taktovi 17–20, „Solenne”), gdje tenori šute, gornji
+% basovski glas, prenesen za oktavu više.
+% Tenori su u izvoru zapisani violinskim ključem s osmicom; ovdje je
+% napisana ta visina (pjeva se oktavu niže).
+% Mjera se mijenja (5/8 – 6/8 – 5/8) kao u izvoru; posljednji se stih ponavlja.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje.
+%
+X:1
+T:Stipan jur blaženi
+M:5/8
+L:1/8
+Q:1/8=210
+K:Ab
+% --- 1.–4. stih
+e3 d e | f3 e e | d3 c d | e c- c3 | e3 d e | f3 e e | d3 c B | c3- c2 |
+w: Sti-pan jur bla-že-ni sva-ko-ga zo-ve_ svad-be-nu što-va-ti da-naš-nji dan,_
+e3 d e | f3 e e | d3 c d | e c- c3 | e3 d e | f3 e e | d3 c B | c3- c2 |
+w: mr-tva-čke gor-ko-sti nje-go-ve mu-ke,_ tvr-dim što ka-me-nom zlo-tvor mu da._
+% --- 5. i 6. stih (basovi)
+[M:6/8] A2 G F2 E | F2 G A2 E | A2 G F2 E | F2 G B A2 |
+w: On u-mi-re ra-di vi-re, mla-di' li-ta ple-me-ni-ta
+% --- 7. stih (ponavlja se)
+[M:5/8] |: (g2 f) f f | e3 d c | d3 c B | c3- c2 :|
+w: Bi-_še mu kru-ni-ca stav-lje-na tad._
+

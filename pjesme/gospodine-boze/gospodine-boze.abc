@@ -1,0 +1,37 @@
+%abc-2.1
+%
+% Gospodine Bože (Pristup) – napjev s tekstom za pristup (Kyrie) na misi.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 99–100
+% („Gospodine Bože . . .”, „(Cithara octochorda 1701.)”, „Pristup.”,
+% „Harm. Franjo Dugan.”, „Moderato”). Prepisan je gornji glas
+% četveroglasnog stavka.
+% Oblik: prvi dio („Gospodine Bože živi…”, do „Fine”), srednji dio
+% („Kriste Bože…”), pa ponovno prvi dio s drugim tekstom („Gospodine Duše
+% sveti…”), kako propisuje Kantual („Da Capo al Fine s drugim tekstom”).
+% Ponavljanje je ovdje ispisano.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Moderato”).
+%
+X:1
+T:Gospodine Bože
+M:C
+L:1/4
+Q:1/4=88
+K:G
+% --- Prvi dio
+G3/2 G/ A B | c B A G | A (A/B/) B B | c B (A/B/) c |
+w: Go-spo-di-ne Bo-že ži-vi, ne-bo_ zem-lja, sve je tvo_ je;
+G A B B | c B A G | A A G2 | (c/B/A/B/) A2 | G3 z ||
+w: kralj, go-spo-dar Ti si sve-ga stvo-re-nog, smi___ luj se.
+% --- Srednji dio
+G2 B c | (d/^c/ d) G2 | c B =A G | G =F E D |
+w: Kri_____ ste Bo-že, Spa-se čo-vje-čan-stva,
+D E ^F G | A A G2 | (c/B/A/B/) A2 | G3 z ||
+w: ne-bo na-ma po-daj svim, smi___ luj se.
+% --- Prvi dio s drugim tekstom
+G3/2 G/ A B | c B A G | A (A/B/) B B | c B (A/B/) c |
+w: Go-spo-di-ne Du-še sve-ti, lju-ba_ vi si vru-tak_ ži-vi,
+G A B B | c B A G | A A G2 | (c/B/A/B/) A2 | G3 z |]
+w: po-sve-ti nas svo-jim da-rom mi-lo-sti, smi___ luj se.

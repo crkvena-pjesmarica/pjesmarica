@@ -1,0 +1,61 @@
+%abc-2.1
+%
+% Uspavanka malome Isusu – napjev i pet kitica s pripjevom.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 240, br. 14
+% („Uspavanka malome Isusu.”, „(Stara božićna pjesma iz Lupoglava).”,
+% „Harm. Franjo Dugan.”, „Polagano. (Prvi put mf, drugi put p).”).
+% Prepisan je gornji glas četveroglasnog stavka.
+% U izvoru se kitica (4 takta, „Soli”) i pripjev (8 taktova, „Tutti”)
+% ponavljaju (|: :|) s drugim riječima; ovdje je ponavljanje ispisano, da
+% svaki prolaz ima svoje riječi pod notama.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Polagano”).
+%
+X:1
+T:Uspavanka malome Isusu
+M:C|
+L:1/4
+Q:1/2=50
+K:G
+% --- Kitica, 1. prolaz
+G A B c | d e (dB) | d e d B | (c/B/) A B2 |
+w: Sklo-pi bla-ge o-či-ce_ tu na kri-lu Maj_ či-ce!
+w: Sin-ko, slat-ko sni-vaj Ti,_ ne-ka Ti se du_ ši sni:
+w: Vje-đi-ce Ti pa-da-ju,_ san-ku sad se na_ da-ju,
+w: An-đe-li već do-lije-ću,_ ka-o dah u pro_ lje-ću
+w: Gle već san Te za-hva-ti,_ sad će Maj-ka pre_ sta-ti,
+% --- Kitica, 2. prolaz
+G A B c | d e (dB) | d e d B | (c/B/) A B2 |
+w: Te-be Maj-ka o-grije-va,_ Te-bi mi-lo pri_ pije-va:
+w: svijet za spa-som va-pi-je,_ da ga lju-bav o_ gri-je!
+w: o-či Ti se skla-pa-ju,_ u lik mi-li sta_ pa-ju.
+w: sni-vaj, mo-je sr-da-šce,_ dok ne gra-ne su_ na-šce!
+w: smje-šak li-ce o-bru-bi,_ duh se san-kom po_ lju-bi!
+% --- Pripjev, 1. prolaz
+"^Pripjev"d d c d | B A B c | d d c d | B A B B |
+w: Oj Dje-te-šce mo-je dra-go, Ti si sve-ga svije-ta bla-go,
+w: Oj Dje-te-šce mo-je dra-go, Ti si sve-ga svije-ta bla-go,
+w: Oj Dje-te-šce mo-je dra-go, Ti si sve-ga svije-ta bla-go,
+w: Oj Dje-te-šce mo-je dra-go, Ti si sve-ga svije-ta bla-go,
+w: Oj Dje-te-šce mo-je dra-go, Ti si sve-ga svije-ta bla-go,
+G A B c | d e (dB) | d e d B | (c/B/) A B2 |
+w: Ti si do-brog ne-ba dar,_ za Te go-ri sr_ ca žar!
+w: Ti si do-brog ne-ba dar,_ za Te go-ri sr_ ca žar!
+w: Ti si do-brog ne-ba dar,_ za Te go-ri sr_ ca žar!
+w: Ti si do-brog ne-ba dar,_ za Te go-ri sr_ ca žar!
+w: Ti si do-brog ne-ba dar,_ za Te go-ri sr_ ca žar!
+% --- Pripjev, 2. prolaz
+d d c d | B A B c | d d c d | B A B B |
+w: Te-be Maj-ka u san nji-še u-spa-van-kom ti-še, ti-še:
+w: Te-be Maj-ka u san nji-še u-spa-van-kom ti-še, ti-še:
+w: Te-be Maj-ka u san nji-še u-spa-van-kom ti-še, ti-še:
+w: Te-be Maj-ka u san nji-še u-spa-van-kom ti-še, ti-še:
+w: Te-be Maj-ka u san nji-še u-spa-van-kom ti-še, ti-še:
+G A B c | d e (dB) | d e d B | (c/B/) A B2 |]
+w: an-đe-li će k~Te-bi doć,_ spav-kaj, spav-kaj cije_ lu noć!
+w: an-đe-li će k~Te-bi doć,_ spav-kaj, spav-kaj cije_ lu noć!
+w: an-đe-li će k~Te-bi doć,_ spav-kaj, spav-kaj cije_ lu noć!
+w: an-đe-li će k~Te-bi doć,_ spav-kaj, spav-kaj cije_ lu noć!
+w: an-đe-li će k~Te-bi doć,_ spav-kaj, spav-kaj cije_ lu noć!

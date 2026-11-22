@@ -1,0 +1,75 @@
+{
+  "naslov": "O Hostijo spasonosna",
+  "pocetniStih": "O Hostijo spasonosna, što otvaraš nam širom raj",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "427",
+    "skenovi": [
+      {
+        "oznaka": "str. 427",
+        "poveznica": "https://archive.org/details/KantualA4/page/n451/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Gregorijanski napjev himna („O salutaris Hostia. (Himan.)”, Kantual, str. 427; harm. Franjo Dugan). Hrvatske riječi prijevod su latinskih kitica „O salutaris Hostia” i „Uni trinoque Domino”; prevoditelj nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Srce Isusovo (1932.), br. 86, Anđeosko cvijeće (1938.), br. 31 i 159, i Kruh nebeski (1941.), br. XI, imaju iste dvije kitice.",
+      "poveznica": "https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=255",
+      "oznakaPoveznice": "Srce Isusovo 1932."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 278, str. 242 („Riječ svevišnja / O hostijo”, gregorijanski napjev, harm. I. Špralja), u istom tonalitetu (D-dur). Ondje su „O Hostijo spasonosna” i „Gospodinu trojedinom” 5. i 6. kitica himna „Riječ svevišnja”. Slijed tonova, trajanja i podjela nota po slogovima jednaki su u sva četiri stiha i u „Amen”; i ondje je kratki triler nad drugim slogom.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=242",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 242"
+    },
+    {
+      "uloga": "Drugi napjev",
+      "podatak": "Makarska pjesmarica Pjevajmo, braćo kršćani! donosi drugi napjev s tri kitice.",
+      "poveznica": "../o-hostijo-spasonosna-makarska/",
+      "oznakaPoveznice": "Napjev iz Makarske (1967.)"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 427 (pod notama)",
+      "tekst": [
+        "O Hostijo spasonosna,",
+        "što otvaraš nam širom raj,",
+        "sred rvanja sudbonosna",
+        "Ti jačaj nas i očuvaj."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 427",
+      "tekst": [
+        "Gospodinu Trojedinom",
+        "nek bude slava vječita,",
+        "koj život vječni puku svom",
+        "u rajskom domu neka da.",
+        "Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Uvodna tri i pol takta bez teksta i pratnja nisu prepisani.",
+    "Napjev je zapisan bez taktova. Kratke okomite crte iz izvora (na kraju 1. i 3. stiha) zapisane su kao taktne crte; nevidljiva crta na polovici stiha služi samo za lom retka na uskom zaslonu.",
+    "Note koje se pjevaju na jedan slog povezane su gredom ili lukom: na „Ho” (Hostijo) četiri note, na „so” (spasonosna) tri, a na „raj” i u „Amen” po dvije pod lukom.",
+    "Kratki triler nad slogom „Ho” u izvoru nije prepisan ni odsviran.",
+    "„Amen” se pjeva samo nakon 2. kitice.",
+    "„rvanja” je prema Kantualu i Srcu Isusovu (1932.); Anđeosko cvijeće (1938., br. 31), Pjevajte Gospodu i Mali misal imaju „hrvanja”. Obje riječi imaju tri sloga (r-va-nja, hr-va-nja).",
+    "Mali misal (S5) između ovih dviju ima i kiticu „O, Hostijo najsvetija, / što hraniš duše nevine, / udijeli jakost onima / što traže pomoć s visine.” Ta kitica nije pronađena u starijim izvorima (Kantual 1934., Srce Isusovo 1932., Anđeosko cvijeće 1938., Kruh nebeski 1941., Božje dijete 1959., Kruh nebeski 1961.) pa nije uvrštena.",
+    "U Kantualu je na str. 137–138 i drugi napjev na iste riječi (O. Anselmo Canjuga, dvoglasni zbor); on nije ovdje prepisan.",
+    "Izvor nema oznake tempa. Snimka je izrađena u tempu od 160 osminki u minuti, a za vježbu se može usporiti."
+  ]
+}

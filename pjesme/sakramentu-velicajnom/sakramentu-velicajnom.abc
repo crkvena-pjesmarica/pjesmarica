@@ -1,0 +1,32 @@
+%abc-2.1
+%
+% Sakramentu veličajnom – napjev i pet kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 434–435, br. 3
+% („Sakramentu veličajnom . . .”, „Spjevao V. Gjurin.”, „O. Anselmo Canjuga.”,
+% „Alla breve”). Prepisan je gornji glas četveroglasnog stavka; uvod i
+% međuigra za orgulje nisu prepisani.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Alla breve”).
+%
+X:1
+T:Sakramentu veličajnom
+M:4/2
+L:1/4
+Q:1/2=66
+K:E
+% --- 1. stih
+G2 B2 (BA) (GF) | E2 (EF) G2 F2 | c2 B2 (cd) e2 | B4- B2 z2 |
+w: Sa-kra-men_ tu_ ve-li_ čaj-nom poj-mo u_ sav glas,_
+w: On za hra_ nu_ du-šam_ sla-bim da-je nam_ se sam,_
+w: Sve-to Tije_ lo_ i Krv_ sve-ta du-ši nam_ je lijek,_
+w: S~hva-le har_ ne_ du-še_ na-še plam-te u_ sav žar,_
+w: A-mo k~na_ ma_ ra-do_ sla-ziš Ti u_ sva-ki čas,_
+% --- 2. stih
+e3 d c2 B2 | c3 A (AG) F2 | B2 E2 F3 E | E4- E2 z2 |]
+w: što ga vjer-nim ka-o hra_ nu dije-li I-sus Spas._
+w: i grud na-ša na-mah bi_ va Bo-žji taj-ni hram._
+w: slat-ko mi-lje i štit sna_ žan, ču-var sta-lan vijek._
+w: što-no, Kri-ste, sa-ma se_ be da-ješ nam za dar._
+w: k~Se-bi jed-nom pri-mi go_ re sva-kog vjer-nog nas!_

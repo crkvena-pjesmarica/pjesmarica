@@ -1,0 +1,77 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Prosti, moj Bože – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Prosti, moj Bože – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 287, br. 11).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Prosti, moj Bože</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/prosti-moj-boze.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 287, br. 11 (sken: <a href="https://archive.org/details/KantualA4/page/n311/mode/1up">str. 287</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Kantual 1934., str. 287</dd>
+          <dt>Riječi i napjev</dt><dd>Pučka pjesma; uz naslov u Kantualu stoji „(Dalmacija.)” (str. 287). Autor nije naveden.</dd>
+          <dt>Harmonizacija</dt><dd>Ivan Ocvirk („Harm. Ivan Ocvirk.”, str. 287). Četveroglasni stavak ovdje nije preuzet.</dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu (2013.), br. 456, str. 390. Isti dalmatinski napjev i harmonizacija Ivana Ocvirka. Pjevački glas u tom je zapisu za cijeli ton niži. Završne note prvih triju stihova traju po dvije dobe umjesto tri. U četvrtom je stihu prva nota četvrtinka, a zadnja polovinka bez korone. <a href="https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=390">Pjevajte Gospodu, str. 390</a></dd>
+          <dt>Usporedba napjeva</dt><dd>Ruža s. Domagoja Ljubičić u članku „Korizmene crkvene pučke popijevke” opisuje sedam taktova inačice br. 456 i pjevanje pripjeva na melodiju kitice. Napjev navodi i u Badurinovoj pjesmarici Pjevajte Gospodinu (Washington, 1968.). <a href="https://www.klanjateljice.hr/liturgijski-kutak/korizmene-crkvene-pucke-popijevke/">Analiza napjeva br. 456</a></dd>
+          <dt>Koncertna izvedba</dt><dd>Vokalisti Lada, crkva sv. Marka u Zagrebu, 7. svibnja 2014. Program za ovu izvedbu navodi Hrvatski crkveni kantual iz 1934. i obradu J. Primorca. <a href="https://www.youtube.com/watch?v=Gomny5svqJw&amp;t=871s">Lado, početak pjesme (14 min 31 s)</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.</li>
+          <li>U Kantualu su 1. kitica i pripjev podloženi pod iste note, sa znakom ponavljanja: najprije se pjeva kitica, a zatim pripjev na isti napjev. Tako se pjeva i ovdje, iza svake kitice.</li>
+          <li>Mali misal (2020., K9) donosi istih osam kitica i pripjev; razlike su pravopisne (npr. „pak’o”). Ovdje je zadržan tekst Kantuala.</li>
+          <li>Mjera se mijenja kao u izvoru: taktovi s „Pro-sti, moj”, „ka-jem se”, „Gle, u ža-” i „sr-ce mi” su u 4/4, ostali u 3/4. Korona na zadnjoj noti u snimci je produljena za pola trajanja note.</li>
+          <li>Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 88 četvrtinki u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="prosti-moj-boze.abc">prosti-moj-boze.abc</a>. Snimka: <a href="zvuk/prosti-moj-boze.mp3">prosti-moj-boze.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>
+

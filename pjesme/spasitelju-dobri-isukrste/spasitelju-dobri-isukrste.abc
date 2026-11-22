@@ -1,0 +1,46 @@
+%abc-2.1
+%
+% Spasitelju, dobri Isukrste – napjev i pet kitica.
+%
+% Izvor: Hosanna, crkvena pjesmarica, sastavio Stjepan Hadrović, Zagreb 1911.,
+% str. 194–195, br. 7. Jednoglasni zapis u C s predtaktom. Taktne crte
+% su kao u izvoru: taktovi su različite duljine (u 2. i 4. retku izvor
+% ima četvrtinsku stanku gdje bi u 4/4 trebala biti polovinska).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Tempo u izvoru nije naveden; Q: je izbor za učenje.
+%
+X:7
+T:Spasitelju, dobri Isukrste
+M:C
+L:1/4
+Q:1/4=104
+K:G
+% --- 1. stih
+D D | G2 G2 G B A G | F2 E2 z |
+w: Spa-si-te-lju, do-bri I-su-kr-ste,
+w: I ja ho-ću bi-ti ov-ca Tvo-ja,
+w: Za-po-vije-di Tvo-je sve-te Cr-kve
+w: I-su-kr-ste, moj pa-sti-ru do-bri,
+w: Pa kad jed-nom bu-de Bo-žja vo-lja,
+% --- 2. stih
+E E | D2 G2 G F E F | G4 z2 |
+w: Ti si do-bar pa-stir sta-da svog,
+w: vjer-no i-ći za To-bom ću svud;
+w: vr-ši-ti ću od sveg sr-ca rad;
+w: koj se bri-neš i za me-ne vijek,
+w: da sa dru-gim za-mije-nim taj svijet,
+% --- 3. stih
+D D | G2 G2 G B A G | F2 E2 z |
+w: Ti nad nji-me leb-diš, bdi-ješ, pa-ziš,
+w: glas ću slu-šat pre-mi-li Tvoj va-zda,
+w: vo-lim tr-pjet sve zlo na tom svije-tu,
+w: ču-vaj, pa-zi, vo-di, rav-naj me-ne,
+w: daj da k~sve-tim u raj ta-da do-đem,
+% --- 4. stih
+c c | B2 B2 B A E F | G4 |]
+w: da ga ni-šta ne za-de-si zlog.
+w: nit od Te-be ja ću i-ći kud.
+w: no u-vrije-dit grije-hom Te-be kad.
+w: dok na-stu-pi vječ-no-sti mi tijek.
+w: s~nji-ma bu-dem po sve vije-ke svet!

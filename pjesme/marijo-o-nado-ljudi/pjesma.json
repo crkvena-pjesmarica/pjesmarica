@@ -1,0 +1,92 @@
+{
+  "naslov": "Marijo, o nado ljudi",
+  "pocetniStih": "Marijo, o nado ljudi, blaga Majko, zdravo budi",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "480",
+    "broj": "5",
+    "skenovi": [
+      {
+        "oznaka": "str. 480",
+        "poveznica": "https://archive.org/details/KantualA4/page/n504/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Cithara octochorda, 1701. (prema Kantualu, str. 480; harm. Franjo Dugan)."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 190, i Pjevajte Gospodu pjesmu novu (2010.), br. 601, imaju istih pet kitica.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=505",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 505"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 601, str. 505 („Marijo, o nado ljudi”, Cithara octochorda, harm. F. Dugan), cijeli ton niže (F-dur), u mjeri 4/2. Slijed tonova i trajanja jednaki su u svih šesnaest taktova; ondje se druga polovica kitice ne ponavlja.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=505",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 505"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 480 (pod notama)",
+      "tekst": [
+        "Marijo, o nado ljudi,",
+        "blaga Majko, zdravo budi.",
+        "Djevičanstva Ti si kruna,",
+        "ljubavi si Božje puna."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 480",
+      "tekst": [
+        "Anđelima vladaš svima,",
+        "utjeha si griješnicima;",
+        "o i mene tješi, vodi,",
+        "zlih me grijeha oslobodi."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 480",
+      "tekst": [
+        "Podaj, Gospo, meni snage,",
+        "da se čuvam svake ljage,",
+        "daj da vjera, ljubav, nada",
+        "sveđ mi jače srcem vlada."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 480",
+      "tekst": [
+        "Za života samrtnoga,",
+        "usred svijeta opakoga",
+        "pravim putem mene kreći,",
+        "štono ide k vječnoj sreći."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 480",
+      "tekst": [
+        "A kad smrtni dođu časi,",
+        "tad se, Majko, Ti oglasi;",
+        "dođi tad po svoje dijete,",
+        "vodi mene među svete."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Druga polovica kitice („Djevičanstva Ti si kruna…”) u Kantualu je između znakova ponavljanja i pjeva se dvaput; Pjevajte Gospodu je ne ponavlja.",
+    "U 1. kitici Anđeosko cvijeće (1938.) ima „zdrava budi”, Kantual „zdravo budi”; u 2. kitici Kantual „griješnicima”, Anđeosko cvijeće i Pjevajte Gospodu „grješnicima”. Zadržan je Kantual.",
+    "„svijeta”, „grijeha” i „dijete” pjevaju se tako da je „ije” jedan slog.",
+    "Izvor nema oznake tempa. Snimka je izrađena u tempu od 60 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "naslov": "Zdrava budi sad u raju",
+  "pocetniStih": "Zdrava budi sad u raju, gdi je dobra sva imaju",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Atanazije Jurjević, Pisni za najpoglavitije, najsvetije i najvesel’je dni svega godišća",
+    "mjesto": "Beč",
+    "godina": 1635,
+    "stranice": "32–33",
+    "skenovi": [
+      {
+        "oznaka": "Diplomatički prijepis, Sv. Cecilija 1915., sv. 6, str. 127",
+        "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5069678"
+      },
+      {
+        "oznaka": "Cijeli broj u NSK",
+        "poveznica": "https://digitalna.nsk.hr/?pr=i&id=16618"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Skladatelj",
+      "podatak": "Atanazije Jurjević, u prvotisku potpisan kao Atanasio Georgiceo.",
+      "poveznica": "https://hbl.lzmk.hr/clanak/jurjevic-atanazije",
+      "oznakaPoveznice": "Hrvatski biografski leksikon"
+    },
+    {
+      "uloga": "Prijepis",
+      "podatak": "Josip Mantuani, Hrvatska crkvena pjesmarica iz god. 1635., Sv. Cecilija, IX (1915.), sv. 6, str. 127–128. Na str. 127 otisnuta je cijela popijevka u sopranu i basu."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Jurjević, Beč 1635., str. 32–33 (Mantuani, 1915., str. 127)",
+      "tekst": [
+        "Zdrava budi sad u raju,",
+        "gdi je dobra sva imaju,",
+        "ka se sarcem zamišljaju."
+      ]
+    },
+    {
+      "izvor": "Jurjević, Beč 1635., str. 32–33 (Mantuani, 1915., str. 127)",
+      "tekst": [
+        "Marija Bogorodice,",
+        "svarh svih kraljic, o kraljice,",
+        "svarh svih svetih, o svetice."
+      ]
+    },
+    {
+      "izvor": "Jurjević, Beč 1635., str. 32–33 (Mantuani, 1915., str. 127)",
+      "tekst": [
+        "Milosti neizrečene,",
+        "vrućjak nigdar ki ne stine",
+        "i ki tekuć ne pristane."
+      ]
+    },
+    {
+      "izvor": "Jurjević, Beč 1635., str. 32–33 (Mantuani, 1915., str. 127)",
+      "tekst": [
+        "Puna jest sve slatkosti,",
+        "rajske dike i kriposti,",
+        "i veselja i radosti."
+      ]
+    },
+    {
+      "izvor": "Jurjević, Beč 1635., str. 32–33 (Mantuani, 1915., str. 127)",
+      "tekst": [
+        "Gospodin je tebe stvoril,",
+        "i u Majci tvoj posvetil,",
+        "i u te se pak uputil."
+      ]
+    },
+    {
+      "izvor": "Jurjević, Beč 1635., str. 32–33 (Mantuani, 1915., str. 127)",
+      "tekst": [
+        "S tobom jest nas on odkupil,",
+        "kad s’ od tebe jest porodil,",
+        "i na križu karv svu prolil."
+      ]
+    },
+    {
+      "izvor": "Jurjević, Beč 1635., str. 32–33 (Mantuani, 1915., str. 127)",
+      "tekst": [
+        "Blagoslovljena Divice,",
+        "Isukarstova Majčice,",
+        "Duha svetoga Zaručnice."
+      ]
+    },
+    {
+      "izvor": "Jurjević, Beč 1635., str. 32–33 (Mantuani, 1915., str. 127)",
+      "tekst": [
+        "Ti se zoveš sunca svitlost,",
+        "izprosi nam Božju milost,",
+        "po milosti vičnju radost. Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "U pjesmarici je naslov „Na svaki Blagdan Blaxene Divice Marie”. Početne riječi osam kitica redom tvore početak molitve Zdravo Marijo. Čakavski tekst prenesen je čitljivim pravopisom.",
+    "Prepisan je gornji, pjevački glas. Izvornik notira sopran u omjeru 3/1 i bas u 3/2. Ovdje su sopranove vrijednosti razmjerno prepolovljene. U interpretaciji za učenje naznačena je zajednička mjera 3/2.",
+    "Pod notama je u izvoru samo prva kitica. U četvrtoj dva tona pripadaju jednom slogu. U sedmoj je jedna nota razdijeljena na dva sloga. Završno Amen u izvoru stoji nakon zadnje kitice.",
+    "Sve 24 visine i trajanja pjevačkoga glasa odgovaraju Mantuanijevu otisku na str. 127. Ondje je u trećoj kitici otisnuto „Vruchiak”. Oblik „vrućjak” čitanje je stare grafije."
+  ]
+}

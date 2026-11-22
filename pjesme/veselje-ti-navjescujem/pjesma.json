@@ -1,0 +1,91 @@
+{
+  "naslov": "Veselje ti navješćujem",
+  "pocetniStih": "Veselje ti navješćujem, puče kršćanski",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "228–229",
+    "broj": 5,
+    "skenovi": [
+      {
+        "oznaka": "str. 228",
+        "poveznica": "https://archive.org/details/KantualA4/page/n252/mode/1up"
+      },
+      {
+        "oznaka": "str. 229",
+        "poveznica": "https://archive.org/details/KantualA4/page/n253/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Autor i podrijetlo nisu navedeni u Kantualu."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”, str. 228). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "4. kitica",
+      "podatak": "Kruh nebeski (1961.), str. 396, 4. kitica; ista je u Malom misalu (2020., B7), ondje s početkom 3. stiha „Da naše srdašce”.",
+      "poveznica": "https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=204",
+      "oznakaPoveznice": "Kruh nebeski 1961."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 403, str. 344 („HC Kantual”, harm. A. Klobučar). Isti slijed tonova i ritam u oba dijela, zapisano za cijeli ton niže (C-dur). Razlika u 14. taktu („-telj”): ondje je jedan ton produljen kroz cijeli takt od 4/4, a u Kantualu je takt od 2/4 s točkanom četvrtinkom i osminkom (d–e). Ni PG ne ponavlja drugi dio.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=344",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 344"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 228–229 (pod notama)",
+      "tekst": [
+        "Veselje ti navješćujem, puče kršćanski,",
+        "Jerbo se kralj u Betlemu rodi nebeski.",
+        "Još mali u štali, kog stvorenje svako slavi,",
+        "Štuje, diči, jer je pravi On naš Spasitelj i Otkupitelj."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 229",
+      "tekst": [
+        "Pored Njega stoji Majka Djeva Marija,",
+        "Pa sveg svijeta Spasitelja lijepo povija,",
+        "Njeg doji i goji, uspavljuje njegujući:",
+        "Spavkaj, spavkaj — pjevajući — u toj štalici, sve na slamici."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 229",
+      "tekst": [
+        "A pastiri došli skromno, padnu ničice;",
+        "Oj Pastiru svih pastira, k nam obrati se:",
+        "Dođosmo, donijesmo: sebe Tebi žrtvovati,",
+        "Tebe, Bože, darivati, slatki Isuse, pomiluj nas sve!"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 396 – u Kantualu nije otisnuta",
+      "tekst": [
+        "Majko Božja i Josipe, molite za nas,",
+        "Koji smo se kod Betlema skupili danas,",
+        "Daj da naše srdašce povoj bude Božjem Sinu",
+        "Isukrstu Gospodinu u vijeke, amen; u vijeke, amen!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Prva četiri takta pjevaju se dvaput, s 1. i 2. stihom. Drugi dio („Još mali u štali …”) u Kantualu nema znaka ponavljanja i pjeva se jedanput; u Malom misalu (B7) stoji znak ponavljanja.",
+    "U 14. taktu („-telj”) mjera je 2/4, zatim se vraća u C, kako je otisnuto.",
+    "U 4. kitici 1. takt drugog dijela ima slog više („Daj da na-še”), pa se dvije note pod lukom pjevaju na dva sloga. Mali misal ondje ima „Da naše srdašce”.",
+    "Oznaka tempa u izvorniku: „Andante”. Snimka je izrađena u tempu od 84 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

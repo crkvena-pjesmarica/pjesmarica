@@ -1,0 +1,66 @@
+%abc-2.1
+%
+% O dođi, Stvorče, Duše Svet – napjev i sedam kitica.
+%
+% Izvor napjeva: Hrvatski crkveni kantual, Zagreb 1934., str. 412
+% („O dođi Stvorče …”, „O. Anselmo Canjuga.”, „Moderato”). Prepisan je
+% gornji glas četveroglasnog stavka. Na str. 412 otisnute su 1., 3., 5. i
+% 7. kitica himna; svih sedam kitica Kantual donosi na str. 410 (uz
+% gregorijanski napjev), pa su ovdje sve.
+% „Amen” se pjeva samo nakon 7. kitice (u ostalim kiticama w: *).
+% Taktovi prelaze preko granica redaka (predtakt na kraju retka).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Moderato”).
+%
+X:1
+T:O dođi, Stvorče, Duše Svet
+M:4/2
+L:1/4
+Q:1/2=56
+K:Bb
+% --- 1. stih
+F2 | F2 B2 A2 (AB) | c3 c B2
+w: O do-đi, Stvor-če_ Du-še Svet,
+w: Ti na-zi-vaš se_ Tje-ši-telj,
+w: Da-ro-va se-dam_ raz-da-ješ,
+w: Za-pa-li svije-tlo_ u sr-cu,
+w: Duš-ma-na od nas_ o-tje-raj
+w: Daj O-ca da u-_po-zna-mo
+w: Sva sla-va O-cu_ vječ-no-mu
+% --- 2. stih
+c2 | d2 d2 c2 (cd) | e3 e d2
+w: po-ho-di du-še_ vjer-ni-ka,
+w: bla-go-dat Bo-ga_ sve-viš-njeg,
+w: Ti pr-ste de-sne_ O-če-ve,
+w: za-da-hni du-šu_ lju-bav-lju,
+w: i po-sto-ja-ni_ mir nam daj,
+w: i Kri-sta, Si-na_ nje-go-va,
+w: i u-skr-slo-mu_ Si-nu Mu,
+% --- 3. stih
+B2 | B2 c2 d2 B2 | e2 c2 d2
+w: po-te-ci vi-šnjom mi-lo-sti
+w: stu-de-nac ži-vi, lju-bav, plam
+w: od vječ-nog O-ca o-be-ćan
+w: u ne-mo-ći-ma tje-le-snim
+w: i-spred nas i-di, vo-di nas,
+w: i u Te, Du-ha Nji-ho-va,
+w: sa Tje-ši-te-ljem Pre-sve-tim
+% --- 4. stih
+(de) | f2 B2 c2 e2 | d2 c2 !fermata!B2 ||
+w: u_ gru-di, što-no stvo-ri ih.
+w: i_ po-ma-za-nje du-hov-no.
+w: Ti_ pu-niš u-sta be-sje-dom.
+w: pot-_kre-pljuj nas bez pre-stan-ka.
+w: da_ sva-kog zla se klo-ni-mo.
+w: da_ vje-ru-je-mo sve-u-dilj.
+w: nek_ bu-de sad i u vije-ke.
+% --- Amen (samo nakon 7. kitice)
+(GABc d2 B2) | c8 | B8 |]
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: A-______men.

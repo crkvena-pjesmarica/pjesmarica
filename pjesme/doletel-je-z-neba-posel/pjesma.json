@@ -1,0 +1,103 @@
+{
+  "naslov": "Doletel je z neba posel",
+  "pocetniStih": "Doletel je z neba posel, komu ime Gabriel",
+  "teme": [
+    "došašće"
+  ],
+  "izvor": {
+    "naziv": "Cithara octochorda",
+    "mjesto": "Zagreb",
+    "godina": 1757,
+    "stranice": "66",
+    "skenovi": [
+      {
+        "oznaka": "str. 66",
+        "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n74/mode/1up"
+      },
+      {
+        "oznaka": "str. 65 (drugi napjev)",
+        "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n73/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Kajkavska adventska pjesma; u Cithari octochordi (1757.) bez imena autora. Na str. 65 otisnuta je s jednim napjevom, a na str. 66 s drugim („Alii:”), ispod kojega slijede kitice. Ovdje je prepisan napjev sa str. 66."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Cithara 1757., str. 66 (1. kitica i pod notama na str. 65–66)",
+      "tekst": [
+        "Doletel je z neba posel,",
+        "komu ime Gabriel:",
+        "i Mariju pozdravljuje,",
+        "Mater ju imenuje."
+      ]
+    },
+    {
+      "izvor": "Cithara 1757., str. 66",
+      "tekst": [
+        "Ja sem, reče: divojčica,",
+        "ponizna službenica:",
+        "Kralja toga, Boga moga,",
+        "a ne njegva rodica."
+      ]
+    },
+    {
+      "izvor": "Cithara 1757., str. 66",
+      "tekst": [
+        "Ništar manje vse ufanje",
+        "moje imam vu nebu:",
+        "serce, volju, pamet moju",
+        "dajem Bogu višnjemu."
+      ]
+    },
+    {
+      "izvor": "Cithara 1757., str. 66",
+      "tekst": [
+        "Naj se ada to dokonča",
+        "od nebeska skrovna stola:",
+        "da se Mati imam zvati,",
+        "ja prez spola muškoga."
+      ]
+    },
+    {
+      "izvor": "Cithara 1757., str. 66",
+      "tekst": [
+        "Kak to reče, tak priteče,",
+        "koja beše vu nebu:",
+        "neba svetlost, Božja krepost,",
+        "vu Marije vutrobu."
+      ]
+    },
+    {
+      "izvor": "Cithara 1757., str. 66",
+      "tekst": [
+        "O Marija, daj nam Sina,",
+        "i tvu milost prosimo:",
+        "da dojdemo z tobum v nebo,",
+        "i da se veselimo."
+      ]
+    },
+    {
+      "izvor": "Cithara 1757., str. 66",
+      "tekst": [
+        "Amen! Na to naj bu tako,",
+        "vsi rečemo veselo:",
+        "Amen budi, od vseh ljudih,",
+        "diku Bogu spevajmo."
+      ]
+    }
+  ],
+  "napomene": [
+    "Cithara bilježi napjev rombovima na četiri crte, s C-ključem na drugoj crti odozgo i s b na trećem prostoru, bez oznake trajanja. Ovdje je prepisan s c2 na drugoj crti, svaki romb kao polovinka. Okomite crte iz izvora zapisane su kao taktne crte, a na kraju svakog retka dodana je polovinska stanka za dah.",
+    "Na početku drugog retka izvor ima prazan odsječak s oznakom „repet.”. U prijepisu se prvi redak pjeva jednom.",
+    "Kitice su prepisane iz Cithare u suvremeni pravopis, uz zadržane kajkavske oblike (npr. „Ja sem” za „Jaszem”, „serce” za „szercze”, „Marije” za „Marie”, „ljudih” za „lyudih”).",
+    "U prvom retku na treći slog pjevaju se dvije note (c i b), osim u 4. kitici, gdje prvi polustih („Naj se a-da to do-kon-ča”) ima slog više pa svaka nota ima svoj slog. U drugom retku dvije note (a i g) pjeva peti slog drugoga polustiha.",
+    "Nakon 7. kitice Cithara ima još „Amen” bez nota; on ovdje nije dodan.",
+    "U Cithari je na str. 65 isti tekst s drugim napjevom. On ovdje nije prepisan i može se dodati kao zasebna inačica.",
+    "Tempo u izvoru nije naveden. Snimka je izrađena u tempu od 108 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

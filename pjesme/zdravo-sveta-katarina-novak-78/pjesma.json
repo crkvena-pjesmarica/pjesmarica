@@ -1,0 +1,61 @@
+{
+  "naslov": "Zdravo, sveta Katarina",
+  "pocetniStih": "Zdravo, sveta Katarina,",
+  "teme": [
+    "svetačke"
+  ],
+  "izvor": {
+    "naziv": "Crkvena pjesmarica za ženska srednja učilišta",
+    "mjesto": "Zagreb",
+    "godina": 1909,
+    "stranice": "72",
+    "broj": "78",
+    "skenovi": [
+      {
+        "oznaka": "Note i sve kitice, str. 72",
+        "poveznica": "https://glazba.biskupija-varazdinska.hr/UserDocsImages/file/Pjesmarica_Vilka_Novaka.pdf#page=70"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Drugi Novakov zapis",
+      "podatak": "U troglasnom izdanju istoga priređivača, br. 63, melodija je zapisana u prvoj pjevačkoj dionici uz početne riječi „Zdravo sveta Katarino”. Zadržan je oblik „Katarina” iz izdanja 1909.",
+      "poveznica": "https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n88/mode/1up",
+      "oznakaPoveznice": "Troglasno izdanje s orguljama, str. 87"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 78, str. 72.",
+      "tekst": [
+        "Zdravo, sveta Katarina,",
+        "puna umnijeh darova,",
+        "koju božja luč jedina",
+        "trgnu s mračnih okova.",
+        "Zdravo, jerbo Tvoje znanje",
+        "mudroznancem za ravnanje",
+        "služi mnogo vijekova,",
+        "služi mnogo vijekova."
+      ]
+    },
+    {
+      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 78, str. 72.",
+      "tekst": [
+        "Zdravo, jer si zaslužila,",
+        "Spasitelja što te tvoga",
+        "Riječ vrijednom učinila",
+        "Za našeg učitelja;",
+        "Zdravo, jer si ojačila",
+        "Crkvu božju i vidjela",
+        "Prognana tlačitelja,",
+        "Prognana tlačitelja!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Za pjevanje je prepisana gornja dionica. Broj otkucaja u minuti odabran je za vježbanje.",
+    "U zbirci slijede dva različita napjeva. Ovaj prvi nosi oznaku „Umjereno”; skladatelj uz njega nije potpisan."
+  ],
+  "napjev": "Novakova pjesmarica, br. 78"
+}

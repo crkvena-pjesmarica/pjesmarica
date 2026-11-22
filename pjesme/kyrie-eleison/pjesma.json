@@ -1,0 +1,66 @@
+{
+  "naslov": "Kirie eleison",
+  "pocetniStih": "Kirie eleison, eleison! Isus se rodi u štalici",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "225",
+    "broj": 1,
+    "skenovi": [
+      {
+        "oznaka": "str. 225",
+        "poveznica": "https://archive.org/details/KantualA4/page/n249/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Autor i podrijetlo nisu navedeni u izvoru."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”, str. 225). Četveroglasni stavak ovdje nije preuzet."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 225 (pod notama)",
+      "tekst": [
+        "Kirie eleison, eleison!",
+        "Isus se rodi u štalici.",
+        "Pojte pastiri,",
+        "Tamo se Njemu poklonite!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 225",
+      "tekst": [
+        "Kriste eleison, eleison!",
+        "On za nas trpi čim se rodi;",
+        "Pojte pastiri,",
+        "Tamo se Njemu poklonite!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 225",
+      "tekst": [
+        "Kirie eleison, eleison!",
+        "U jasle mora da se skriva.",
+        "Pođite kralji,",
+        "Tamo se Njemu poklonite!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "U Kantualu je pod notama 1. kitica; kitice 2 i 3 otisnute su ispod nota. Drugi dio kitice („Pojte pastiri, tamo se Njemu poklonite”) ponavlja se.",
+    "U 2. kitici „Kri-ste” ima slog manje nego „Ki-ri-e”, pa se „Kri-” pjeva na prve dvije note (c–c).",
+    "Mali misal (2020., B3) donosi iste tri kitice pod naslovom „Kyrie eleison”.",
+    "Oznaka tempa u izvorniku: „Andante”. Snimka je izrađena u tempu od 56 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

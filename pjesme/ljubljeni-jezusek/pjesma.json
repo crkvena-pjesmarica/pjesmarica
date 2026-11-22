@@ -1,0 +1,100 @@
+{
+  "naslov": "Ljubljeni Jezušek",
+  "pocetniStih": "Serce moje tebi dajem, ljubljeni Jezušek",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Cithara octochorda",
+    "mjesto": "Zagreb",
+    "godina": 1757,
+    "stranice": "119",
+    "skenovi": [
+      {
+        "oznaka": "str. 119",
+        "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n127/mode/1up"
+      },
+      {
+        "oznaka": "Pjevajte Gospodu, str. 709, br. 804",
+        "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=709"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Napjev iz Cithare octochorde (Zagreb 1757., str. 119), zapisan rombovima na četiri crte. Visine i ritam preuzeti su iz suvremenog zapisa u pjesmarici Pjevajte Gospodu pjesmu novu (2010.), br. 804, str. 709 („Cithara octochorda, Harm: A. Klobučar”). Slijed tonova uspoređen je s izdanjem iz 1757. i jednak je, osim završetka."
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Autor nije naveden. Sve četiri kitice preuzete su iz izdanja iz 1757. Pjevajte Gospodu ima samo prve dvije, u posuvremenjenu obliku („Srce”, „srčeni”, „preželjni”, „vu naručju”, „med”)."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu, br. 804. Na „Kri-stu-šek” na kraju pjesme ima g (polovinka), f i es. Izdanje iz 1757. ondje bilježi spojene note g–f na „Kri-”, a zatim es i es. Ovdje je preuzet zapis iz 1757.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=709",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 709"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Cithara 1757., str. 119 (pod notama)",
+      "tekst": [
+        "Serce moje tebi dajem,",
+        "ljubljeni Jezušek!",
+        "I od ljubavi dar šaljem,",
+        "serčeni Kristušek:",
+        "vzemi moje, daj mi tvoje,",
+        "da bu jedno obodvoje,",
+        "o moj ljubljeni Jezušek!",
+        "serčeni Kristušek!"
+      ]
+    },
+    {
+      "izvor": "Cithara 1757., str. 119",
+      "tekst": [
+        "Serce moje vre tali se,",
+        "preželni Jezušek!",
+        "Od ljubavi vužiže se,",
+        "serčeni Kristušek:",
+        "gda te vidim, gda te mislim",
+        "međ volekom i oslekom",
+        "vu naručaju Majkinom,",
+        "Boga skup človekom."
+      ]
+    },
+    {
+      "izvor": "Cithara 1757., str. 119",
+      "tekst": [
+        "Gdo te čini zaveržena,",
+        "ljubljeni Jezušek?",
+        "Nigdor, neg tvâ ljubav želna,",
+        "serčeni Kristušek:",
+        "ljubav tvoja, moč je zmožna,",
+        "ka je Boga v nebu zmogla,",
+        "da Bog za nas Dete posta,",
+        "neli to zadosta."
+      ]
+    },
+    {
+      "izvor": "Cithara 1757., str. 119",
+      "tekst": [
+        "O Detece! o serčece!",
+        "ljubljeni Jezušek!",
+        "Ter iz zažganoga serca,",
+        "serčeni Kristušek!",
+        "Moje serce vu jaselce",
+        "položi se pred Detece,",
+        "mesto srebra, zlata, kinča",
+        "daj mu dar od serca."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prva dva stiha pjevaju se na isti napjev; u oba izvora zapisan je jednom, sa znakom ponavljanja. Ovdje je ispisan dvaput.",
+    "Stari kajkavski tekst prenesen je današnjim slovopisom, a jezik nije posuvremenjen. Tako su zadržani oblici „serce”, „serčeni”, „preželni”, „vužiže”, „međ” i „naručaju”. Za uredničku provjeru ostaju „zaveržena” (1757.: „zaverſena”) i „moč” (1757.: „moch”).",
+    "U Pjevajte Gospodu iznad 17. takta stoji isprekidani luk za kraći stih druge kitice („vu naručju”). Uz četverosložno „naručaju” iz 1757. taj luk nije potreban.",
+    "Snimka je izrađena u tempu od 104 četvrtinke u minuti."
+  ]
+}
+

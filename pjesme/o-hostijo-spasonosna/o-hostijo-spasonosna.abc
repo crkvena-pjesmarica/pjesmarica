@@ -1,0 +1,46 @@
+%abc-2.1
+%
+% O Hostijo spasonosna – napjev i dvije kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 427
+% („O salutaris Hostia. (Himan.)”, „Harm. Franjo Dugan.”). Prepisan je gornji
+% glas četveroglasnog stavka. Uvodna tri i pol takta bez teksta (2/4) nisu
+% prepisana. Pod notama su latinski tekst i hrvatska 1. kitica; hrvatska
+% 2. kitica otisnuta je ispod nota.
+% U izvoru u napjevu nema taktova; kratke okomite crte na kraju 1. i 3. stiha,
+% crta na kraju retka (iza 2. stiha) i dvostruka crta prije „Amen” ovdje su
+% zapisane kao taktne crte. Nevidljiva crta [|] iza 4. sloga stiha nije u
+% izvoru; na njoj se stih lomi na uskom zaslonu.
+% Note jednog sloga povezane su gredom ili lukom kao u izvoru. Ukras (kratki
+% triler) nad slogom „Ho” nije prepisan.
+% „Amen” se pjeva samo nakon 2. kitice (u 1. kitici w: *).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:O Hostijo spasonosna
+M:none
+L:1/8
+Q:1/8=160
+K:D
+% --- 1. stih
+G (FGA B) A (GE) [|] G (FG A) G F2 |
+w: O Ho___ sti-jo_ spa-so__ no-sna,
+w: Go-spo___ di-nu_ Tro-je__ di-nom
+% --- 2. stih
+A (Bd) B (AG) [|] A A G (F2E2) |
+w: što o_ tva-raš_ nam ši-rom raj,_
+w: nek bu_ de sla_ va vje-či-ta,_
+% --- 3. stih
+(DE) E (ED) E [|] (GF) (EF) F F2 |
+w: sred_ r-va_ nja sud_ bo_ no-sna
+w: koj_ ži-vot_ vječ-ni_ pu_ ku svom
+% --- 4. stih
+A (AB) A (GE) [|] G (FG A) G F2 ||
+w: Ti ja_ čaj nas_ i o__ ču-vaj.
+w: u raj_ skom do_ mu ne__ ka da.
+% --- Amen (samo nakon 2. kitice)
+(FGF) (E2F2) |]
+w: *
+w: A-__men._

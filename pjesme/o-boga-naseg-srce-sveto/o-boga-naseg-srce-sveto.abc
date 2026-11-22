@@ -1,0 +1,36 @@
+%abc-2.1
+%
+% O Boga našeg Srce sveto – pučki napjev, četiri kitice i pripjev.
+%
+% Napjev: Tradicijske crkvene pučke pjesme na području Požeške biskupije,
+% Požega 2020., br. 11, str. 24 („U Boga našeg srce sveto”, ženska skupina,
+% Kaptol, 14. studenoga 2014., „Živo”; transkripcija M. Hadžihusejnović Valašek).
+% Prepisan je gornji glas dvoglasnog zapisa. Izvor nema oznake mjere:
+% taktovi imaju četiri, pet i šest četvrtinki, pa je ovdje M:none.
+% Pripjev se ponavlja (znak ponavljanja i volte kao u izvoru).
+% Riječi: Mali misal 2020., R2 (str. 240); vidi pjesma.json.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Živo”).
+%
+X:1
+T:O Boga našeg Srce sveto
+M:none
+L:1/8
+Q:1/4=108
+K:Bb
+% --- 1. i 2. stih
+F2 GF E2 E2 | D3 E D2 C2 ED | C2 D2 E2 F2 D4 |
+w: O Bo-ga na-šeg Sr-ce sve-to, ko-li žar-ko lju-biš nas,
+w: O Kra-lja na-šeg Sr-ce sve-to, ko-li nje-žno lju-biš nas,
+w: O Vo-đe na-šeg Sr-ce sve-to, ko-li sil-no lju-biš nas,
+w: Pri-seg-ni vjer-nost, Bo-žja če-to, Vo-đi tak-vom za vas čas,
+% --- 3. i 4. stih, predtakt pripjeva
+F2 BA G2 F2 | A3 G F2 D2 B,C | D2 F2 E2 F2 | D4 z FGA |
+w: kad prije-sto slav-ni nij Te sme-to da se sni-ziš za naš spas! Lju-bav-lju
+w: jer mje-sto zla-ta tr-nje kle-to kra-ljev-ski Ti u-res vas! Lju-bav-lju
+w: i pod križ te-ški ra-me e-to sku-či na naš bol-ni glas! Lju-bav-lju
+w: i ne kaj se, jer Sr-ce sve-to plam-ti, buk-ti, lju-bi nas! Lju-bav-lju
+% --- Pripjev (ponavlja se)
+|: B2 B2 A3 G | F4 z B,CD | F3 E D2 C2 |1 B,4 z FGA :|2 B,8 |]
+w: lju-bav vra-ti-mo, sr-ca mu svog ne kra-ti-mo! Lju-bav-lju mo!

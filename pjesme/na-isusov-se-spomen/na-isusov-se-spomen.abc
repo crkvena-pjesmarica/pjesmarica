@@ -1,0 +1,59 @@
+%abc-2.1
+%
+% Na Isusov se spomen sâm (Jesu dulcis memoria) – napjev i pet kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 260 („Jesu dulcis
+% memoria. (Na blagdan Imena Isusova.)”, „Harm. Franjo Dugan.”). Prepisan je
+% gornji glas četveroglasnog stavka; ispod nota su latinski i hrvatski tekst,
+% ovdje je samo hrvatski.
+% U izvoru nema taktova; kratke okomite crte na kraju stiha ovdje su zapisane
+% kao taktne crte. Svaki slog ima osminku, posljednji slog 2. i 4. stiha
+% četvrtinku, a posljednji slog 3. stiha tri osminke pod lukom.
+% Nevidljiva crta [|] na polovici stiha nije u izvoru; na njoj se stih lomi
+% na uskom zaslonu.
+% „Amen” se pjeva samo nakon 5. kitice (u ostalim kiticama w: *).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Na Isusov se spomen sâm
+M:none
+L:1/8
+Q:1/8=160
+K:Am
+% --- 1. stih
+A A A A [|] D F E D |
+w: Na I-su-sov se spo-men sâm
+w: Što nje-žni-je da za-pje-vaš,
+w: O blag spram svi-ju, I-su-se,
+w: Go-vo-ri-ti je u-za-lud,
+w: Ti, I-su-se, mi-li-nom svom
+% --- 2. stih
+A A B G [|] A c B A2 |
+w: u du-ši bu-di dra-gi plam,
+w: što lju-pki-je da po-slu-šaš,
+w: što mo-le i-li ka-ju se,
+w: ba-da-va pe-ru sav je trud,
+w: i na-šom bu-di na-gra-dom;
+% --- 3. stih
+A B c d [|] c A c (BAG) |
+w: al' vrh mi-li-na-ma je svim__
+w: il što da dra-že pro-ma-traš__
+w: il tra-že Te kroz ži-ća vaj,__
+w: tko sku-ša, taj tek pra-vo zna,__
+w: naš po-nos cije-li bi-o tek__
+% --- 4. stih
+A A B G [|] E G A A2 ||
+w: u mi-lom dru-štvu kad si s~njim.
+w: no I-sus što je, Go-spod naš?
+w: tko Te-be na-đe, na-đe raj.
+w: što zna-či lju-bav Go-spod-nja.
+w: u Te-bi, Spa-se, za-u-vijek.
+% --- Amen (samo nakon 5. kitice)
+(ABA) (G2A2) |]
+w: *
+w: *
+w: *
+w: *
+w: A-__men._

@@ -1,0 +1,81 @@
+{
+  "naslov": "K Tebi oči podižemo",
+  "pocetniStih": "K Tebi oči podižemo, Djevo sveta, Djevo čista",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "492",
+    "broj": 14,
+    "skenovi": [
+      {
+        "oznaka": "str. 492",
+        "poveznica": "https://archive.org/details/KantualA4/page/n516/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "„Iz zbirke Gjure Vejkovića iz g. 1816.” (Kantual, str. 492). Autor nije naveden."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”). Četveroglasni stavak i orguljski uvod ovdje nisu preuzeti."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 605, str. 508 („K tebi oči podižemo”, iz zbirke Đ. Vejkovića, harm. A. Vidaković). Zapis je u D-duru, čistu kvartu niže, a po dva takta od 2/4 spojena su u takt od 4/4 ili 5/4. Slijed tonova i ritam jednaki su u svim stihovima; razlika je samo u trajanju završnih tonova 3. i 4. stiha („zvije-zda”, „bli-sta”), koji su ondje polovinke.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=508",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 508"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 492 (pod notama)",
+      "tekst": [
+        "K Tebi oči podižemo,",
+        "Djevo sveta, Djevo čista:",
+        "Ti si sjajna ona zvijezda,",
+        "koja spasom nama blista."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 492",
+      "tekst": [
+        "Kad nas strasti bura vije,",
+        "Kad nas studen grijeha bije,",
+        "Ti si, Djevo, sunce naše,",
+        "Što nas zlatnom zorom grije."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 492",
+      "tekst": [
+        "Grij nas, grij nas: s Tvog nam žara",
+        "Zlatnim plodom duša rodi!",
+        "Blistaj, Djevo, blistaj zvijezdo,",
+        "U raj sveti Ti nas vodi!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 492",
+      "tekst": [
+        "Tamo, tamo, gdje je vječno",
+        "Proljet mira duševnoga,",
+        "Tamo, Majko, gdje je carstvo",
+        "Božanskoga Sina Tvoga!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja i orguljski uvod nisu prepisani.",
+    "Bilješka u Kantualu: „Ako tu pjesmu pjeva puk unisono, neka se transponira za jedan ton dublje.” Ovdje je zadržan tonalitet izvora (G-dur); najviši ton je d2.",
+    "Nad prvim pjevanim taktom u izvoru stoje oznake 2/4 i 3/4; svi pjevani taktovi imaju po dvije četvrtinke.",
+    "Mali misal (2020., M19) ima iste četiri kitice. Razlike: 4. kitica „gdje je vječna” (Kantual „vječno”), 3. kitica „Grij nas, grij nas, s Tvog nam žara”. Ovdje je zadržan tekst Kantuala.",
+    "Oznaka tempa u izvorniku: „Polagano”. Snimka je izrađena u tempu od 66 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "naslov": "Zdravo budi, dijete drago",
+  "pocetniStih": "Zdravo budi, dijete drago, dijete milo",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Pjevajte Gospodu pjesmu novu",
+    "mjesto": "Zagreb",
+    "godina": 2010,
+    "stranice": "709",
+    "broj": 803,
+    "skenovi": [
+      {
+        "oznaka": "str. 709, br. 803",
+        "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=709"
+      },
+      {
+        "oznaka": "Pavlinski zbornik 1644. (Wikimedia Commons)",
+        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 803, navodi napjev kao „Pavlinska pjesmarica”. Harmonizirao F. Dugan. Prepisan je gornji glas suvremenog zapisa."
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Četiri kitice prema pjesmarici Pjevajte Gospodu, u posuvremenjenu obliku.",
+      "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf",
+      "oznakaPoveznice": "Pavlinski zbornik"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pavlinski zbornik iz 1644. bilježi napjev kvadratnom notacijom na četiri crte."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 803 (pod notama)",
+      "tekst": [
+        "Zdravo budi, dijete drago, dijete milo!",
+        "|: Zdravo budi, srce moje, zdravo, zdravo bilo! :|"
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 803",
+      "tekst": [
+        "Što mi radiš tu u jaslih, milo dijete,",
+        "|: koje vladaš na nebesih, premilo djetešce? :|"
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 803",
+      "tekst": [
+        "Zašto tako ubogo si, dijete drago,",
+        "|: od kojega sve je blago, djetešce predrago? :|"
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 803",
+      "tekst": [
+        "Zašto tako slabašno si, dijete jako,",
+        "|: koje sve si stvorilo, djetešce prejako? :|"
+      ]
+    }
+  ],
+  "napomene": [
+    "Drugi stih svake kitice ponavlja se, kao u izvoru (znak ponavljanja).",
+    "Na „-di” (budi) pjevaju se dvije note pod lukom (a–g), a u drugom stihu dvije note na „-ce” (srce). drugi stih četvrte kitice ima slog manje („koje sve si stvorilo”), pa se ovdje na „-ri-” i „-lo” pjevaju po dvije note.",
+    "Prepisan je gornji glas. Snimka je izrađena u tempu od 72 polovinke u minuti."
+  ]
+}

@@ -1,0 +1,56 @@
+%abc-2.1
+% Pjevajte Gospodu pjesmu novu, Zagreb 2013., broj 272, str. 238. HC Kantual, harm. A. Klobučar.
+% Pjevana linija i gornji glas završnoga Amen. Sedam otisnutih parova zaziva, potom jedan Amen.
+% Znak za proizvoljno dugu recitaciju ostvaren je po jednom osminkom na svaki slog, u uredničkom tempu.
+% Isprekidani luk na dva tona iste visine ostvaren je kao ligatura kada pripadaju istom slogu.
+X:1
+T:Blagoslovljen budi Bog
+M:none
+L:1/8
+Q:1/4=88
+K:D
+% Zaziv 1
+F F E2 F2 | A2 A2 G4 |
+w: Bla-go-slov-ljen bu-di Bog!
+% Zaziv 2
+F F F F F [|] F F F E4 D4 | E2-E2 !fermata!F4 ||
+w: Bla-go-slov-lje-no nje-go-vo sve-to i-_me!
+% Zaziv 3
+F F F F F F F [|] F F F F E2 F2 | A2-A2 G4 |
+w: Bla-go-slov-ljen I-sus Krist, pra-vi Bog i pra-vi čov-_jek!
+% Zaziv 4
+F F F F F [|] F F E4 D4 | E2-E2 !fermata!F4 ||
+w: Bla-go-slov-lje-no i-me I-su-so-_vo!
+% Zaziv 5
+F F F F F F F F [|] F F E2 F2 | A2-A2 G4 |
+w: Bla-go-slov-lje-no pre-sve-to Sr-ce I-su-so-_vo!
+% Zaziv 6
+F F F F F F F F F F [|] F E4 D4 | E2-E2 !fermata!F4 ||
+w: Bla-go-slov-lje-na pre-dra-go-cje-na Krv I-su-so-_va!
+% Zaziv 7
+F F F F F F F F F F [|] F F F E2 F2 | A2-A2 G4 |
+w: Bla-go-slov-ljen I-sus u pre-sve-tom Ol-tar-skom Sa-kra-men-_tu!
+% Zaziv 8
+F F F F F [|] F E4 D4 | E2 E2 !fermata!F4 ||
+w: Bla-go-slov-ljen Duh Sve-ti U-tje-ši-telj!
+% Zaziv 9
+F F F F F F F F F F F F F [|] F F F F E2 F2 | A2 A2 G4 |
+w: Bla-go-slov-lje-na ve-li-ka Bo-go-ro-di-ca, pre-sve-ta Dje-vi-ca Ma-ri-ja!
+% Zaziv 10
+F F F F F F F F [|] F F F F F E4 D4 | E2-E2 !fermata!F4 ||
+w: Bla-go-slov-lje-no sve-to i bez-gre-šno nje-zi-no za-če-_će!
+% Zaziv 11
+F F F F F F F F [|] F F E2 F2 | A2-A2 G4 |
+w: Bla-go-slov-lje-no nje-zi-no slav-no uz-ne-se-_nje!
+% Zaziv 12
+F F F F F F F [|] F F F F F E4 D4 | E2-E2 !fermata!F4 ||
+w: Bla-go-slov-lje-no i-me Ma-ri-je Dje-vi-ce i Maj-_ke!
+% Zaziv 13
+F F F F F F F F [|] F F F E2 F2 | A2 A2 G4 |
+w: Bla-go-slov-ljen sve-ti Jo-sip, nje-zin pre-či-sti Za-ruč-nik!
+% Zaziv 14
+F F F F F F F F [|] F F F F F F E4 D4 | E2 E2 !fermata!F4 ||
+w: Bla-go-slov-ljen Bog u svo-jim an-đe-li-ma i u svo-jim sve-ti-ma!
+% Amen
+(F8 | E4 D4 | E8) | !fermata!D8 |]
+w: A-___men.

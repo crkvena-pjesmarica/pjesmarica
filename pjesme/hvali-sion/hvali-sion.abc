@@ -1,0 +1,49 @@
+%abc-2.1
+%
+% Hvali, Sion – napjev i četrnaest kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 429
+% („Hvali, Sion.”, „Rudolf Taclik.”, „Veličanstveno”). Prepisan je gornji
+% glas četveroglasnog stavka. Treći stih svake kitice pjeva se dvaput.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Veličanstveno”).
+%
+X:1
+T:Hvali, Sion
+M:C|
+L:1/4
+Q:1/2=60
+K:F
+% --- 1. i 2. stih
+c2 A2 | d2 c2 | B2 A2 | G2 F2 | D2 G2 | A2 B2 | c2 A2 | (F G) !fermata!A2 |
+w: Hva-li, Si-on, Spa-si-te-lja, vo-đu svog i u-či-te_ lja
+w: Uz-di-ži ga iz-nad sve-ga, ne ćeš pre-več hva-lit Nje_ ga
+w: Sla-va e-vo ve-li-ka je: ži-vi Kruh, što ži-vot da_ je,
+w: Kruh, što bi kod sve-tog sto-la me-đu dva-na-est a-po-sto-la
+w: Poj-mo pu-nom, ja-snom rije-či, ne-ka mi-lo klik-će, je_ či
+w: Blag-dan slav-ni svet-ku-je-mo, u-sta-no-vu spo-mi-nje_ mo
+w: No-vog Kra-lja stol je o-vo, na njem e-vo Ja-nje no_ vo,
+w: Ne-sta sli-ka to-ga tre-na, is-pred zbi-lje mi-nu sje_ na,
+w: Što sam stvo-ri o-no ve-če, Krist to i-sto tvo-rit re_ če
+w: Po-u-če-ni ka-ko tre-ba, pri-no-si-mo da-re ne_ ba
+w: Na-u-ke nam sve-te gla-se: Kruh u Tije-lo pre-tva-ra_ se,
+w: Ne shva-ća-mo, ne gle-da-mo, al po ja-koj vje-ri zna_ mo
+w: U dva li-ka tu se ta-je sil-ne stva-ri, ko-ji-ma_ je
+w: Tije-lo hra-na, Krv je pi-će, Kri-sto-vo je i-pak bi_ će
+% --- 3. stih (dvaput)
+F2 G2 | A2 G2 | B2 A2 | G3 z | B2 G2 | c2 G2 | A2 G2 | !fermata!F3 z |]
+w: pje-sma-ma i po-pijev-kom, pje-sma-ma i po-pijev-kom.
+w: ni-ti ko-jom po-hva-lom, ni-ti ko-jom po-hva-lom.
+w: ča-stit nam je o-vaj dan, ča-stit nam je o-vaj dan.
+w: po-dije-ljen i bla-go-van, po-dije-ljen i bla-go-van.
+w: sr-da-ca nam skla-dan glas, sr-da-ca nam skla-dan glas.
+w: goz-be, što je da-de Spas, goz-be, što je da-de Spas.
+w: Sta-rom Vaz-mu do-đe kraj, Sta-rom Vaz-mu do-đe kraj.
+w: tmi-nu pro-gna sun-čan sjaj, tmi-nu pro-gna sun-čan sjaj.
+w: do-vije-ka na spo-men svoj, do-vije-ka na spo-men svoj.
+w: u žr-tvi spa-so-no-snoj, u žr-tvi spa-so-no-snoj.
+w: vi-no u Krv Go-spod-nju, vi-no u Krv Go-spod-nju.
+w: što van re-da bi-va tu, što van re-da bi-va tu.
+w: tek van-jšti-na raz-li-kom, tek van-jšti-na raz-li-kom.
+w: sve pod sva-kom pri-li-kom, sve pod sva-kom pri-li-kom.

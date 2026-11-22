@@ -1,0 +1,46 @@
+%abc-2.1
+%
+% Svim na zemlji – pjevačka melodija i pet kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 226, br. 2 (Božić,
+% „Pučke pjesme”; „Harm. Franjo Dugan.”). Prepisan je gornji glas
+% četveroglasnog stavka. Kitice 1–4 prema Kantualu; 5. kitica („Vrhu kralja
+% koj kraljuje”) iz Kruha nebeskog (1961.). Drugi dio kitice ponavlja se.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Oznaka tempa u izvorniku: „Allegretto”; Q: je izbor za učenje.
+%
+X:2
+T:Svim na zemlji
+M:3/4
+L:1/4
+Q:1/4=108
+K:F
+% --- 1. stih
+(FG) A | (GA) B | A2 F | G C z |
+w: Svim_ na zem-_lji mir, ve-se-lje,
+w: Do-_bre vo-_lje sva-ka du-ša
+w: Sin-_ka svo-_ga, Bo-ga mo-ga,
+w: O_ grje-šni-_če, to pro-mi-sli,
+w: Vr-_hu kra-_lja koj’ kra-lju-je,
+% --- 2. stih
+(FG) A | (GA) B | A2 F | G C z |
+w: Bu-_di po-_lag Bo-žje vo-lje!
+w: Grije-_ha ne-_ka već ne ku-ša,
+w: S~O-_cem, Du-_hom jed-na-ko-ga,
+w: Što_ u-či-_ni O-tac vi-šnji:
+w: Vrh_ go-spo-_de go-spo-du-je,
+% --- 3. stih
+|: c2 (d/c/) | B2 (c/B/) | A A A | G2 z |
+w: To sad_ ne-bo_ na-vje-šću-je,
+w: Ne-go_ hva-li,_ di-či Bo-ga
+w: Du-hom_ sve-tim_ za-če-to-ga,
+w: Si-nak_ nje-gov,_ dije-te mi-lo,
+w: U-bog_ e-vo_ u šta-li-ci,
+% --- 4. stih
+c2 (d/c/) | B2 (c/B/) | A A G | F3 :|
+w: I glas_ s~ne-ba_ po-tvr-đu-je.
+w: Što je_ po-slo_ Sin-ka svo-ga.
+w: Od Ma-_ri-je_ ro-đe-no-ga.
+w: Za sve_ nas se_ po-ro-di-lo.
+w: Po-vit_ le-ži_ na sla-mi-ci.

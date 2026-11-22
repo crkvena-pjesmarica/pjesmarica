@@ -1,0 +1,80 @@
+{
+  "naslov": "Klikujte sada zanosno",
+  "pocetniStih": "Klikujte sada zanosno, nebo i modri vrhovi",
+  "teme": [
+    "došašće"
+  ],
+  "izvor": {
+    "naziv": "Nova crkvena pjesmarica (Kršćanska sadašnjost)",
+    "mjesto": "Zagreb",
+    "godina": 1974,
+    "stranice": "75",
+    "broj": 97,
+    "skenovi": [
+      {
+        "oznaka": "str. 75, br. 97",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2017/11/Nova-crkvena-pjesmarica-KS-1974-04-bozicno-doba.pdf#page=9"
+      },
+      {
+        "oznaka": "Pjevajte Gospodu, str. 306, br. 364",
+        "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=306"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Cithara octochorda (Nova crkvena pjesmarica, 1974.: „N: Cithara octochorda, 1723”). Harmonizirao je V. Žganec, predigru je napisao F. Dugan, a završetak A. Vidaković. Provincija franjevaca trećoredaca navodi napjev iz Cithare octochorde u Žgančevoj harmonizaciji i praški predložak iz 1581.",
+      "poveznica": "https://franjevcitrecoredci.hr/znameniti-fratri/",
+      "oznakaPoveznice": "franjevci trećoreci"
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Serafin Mičić (Nova crkvena pjesmarica, 1974.: „T: Serafim Mičić”). Tri kitice jednake su u izdanjima iz 1974. i 2010. Mali misal (2020., A6) ima iste tri kitice, ali naslov i prva riječ ondje glase „Pjevajte sada zanosno”."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 364, str. 306–307 („Cithara octochorda, Harm: V. Žganec”). Napjev je isti, nota po nota, u G-duru. Zapisan je u mjeri 4/2, pa jednom taktu odgovaraju po dva takta izdanja iz 1974. Iza „vr-ho-vi!” ondje nema stanke; nota G traje cijelu celu notu."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Nova crkvena pjesmarica 1974., br. 97 (pod notama); Mali misal 2020., A6: „Pjevajte sada zanosno”",
+      "tekst": [
+        "Klikujte sada zanosno,",
+        "nebo i modri vrhovi!",
+        "Nek nam gore provru medom,",
+        "rode pravdom:",
+        "|: skoro će doći Spasitelj",
+        "pomoći bijednim ljudima. :|"
+      ]
+    },
+    {
+      "izvor": "1974., br. 97 (= Mali misal 2020., A6)",
+      "tekst": [
+        "Dođi, o Bože milosni,",
+        "mirom nas svojim pohodi",
+        "da se Tebi čista srca",
+        "radujemo.",
+        "|: Ustani, Bože svemoćni,",
+        "vodi nas putem spasenja. :|"
+      ]
+    },
+    {
+      "izvor": "1974., br. 97 (= Mali misal 2020., A6)",
+      "tekst": [
+        "O, da se maknu planine,",
+        "plava nebesa rastvore!",
+        "Dođi, Bože, kaži nama",
+        "lice svoje.",
+        "|: Gospode, nemoj kasniti:",
+        "smiluj se puku svojemu. :|"
+      ]
+    }
+  ],
+  "napomene": [
+    "Naslov i prva riječ preuzeti su iz notnih izdanja („Klikujte”). Mali misal počinje riječju „Pjevajte”. Ostale riječi su jednake.",
+    "Prepisan je gornji glas pjevanog dijela. Orguljska predigra i završetak nisu prepisani. Posljednja dva stiha ponavljaju se u oba notna izdanja i u Malom misalu.",
+    "Oznaka tempa u izvoru: „Zanosno”. Snimka je izrađena u tempu od 56 polovinki u minuti."
+  ]
+}

@@ -1,0 +1,53 @@
+%abc-2.1
+%
+% Sretnih li vas – pjevačka melodija i tri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 277–278, br. 1
+% („Sretnih li vas.”, „(Cithara octochorda g. 1757.)”, „Harm. V. Žganec.”).
+% Prepisan je gornji glas četveroglasnog stavka. Pod notama je 1. kitica;
+% kitice 2 i 3 otisnute su na str. 278.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Tempo u izvoru nije naveden; Q: je izbor za učenje.
+%
+X:1
+T:Sretnih li vas
+M:C|
+L:1/4
+Q:1/2=66
+K:F
+% --- 1. stih
+F2 G2 | A2 A2 | G2 F2 | G2 G2 |
+w: Sret-nih li vas, grije-šni lju-di!
+w: Ka-ko-ve li tr-pi mu-ke,
+w: Lju-bi-te Ga, bra-ćo lju-di,
+% --- 2. stih
+A2 B2 | c2 d2 | c2 B2 | A3 z |
+w: No-vi ži-vot svi-će vam:
+w: ka-kav rug za či-tav svijet!
+w: lju-bi-te Ga sna-gom svom!
+% --- 3. stih
+F2 G2 | A2 A2 | G2 F2 | G2 G2 |
+w: Lju-bav-lju za va-ma žu-di
+w: Pro-bi-je-ne no-ge, ru-ke;
+w: Sva-ki od-sad dru-gi bu-di
+% --- 4. stih
+A2 B2 | c2 d2 | c2 B2 | A3 z |
+w: Na sud kri-ža Viš-nji sam:
+w: zla-tna kru-na tr-nov splet.
+w: sve-tom svo-jom od-lu-kom!
+% --- 5. stih
+A2 B2 | c2 A2 | d2 c2 | B2 A2 |
+w: Va-še grije-he stav-lja na Se,
+w: Još Mu vi-še, još Mu ja-če
+w: On vam grije-he u-ze na Se,
+% --- 6. stih
+A2 B2 | c2 c2 | B2 A2 | G2 G2 |
+w: Da vas di-gne, da vas spa-se
+w: du-ša tr-pi, du-ša pla-če,
+w: On vas di-že, On vas spa-se,
+% --- 7. stih
+A2 B2 | c2 d2 | c2 B2 | A3 z |]
+w: Sa Svog kri-ža Bog vaš sam!
+w: Tr-pi, pla-če za sav svijet!
+w: Lju-bi-te Ga du-šom svom!

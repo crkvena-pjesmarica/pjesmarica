@@ -1,0 +1,65 @@
+%abc-2.1
+%
+% Dođi, Duše Presveti – napjev i deset kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 411
+% („Dođi, Duše Presveti.”, „Rudolf Taclik.”, „Andante”). Prepisan je gornji
+% glas četveroglasnog stavka. Treći stih svake kitice pjeva se dvaput.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Andante”).
+%
+X:1
+T:Dođi, Duše Presveti
+M:C|
+L:1/4
+Q:1/2=60
+K:F
+% --- 1. redak
+A2 G2 | F2 (GA) | B2 A2 | G3 z |
+w: Do-đi, Du-še_ Pre-sve-ti,
+w: Do-đi, O-če_ u-bo-gih,
+w: Tje-ši-te-lju_ ta-ko blag,
+w: U-mor-ni-ma_ od-mo-re,
+w: Sja-ju svije-tla_ bla-že-nog,
+w: Bez bo-žan-stva_ Tvo-je-ga
+w: Ne-či-ste nas_ u-mi-vaj,
+w: Mek-šaj ću-di_ ka-me-ne,
+w: Svim što vje-ru_ i-ma-ju,
+w: Daj nam kre-post_ za-slu-žnu
+% --- 2. redak
+A2 c2 | d2 (cB) | A2 G2 | A3 z |
+w: sa ne-ba nas_ po-sje-ti
+w: dje-li-te-lju_ da-ra svih,
+w: Ti ne-be-ski_ go-ste drag,
+w: u vru-ći-ni_ la-ho-re,
+w: sjaj u sr-cu_ pu-ka svog,
+w: čo-vjek je bez_ i-če-ga,
+w: su-ha sr-ca_ za-li-vaj,
+w: za-grij gru-di_ le-de-ne,
+w: što se u Te_ u-fa-ju,
+w: i smrt lije-pu,_ bla-že-nu,
+% --- 3. redak
+A2 A2 | B2 A2 | (GF) G2 | F3 z |
+w: zra-kom svo-je mi_ lo-sti,
+w: do-đi sr-ca svje_ tlo-sti,
+w: slat-ki hla-de du_ ša svih,
+w: raz-go-vo-re ža_ lo-snih,
+w: na-pu-ni nam du_ šu svu,
+w: to-ne sav u cr_ nom zlu,
+w: vi-daj ra-ne ra_ nje-nim,
+w: ne daj na-ma pu_ tem zlim,
+w: se-dam svo-jih da_ ra daj,
+w: daj vje-ko-vit svi_ ma raj,
+% --- 4. redak
+d2 c2 | (cB) A2 | (BA) G2 | F3 z |]
+w: zra-kom svo_ je mi_ lo-sti.
+w: do-đi sr_ ca svje_ tlo-sti.
+w: slat-ki hla_ de du_ ša svih.
+w: raz-go-vo_ re ža_ lo-snih.
+w: na-pu-ni_ nam du_ šu svu!
+w: to-ne sav_ u cr_ nom zlu.
+w: vi-daj ra_ ne ra_ nje-nim.
+w: ne daj na_ ma pu_ tem zlim.
+w: se-dam svo_ jih da_ ra daj.
+w: daj vje-ko_ vit svi_ ma raj.

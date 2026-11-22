@@ -1,0 +1,42 @@
+%abc-2.1
+%
+% Djetešce nam se rodilo – napjev, osam kitica i pripjev.
+%
+% Izvor: Hosanna, crkvena pjesmarica, sastavio Stjepan Hadrović, Zagreb 1911.,
+% str. 145, br. 9. Jednoglasni zapis; svih osam kitica otisnuto je pod notama.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Pravila zapisa kao u zdravo-djevo.abc. Pravopis „gj” zamijenjen je sa „đ”.
+% Tempo u izvoru nije naveden; Q: je izbor za učenje.
+%
+X:9
+T:Djetešce nam se rodilo
+M:3/4
+L:1/4
+Q:1/4=104
+K:D
+% --- 1. stih
+A F G | A2 D | E2 E | F2 z |
+w: Dje-teš-ce nam se ro-di-lo,
+w: Sin Bo-ga O-ca i Bog sâm
+w: Či-sta ga dje-va ro-di-la
+w: I-sus mu i-me O-tac da,
+w: On d’je-li sv’je-tu ra-do-sti,
+w: On, vla-dar ne-ba, zem-lje sve,
+w: Čast bu-di, di-ka ma-le-nom
+w: Bud’ hva-la još i dje-vi-ci,
+% --- 2. stih
+d c B | A2 B | A2 G | F2 z |
+w: U ja-sle se po-lo-ži-lo,
+w: S~ne-ba na zem-lju si-đe k~nam,
+w: Bri-žno i vjer-no go-ji-la.
+w: Da nas ot-ku-pi po-sla ga.
+w: Da-ro-ve Bo-žje mi-lo-sti
+w: Po-dno-si za nas ne-vo-lje.
+w: I-su-su, za nas ro-đe-nom.
+w: Pre-či-stoj Bo-go-ro-di-ci.
+% --- Pripjev (isti za sve kitice)
+"^Pripjev"D E F | G F E | F2 G | A2 z |
+w: I-su-se sr-da-čni Bo-že moj,
+d c B | A2 F | G2 E | D2 z |]
+w: Sr-ce ti da-jem da sam tvoj.

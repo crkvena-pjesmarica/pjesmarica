@@ -1,0 +1,37 @@
+%abc-2.1
+%
+% O da mogu – napjev i tri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 128–129, br. 6
+% („O da mogu . . .”, „Rudolf Taclik.”, „Andante moderato”). Prepisan je
+% gornji glas četveroglasnog stavka.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Andante moderato”).
+%
+X:1
+T:O da mogu
+M:C|
+L:1/4
+Q:1/2=60
+K:F
+% --- 1. stih
+F2 (FE) | D2 C2 | F G A A | G4 | F3 z |
+w: O da_ mo-gu ka-o He-rub Bo-žji
+w: O da_ mo-gu ka-o Mag-da-le-na
+w: O da_ mo-gu vječ-no svje-tlo bi-ti,
+% --- 2. stih
+A2 B2 | c2 c2 | d d c2 | B2 A2 | G3 z |
+w: po-bo-žno se I-su-su kla-nja-ti!
+w: sve-te no-ge I-su-su o-pra-ti!
+w: pred I-su-som tre-pte-ći plam-sa-ti!
+% --- 3. stih
+A2 c2 | d2 A2 | B B A G | (F2 G2) | A3 z |
+w: O da mo-gu ko Ma-ri-ja Dje_ va
+w: O da mo-gu ko lju-blje-ni I_ van
+w: O da mo-gu ta-ber-na-kul bi_ ti,
+% --- 4. stih
+A2 G2 | F2 F2 | G2 A B | A2 G2 | F3 z |]
+w: nad ko-lijev-kom I-su-su pje-va-ti!
+w: na I-su-sa gla-vu na-sla-nja-ti!
+w: pa dan i noć I-su-sa ču-va-ti!

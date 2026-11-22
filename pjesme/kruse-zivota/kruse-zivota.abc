@@ -1,0 +1,33 @@
+%abc-2.1
+%
+% Kruše života – euharistijska pjesma, tri kitice s pripjevom.
+%
+% Napjev: L. Lambillotte, 1843.; notni list „Kruše života”, harm. Marin Römer,
+% Ured za crkvenu glazbu Varaždinske biskupije (2022.), F-dur, 3/4, „Odlučno”;
+% prepisan je gornji glas.
+% Tekst: tri kitice i pripjev prema Malom misalu (2020., S 6), jednake prvim
+% trima kiticama notnog lista.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+X:1
+T:Kruše života
+M:3/4
+L:1/4
+Q:1/4=104
+K:F
+% --- kitica
+C C C | F2 F | G G G | A3 |
+w: Kru-še ži-vo-ta, lju-ba-vi vir,
+w: O, div-na Taj-no, lju-ba-vi znak,
+w: Sun-ce ži-vo-ta, to-plo-ta Tv'a
+A G A | (cB) A | A B A | G3 ||
+w: što du-šam na_ šim do-no-siš mir:
+w: što svje-tlom svo_ jim raz-go-niš mrak:
+w: gri-je sve du_ še i sr-ca sva:
+% --- pripjev
+C C C | F2 F | G G G | A3 |
+w: Ti sna-gu da-ješ na pu-tu tom,
+c c c | d2 (c/B/) | A2 G | c3 |
+w: Ti vo-diš nas u_ O-čev dom,
+c c c | d2 (c/B/) | A2 G | F2 z |]
+w: Ti vo-diš nas u_ O-čev dom!

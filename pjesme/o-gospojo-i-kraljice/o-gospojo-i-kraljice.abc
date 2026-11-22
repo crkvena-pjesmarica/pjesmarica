@@ -1,0 +1,96 @@
+%abc-2.1
+%
+% O Gospojo i Kraljice – kreševski napjev i trinaest kitica.
+%
+% Izvor: fra Augustin Kristić, „Pučki crkveni napjevi u Kreševu”, Sveta
+% Cecilija, br. 3 (1932.), str. 105–106 („Umjereno brzo”). Zaključna pjesma
+% pobožnosti na čast Sedam žalosti Bl. Dj. Marije; napjeve je u Kreševu
+% zapisao fra Mladen Momčinović.
+% Pod notama je prva polovica 1. kitice; druga polovica svake kitice pjeva
+% se na isti napjev, pa je napjev za svaku kiticu ispisan dvaput.
+% „Amen” na kraju 13. kitice: vidi pjesma.json.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Umjereno brzo”).
+%
+X:1
+T:O Gospojo i Kraljice
+M:2/4
+L:1/16
+Q:1/8=120
+K:F
+% --- 1. polustih
+G2 G2 B2 B2 | c2 c2 (BA) !fermata!A2 |
+w: O Go-spo-ja i Kra-lji_ ce,
+w: O Dje-vi-ce od mi-lo_ sti,
+w: Gdje Ti Sin-ka pri-te-go_ še,
+w: O Go-spo-jo i Kra-lji_ ce,
+w: O Dje-vi-co od mi-lo_ sti,
+w: O Go-spo-jo i Kra-lji_ ce,
+w: Ti Ga su-zna tad sl'je-đa_ še
+w: O Go-spo-jo i Kra-lji_ ce,
+w: Te u-dar-ce Ti slu-ša_ še
+w: O Dje-vi-ce od mi-lo_ sti,
+w: O Go-spo-jo i Kra-lji_ ce,
+w: Kad Ga s~kri-ža od-ni-mi_ še,
+w: Do-pu-sti nam, dra-go Maj_ ko,
+% --- 2. polustih
+B2 B2 c2 c2 | B2 (BA) G2 !fermata!A2 |
+w: ko-je bje-hu tad ra_ ni-ce,
+w: ko-je T'~b'ja-hu tad ža_ lo-sti,
+w: k~stu-pu stra-šnu pri-ve_ za-še,
+w: ko-je T'~bja-hu tad ra_ ni-ce,
+w: ko-je T'~b'ja-hu tad ža_ lo-sti,
+w: ko-je T'~b'ja-hu tad ra_ ni-ce,
+w: i po pu-tu krv kup_ lja-še,
+w: ko-je T'~b'ja-hu tad ra_ ni-ce,
+w: i drh-ta-še kad gle_ da-še,
+w: ko-je T'~b'ja-hu tad ža_ lo-sti,
+w: ko-je T'~b'ja-hu tad ra_ ni-ce,
+w: Teb' na kri-lo po-sta_ vi-še,
+w: mo-li-mo Te sva-ko_ ja-ko,
+% --- 3. polustih (napjev 1. polustiha)
+G2 G2 B2 B2 | c2 c2 (BA) !fermata!A2 |
+w: Ka-dno Te-bi na-vje-sti_ še,
+w: ka-dno, Maj-ko, Ti slu-ša_ še
+w: ne-mi-lo ga bi-če-va_ še,
+w: ka-dno Nje-ga pri-te-go_ še
+w: Ba-ra-bla-na kad pu-sti_ še,
+w: kad I-su-sa u-pu-ti_ še,
+w: sve-te sto-pe po-zna-va_ še,
+w: kad Ga na križ pri-bi-ja_ hu,
+w: i to-li-ko Ti tu-ža_ še,
+w: kad Te s~kri-ža po-gle-da_ še,
+w: kad na kri-žu On iz-u_ sti:
+w: vr-lo nje-ga Ti lju-blja_ še
+w: da mo-že-mo svi pla-ka_ ti,
+% --- 4. polustih (napjev 2. polustiha)
+B2 B2 c2 c2 | B2 (BA) G2 !fermata!A2 |
+w: da I-su-sa u-hva_ ti-še.
+w: i o-či-ma tad gle_ da-še.
+w: na o-braz mu svi plju_ va-še.
+w: i trn-jem Ga o-kru_ ni-še.
+w: a I-su-sa o-su_ di-še.
+w: Kal-va-ri-ji po-ve_ do-še.
+w: ter ih sla-tko Ti lju_ blja-še.
+w: čav-lim ru-ke pro-bi_ ja-hu.
+w: jer Ga sla-tko Ti lju_ blja-še.
+w: I-va-nu Te pre-da_ va-še.
+w: »Svr-še-no je« pak duh_ pu-sti.
+w: i ra-stat se s~Njim ža_ lja-še.
+w: su-ze Tvo-je svi što_ va-ti.
+% --- Amen (samo nakon 13. kitice)
+A4 A4 |]
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: A-men.

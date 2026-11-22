@@ -1,0 +1,120 @@
+{
+  "naslov": "Vi krasne zvijezde",
+  "pocetniStih": "Vi krasne zvijezde doma svog",
+  "teme": [
+    "svetačke"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "517–518",
+    "broj": "6",
+    "skenovi": [
+      {
+        "oznaka": "str. 517",
+        "poveznica": "https://archive.org/details/KantualA4/page/n541/mode/1up"
+      },
+      {
+        "oznaka": "str. 518",
+        "poveznica": "https://archive.org/details/KantualA4/page/n542/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Rudolf Taclik („Sv. Ćirilu i Metodiju.”, Kantual, str. 517)."
+    },
+    {
+      "uloga": "Tekst",
+      "podatak": "Prepjev himna „Lux o decora” (Milan Pavelić, prema Kantualu)."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 221, ima istih sedam kitica.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n92/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće, str. 171"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 649, str. 546 („Vi krasne zvijezde”, R. Taclik), polustepen niže (C-dur), u mjeri 4/2 s istim notnim vrijednostima. Slijed tonova, ritam i lukovi jednaki su u svih 16 taktova; ondje je svih sedam kitica.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=546",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 546"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 517–518 (pod notama)",
+      "tekst": [
+        "Vi krasne zvijezde doma svog",
+        "i cijelog svijeta slavenskog,",
+        "o braćo sveta, godišnjom",
+        "veličamo vas popijevkom!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 518",
+      "tekst": [
+        "U susret Rim vam pohrli,",
+        "ko otac djecu izgrli",
+        "i pastirsku vam dade čast",
+        "i blagoslov i velju vlast."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 518",
+      "tekst": [
+        "U očišćenim grudima",
+        "zaplamsa ljubav ljudima,",
+        "gdje rasto trn i korov klet",
+        "procvjeta lijep nebeski cvijet."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 518",
+      "tekst": [
+        "Pronesoste u tamni mrak",
+        "božanstvenoga križa znak,",
+        "množinom duša, mnogi kraj",
+        "razasja svete vjere sjaj."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 518",
+      "tekst": [
+        "Domovinom vam sad je raj,",
+        "o čujte vruć nam uzdisaj:",
+        "vrh roda bdijte slavenskog,",
+        "da ostane uz Boga svog."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 518",
+      "tekst": [
+        "U ovčarnici Kristovoj",
+        "nek stan se nađe braći svoj,",
+        "da sveđ u vjeri rastuć tu",
+        "sa pređima se natječu."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 518",
+      "tekst": [
+        "O Trojstvo sveto, čuj nam glas",
+        "i ljubavlju potakni nas,",
+        "da krenemo sa snagom svom",
+        "po slavnom tragu otačkom. Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka (gornji od dvaju violinskih sustava).",
+    "U 2. kitici Kantual ima „U susret Rima vam pohrli” (devet slogova); ovdje je „Rim”, kao u Anđeoskom cvijeću (1938.) i u pjesmarici Pjevajte Gospodu, jer je „Rim” subjekt rečenice i stih tada ima osam slogova kao ostali.",
+    "Kantual u 6. kitici piše „nadje”, „svedj” i „predjima”; ovdje je „nađe”, „sveđ” i „pređima”, kao u Anđeoskom cvijeću (1938.).",
+    "Anđeosko cvijeće (1938.) ima u 4. kitici „Množinu duša”; Kantual i Pjevajte Gospodu imaju „množinom”.",
+    "Kantual na kraju 7. kitice ima „Amen.”, bez nota.",
+    "„cijelog”, „svijeta”, „zvijezde”, „lijep”, „cvijet” i „pijev” pjevaju se tako da je „ije” jedan slog.",
+    "Oznaka tempa u izvorniku: „Animato”. Snimka je izrađena u tempu od 66 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "naslov": "Oj, Djetešce moje drago (Čađavica)",
+  "pocetniStih": "Oj Djetešce moje drago, vesela sam ti",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Tradicijske crkvene pučke pjesme Požeške biskupije (zapis Ivana Sučića, Čađavica 1953.–1957.)",
+    "mjesto": "Požega",
+    "godina": 2020,
+    "stranice": "54",
+    "broj": 41,
+    "skenovi": [
+      {
+        "oznaka": "str. 54",
+        "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=55"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Pučki napjev s latinskim pripjevom „Gloria in excelsis Deo”. Zapisao Ivan Sučić u Čađavici 7. ožujka 1953. (Narodne pjesme iz Čađavice, 1953.–1957., rukopis IEF N 152, br. 33). Priređivači zbirke napominju da se pjesma danas pjeva na drugi, razvijeniji napjev, s dvjema strofama po kitici i bez pripjeva; to je napjev na stranici „Oj, Djetešce moje drago” (Kolander 1895.)."
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Iste riječi kao u prigorskom napjevu, raspoređene u četiri kratke kitice; u trećoj „od sviju ljudi” umjesto „vrhu svih ljudi”. Tekst „O djetešce moje drago, vesela sam ti” zabilježio je već Luka Ilić Oriovčanin u Narodnim slavonskim običajima (Zagreb 1846., str. 96–99) uz božićni običaj Betlema (prema istoj zbirci, str. 264).",
+      "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=265",
+      "oznakaPoveznice": "zbirka, str. 264"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Prigorski napjev kod Kolandera (1895., Kuničić) ima drukčiju melodiju (G-dur, alla breve, osam stihova u kitici)."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Sučić, Čađavica 1953. (zbirka 2020., br. 41, pod notama)",
+      "tekst": [
+        "Oj Djetešce moje drago,",
+        "vesela sam ti.",
+        "Ti si moje milo blago,",
+        "spavalo bi ti.",
+        "Pripjev: Gloria, gloria,",
+        "in excelsis Deo."
+      ]
+    },
+    {
+      "izvor": "Sučić, Čađavica 1953. (zbirka 2020., br. 41)",
+      "tekst": [
+        "Sinak mili moj ljubljeni,",
+        "nuder zaspi ti,",
+        "oj golube moj mileni,",
+        "sve moje si ti.",
+        "Gloria …"
+      ]
+    },
+    {
+      "izvor": "Sučić, Čađavica 1953. (zbirka 2020., br. 41)",
+      "tekst": [
+        "Tebe otac ljubi, slavi",
+        "od sviju ljudi,",
+        "jerbo si mu sinak pravi",
+        "i nitko drugi.",
+        "Gloria …"
+      ]
+    },
+    {
+      "izvor": "Sučić, Čađavica 1953. (zbirka 2020., br. 41)",
+      "tekst": [
+        "Lijepa moja ti ružice,",
+        "mili Sinak moj,",
+        "mirisava ljubičice,",
+        "željni golub moj.",
+        "Gloria …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je prepisan iz izdanja 2020. (g-mol, 2/4), koje prenosi Sučićev rukopis. Prvi dio (sedam taktova) zapisan je sa znakom ponavljanja i dvama redcima teksta; ovdje je ispisan dvaput. Pripjev se ponavlja.",
+    "Pripjev se u izvoru navodi iza prve kitice; ovdje se pjeva iza svake, kako ga zapis ponavljanjem i oznakom pripjeva predviđa. izvor ne kaže izrijekom pjeva li se pripjev i nakon ostalih kitica.",
+    "Tekst je prenesen kako je otisnut u zbirci, s malim slovom u „ti”, „otac” i „sinak”.",
+    "„Lijepa” se pjeva tako da je „ije” jedan slog.",
+    "Snimka je izrađena u tempu od 96 četvrtinki u minuti; izvor nema oznake tempa."
+  ]
+}

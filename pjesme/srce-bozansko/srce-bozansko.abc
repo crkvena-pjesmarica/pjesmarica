@@ -1,0 +1,42 @@
+%abc-2.1
+%
+% Srce božansko – napjev, tri kitice i pripjev.
+%
+% Izvor: Virgini Matri, crkvena pjesmarica za dvo- i troglasni ženski zbor
+% uz pratnju orgulja, 1921., str. 84, br. 5 („Srce božansko, Isusa moga.”,
+% „Harm. R. Krestin.”). Prepisan je gornji glas troglasnog stavka.
+% Pripjev se pjeva na napjev prvih osam taktova; u 1. kitici tekst prvih
+% osam taktova jednak je pripjevu.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (tempo u izvoru nije naveden).
+%
+X:1
+T:Srce božansko
+M:3/4
+L:1/4
+Q:1/4=96
+K:Bb
+% --- 1. i 2. stih
+B A G | (F=E) F | G F E | (DE) F |
+w: Sr-ce bo-žan-_sko, I-su-sa mo-_ga,
+w: K~Te-bi ću hi-_tit u sva-ko do-_ba,
+w: U sr-cu žar_ mi i lju-bav go-_ri
+F B c | d2 c | B A c | B2 z |
+w: daj da sve vi-še lju-bim Te ja,
+w: da-nju i no-ću Te-be ću zvat,
+w: k~slat-ko-mu Sr-cu I-su-sa mog,
+% --- 3. i 4. stih
+A A (A/B/) | c2 c | c d =e | (fd) c |
+w: Ti si ve-_se-lje na-ro-da svo-_ga,
+w: Ti ćeš mi_ bi-ti na-da do gro-_ba,
+w: I-su-se,_ dra-ge gru-di o-tvo-_ri,
+c B A | A2 A | B A G | A3 ||
+w: Ti mo-ga ži-ća na-da si sva!
+w: Ti ćeš mi du-ši po-ko-ja dat!
+w: po-sta-vi u-sred Sr-ca me svog!
+% --- Pripjev
+"^Pripjev"B A G | (F=E) F | G F E | (DE) F |
+w: Sr-ce bo-žan-_sko, I-su-sa mo-_ga,
+F B c | d2 c | B A c | !fermata!B2 z |]
+w: daj da sve vi-še lju-bim Te ja!

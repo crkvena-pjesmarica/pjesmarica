@@ -1,0 +1,49 @@
+%abc-2.1
+%
+% Kako krasno svršuje se – napjev i četiri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 387–388
+% („Kako krasno svršuje se.”, „Franjo Dugan.”, „Veličanstveno”).
+% Prepisan je gornji glas četveroglasnog stavka; orguljski uvod nije prepisan.
+% Kantual na str. 387 neke taktne crte izostavlja (po četiri polovinke u
+% taktu); ovdje je svaki takt od dviju polovinki, kao na str. 388.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Veličanstveno”).
+%
+X:1
+T:Kako krasno svršuje se
+M:C|
+L:1/4
+Q:1/2=60
+K:Am
+% --- 1. stih
+E2 F2 | G2 G2 | A2 (c d) | e2 e2 |
+w: Ka-ko kra-sno svr-šu_ je se,
+w: Ka-no kad se do-bri_ o-tac
+w: I Ti sku-piv u-če_ ni-ke,
+w: Bla-go-slov i na-uk_ da-de
+% --- 2. stih
+e2 (d c) | (B A) G2 | (A G) F2 | E4 |
+w: o I_ su_ se, ži_ vot Tvoj;
+w: na da_ le_ ki spre_ ma put,
+w: vjer-nu_ svo_ ju dje_ či-cu,
+w: po-sljed_ nji_ im u_ čas taj,
+% --- 3. stih
+E2 F2 | G2 A2 | B2 c2 | d2 c2 |
+w: Pre-o-bra-žen vra-ćaš nam se
+w: skup-lja tuž-nu dje-cu svo-ju
+w: i-zve-de ih tad iz gra-da
+w: po-di-že se u vi-si-ne
+% --- 4. stih
+e2 e2 | (d c) B2 | A2 A2 | G4 |
+w: na ne-be_ ski prije-sto svoj,
+w: o-ko se_ be zad-nji put,
+w: na Ma-slin_ sku go-ri-cu,
+w: k~viš-njem O_ cu, u svoj raj,
+% --- 5. stih
+G2 A2 | B2 c2 | d2 B2 | c4 | c2 (B A) | G2 E2 | G2 F2 | E4 |]
+w: da od o-nud sva-ki čas u ži_ vo-tu bra-niš nas.
+w: da se od njih ra-sta-vi u o_ čin-skoj lju-ba-vi.
+w: pun do-bro-te, mi-lo-sti tu se_ s~nji-ma o-pro-sti.
+w: kog na zem-lji pro-sla-vi, a rod_ ljud-ski iz-ba-vi.

@@ -1,0 +1,96 @@
+{
+  "naslov": "O Marijo, zvijezdo mora",
+  "pocetniStih": "O Marijo, zvijezdo mora, svijetli nama do na kraj",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hosanna, crkvena pjesmarica",
+    "mjesto": "Zagreb",
+    "godina": 1911,
+    "stranice": "392–393",
+    "broj": 4,
+    "skenovi": [
+      {
+        "oznaka": "str. 392–393",
+        "poveznica": "https://archive.org/details/crkvena_pjesmarica_hosanna-stjepan_hadrovic/page/n200/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Autor nije naveden u izvoru."
+    },
+    {
+      "uloga": "Pjesmarica",
+      "podatak": "Sastavio Stjepan Hadrović, kanonik vrhbosanski (Zagreb: tisak Antuna Scholza, 1911.)."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta (Zagreb, oko 1900.), br. 46, str. 60–61, troglasni stavak u 3/2 i D-duru. Početak kitice („O Ma-ri-jo, zvijezdo mora”) i kadenca „do kra-ja” imaju isti slijed tonova kao Hosanna (ton više), ali u Novaka su vrijednosti udvostručene i ritam drukčiji, druga polovica kitice ima drugi tekst („da zbog tvoga zagovora dopademo mi raja”), a pripjev je razvijeniji. Anđeosko cvijeće 1938. (br. 335) za ovu pjesmu upućuje na „Novak 54”.",
+      "poveznica": "https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n61/mode/1up",
+      "oznakaPoveznice": "Novak, str. 60"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Mali misal 2020., M23; potvrđeno u Anđeoskom cvijeću 1938., br. 335",
+      "tekst": [
+        "O Marijo, zvijezdo mora,",
+        "svijetli nama do na kraj;",
+        "preko Tvoga zagovora",
+        "daj nam doć u vječni raj!",
+        "Pripjev: O Marijo, lijep si cvijet,",
+        "Tebe štuje cijeli svijet! (2x)"
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 392 (= Anđeosko cvijeće 1938.; Mali misal: 2. kitica)",
+      "tekst": [
+        "Primi nas, o Majko, primi",
+        "pod okrilje milosti,",
+        "s duša naših bijednih snimi",
+        "breme svake grešnosti.",
+        "O Marijo …"
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 392–393 (nema u Malom misalu)",
+      "tekst": [
+        "Daj, da staze Tvoje slijedit,",
+        "Djevice ti nevina,",
+        "slavu Tvoju unaprijedit",
+        "želja nam je jedina.",
+        "O Marijo …"
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 392–393 (nema u Malom misalu)",
+      "tekst": [
+        "Moli, Majko, Sinka svoga,",
+        "da nam grijehe oprosti,",
+        "i da svakog pravednoga",
+        "utvrdi u kreposti.",
+        "O Marijo …"
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 392–393 (Mali misal: 3. kitica)",
+      "tekst": [
+        "Brani našu domovinu,",
+        "hrvatski nam narod vas;",
+        "daj, da jadi svi ga minu,",
+        "daj mu sreću, vječni spas!",
+        "O Marijo …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je u izvoru jednoglasan; prepisan je bez promjena. Svih pet kitica otisnuto je pod notama.",
+    "Pripjev se pjeva dvaput: drugi put se napjev penje na c2 i završava na c1, kako je ispisano u izvoru. Mali misal uz pripjev ima „2x”.",
+    "1. kitica i pripjev prema Malom misalu i Anđeoskom cvijeću 1938. („O Marijo, zvijezdo mora”, „O Marijo, lijep si cvijet, Tebe štuje cijeli svijet”). Hosanna ima „Marijo, ti zv’jezdo mora” i „Marijo! ti l’jep si cv’jet, Tebe štuje ovaj sv’jet”, s istim brojem slogova.",
+    "Kitice 2–5 prema Hosanni, ijekavskim pravopisom (Hosanna: „b’jednih”, „sl’jedit”, „unapr’jedit”, „gr’jehe”, „grješnosti”, „krjeposti”). Anđeosko cvijeće ima iste kitice s nekoliko razlika („o Djevice nevina”, „unaprijed”, „da svim grijehe oprosti”, „Hrvatski narod vas”), od kojih neke nemaju dovoljno slogova za napjev. Mali misal ima samo 1., 2. i 5. kiticu; u 2. ima „skini” (Hosanna i AC „snimi”), a u 5. „i hrvatski narod vas”.",
+    "Tempo u izvoru nije naveden; snimka je izrađena u tempu od 96 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

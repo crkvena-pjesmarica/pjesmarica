@@ -1,0 +1,54 @@
+%abc-2.1
+%
+% Vi krasne zvijezde – napjev i sedam kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 517–518, br. 6
+% („Sv. Ćirilu i Metodiju.”, „»Lux o decora«, preveo Milan Pavelić.”,
+% „Rudolf Taclik.”, „Animato”). Prepisan je gornji glas četveroglasnog
+% stavka.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Animato”).
+%
+X:1
+T:Vi krasne zvijezde
+M:C|
+L:1/4
+Q:1/2=66
+K:Db
+% --- 1. stih
+A2 F G | A2 B2 | A2 (G A) | F3 z |
+w: Vi kra-sne zvije-zde do-ma_ svog
+w: U su-sret Rim vam po-hr_ li,
+w: U o-či-šće-nim gru-di_ ma
+w: Pro-ne-so-ste u tam-ni_ mrak
+w: Do-mo-vi-nom vam sad je_ raj,
+w: U ov-čar-ni-ci Kri-sto_ voj
+w: O Troj-stvo sve-to, čuj nam_ glas
+% --- 2. stih
+A2 B c | d2 A2 | (G A) (G F) | E3 z |
+w: i cije-log svije-ta sla_ ven_ skog,
+w: ko o-tac dje-cu iz_ gr_ li
+w: za-plam-sa lju-bav lju_ di_ ma,
+w: bo-žan-stve-no-ga kri_ ža_ znak,
+w: o čuj-te vruć nam uz_ di_ saj:
+w: nek stan se na-đe bra_ ći_ svoj,
+w: i lju-bav-lju po-ta_ kni_ nas,
+% --- 3. stih
+D2 F G | A2 B2 | d2 (c B) | A3 z |
+w: o bra-ćo sve-ta, go-di_ šnjom
+w: i pa-stir-sku vam da-de_ čast
+w: gdje ra-sto trn i ko-rov_ klet
+w: mno-ži-nom du-ša, mno-gi_ kraj
+w: vrh ro-da bdij-te sla-ven_ skog,
+w: da sveđ u vje-ri ra-stuć_ tu,
+w: da kre-ne-mo sa sna-gom_ svom
+% --- 4. stih
+F2 B A | G2 E2 | A2 (A G) | F3 z |]
+w: ve-li-ča-mo vas po-pijev_ kom!
+w: i bla-go-slov i ve-lju_ vlast.
+w: pro-cvje-ta lijep ne-be-ski_ cvijet.
+w: ra-za-sja sve-te vje-re_ sjaj.
+w: da o-sta-ne uz Bo-ga_ svog.
+w: sa pre-đi-ma se na-tje_ ču.
+w: po slav-nom tra-gu o-tač_ kom.

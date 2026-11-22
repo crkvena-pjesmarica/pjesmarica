@@ -1,0 +1,45 @@
+%abc-2.1
+%
+% Svaka duša – pjevačka melodija i dvije kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 278, br. 2
+% („Cithara octochorda g. 1757.”, „Harm. Franjo Dugan”). Prepisan je gornji
+% glas četveroglasnog stavka. Pod notama je 1. kitica, 2. kitica je ispod nota.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% U izvorniku se prva četiri takta ponavljaju (|: :|) s drugim stihom teksta,
+% a isto tako 5. i 6. takt. Ovdje su ponavljanja ispisana u cijelosti, da svaki
+% prolaz ima svoj tekst pod notama.
+%
+% Pravila zapisa kao u zdravo-djevo.abc: jedan glazbeni redak je jedan stih,
+% ispod njega po jedan w: redak za svaku kiticu; „_” produljuje slog na
+% sljedeću notu; „~” spaja riječi u jedan slog; „ije” je jedan slog.
+%
+% Oznaka tempa u izvorniku: „Polagano”; Q: je izbor za učenje.
+%
+X:2
+T:Svaka duša
+M:C
+L:1/4
+Q:1/4=72
+K:F
+% --- taktovi 1–4 (1. prolaz)
+F A c F | F d d c | B A B c | A G G2 |
+w: Sva-ka du-ša, ko-ja ho-će Kri-sta pra-vo lju-bi-ti,
+w: Gor-ku ča-šu teš-kih mu-ka htje-de za nas po-pi-ti,
+% --- taktovi 1–4 (ponavljanje)
+F A c F | F d d c | B A B c | A G G2 |
+w: ko-ja ne-će svo-je sre-će u ne-bu iz-gu-bi-ti,
+w: Bi-če, tr-nje, ru-glo i smrt, sve u žr-tvu sto-pi-ti!
+% --- taktovi 5–6 (1. prolaz)
+E F G !fermata!C | A B A !fermata!G |
+w: nek po-gle-da te po-ku-ša,
+w: Oj, pro-tr-ni nad tim dje-lom,
+% --- taktovi 5–6 (ponavljanje)
+E F G !fermata!C | A B A !fermata!G |
+w: što sve tr-pi Njeg-va du-ša,
+w: Du-šom se o-bra-ti cije-lom
+% --- taktovi 7–8
+A B c d | (c/A/) G F2 |]
+w: nek raz-mi-sli bo-_li Mu!
+w: K~Spa-si-te-lju svo-_je-mu!

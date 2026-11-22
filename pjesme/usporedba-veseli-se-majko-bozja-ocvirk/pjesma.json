@@ -1,0 +1,88 @@
+{
+  "naslov": "Veseli se, Majko Božja",
+  "pocetniStih": "Veseli se, Majko Božja, puna milosti",
+  "teme": [
+    "Božić",
+    "marijanske"
+  ],
+  "kitice": [
+    {
+      "izvor": "Anđeosko cvijeće 1938., br. 266",
+      "tekst": [
+        "Veseli se, Majko Božja, puna milosti,",
+        "veseli se, raduj nam se, rajska svjetlosti,",
+        "jer si noćas porodila,",
+        "u jaslice položila",
+        "Boga našega, Boga našega!"
+      ]
+    },
+    {
+      "izvor": "Anđeosko cvijeće 1938., br. 266",
+      "tekst": [
+        "Veseli se, kako vazda Ti si želila",
+        "i rad šta si svoga Boga sveđer molila:",
+        "Djevicom si vazda bila,",
+        "Djevicom si porodila",
+        "Boga našega, Boga našega!"
+      ]
+    },
+    {
+      "izvor": "Anđeosko cvijeće 1938., br. 266",
+      "tekst": [
+        "Vesel'te se, svi anđeli, koji pjevaste,",
+        "koji: „Slava Bogu, a mir ljudem” nazvaste.",
+        "Sada Bog se rodi svima,",
+        "k nama dođe nevoljnima",
+        "svojom milosti, svojom milosti!"
+      ]
+    },
+    {
+      "izvor": "Anđeosko cvijeće 1938., br. 266, str. 205",
+      "tekst": [
+        "Vesel'mo se i mi, braćo, sad svi zajedno,",
+        "al' veselje naše neka bude pravedno:",
+        "grijeha sad se ostavimo,",
+        "a svi žarko uzljubimo",
+        "Boga našega, Boga našega!"
+      ]
+    }
+  ],
+  "izvor": {
+    "naziv": "Sveta Cecilija, god. XVII, glazbeni prilog br. 1, skladba 3, „Veseli se, Majko Božja. Božićna iz Dalmacije”",
+    "mjesto": "Zagreb",
+    "godina": 1923,
+    "stranice": "4",
+    "skenovi": [
+      {
+        "oznaka": "Ocvirkov zapis, Sveta Cecilija (1923.), glazbeni prilog, str. 4",
+        "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5072687"
+      },
+      {
+        "oznaka": "Pjevajte Gospodu pjesmu novu (2013.), br. 812, str. 714",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=714"
+      },
+      {
+        "oznaka": "tekst: Anđeosko cvijeće 1938., br. 266, str. 204",
+        "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n109/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Dalmatinski napjev",
+      "podatak": "Ivan Ocvirk harmonizirao je pučki napjev za četiri glasa. U Svetoj Ceciliji objavljen je s podnaslovom „Božićna iz Dalmacije”. Ovdje se pjeva gornji glas.",
+      "oznakaPoveznice": "Sveta Cecilija (1923.), glazbeni prilog br. 1, str. 4",
+      "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5072687"
+    },
+    {
+      "uloga": "Današnji napjev",
+      "podatak": "U pjesmarici Pjevajte Gospodu pjesmu novu, br. 812, zapisan je dalmatinski napjev u harmonizaciji Izaka Špralje. Kad se dovedu u isti tonalitet, Ocvirkov i Špraljin zapis imaju isti slijed tonova u prva dva stiha i na riječima „Boga našega”. Na „jer si noćas” Ocvirk četiri puta ponavlja isti ton, a u današnjem se napjevu melodija podiže na slogu „no-” i vraća na početni ton.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=714",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu, br. 812"
+    }
+  ],
+  "napomene": [
+    "Ocvirk bilježi napjev u F-duru. Na završnim riječima mijenja mjeru iz 6/8 u 3/8.",
+    "Sve četiri kitice pjevaju se prema pjesmarici Anđeosko cvijeće (1938.), br. 266, str. 204–205. Ocvirk pod notama ima „Boga malahna”, a Anđeosko cvijeće „Boga našega”."
+  ]
+}

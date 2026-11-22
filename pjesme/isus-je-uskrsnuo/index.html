@@ -1,0 +1,74 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Isus je uskrsnuo – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Isus je uskrsnuo – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 376, br. 3).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Isus je uskrsnuo</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/isus-je-uskrsnuo.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 376, br. 3 (sken: <a href="https://archive.org/details/KantualA4/page/n400/mode/1up">str. 376</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Kantual 1934., str. 376</dd>
+          <dt>Napjev</dt><dd>Cithara octochorda, 1757. (prema Kantualu, str. 376; harm. Franjo Dugan). Pjevajte Gospodu (2010.) napjev povezuje s napjevom „Christ ist erstanden” (Salzburg 1160/1433, Tegernsee 15. st., Wittenberg 1529.).</dd>
+          <dt>Kitice</dt><dd>Anđeosko cvijeće (1938.), br. 126, i Pjevajte Gospodu pjesmu novu (2010.), br. 554, imaju istih pet kitica s pripjevom. <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=463">Pjevajte Gospodu, str. 463</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu (2010.), br. 554, str. 463 („Isus je uskrsnuo”, harm. L. Županović), cijeli ton niže, u mjeri 4/2. U kitici je slijed tonova jednak u svim taktovima (ondje bez stanke na kraju polustiha); pripjev ima isti obris (prema ovom zapisu d–e–e–e, fis–e–e, d–e–fis–e), uz razlike u trajanju. <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=463">Pjevajte Gospodu, str. 463</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.</li>
+          <li>Sken stranice 376 je malo nagnut; visine su očitane nakon ispravljanja nagiba i provjerene prema Pjevajte Gospodu (2010.).</li>
+          <li>Pripjev „Slava Tebi, Kriste. Aleluja.” pjeva se nakon svake kitice. Na „Kri” se pjevaju dvije note pod lukom, a završno „ja” traje šest doba (cijela nota vezana s polovinkom).</li>
+          <li>U 1. kitici Kantual pod notama ima „spa-si-o” i „nje-gvu”; Anđeosko cvijeće (1938.) „spasao”, Pjevajte Gospodu „njeg&#39;vu”. Zadržan je Kantual.</li>
+          <li>Oznaka tempa u izvorniku: „Umjereno i pobožno”. Snimka je izrađena u tempu od 60 polovinki u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="isus-je-uskrsnuo.abc">isus-je-uskrsnuo.abc</a>. Snimka: <a href="zvuk/isus-je-uskrsnuo.mp3">isus-je-uskrsnuo.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+{
+  "naslov": "Spasa nam Majko",
+  "pocetniStih": "Spasa nam Majko, Marijo Ti sveta",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "481",
+    "broj": "6",
+    "skenovi": [
+      {
+        "oznaka": "str. 481",
+        "poveznica": "https://archive.org/details/KantualA4/page/n505/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Cithara octochorda, 1701. (prema Kantualu, str. 481, pod naslovom „Majci spasa”; harm. Franjo Dugan)."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 191, i Pjevajte Gospodu pjesmu novu (2010.), br. 603, imaju iste tri kitice.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=506",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 506"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 603, str. 506–507 („Spasa nam Majko”, Cithara octochorda, harm. S. Golenić), cijeli ton niže (F-dur). Slijed tonova i ritam jednaki su u svih četrnaest taktova, i ponavljanje druge polovice.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=506",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 506"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 481 (pod notama)",
+      "tekst": [
+        "Spasa nam Majko, Marijo Ti sveta,",
+        "tisuć put zdravo, tješiteljko tužnih!",
+        "Tisuć put zdravo, zaštitnice bijednih,",
+        "Zdravo Marijo!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 481",
+      "tekst": [
+        "Ti povrh sviju blažena si, Majko,",
+        "Tvoja čistoća nad sve hvale sjaji,",
+        "posudo zlatna, puna rajskih čara,",
+        "Zdravo Marijo!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 481",
+      "tekst": [
+        "Sjajna nebesa kraljicom Te slave,",
+        "Gospođom svojom pozdravlja Te zemlja",
+        "i gromko pjeva pozdravnu Ti pjesmu:",
+        "Zdravo Marijo!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Kantual pjesmu naslovljuje „Majci spasa”. Ovdje je naslov preuzet iz prvoga stiha, kao u Pjevajte Gospodu pjesmu novu.",
+    "Druga polovica napjeva (treći stih i „Zdravo Marijo!”) u izvoru je između znakova ponavljanja i pjeva se dvaput.",
+    "Na prvi slog trećeg stiha („Ti” u Tisuć) i na „Zdra” pjevaju se po tri note pod lukom; na nekoliko drugih slogova po dvije.",
+    "Sken stranice je malo nagnut; visine su očitane nakon ispravljanja nagiba i provjerene prema Pjevajte Gospodu.",
+    "„bijednih” se pjeva tako da je „ije” jedan slog.",
+    "Izvor nema oznake tempa. Snimka je izrađena u tempu od 92 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

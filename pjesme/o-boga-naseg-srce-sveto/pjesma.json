@@ -1,0 +1,94 @@
+{
+  "naslov": "O Boga našeg Srce sveto",
+  "pocetniStih": "O Boga našeg Srce sveto, koli žarko ljubiš nas",
+  "teme": [
+    "Srce Isusovo"
+  ],
+  "izvor": {
+    "naziv": "Tradicijske crkvene pučke pjesme na području Požeške biskupije (snimka: ženska skupina, Kaptol 2014.)",
+    "mjesto": "Požega",
+    "godina": 2020,
+    "stranice": "24",
+    "broj": 11,
+    "skenovi": [
+      {
+        "oznaka": "str. 24",
+        "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=25"
+      },
+      {
+        "oznaka": "molitvenik 1932., str. 518",
+        "poveznica": "https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=261"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Pučki napjev. Snimljen 14. studenoga 2014. u Kaptolu (ženska skupina, dvoglasno, „Živo”). Snimila i transkribirala Miroslava Hadžihusejnović Valašek, a prijepis nota uredili su Mario Večerić i Tomislav Košćak (zbirka, Požega 2020., br. 11, str. 24). Snimljena je samo prva kitica. Prema zbirci, pjesme nema u analiziranim pjesmaricama. Prepisan je gornji glas.",
+      "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=25",
+      "oznakaPoveznice": "zbirka, str. 24"
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Autor nije naveden. Sve četiri kitice tiskane su 1932. u molitveniku „Srce Isusovo spasenje naše” (Uprava Glasnika Srca Isusova, br. 111, str. 518). Pripjev ondje glasi „Isusu ljubav vratimo, / srca mu svog ne kratimo!”, kao i na snimci iz Kaptola. Mali misal (2020., R2, str. 240) ima „Ljubavlju ljubav vratimo”, s jednakim brojem slogova.",
+      "poveznica": "https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=261",
+      "oznakaPoveznice": "molitvenik 1932., str. 518"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Lončar, dvoglasno s tipkalom, D-dur, „Polagano”. Rukopisna zbirka „Crkvene pjesme za djecu” u Starom Gradu na Hvaru (VII.337/q, str. 19–20, 20. st.). Katalog donosi samo notni početak prvih četiriju taktova s dvjema kiticama, i to s predtaktom, u mjeri C i s točkastim ritmom.",
+      "poveznica": "https://www.gidal.org/katalog/KatalogDsSG2017.pdf#page=275",
+      "oznakaPoveznice": "Katalog Stari Grad, str. 264"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Mali misal 2020., R2 (Kaptol 2014. pod notama: „U Boga našeg srce sveto, / koji žarko ljubi nas. / Kad prijesto slavni nij' te smet'o …”, pripjev „Isusu ljubav vratimo”)",
+      "tekst": [
+        "O, Boga našeg Srce sveto,",
+        "koli žarko ljubiš nas,",
+        "kad prijesto slavni nij Te smeto",
+        "da se sniziš za naš spas!",
+        "Pripjev: Ljubavlju ljubav vratimo,",
+        "srca mu svog ne kratimo! (2×)"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., R2 (= molitvenik 1932., br. 111)",
+      "tekst": [
+        "O, Kralja našeg Srce sveto,",
+        "koli nježno ljubiš nas,",
+        "jer mjesto zlata trnje kleto",
+        "kraljevski Ti ures vas!",
+        "Ljubavlju ljubav …"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., R2 (= molitvenik 1932., br. 111)",
+      "tekst": [
+        "O, Vođe našeg Srce sveto,",
+        "koli silno ljubiš nas,",
+        "i pod križ teški rame eto",
+        "skuči na naš bolni glas!",
+        "Ljubavlju ljubav …"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., R2 (= molitvenik 1932., br. 111)",
+      "tekst": [
+        "Prisegni vjernost, Božja četo,",
+        "Vođi takvom za vas čas,",
+        "i ne kaj se, jer Srce sveto",
+        "plamti, bukti, ljubi nas!",
+        "Ljubavlju ljubav …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Riječi su prema Malom misalu, a napjev prema snimci iz Kaptola, na kojoj je otpjevana samo prva kitica. Ostale tri kitice podložene su istom napjevu i imaju jednak broj slogova.",
+    "Razlike u tekstu prve kitice: na snimci se pjeva „U Boga našeg srce sveto, / koji žarko ljubi nas” i „nij' te smet'o”. Molitvenik iz 1932. i Mali misal imaju „O … koli žarko ljubiš nas”. Pripjev na snimci i u molitveniku iz 1932. počinje riječima „Isusu ljubav vratimo”. U Malom misalu počinje riječima „Ljubavlju ljubav vratimo”.",
+    "Molitvenik iz 1932. u drugoj kitici ima „Kraljevski ti ures vas”; Mali misal ima „Ti”. Ostale razlike odnose se samo na pravopis i interpunkciju.",
+    "Zapis nema oznake mjere. Taktovi imaju četiri, pet i šest četvrtinki, kao u izvoru. Pripjev se ponavlja sa znakom ponavljanja i voltama, kao u izvoru. Pri prvom pjevanju završava predtaktom za ponavljanje.",
+    "Oznaka tempa u izvoru: „Živo”. Snimka je izrađena u tempu od 108 četvrtinki u minuti."
+  ]
+}

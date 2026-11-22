@@ -1,0 +1,111 @@
+%abc-2.1
+%
+% U se vrijeme godišta – pjevačka melodija i 21 kitica.
+%
+% Napjev: Hrvatski crkveni kantual, Zagreb 1934., str. 230, br. 6 („U to vrijeme
+% godišta.”, „Harm. O. Anselmo Canjuga.”). Prepisan je gornji glas četveroglasnog
+% stavka. Drugi dio (taktovi 9–16) ponavlja se (|: :|).
+% Riječi: 21 kitica iz Malog misala (2020., B13), potvrđene u Božjem djetetu
+% (1959.) i Kruhu nebeskom (1961.). Kantual pod istim napjevom ima kraći tekst
+% „U to vrijeme godišta” (vidi napomene u pjesma.json).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Oznaka tempa u izvorniku: „Allegretto”; Q: je izbor za učenje.
+%
+X:6
+T:U se vrijeme godišta
+M:3/4
+L:1/4
+Q:1/4=116
+K:A
+% --- 1. stih (taktovi 1–4)
+A2 E | F2 E | F2 G | A2 z |
+w: U se vrije-me go-di-šta,
+w: Od pre-či-ste Dje-vi-ce
+w: Dje-va Si-na po-ro-di,
+w: U ja-sle ga sta-vlja-še,
+w: An-đe-li mu slu-ža-hu,
+w: U po-noć se Bog ro-di,
+w: Zrak i-za-đe zor-ni-ce,
+w: Sva-ko svije-ta stvo-re-nje
+w: O-ci~u lim-bu pje-va-še,
+w: Sla-va Bo-gu vi-šnje-mu,
+w: Koj u tmi-nah sta-ja-hu,
+w: Kog o-be-ća Bog da-ti,
+w: To že-lja-hu vi-dje-ti,
+w: An-đel pri-đe ne-be-ski,
+w: O pa-sti-ri, te-ci-te,
+w: Tad pa-sti-ri po-đo-še,
+w: Sla-va Bo-gu vi-šnje-mu,
+w: Sla-vu vje-čnu vi-dje-še,
+w: I to ču-do pro-cvje-ta
+w: Kralj u ja-slam le-ža-še,
+w: Teb, I-su-se, hva-li-mo,
+% --- 2. stih (taktovi 5–8)
+A2 E | F2 E | F2 G | A2 z |
+w: mir se svije-tu na-vije-šta.
+w: i ne-be-ske Kra-lji-ce,
+w: đa-vlu si-lu svu slo-mi,
+w: Maj-ka mu se kla-nja-še,
+w: no-vu pje-smu pje-va-hu,
+w: ne-bo, ze-mlju pro-svije-tli,
+w: od pre-či-ste Dje-vi-ce,
+w: i-ma sa-da ve-se-lje,
+w: kad te gla-se slu-ša-še,
+w: Go-spo-di-nu na-še-mu,
+w: i bez zra-ka bi-ja-hu,
+w: i na svijet im po-sla-ti,
+w: i s~ve-se-ljem pri-mi-ti,
+w: ter pa-sti-rom na-vije-sti
+w: sta-da va-ša pu-sti-te,
+w: Si-na Bo-žjeg na-đo-še,
+w: Go-spo-di-nu na-še-mu,
+w: ter se ve-le ču-di-še,
+w: nad tim kra-ljem od svije-ta,
+w: a o-dje-će ne-ma-še,
+w: Sve-to Troj-stvo sla-vi-mo,
+% --- 3. i 4. stih (taktovi 9–16), ponavljaju se
+|: (AB) c | d2 d | (dc) B | c2 z |
+w: Po-_ro-đe-nje Dje-_ti-ća,
+w: an-_đeo-ske Ce-sa-_ri-ce,
+w: a krš-ća-ne o-slo-_bo-di
+w: ter_ ga sla-tko lju-_blja-še,
+w: u_ njeg mi-lost pro-_ša-hu,
+w: ko_ u po-dne svje-_tlost bi,
+w: an-_đeo-ske ce-sa-_ri-ce,
+w: Bo-_žje štu-juć ro-_đe-nje
+w: da_ Bog ro-đen bi-_ja-še,
+w: i_ čo-vje-ku smjer-_no-mu,
+w: Si-_na Bo-žjeg če-_ka-hu,
+w: ter_ iz tmi-na pu-_šta-ti,
+w: pa_ s~njim u-vijek ži-_vje-ti,
+w: pre-_ve-li-ke ra-_do-sti,
+w: Si-_na Bo-žjeg vi-_di-te,
+w: ter_ mu hva-le da-_do-še,
+w: i_ čo-vje-ku smjer-_no-mu,
+w: Bo-_gu po-klon či-_ni-še,
+w: kog_ u-bo-ga, če-_sti-ta,
+w: jer_ u-bo-štvo lju-_blja-še,
+w: Maj-_ku Tvo-ju ča-_sti-mo,
+(cB) A | B2 B | (BA) G | A2 z :|
+w: od_ Dje-vi-ce Ma-_ri-je.
+w: sve-_te Dje-ve Ma-_ri-je.
+w: sve-_ta Dje-va Ma-_ri-ja.
+w: sve-_ta Dje-va Ma-_ri-ja.
+w: sve-_tom Dje-vom Ma-_ri-jom.
+w: sve-_tom Dje-vom Ma-_ri-jom.
+w: sve-_te Dje-ve Ma-_ri-je.
+w: od_ Dje-vi-ce Ma-_ri-je.
+w: od_ Dje-vi-ce Ma-_ri-je.
+w: sve-_tom Dje-vom Ma-_ri-jom.
+w: od_ Dje-vi-ce Ma-_ri-je.
+w: sve-_tom Dje-vom Ma-_ri-jom.
+w: sve-_tom Dje-vom Ma-_ri-jom.
+w: sve-_tom Dje-vom Ma-_ri-jom.
+w: sve-_tom Dje-vom Ma-_ri-jom.
+w: sve-_tom Dje-vom Ma-_ri-jom.
+w: sve-_tom Dje-vom Ma-_ri-jom.
+w: sve-_tom Dje-vom Ma-_ri-jom.
+w: po-_vi Maj-ka Ma-_ri-ja.
+w: sve-_tom Dje-vom Ma-_ri-jom.
+w: Sve-_tu Dje-vu Ma-_ri-ju.

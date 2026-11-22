@@ -1,0 +1,100 @@
+{
+  "naslov": "O vreme preljubljeno",
+  "pocetniStih": "O vreme preljubljeno, o vreme radosti",
+  "teme": [
+    "došašće"
+  ],
+  "izvor": {
+    "naziv": "Cithara octochorda",
+    "mjesto": "Zagreb",
+    "godina": 1757,
+    "stranice": "52–53",
+    "skenovi": [
+      {
+        "oznaka": "str. 52",
+        "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n60/mode/1up"
+      },
+      {
+        "oznaka": "str. 53",
+        "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n61/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Prema kajkavskom tekstu i notama iz trećeg izdanja Cithare octochorde (1757.)."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 52–53.",
+      "tekst": [
+        "O vreme preljubljeno, o vreme radosti!",
+        "Zlato i vse đunđeno, prez vsake žalosti,",
+        "gda je iz neba posel, na zemlju angel došel,",
+        "nazveščat Jezuša."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 52–53.",
+      "tekst": [
+        "Rosa iz neba pade, kinča nebeskoga,",
+        "šiba cvetuča daše sada preželnoga,",
+        "nam na veselje bude, da ljudi več ne blude",
+        "za Eve jabukum."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 52–53.",
+      "tekst": [
+        "Devica poroditi hoče v poniznosti,",
+        "prez boleznosti priti herceg mirovnosti,",
+        "ki nam vse zlo potiši, nevoljnoga izvisi,",
+        "človeka do neba."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 52–53.",
+      "tekst": [
+        "Od seh dob nigdar neče nam sunce merknuti,",
+        "nit zajti nigdar neče, niti potemneti,",
+        "ar Jezuša zornica hoče rodit Devica,",
+        "lepša neg danica."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 52–53.",
+      "tekst": [
+        "Nebo se če odpreti i pisma zpuniti,",
+        "hoče dojti Duh Sveti, Devu nadehnuti,",
+        "Jezuš se naroditi, zveličenje dobiti",
+        "po njem zgubljeni svet."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 52–53.",
+      "tekst": [
+        "Kača jur več peklenska nebu nam škodila,",
+        "nit hudoba zemelska po grehu vodila,",
+        "zveličenje dohađa, žitek se nam porađa,",
+        "o blažen stokrat glas!"
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 52–53.",
+      "tekst": [
+        "Zato glas vaš, vse stvari, z veseljem zdignete,",
+        "greh Eve nas nezkvari, z radostjum valujte,",
+        "bud Ocu Bogu dika i Sinu prevelika,",
+        "i Duhu Svetomu.",
+        "Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "U izdanju iz 1757. pjesma ima sedam kitica. Napjev prelazi sa str. 52 na str. 53. C-ključ na gornjoj crti daje početak h–h–d¹–c¹. Za pjevanje je napjev podignut za oktavu. Mjesto između e i f na riječima „prez vsake” slabo je otisnuto. U izvedbi je na drugoj noti sloga „vsa” uzet fis.",
+    "Istu pjesmu donosi i Matičeva rukopisna pjesmarica iz 18. stoljeća. Ivan Zvonar uspoređuje zapise u časopisu Kaj 56 (2023.), br. 3–4.",
+    "Trajanja i tempo za vježbanje odabrani su prema frazama. Završni „Amen” sedme kitice tiskan je bez zasebnih nota."
+  ]
+}

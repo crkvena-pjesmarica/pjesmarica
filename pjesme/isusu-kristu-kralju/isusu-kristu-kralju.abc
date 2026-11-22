@@ -1,0 +1,100 @@
+%abc-2.1
+%
+% Isusu Kristu Kralju – napjev i sedam kitica s pripjevom.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 460–462
+% („Isusu Kristu Kralju.”, „Spjevala S. Bernardina Horvat.”,
+% „S. Marija Tarzicija Fosić.”, „Moderato”). Prepisan je gornji glas
+% vokalnog sustava (iznad klavirske pratnje). Pripjev („Slava Ti, Kralju”)
+% pjeva se nakon svake kitice; njegov posljednji stih ponavlja se.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Moderato”).
+%
+X:1
+T:Isusu Kristu Kralju
+M:3/4
+L:1/4
+Q:1/4=100
+K:C
+% --- Kitica, 1. stih
+G3/2 F/ E | A2 G | F3/2 E/ D | E D z |
+w: I-su-se Kra-lju, I-su-se sla-vo!
+w: I-su-se Kra-lju mi-ra i sre-će,
+w: I-su-se Kra-lju sun-ca i sla-ve,
+w: I-su-se Kra-lju lju-ba-vi vječ-ne,
+w: I-su-se Kra-lju vjer-ni i do-bri,
+w: I-su-se Kra-lju, u-fa-nje na-še,
+w: I-su-se Kra-lju sil-ni i moć-ni,
+% --- Kitica, 2. stih
+C3/2 C/ C | F2 F | G F G | A2 z |
+w: Vje-čna Ti hva-la, bes-kraj-na čast!
+w: Uz Te-be sto-ji na-rod vas Tvoj,
+w: Div-na je Tvo-je de-sni-ce moć,
+w: Sr-ce je Tvo-je lju-ba-vi hram,
+w: Ti si nam ži-vot, i-sti-na, put,
+w: Za-sta-va Tvo-ja znak nam je svet,
+w: Po-bje-de Tvo-je sva-nut će dan;
+% --- Kitica, 3. stih
+A3/2 A/ A | d2 d | B3/2 B/ B | A2 G |
+w: Ne-bo je Tvo-je prije-sto-lje div-no,
+w: O-po-jen vi-nom kra-ljev-skog pi-ra
+w: Pa-kle-nog rop-stva ra-str-ga lan-ce,
+w: Pu-no je bla-ga, mi-lo-sti za nas,
+w: Bez Te-be ne-ma svije-tla ni sna-ge,
+w: Po-no-sno svo-ja di-že-mo če-la,
+w: Mi će-mo s~To-bom, do-bri naš Kra-lju,
+% --- Kitica, 4. stih
+^F3/2 F/ F | G2 G | A A A | !fermata!^G2 z ||
+w: Sve-mi-rom Tvo-ja ste-re se vlast.
+w: Za Te-be hr-li u sve-ti boj.
+w: Do-ne-se svije-tlo, ras-pr-ši noć.
+w: Svo-jom nas kr-vlju na-pa-jaš sam.
+w: Če-ka nas po-raz kr-vav i ljut.
+w: Ne-ka nas po njoj po-zna sav svijet.
+w: Ra-do-sni u Tvoj u-ni-ći stan.
+% --- Pripjev, 1. stih
+"^Pripjev"E3/2 E/ E | A2 A | G3/2 G/ G | c2 G |
+w: Sla-va Ti, Kra-lju, sla-va Ti, Bo-že!
+w: Sla-va Ti, Kra-lju, sla-va Ti, Bo-že!
+w: Sla-va Ti, Kra-lju, sla-va Ti, Bo-že!
+w: Sla-va Ti, Kra-lju, sla-va Ti, Bo-že!
+w: Sla-va Ti, Kra-lju, sla-va Ti, Bo-že!
+w: Sla-va Ti, Kra-lju, sla-va Ti, Bo-že!
+w: Sla-va Ti, Kra-lju, sla-va Ti, Bo-že!
+% --- Pripjev, 2. stih
+A3/2 A/ A | G2 F | E D D | G2 z |
+w: Pred To-bom sve je pe-pe-o, prah.
+w: Pred To-bom sve je pe-pe-o, prah.
+w: Pred To-bom sve je pe-pe-o, prah.
+w: Pred To-bom sve je pe-pe-o, prah.
+w: Pred To-bom sve je pe-pe-o, prah.
+w: Pred To-bom sve je pe-pe-o, prah.
+w: Pred To-bom sve je pe-pe-o, prah.
+% --- Pripjev, 3. stih
+G3/2 G/ G | c2 c | A3/2 A/ A | d2 d |
+w: Do-kle smo Tvo-ji, tko nam što mo-že,
+w: Do-kle smo Tvo-ji, tko nam što mo-že,
+w: Do-kle smo Tvo-ji, tko nam što mo-že,
+w: Do-kle smo Tvo-ji, tko nam što mo-že,
+w: Do-kle smo Tvo-ji, tko nam što mo-že,
+w: Do-kle smo Tvo-ji, tko nam što mo-že,
+w: Do-kle smo Tvo-ji, tko nam što mo-že,
+% --- Pripjev, 4. stih
+B3/2 B/ B | c2 c | d c d | e2 z |
+w: Ti si nam na-da, lju-bav i strah,
+w: Ti si nam na-da, lju-bav i strah,
+w: Ti si nam na-da, lju-bav i strah,
+w: Ti si nam na-da, lju-bav i strah,
+w: Ti si nam na-da, lju-bav i strah,
+w: Ti si nam na-da, lju-bav i strah,
+w: Ti si nam na-da, lju-bav i strah,
+% --- Pripjev, 5. stih
+=G3/2 G/ G | e2 e | f e d | !fermata!c2 z |]
+w: Ti si nam na-da, lju-bav i strah.
+w: Ti si nam na-da, lju-bav i strah.
+w: Ti si nam na-da, lju-bav i strah.
+w: Ti si nam na-da, lju-bav i strah.
+w: Ti si nam na-da, lju-bav i strah.
+w: Ti si nam na-da, lju-bav i strah.
+w: Ti si nam na-da, lju-bav i strah.

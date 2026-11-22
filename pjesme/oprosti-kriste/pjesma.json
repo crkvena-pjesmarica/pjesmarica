@@ -1,0 +1,103 @@
+{
+  "naslov": "Oprosti, Kriste",
+  "pocetniStih": "Oprosti, Kriste, slugama",
+  "teme": [
+    "svetačke"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "474",
+    "skenovi": [
+      {
+        "oznaka": "str. 474",
+        "poveznica": "https://archive.org/details/KantualA4/page/n498/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "O. Anselmo Canjuga („Oprosti, Kriste.”, Kantual, str. 474). Prevoditelj himna nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 183 („Himan”), ima istih sedam kitica i upućuje na notni zapis u Svetoj Ceciliji 1936., sv. 5, koji nije u digitaliziranoj zbirci.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n82/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće, str. 151"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 474 (pod notama)",
+      "tekst": [
+        "Oprosti, Kriste, slugama,",
+        "za koje Oca preblagog",
+        "nas štiteć moli Djevica",
+        "kod prijestolja Ti milosnog."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 474",
+      "tekst": [
+        "I vi, o čete blažene",
+        "anđelskih devet zborova,",
+        "zla odganjajte minula",
+        "i sadanja i buduća."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 474",
+      "tekst": [
+        "O apostoli, proroci,",
+        "pred Sucem vi nas pravednim",
+        "zagovarajte, molite,",
+        "da smiluje se skrušenim."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 474",
+      "tekst": [
+        "Vi, mučenici rumeni,",
+        "vi u odijelu prebijelom",
+        "priznavaoci, zovite",
+        "iz progonstva nas u naš dom."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 474",
+      "tekst": [
+        "Ti, čisto kolo djevica",
+        "i zbore časni, odazvan",
+        "iz pustinje u zvjezdan kraj,",
+        "uvedite nas u svoj stan."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 474",
+      "tekst": [
+        "Vi nevjeru odaljite,",
+        "zametite joj kod nas trag,",
+        "da svojim stadom jedinim",
+        "jedincat vlada Pastir blag."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 474",
+      "tekst": [
+        "Sva slava Ocu vječnomu",
+        "i slavnom Sinu jedinom",
+        "sa Tješiteljem Presvetim",
+        "nek vječnošću se glasi Svom."
+      ]
+    }
+  ],
+  "napomene": [
+    "Hrvatski prepjev himna za blagdan Svih svetih „Placare, Christe, servulis”; latinski himan Kantual donosi na str. 473, a Anđeosko cvijeće (1938.) pod br. 182, odmah ispred ovoga.",
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka.",
+    "Anđeosko cvijeće (1938.) ima u 6. kitici „udaljite”, a u 7. kitici „i slavnomu Sinu” i „svom”; zadržan je Kantualov tekst („odaljite”, „slavnom”, „Svom”), koji odgovara broju nota.",
+    "„prijestolja”, „odijelu” i „prebijelom” pjevaju se tako da je „ije” jedan slog.",
+    "Oznaka tempa u izvorniku: „Andante”. Snimka je izrađena u tempu od 76 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

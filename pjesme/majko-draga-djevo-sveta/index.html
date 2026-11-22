@@ -1,0 +1,75 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Majko draga, Djevo sveta – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Majko draga, Djevo sveta – note i zvuk za učenje pjevanja (Majko draga, Djevo sveta, pučka, harm. Marin Römer, notni list Ureda za crkvenu glazbu Varaždinske biskupije, Varaždin 2022., str. 1).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Majko draga, Djevo sveta</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/majko-draga-djevo-sveta.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Majko draga, Djevo sveta, pučka, harm. Marin Römer, notni list Ureda za crkvenu glazbu Varaždinske biskupije</cite>, Varaždin 2022., str. 1 (sken: <a href="https://glazba.biskupija-varazdinska.hr/userdocsimages/skladbe/20220308-180350-Majko%20draga%2C%20Djevo%20sveta.pdf">notni list (PDF)</a>)</dd>
+          <dt>1. kitica</dt><dd>notni list, pod notama</dd>
+          <dt>Kitice 2–3</dt><dd>notni list, ispod nota</dd>
+          <dt>4. kitica</dt><dd>notni list, ispod nota (= Mali misal 2020., M 16, 2. kitica)</dd>
+          <dt>Napjev</dt><dd>Pučki napjev („Pučka”), harmonizacija Marin Römer; notni list objavljen 2022. na stranicama Ureda za crkvenu glazbu Varaždinske biskupije. Autor riječi nije naveden; riječi o „bojnom vihoru” i stradanju upućuju na ratno vrijeme.</dd>
+          <dt>Usporedni notni zapis</dt><dd>U zbirci Tradicijske crkvene pučke pjesme Požeške biskupije (Požega 2020., str. 250) zabilježena je izvedba iz Kaptola. <a href="https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=251">Požeška zbirka, str. 250</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Napjev je prepisan iz notnog lista (D-dur, 3/4, „Mirno”); prepisan je gornji glas Römerova stavka. Napjev kitice izvor bilježi sa znakom ponavljanja i dvama redcima teksta, a drugi dio pripjeva („Tvojom molbom …”) također sa znakom ponavljanja; ovdje su ispisani.</li>
+          <li>ovo je suvremeni zapis (2022.) pučkog napjeva; stariji notni zapis i godina nastanka riječi nisu pronađeni.</li>
+          <li>Mali misal (2020., M 16) ima prvu i četvrtu kiticu i „Božja Mati”.</li>
+          <li>„lijeka” i „cijeli” pjevaju se tako da je „ije” jedan slog.</li>
+          <li>Snimka je izrađena u tempu od 88 četvrtinki u minuti; izvor ima oznaku „Mirno”.</li>
+          <li>Zapis u obliku ABC: <a href="majko-draga-djevo-sveta.abc">majko-draga-djevo-sveta.abc</a>. Snimka: <a href="zvuk/majko-draga-djevo-sveta.mp3">majko-draga-djevo-sveta.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+%abc-2.1
+%
+% O divna Djevice – pučki napjev, tri kitice; druga polovica svake kitice ponavlja se.
+%
+% Izvor: Pjevajte Gospodu pjesmu novu, Zagreb 2010., br. 768, str. 685
+% („O divna Djevice”, „Harm: L. Kilbertus”). Prepisan je gornji glas
+% četveroglasnog stavka. Ponavljanje kao u izvoru (znak ponavljanja).
+% Riječi: Mali misal 2020., M9 (str. 233); vidi pjesma.json.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:O divna Djevice
+M:3/4
+L:1/4
+Q:1/4=96
+K:C
+% --- prva polovica kitice
+C E F | G3/2 A/ G | c B d | c3/2 A/ G | F D G | E2 z |
+w: O di-vna Dje-vi-ce, ne-be-ska Kra-lji-ce, mo-li za nas.
+w: Od sun-ca sja-jni-ja, od zvije-zda kra-sni-ja, ne-be-ski cvijet,
+w: U Te se u-fa-mo i po-moć če-ka-mo, ne od-bij nas.
+% --- druga polovica kitice (ponavlja se)
+|: c B A | A3/2 G/ G | A G F | F3/2 E/ E | A G B | c2 z :|
+w: Ti zna-deš naj-bo-lje sve na-še ne-vo-lje, o spa-si nas!
+w: bez grije-ha za-če-ta, Dje-vi-ce pre-sve-ta, sla-vi Te svijet.
+w: Do-đi k~nam, Maj-ko, daj kad stig-ne ži-ća kraj: na smrt-ni čas.

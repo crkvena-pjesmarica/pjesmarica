@@ -1,0 +1,50 @@
+%abc-2.1
+%
+% Zora nebom zarudjela – napjev i šest kitica.
+%
+% Izvor: Hosanna, crkvena pjesmarica, sastavio Stjepan Hadrović, Zagreb 1911.,
+% str. 237, br. 4 (uskrsne pjesme). Jednoglasni zapis u ¢; svih šest kitica
+% otisnuto je pod notama.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Pravila zapisa kao u zdravo-djevo.abc. Pravopis „gj” zamijenjen je sa „đ”.
+% Tempo u izvoru nije naveden; Q: je izbor za učenje.
+%
+X:4
+T:Zora nebom zarudjela
+M:C|
+L:1/4
+Q:1/2=72
+K:C
+% --- 1. stih
+c2 G2 | A2 E2 | F2 G2 | A2 G2 |
+w: Zo-ra ne-bom za-ru-dje-la,
+w: E-vo sla-van kralj po-bje-de
+w: Grob ka-me-nit da-nju no-ću
+w: An-đe-o nam pje-va mi-o
+w: Po-bjed-ni-če Kra-lju, Kri-ste,
+w: Sla-va O-cu svih stvo-ro-va,
+% --- 2. stih
+e2 B2 | c2 G2 | (AB) (ce) | d2 c2 |
+w: Pjes-me svud se o-_re_ sa-da;
+w: Gro-ba tam-nog iz_ du-_bi-ne,
+w: Ču-va-li su za-_lud_ lju-di
+w: Do-sta ja-da, do-_sta_ su-za
+w: V’jek nam bu-di u_ po-_mo-ći;
+w: Sla-va Si-nu, Spa-_su_ lju-di,
+% --- 3. stih
+e3 d | c2 B2 | d2 (cB) | A2 G2 |
+w: Sv’jet je ra-dost o-bu-_ze-la,
+w: Na slo-bo-du sv’jet iz-_ve-de
+w: On iz gro-ba svo-jom_ mo-ću
+w: I-sus vas je iz-ba-_vi-o
+w: Sa-ču-vaj nam du-še_ či-ste,
+w: Po sve v’je-ke svih vje-_ko-va
+% --- 4. stih
+c2 G2 | A2 E2 | F2 A2 | G2 C2 |]
+w: A u pa-klu stra-va vla-da.
+w: Iz te gr’ješ-ne gu-ste tmi-ne.
+w: Us-krs-nu, da smr-ti su-di.
+w: Iz đa-vol-skih straš-nih u-za.
+w: Ah o-pro-sti na-šoj zlo-ći.
+w: Sla-va Du-hu sve-tom bu-di.

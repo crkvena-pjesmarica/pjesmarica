@@ -1,0 +1,75 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ne ostavi nas nigdar – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Ne ostavi nas nigdar – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 438–439, br. 5).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Ne ostavi nas nigdar</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/ne-ostavi-nas-nigdar.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 438–439, br. 5 (sken: <a href="https://archive.org/details/KantualA4/page/n462/mode/1up">str. 438</a>, <a href="https://archive.org/details/KantualA4/page/n463/mode/1up">str. 439</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Kantual 1934., str. 438–439, pod notama (= Mali misal 2020., str. 167)</dd>
+          <dt>Napjev</dt><dd>Drugi dio pjesme „5. Svet.” u Kantualu (1934.); autor napjeva nije naveden. Zagrebačka nadbiskupija pjesmu povezuje sa starom bistričkom predajom i navodi Kantual iz 1934. kao izvor. <a href="https://zg-nadbiskupija.hr/print.aspx?id=24903&amp;url=print">Zagrebačka nadbiskupija</a></dd>
+          <dt>Harmonizacija</dt><dd>Franjo Dugan („Harm. Franjo Dugan.”, Kantual, str. 437). Četveroglasni stavak za orgulje ovdje nije preuzet.</dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjesmu donosi i Pjevajte Gospodu pjesmu novu, br. 263, str. 232. <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=232">Pjevajte Gospodu, br. 263</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Napjev je prepisan iz Kantuala (1934.), F-dur, mjera C; prepisan je gornji glas Duganova stavka. Kajkavski oblici „nigdar” i „svigdar” zadržani su.</li>
+          <li>Prva dva stiha imaju isti napjev; isto vrijedi za „Slavno budi ime Isus” i „Ime Isus slavno budi” te za oba „Slavno ime Marija”.</li>
+          <li>„s nama” se pjeva kao jedan slog.</li>
+          <li>Visine su očitane na uvećanom skenu uz crte crtovlja. Dvojbeno: druga nota u „bu-di” i „slav-no” (prvi stih drugog dijela), zapisano a¹ (moguće b¹).</li>
+          <li>Snimka je izrađena u tempu od 56 polovinki u minuti; izvor nema oznake tempa.</li>
+          <li>Zapis u obliku ABC: <a href="ne-ostavi-nas-nigdar.abc">ne-ostavi-nas-nigdar.abc</a>. Snimka: <a href="zvuk/ne-ostavi-nas-nigdar.mp3">ne-ostavi-nas-nigdar.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>
+

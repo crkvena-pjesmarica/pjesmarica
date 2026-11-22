@@ -1,0 +1,45 @@
+%abc-2.1
+%
+% Ljubljeni Jezušek – napjev iz Cithare octochorde, četiri kitice.
+%
+% Izvor: Cithara octochorda, Zagreb 1757., str. 119 (napjev i četiri kitice).
+% Stari kajkavski tekst prenesen je današnjim slovopisom.
+% Visine i ritam: Pjevajte Gospodu pjesmu novu (2010.), br. 804, str. 709
+% („Cithara octochorda”, „Harm: A. Klobučar”), Es-dur, 3/4; slijed tonova
+% jednak je izdanju iz 1757., osim završetka (vidi pjesma.json).
+% Prvi dio (dva stiha) ponavlja se; ovdje je ispisan dvaput.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Ljubljeni Jezušek
+M:3/4
+L:1/4
+Q:1/4=104
+K:Eb
+% --- 1. stih
+B2 G | A2 B | c (BG) | F E2 | F G A | G2 F | F3 |
+w: Ser-ce mo-je te-bi_ da-jem, lju-blje-ni Je-zu-šek!
+w: Ser-ce mo-je vre ta_ li se, pre-žel-ni Je-zu-šek!
+w: Gdo te či-ni za-ver_ že-na, lju-blje-ni Je-zu-šek?
+w: O De-te-ce! o ser_ če-ce! lju-blje-ni Je-zu-šek!
+% --- 2. stih (isti napjev)
+B2 G | A2 B | c (BG) | F E2 | F G A | G2 F | F3 |
+w: I od lju-ba-vi dar_ ša-ljem, ser-če-ni Kri-stu-šek:
+w: Od lju-ba-vi vu-ži_ že se, ser-če-ni Kri-stu-šek:
+w: Nig-dor, neg tvâ lju-bav_ žel-na, ser-če-ni Kri-stu-šek:
+w: Ter iz za-žga-no-ga_ ser-ca, ser-če-ni Kri-stu-šek!
+% --- 3. i 4. stih
+F2 G | F2 G | A F E | F3 | F2 G | F2 G | A F E | F3 |
+w: vze-mi mo-je, daj mi tvo-je, da bu jed-no o-bo-dvo-je,
+w: gda te vi-dim, gda te mi-slim međ vo-le-kom i o-sle-kom
+w: lju-bav tvo-ja, moč je zmož-na, ka je Bo-ga v~ne-bu zmo-gla,
+w: mo-je ser-ce vu ja-sel-ce po-lo-ži se pred De-te-ce,
+% --- 5. i 6. stih
+B G A | B2 c | (BG) F | E3 | F G A | (GF) E | E3 |]
+w: o moj lju-blje-ni Je_ zu-šek! ser-če-ni Kri_ stu-šek!
+w: vu na-ru-ča-ju Maj_ ki-nom, Bo-ga skup člo_ ve-kom.
+w: da Bog za nas De-te_ po-sta, ne-li to za_ do-sta.
+w: me-sto sre-bra, zla-ta_ kin-ča daj mu dar od_ ser-ca.
+

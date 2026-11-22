@@ -1,0 +1,60 @@
+%abc-2.1
+%
+% Do nebesa nek se ori – napjev, šest kitica i pripjev.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 452–453 („Do nebesa.”,
+% „Harm. Franjo Dugan.”, „Andante”). Prepisan je gornji glas četveroglasnog
+% stavka. Drugi dio pripjeva („Dušom, tijelom …”) ponavlja se s voltama,
+% kao u izvoru.
+% Taktovi prelaze preko granica redaka (predtakt na kraju retka).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Andante”).
+%
+X:1
+T:Do nebesa nek se ori
+M:C
+L:1/8
+Q:1/4=84
+K:G
+% --- 1. stih
+D D | G3 G A2 B2 | G4 D2
+w: Do ne-be-sa nek se o-ri
+w: Čuj-te, pu-ci, ši-rom svije-ta,
+w: Stijeg Hr-va-ta, Sr-ce Kri-sta,
+w: Pre-đi na-ši ka-no la-vi
+w: Ne-ka gr-mi pa-ko hu-di,
+w: Kra-lju sla-ve, sil-ni, bla-gi,
+% --- 2. stih
+D D | B3 B c2 B2 | A4 z2
+w: na-ših gru-di grom-ki glas;
+w: o-ci na-ši, čuj-te sad;
+w: tu nam ru-di sre-ća, spas;
+w: za krst ča-sni bi-še boj.
+w: ne-ka bje-sni cije-li svijet,
+w: bla-go-slo-vi za-vjet taj!
+% --- 3. stih
+D D | G3 G A2 B2 | G4 D2
+w: ne-ka je-knu raj-ski dvo-ri,
+w: čuj-te, slu-ge pa-kla kle-ta,
+w: tu slo-bo-da zlat-na bli-sta,
+w: Tko je si-nak o-voj sla-vi,
+w: ne-ka bor-ba lo-mi gru-di,
+w: Bla-go-slo-vi rod nam dra-gi,
+% --- 4. stih
+B B | A3 F F2 E2 | D4 z2
+w: nek nas ču-je I-sus Spas:
+w: ka-ko Hr-vat kli-če mlad:
+w: tu se o-ri slav-ski glas:
+w: Kri-stu vje-ran vije-kom poj:
+w: čvr-sto sto-ji za-vjet svet:
+w: u svom Sr-cu stan mu daj!
+% --- Pripjev
+"^Pripjev"D D | A3 G A2 B2 | c4 z2
+w: I-su-kr-ste, Sr-cu Tvom
+B A | G3 A B2 c2 | d4 z2
+w: s~na-ma naš se ku-ne dom:
+G G |: e3 e d2 c2 | B4 z2
+w: Du-šom, tije-lom vijek sam Tvoj,
+A B | d3 c B2 A2 |1 G4 z2 G G :|2 G4 z2 |]
+w: za krst ča-sni bi-juć boj. Du-šom boj.

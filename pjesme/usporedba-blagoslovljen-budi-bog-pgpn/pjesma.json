@@ -1,0 +1,56 @@
+{
+  "naslov": "Blagoslovljen budi Bog",
+  "pocetniStih": "Blagoslovljen budi Bog! Blagoslovljeno njegovo sveto ime!",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica",
+    "mjesto": "Zagreb",
+    "godina": 2013,
+    "broj": 272,
+    "stranice": "238",
+    "skenovi": [
+      {
+        "oznaka": "Pjevajte Gospodu pjesmu novu (2013.), br. 272, str. 238",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=238"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Pjesmarica za napjev navodi „HC Kantual”."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Anđelko Klobučar. Za jednoglasno pjevanje prepisana je pjevana dionica, a u završnom „Amen” gornji glas."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu, Zagreb 2013., br. 272, str. 238",
+      "tekst": [
+        "Blagoslovljen budi Bog!",
+        "Blagoslovljeno njegovo sveto ime!",
+        "Blagoslovljen Isus Krist, pravi Bog i pravi čovjek!",
+        "Blagoslovljeno ime Isusovo!",
+        "Blagoslovljeno presveto Srce Isusovo!",
+        "Blagoslovljena predragocjena Krv Isusova!",
+        "Blagoslovljen Isus u presvetom Oltarskom Sakramentu!",
+        "Blagoslovljen Duh Sveti Utješitelj!",
+        "Blagoslovljena velika Bogorodica, presveta Djevica Marija!",
+        "Blagoslovljeno sveto i bezgrešno njezino začeće!",
+        "Blagoslovljeno njezino slavno uznesenje!",
+        "Blagoslovljeno ime Marije Djevice i Majke!",
+        "Blagoslovljen sveti Josip, njezin prečisti Zaručnik!",
+        "Blagoslovljen Bog u svojim anđelima i u svojim svetima!",
+        "Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "U tisku je četrnaest zaziva raspoređeno u sedam parova. Nakon posljednjeg para pjeva se „Amen”.",
+    "Recitacija je na tonu fis. Trajanje pojedinih slogova na tom tonu i tempo od 88 četvrtinki u minuti odabrani su za ovu snimku. Završeci zaziva slijede notne vrijednosti i raspored slogova iz pjesmarice."
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "naslov": "Isusu Kristu Kralju",
+  "pocetniStih": "Isuse Kralju, Isuse slavo",
+  "teme": [
+    "Krist Kralj"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "460–462",
+    "skenovi": [
+      {
+        "oznaka": "str. 460",
+        "poveznica": "https://archive.org/details/KantualA4/page/n484/mode/1up"
+      },
+      {
+        "oznaka": "str. 461",
+        "poveznica": "https://archive.org/details/KantualA4/page/n485/mode/1up"
+      },
+      {
+        "oznaka": "str. 462",
+        "poveznica": "https://archive.org/details/KantualA4/page/n486/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi",
+      "podatak": "S. Bernardina Horvat („Spjevala S. Bernardina Horvat.”, Kantual, str. 460)."
+    },
+    {
+      "uloga": "Napjev",
+      "podatak": "S. Marija Tarzicija Fosić (Kantual, str. 460)."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 179, ima iste kitice.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n80/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće 1938."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 180, str. 160 („Isuse Kralju”, T. Fosić), u istom tonalitetu (C-dur) i mjeri (3/4). Slijed tonova i ritam jednaki su u šesnaest taktova kitice i u prvih osam taktova pripjeva, koliko je otisnuto na toj stranici.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=160",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 160"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 460–462 (pod notama)",
+      "tekst": [
+        "Isuse Kralju, Isuse slavo!",
+        "Vječna Ti hvala, beskrajna čast!",
+        "Nebo je Tvoje prijestolje divno,",
+        "svemirom Tvoja stere se vlast.",
+        "Pripjev: Slava Ti, Kralju, slava Ti, Bože!",
+        "Pred Tobom sve je pepeo, prah.",
+        "Dokle smo Tvoji, tko nam što može,",
+        "Ti si nam nada, ljubav i strah,",
+        "Ti si nam nada, ljubav i strah."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 462",
+      "tekst": [
+        "Isuse Kralju mira i sreće,",
+        "uz Tebe stoji narod vas Tvoj,",
+        "opojen vinom kraljevskog pira",
+        "za Tebe hrli u sveti boj.",
+        "Slava Ti, Kralju …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 462",
+      "tekst": [
+        "Isuse Kralju sunca i slave,",
+        "divna je Tvoje desnice moć,",
+        "paklenog ropstva rastrga lance,",
+        "donese svijetlo, rasprši noć.",
+        "Slava Ti, Kralju …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 462",
+      "tekst": [
+        "Isuse Kralju ljubavi vječne,",
+        "Srce je Tvoje ljubavi hram,",
+        "puno je blaga, milosti za nas,",
+        "Svojom nas krvlju napajaš sam.",
+        "Slava Ti, Kralju …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 462",
+      "tekst": [
+        "Isuse Kralju vjerni i dobri,",
+        "Ti si nam život, istina, put,",
+        "bez Tebe nema svijetla ni snage,",
+        "čeka nas poraz krvav i ljut.",
+        "Slava Ti, Kralju …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 462",
+      "tekst": [
+        "Isuse Kralju, ufanje naše,",
+        "zastava Tvoja znak nam je svet,",
+        "ponosno svoja dižemo čela,",
+        "neka nas po njoj pozna sav svijet.",
+        "Slava Ti, Kralju …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 462",
+      "tekst": [
+        "Isuse Kralju silni i moćni,",
+        "pobjede Tvoje svanut će dan;",
+        "mi ćemo s Tobom, dobri naš Kralju,",
+        "radosni u Tvoj unići stan.",
+        "Slava Ti, Kralju …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji glas vokalnog sustava; klavirska (orguljska) pratnja nije prepisana.",
+    "Skenovi stranica 460 i 461 malo su nagnuti; visine su očitane nakon ispravljanja nagiba i provjerene prema Pjevajte Gospodu (2010.).",
+    "Pripjev se pjeva nakon svake kitice; njegov posljednji stih („Ti si nam nada, ljubav i strah”) ponavlja se, drugi put „ff” i „ritardando”.",
+    "Kitica završava na gis1 (s korunom), a prvi stih pripjeva počinje na e1.",
+    "„prijestolje” i „svijetlo”, „svijetla”, „svijet” pjevaju se tako da je „ije” jedan slog.",
+    "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 100 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

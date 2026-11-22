@@ -1,0 +1,67 @@
+{
+  "naslov": "Gospodine Bože",
+  "pocetniStih": "Gospodine Bože živi, nebo, zemlja, sve je Tvoje",
+  "teme": [
+    "misne"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "99–100",
+    "skenovi": [
+      {
+        "oznaka": "str. 99",
+        "poveznica": "https://archive.org/details/KantualA4/page/n123/mode/1up"
+      },
+      {
+        "oznaka": "str. 100",
+        "poveznica": "https://archive.org/details/KantualA4/page/n124/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Cithara octochorda, 1701. (prema Kantualu, str. 99; harm. Franjo Dugan). Pristup (Gospodine, smiluj se) iz Kantualova ciklusa pjesama za tihu misu."
+    },
+    {
+      "uloga": "Tekst",
+      "podatak": "Anđeosko cvijeće (1938.), br. 13 („Gospodine Bože živi”, Pristup), ima isti tekst.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n13/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće 1938."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Virgini Matri (1921.), str. 12, br. 3 („Gospodine, Bože živi. Pristup.”, harm. F. Dugan), u istom tonalitetu (G-dur) i mjeri. Slijed tonova i ritam jednaki su u prvom dijelu i na kraju srednjeg dijela; melizma na „Kri-” zapisana je ondje s triolama. Ondje je srednji dio označen „1-2.”.",
+      "poveznica": "https://archive.org/details/virgini_matri_crkvena_pjesmarica_za_dvo_i_troglasni_zenski_zbor_uz_pratnju_orgulja_1921/page/n11/mode/1up",
+      "oznakaPoveznice": "Virgini Matri, str. 12"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 99–100 (pod notama)",
+      "tekst": [
+        "Gospodine Bože živi,",
+        "nebo, zemlja, sve je Tvoje;",
+        "Kralj, gospodar Ti si svega stvorenog,",
+        "smiluj se.",
+        "Kriste Bože, Spase čovječanstva,",
+        "nebo nama podaj svim,",
+        "smiluj se.",
+        "Gospodine Duše sveti,",
+        "ljubavi si vrutak živi,",
+        "posveti nas svojim darom milosti,",
+        "smiluj se."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Pjesma je pristup (Gospodine, smiluj se) iz Kantualova ciklusa za tihu misu; ostali dijelovi ciklusa (Slava i dalje) nisu ovdje uvršteni.",
+    "Kantual nakon srednjeg dijela propisuje ponavljanje prvog dijela do oznake „Fine” s drugim tekstom („Da Capo al Fine s drugim tekstom”); ovdje je ponavljanje ispisano.",
+    "Na „Kri-” u srednjem dijelu pjeva se šest nota pod lukom (g, h, c, d–cis, d). U 13. taktu je f bez povisilice, a u 14. ponovno fis.",
+    "Kantual pod notama ima „tvo-je”, „kralj”; Anđeosko cvijeće (1938.) „Tvoje”, „Kralj”.",
+    "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 88 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

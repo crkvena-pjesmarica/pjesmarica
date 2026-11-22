@@ -1,0 +1,80 @@
+{
+  "naslov": "Moj Isuse",
+  "pocetniStih": "Moj Isuse, raskriljujem k Tebi ruke",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "123–124",
+    "broj": "3",
+    "skenovi": [
+      {
+        "oznaka": "str. 123",
+        "poveznica": "https://archive.org/details/KantualA4/page/n147/mode/1up"
+      },
+      {
+        "oznaka": "str. 124",
+        "poveznica": "https://archive.org/details/KantualA4/page/n148/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Vinko Žganec („V. Žganec.”, Kantual, str. 123). Autor riječi nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Srce Isusovo (1932.), br. 91, Kruh nebeski (1941.), br. X, i Mali misal (2020.), S4, imaju iste četiri kitice.",
+      "poveznica": "https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=256",
+      "oznakaPoveznice": "Srce Isusovo 1932."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 245, str. 222 („Moj Isuse”, V. Žganec; harm. prilagodio dvoglasju A. Klobučar), polustepen niže (Es-dur). Slijed tonova i ritam jednaki su u svih deset taktova; jednaka je i podjela slogova („prije-sto-lje”, „zvije-zdo”, „svije-tli”). Ondje je orguljski uvod drukčiji i dodan je završni orguljski dio.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=222",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 222"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 124 (pod notama)",
+      "tekst": [
+        "Moj Isuse, raskriljujem k Tebi ruke,",
+        "da se sjetiš svoga križa, svoje muke."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 124",
+      "tekst": [
+        "Moj Isuse, otvaram Ti usta svoja,",
+        "da sve čuješ što mi želi duša moja."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 124",
+      "tekst": [
+        "Moj Isuse, otkrivam Ti srce svoje,",
+        "prijestolje da sveto nađeš u njem svoje."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 124 (otisnuta kao „3.”)",
+      "tekst": [
+        "Moj Isuse, uzdižem Ti bolne oči,",
+        "zvijezdo moja, svijetli meni u toj noći."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Orguljska predigra (str. 123) i pratnja nisu prepisane.",
+    "U Kantualu je posljednja kitica pogreškom označena brojem 3; ovdje je četvrta, kao u Srcu Isusovu (1932.) i Malom misalu.",
+    "Riječi „prijestolje”, „zvijezdo” i „svijetli” pjevaju se tako da je „ije” jedan slog (prije-sto-lje, zvije-zdo, svije-tli), kao u Pjevajte Gospodu (2010.).",
+    "Kantual u 3. kitici piše „Prijestolje” velikim slovom na početku stiha; ovdje je malim slovom, kao u ostalim kiticama i u Malom misalu. Kruh nebeski (1941.) ondje ima „Prestolje”.",
+    "Zarez iza „zvijezdo moja” dodan je prema Srcu Isusovu (1932.) i Malom misalu.",
+    "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 92 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

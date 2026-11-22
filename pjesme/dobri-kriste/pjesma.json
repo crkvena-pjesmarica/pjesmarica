@@ -1,0 +1,71 @@
+{
+  "naslov": "Dobri Kriste",
+  "pocetniStih": "Dobri Kriste, Sine Božji, za nas griješne propeti",
+  "teme": [
+    "korizma"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "283",
+    "broj": "7",
+    "skenovi": [
+      {
+        "oznaka": "str. 283",
+        "poveznica": "https://archive.org/details/KantualA4/page/n307/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Cithara octochorda, 1701. (prema Kantualu, str. 283; harm. Vinko Žganec)."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 94, i Pjevajte Gospodu pjesmu novu (2010.), br. 491, imaju iste dvije kitice.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=413",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 413"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 491, str. 413 („Dobri Kriste”, Cithara octochorda, harm. L. Županović), u istom tonalitetu (dorski na d) i mjeri. Slijed tonova, ritam i lukovi jednaki su u svih šesnaest taktova, i ponavljanje drugog dijela.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=413",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 413"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 283 (pod notama)",
+      "tekst": [
+        "Dobri Kriste, Sine Božji,",
+        "za nas griješne propeti!",
+        "Tebe plače Djeva Mati",
+        "ljubeć križ Tvoj presveti,",
+        "na kom Ti si za spas svijeta",
+        "Svoju krvcu prolio!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 283",
+      "tekst": [
+        "Plačite, sve majke, gorko",
+        "Sina moga jedinog,",
+        "raspeta na drvu križa,",
+        "Spasa svoga premilog,",
+        "vašem srcu, vašoj duši",
+        "tješitelja dobroga!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Orguljski uvod i pratnja nisu prepisani.",
+    "Napjev je dorski (završava na d, bez predznaka).",
+    "Drugi dio kitice u izvoru je između znakova ponavljanja; ovdje je ponavljanje ispisano, s riječima drugog i trećeg retka kitice.",
+    "Na „be” (Tebe) i „križ” pjevaju se tri note pod lukom, a na nekoliko drugih slogova dvije.",
+    "Kantual pod notama piše „grije-šne”, Anđeosko cvijeće (1938.) „griješne”, Pjevajte Gospodu „grješne”; u 2. kitici Anđeosko cvijeće ima „Tješitelja” velikim slovom.",
+    "„griješne” i „svijeta” pjevaju se tako da je „ije” jedan slog.",
+    "Kantual ovdje nema oznake tempa za pjevani dio. Snimka je izrađena u tempu od 60 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

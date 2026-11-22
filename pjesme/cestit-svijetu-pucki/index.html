@@ -1,0 +1,72 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Čestit svijetu (pučki napjev, Pjevajte Gospodu) – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Čestit svijetu – note i zvuk za učenje pjevanja (Pjevajte Gospodu pjesmu novu, Zagreb 2010., str. 725–726, br. 828).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Čestit svijetu (pučki napjev, Pjevajte Gospodu)</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/cestit-svijetu-pucki.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Pjevajte Gospodu pjesmu novu</cite>, Zagreb 2010., str. 725–726, br. 828 (sken: <a href="https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=725">str. 725</a>)</dd>
+          <dt>Kitice 1–3</dt><dd>Kruh nebeski 1961., str. 381, br. I (= Mali misal 2020., B15)</dd>
+          <dt>Kitice 4–10</dt><dd>Kruh nebeski 1961., str. 381, br. I</dd>
+          <dt>Napjev</dt><dd>Pučki božićni napjev. Klobučarov notni zapis upućuje na Jaićevu zbirku iz 1850. U usporedbi s Jaićevim izdanjem razlikuju se završetak prvih dvaju stihova, melodija uz „Tužni mrak je prošao” i ponavljanje završetka pripjeva.</dd>
+          <dt>Prvi notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu, br. 828. Harmonizacija Izaka Špralje. <a href="https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=725">Str. 725.</a></dd>
+          <dt>Drugi notni zapis</dt><dd>Čestit svijetu. Harmonizacija Anđelka Klobučara. U oba zapisa prepisana je pjevačka melodija za jednoglasno učenje. <a href="https://crkvena-glazba.hr/wp-content/uploads/2019/11/%C4%8Cestit-svijetu-harm.-A.-KLobu%C4%8Dar.pdf">Zborske note.</a></dd>
+          <dt>Kitice</dt><dd>Kruh nebeski (1961.), str. 381, br. I: deset kitica s pripjevom. Mali misal (2020., B15) donosi prve tri. <a href="https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=196">Kruh nebeski 1961.</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Svih deset kitica pjeva se s pripjevom. Od riječi „Slava Bogu višnjemu” završni se dio pripjeva pjeva dvaput, kako je označeno u oba zapisa.</li>
+          <li>Zapis u obliku ABC: <a href="cestit-svijetu-pucki.abc">cestit-svijetu-pucki.abc</a>. Snimka: <a href="zvuk/cestit-svijetu-pucki.mp3">cestit-svijetu-pucki.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

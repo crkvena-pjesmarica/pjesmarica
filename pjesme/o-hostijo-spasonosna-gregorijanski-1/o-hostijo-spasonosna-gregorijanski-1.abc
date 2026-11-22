@@ -1,0 +1,40 @@
+%abc-2.1
+%
+% O Hostijo spasonosna (gregorijanski napjev I) – tri kitice i Amen.
+%
+% Izvor: notni list „O HOSTIJO SPASONOSNA I.”, „Gregorijanski napjev”,
+% objavljen na crkvena-glazba.hr (2016.), s pratnjom za orgulje.
+% Prepisan je gornji glas. Svi su stihovi kitice u izvoru zapisani u dva
+% retka bez taktova; ovdje su crte na kraju retka zapisane kao taktne
+% crte (M:none). Izvor ne ponavlja drugu polovicu kitice.
+% Note jednog sloga povezane su gredom ili lukom kao u izvoru.
+% Osminska stanka na početku prvog retka nije prepisana (pjesma počinje
+% prvim slogom); stanka na početku drugog retka jest.
+% „Amen” se pjeva samo nakon 3. kitice (w: *).
+% Riječi: Mali misal 2020., S5; vidi pjesma.json.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:O Hostijo spasonosna (gregorijanski napjev I)
+M:none
+L:1/8
+Q:1/8=160
+K:Eb
+% --- 1. i 2. stih
+E G F G A (GF) E E2 G G F G B =A B B2 |
+w: O Ho-sti-jo spa-so-_no-sna, što o-tva-raš nam ši-rom raj,
+w: O Ho-sti-jo naj-sve-_ti-ja, što hra-niš du-še ne-vi-ne,
+w: Go-spo-di-nu Tro-je-_di-nom nek bu-de sla-va vje-či-ta,
+% --- 3. i 4. stih
+z B c B G A (BA) G F2 G E F G A (GF) E E2 |
+w: sred hr-va-nja sud-bo-_no-sna, Ti ja-čaj nas i o-_ču-vaj.
+w: u-dije-li ja-kost o-_ni-ma, što tra-že po-moć s~vi-_si-ne.
+w: koj ži-vot vječ-ni pu-_ku svom u raj-skom do-mu ne-_ka da.
+% --- Amen (samo nakon 3. kitice)
+(EFE) (D2E2) |]
+w: *
+w: *
+w: A-__men._
+

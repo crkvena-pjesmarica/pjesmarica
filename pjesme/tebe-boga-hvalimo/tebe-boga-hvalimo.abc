@@ -1,0 +1,62 @@
+%abc-2.1
+%
+% Tebe Boga hvalimo – napjev i pet kitica.
+%
+% Izvor napjeva: Virgini Matri, crkvena pjesmarica za dvo- i troglasni ženski
+% zbor uz pratnju orgulja, 1921., str. 123, br. 4 („Tebe Boga hvalimo.”,
+% „Harm. Franjo Dugan.”). Prepisan je gornji glas.
+% U izvoru se prvih osam taktova ponavlja (znak ponavljanja) s drugim tekstom
+% (3. i 4. stih); ovdje su ispisani dvaput.
+% Kitice 1, 2, 4, 5: Virgini Matri; 3. kitica: Anđeosko cvijeće 1938.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Tebe Boga hvalimo
+M:3/4
+L:1/4
+Q:1/4=96
+K:F
+% --- 1. stih
+F2 F | (FE) F | (GF) E | F3 |
+w: Te-be Bo-_ga hva-_li-mo,
+w: Ke-ru-bi-_ni slož-_no svi
+w: Svijet i ne-_bo pre-_pu-no
+w: Mu-če-ni-_ci hva-_le Te
+w: I-sus slav-_ni kralj_ i Bog,
+% --- 2. stih
+A2 A | (AB) c | (cB) A | G2 z |
+w: vjer-no i-_spo-vije-_da-mo.
+w: du-bo-ko_ se kla-_nja-ju,
+w: ve-li-čan-_stva Tvo-_je-ga;
+w: s~Cr-kvom Bo-_ga pra-_vo-ga,
+w: ro-đe-ni_ od Dje-_vi-ce,
+% --- 3. stih (napjev 1. stiha)
+F2 F | (FE) F | (GF) E | F3 |
+w: Vječ-nog O-_ca sla-_vi-mo,
+w: Se-ra-fi-_ni smjer-_no Ti
+w: a-po-sto-_li pot-_pu-no
+w: ne-pre-sta-_no sla-_ve Te,
+w: Sin od vije-_ka O-_ca svog,
+% --- 4. stih (napjev 2. stiha)
+A2 A | (AB) c | (cB) A | G2 z ||
+w: slož-nim gla-_som pje-_va-mo:
+w: jed-no-glas-_no pje-_va-ju:
+w: hva-le Bo-_ga svo-_je-ga;
+w: O-ca svo-_ga do-_bro-ga,
+w: o-prav na-_še kri-_vi-ce,
+% --- 5. stih
+(GA) B | (BA) G | A2 B | c3 |
+w: Na_ ne-be-_s'ma an-đe-li
+w: Svet,_ svet, svet_ je Go-spod Bog,
+w: pro-_ro-ci_ go-spod-stvu Tvom
+w: Si-_na, Du-_ha Sve-to-ga,
+w: si-_lu pa-_kla o-bo-ri,
+% --- 6. stih
+d2 d | (cB) A | (BA) G | F3 |]
+w: štu-ju Te_ s~ar-kan-_đe-li.
+w: kralj pre-slav-_ni pu-_ka svog!
+w: kla-nja-ju_ se vje-_či-tom.
+w: Troj-stvo, Bo-_ga jed-_no-ga.
+w: i nam ne-_bo o-_tvo-ri.

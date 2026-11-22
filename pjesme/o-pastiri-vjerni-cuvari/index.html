@@ -1,0 +1,77 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>O pastiri, vjerni čuvari – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="O pastiri, vjerni čuvari – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 243–245, br. 16).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>O pastiri, vjerni čuvari</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/o-pastiri-vjerni-cuvari.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 243–245, br. 16 (sken: <a href="https://archive.org/details/KantualA4/page/n267/mode/1up">str. 243</a>, <a href="https://archive.org/details/KantualA4/page/n268/mode/1up">str. 244</a>, <a href="https://archive.org/details/KantualA4/page/n269/mode/1up">str. 245</a>)</dd>
+          <dt>1. kitica</dt><dd>Kantual 1934., str. 243–245</dd>
+          <dt>Kitice 2–4</dt><dd>Kantual 1934., str. 245</dd>
+          <dt>Riječi i napjev</dt><dd>Stara hrvatska božićna pjesma (Kantual, str. 243; harm. Franjo Dugan). Pjevajte Gospodu (2010.) navodi da je iz zbirke Đure Vejkovića.</dd>
+          <dt>Kitice</dt><dd>Anđeosko cvijeće (1938.), br. 78, ima iste četiri kitice. <a href="https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n29/mode/1up">Anđeosko cvijeće 1938.</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu (2010.), br. 405, str. 346 („O pastiri, vjerni čuvari”, iz zbirke Đ. Vejkovića, harm. M. Lešćan), mala terca niže. Slijed tonova i ritam jednaki su u svih dvadeset taktova; ondje su pod notama 1. i 2. kitica, a u 2. kitici „po-klon&#39;te se svi du-bo-ko” (osam slogova). <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=346">Pjevajte Gospodu, str. 346</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Orguljski uvod i pratnja nisu prepisani.</li>
+          <li>Predznak je jedan b, a napjev završava na g (g-mol, dorski obris).</li>
+          <li>U drugoj polovici kitice ponavlja se drugi i četvrti polustih („gore do neba”, „Boga svojega”); Kantual to ispisuje pod notama 1. kitice, a ovdje je jednako i u ostalim kiticama, kao u Pjevajte Gospodu za 2. kiticu.</li>
+          <li>U 2. kitici stih „Poklonite se svi duboko” ima devet slogova; zato se dvije osminke u 15. taktu pjevaju na dva sloga („te se”). Pjevajte Gospodu ima „poklon&#39;te se” (osam slogova).</li>
+          <li>Kantual na kraju ima i drugi završni takt s oznakom „ili” (za 4. kiticu, s drugim akordom u pratnji); u gornjem glasu nota je ista.</li>
+          <li>„lijepim”, „cvijetkom”, „cvijetak”, „svijet” i „Dijete” pjevaju se tako da je „ije” jedan slog.</li>
+          <li>Oznaka tempa u izvorniku: „Odrešito”. Snimka je izrađena u tempu od 104 četvrtinke u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="o-pastiri-vjerni-cuvari.abc">o-pastiri-vjerni-cuvari.abc</a>. Snimka: <a href="zvuk/o-pastiri-vjerni-cuvari.mp3">o-pastiri-vjerni-cuvari.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

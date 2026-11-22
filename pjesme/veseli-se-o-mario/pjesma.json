@@ -1,0 +1,139 @@
+{
+  "naslov": "Veseli se, o Mario",
+  "pocetniStih": "Veseli se, o Mario, koja tužna jesi bila",
+  "teme": [
+    "Uskrs",
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah",
+    "mjesto": "Budim",
+    "godina": 1850,
+    "stranice": "71",
+    "broj": "II",
+    "skenovi": [
+      {
+        "oznaka": "str. 71",
+        "poveznica": "https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n89/mode/1up"
+      },
+      {
+        "oznaka": "kitice: Vinac 1852., str. 97–98",
+        "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n122/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Pisma II. Uskrsnja u Jaićevim Napivima (1850.), dvoglasno s pratnjom orgulja. Autor nije naveden. Jaić bilježi da se na isti napjev može pjevati i III. uskrsna pjesma („Opet Sunce svitlost steče”)."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Vinac bogoljubnih pisamah (1852.), str. 97–98, Pisma II, ima trinaest dvostiha; uz rub stoji „Alleluja”.",
+      "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n123/mode/1up",
+      "oznakaPoveznice": "Vinac 1852., str. 98"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Jaić 1850., str. 71 (pod notama); Vinac 1852., str. 97",
+      "tekst": [
+        "Veseli se, o Mario, Alleluja, alleluja;",
+        "koja tužna jesi bila, Alleluja, alleluja."
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 97",
+      "tekst": [
+        "Jer koga si ti nosila, Alleluja …",
+        "čistim mlikom odoila: Alleluja …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 97",
+      "tekst": [
+        "Sin tvoj dragi Isus slavni Alleluja …",
+        "jest doisto usto nami, Alleluja …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 97",
+      "tekst": [
+        "Silu smrti on pridobi, Alleluja …",
+        "sužnje pakla oslobodi. Alleluja …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 97",
+      "tekst": [
+        "Uskrsnuo je Sin Boga Alleluja …",
+        "za spasenje puka svoga. Alleluja …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 97",
+      "tekst": [
+        "Da bi i mi uskrsnuli, Alleluja …",
+        "i u nebo s' njim dospili. Alleluja …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 97",
+      "tekst": [
+        "Isukrste, Kralju vični, Alleluja …",
+        "daj u nebo nam unići. Alleluja …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 97",
+      "tekst": [
+        "Kada i mi uskrsnemo, Alleluja …",
+        "daj da k' tebi svi dojdemo. Alleluja …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 97",
+      "tekst": [
+        "Moli, Majko, za nas Boga, Alleluja …",
+        "jedinoga Sinka tvoga. Alleluja …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 97",
+      "tekst": [
+        "Da nam grihe on oprosti, Alleluja …",
+        "milost svoju svim dopusti. Alleluja …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 98",
+      "tekst": [
+        "U tom uskrsnom veselju Alleluja …",
+        "mi svi Bogu dajmo falu. Alleluja …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 98",
+      "tekst": [
+        "Slava budi Ocu Bogu, Alleluja …",
+        "slavu Sinu dajmo mlogu. Alleluja …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 98",
+      "tekst": [
+        "Slava i Duhu Svetomu, Alleluja …",
+        "Trojstvu, Bogu jedinomu. Alleluja …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji glas Jaićeva dvoglasnog zapisa; drugi glas i pratnja nisu prepisani. Pjesma je u C-duru, u mjeri 3/8, s predtaktom od jedne osminke.",
+    "Svaki se poluredak kitice pjeva na svoj dio napjeva, a iza svakoga dvaput „Alleluja”, kako je otisnuto pod notama 1. kitice. Vinac to označuje riječju „Alleluja” uz rub svih kitica.",
+    "Jaić pod notama ima „Ve-se-li-se oh Ma-ri-o”; Vinac „Veselise o Mario!”. Oblik imena „Mario” je zadržan, kako traži popis pjesama.",
+    "Kitice su prepisane iz Vinca (1852.) u suvremeni pravopis, uz zadržane ikavske i starije oblike („mlikom”, „odoila”, „doisto”, „usto”, „pridobi”, „vični”, „unići”, „dojdemo”, „grihe”, „falu”, „mlogu”). Vinac piše „kogasi”, „tvoi”, „smèrti”, „Uskèrsnuo”, „Dabi”, „Isukèrste”, „Otcu”, „Troistvu”; ovdje je „koga si”, „tvoj”, „smrti”, „Uskrsnuo”, „Da bi”, „Isukrste”, „Ocu”, „Trojstvu”.",
+    "„tvoi” (3. kitica) pjeva se kao jedan slog (tvoj), da broj slogova odgovara napjevu.",
+    "U kiticama se na kraju retka zbog sažetosti piše samo „Alleluja …”; pjeva se kao u 1. kitici.",
+    "Jaić ne navodi tempo za ovu pjesmu. Snimka je izrađena u tempu od 50 udaraca u minuti (jedan udarac traje cijeli takt od 3/8), a za vježbu se može usporiti."
+  ]
+}

@@ -1,0 +1,47 @@
+%abc-2.1
+%
+% Ja se kajem – pjevačka melodija i pet kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 286, br. 10
+% („Ja se kajem.”, „(Dalmacija.)”, „Harm. Ivan Ocvirk.”, Allegretto).
+% Prepisan je gornji glas četveroglasnog stavka. Pod notama je 1. kitica;
+% kitice 2–5 otisnute su ispod nota. „Amen.” na kraju nije prepisan.
+% Mjera se mijenja (3/8 i 4/8), kao u izvoru.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje.
+%
+X:10
+T:Ja se kajem
+M:3/8
+L:1/16
+Q:1/8=126
+K:Eb
+% --- 1. stih (taktovi 1–4)
+B4 (AG) | F2 (G3B) | B4 (AG) | F2 G4 |
+w: Ja se_ ka-jem,_ Bo-že_ mi-li,
+w: Mi-lo-_sr-đe_ Tvo-je_ ve-će,
+w: Ja Te_ lju-bim,_ do-bri_ Bo-že,
+w: Ja sam_ spra-van_ sve-ko-_li-ko
+w: Grije-he_ svo-je_ i pri-_ko-re
+% --- 2. stih (taktovi 5–7)
+B2 B2 A2 | G4 (FG) | [M:4/8] A2 G2 F4 |
+w: od sva-ko-ga grije-_ha mo-ga,
+w: Ne-go mo-je sve_ kri-vi-ne;
+w: Iz dna sr-ca lju-_bim Te-be
+w: Iz-gu-bi-ti i_ u-mrije-ti,
+w: Na-mje-sni-ku Tvom_ ot-krit ću,
+% --- 3. stih (taktovi 8–11)
+(B2c4) (3BAG | [M:3/8] F2 (G3B) | B4 (AG) | F2 G4 |
+w: Mo-_je__ sr-ce_ gor-ko_ cvi-li,
+w: Tvo-_ja__ mi-lost_ pu-stit_ ne će,
+w: Što_ mi__ vi-še_ du-ša_ mo-že,
+w: Ne-_go__ Te-be,_ raj-ska_ di-ko,
+w: I_ što-__god mi_ da po-_ko-re,
+% --- 4. stih (taktovi 12–14)
+B2 A2 A2 | G4 (FG) | [M:4/8] A2 G2 !fermata!F4 |]
+w: jer u-vrije-dih Te-_be Bo-ga.
+w: Skru-šen gre-šnik da_ po-gi-ne.
+w: Vi-še ne-go sa-_mog se-be.
+w: U-na-pre-dak u-_vrije-di-ti.
+w: Bo-go-lju-bno iz-_vr-šit ću.

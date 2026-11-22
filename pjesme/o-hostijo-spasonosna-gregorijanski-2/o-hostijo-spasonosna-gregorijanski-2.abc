@@ -1,0 +1,40 @@
+%abc-2.1
+%
+% O Hostijo spasonosna (gregorijanski napjev II) – tri kitice i Amen.
+%
+% Izvor: notni list „O HOSTIJO SPASONOSNA II”, „Gregorijanski napjev”,
+% objavljen na crkvena-glazba.hr (2016.), s pratnjom za orgulje.
+% Prepisan je gornji glas. Svi su stihovi kitice u izvoru zapisani u dva
+% retka bez taktova; ovdje su crte na kraju retka zapisane kao taktne
+% crte (M:none). Izvor ne ponavlja drugu polovicu kitice.
+% Note jednog sloga povezane su gredom ili lukom kao u izvoru.
+% Osminska stanka na početku prvog retka nije prepisana (pjesma počinje
+% prvim slogom); stanka na početku drugog retka jest.
+% „Amen” se pjeva samo nakon 3. kitice (w: *).
+% Riječi: Mali misal 2020., S5; vidi pjesma.json.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:O Hostijo spasonosna (gregorijanski napjev II)
+M:none
+L:1/8
+Q:1/8=160
+K:C
+% --- 1. i 2. stih
+G (GA cBA) (GF) (AG) (ABA) G F G2 G B c d (cB) (AG) A c2 |
+w: O Ho-____sti-_jo_ spa-__so-no-sna, što o-tva-raš nam_ ši-_rom raj,
+w: O Ho-____sti-_jo_ naj-__sve-ti-ja, što hra-niš du-še_ ne-_vi-ne,
+w: Go-spo-____di-_nu_ Tro-__je-di-nom nek bu-de sla-va_ vje-_či-ta,
+% --- 3. i 4. stih
+z c A c G (GA) (AG) F G2 F (AG) (Ac) (cB) (AG) E F G2 |
+w: sred hr-va-nja sud-_bo-_no-sna, Ti ja-_čaj_ nas_ i_ o-ču-vaj.
+w: u-dije-li ja-kost_ o-_ni-ma, što tra-_že_ po-_moć_ s~vi-si-ne.
+w: koj ži-vot vje-čni_ pu-_ku svom u raj-_skom_ do-_mu_ ne-ka da.
+% --- Amen (samo nakon 3. kitice)
+(GAG) (F2G2) |]
+w: *
+w: *
+w: A-__men._
+

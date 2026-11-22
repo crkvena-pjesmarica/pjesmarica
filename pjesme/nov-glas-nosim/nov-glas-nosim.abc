@@ -1,0 +1,105 @@
+%abc-2.1
+%
+% Nov glas nosim – napjev i pet kitica.
+%
+% Izvor napjeva: Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah, Budim
+% 1850., str. 42, Pisma V. Božićna („Nov glas nosim.” — „Na listu 46.”).
+% Prepisan je gornji glas dvoglasnog zapisa s pratnjom; male note i
+% međuigre orgulja nisu prepisane. Jaić prvi dio (dva stiha) i zadnji dio
+% („A, a, a! …” i „Što će biti …”) bilježi s ponavljanjem; ovdje su
+% ponavljanja ispisana.
+% Kitice: Vinac bogoljubnih pisamah, 1852., str. 51–52, Pisma V.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa za pjesmu).
+%
+X:1
+T:Nov glas nosim
+M:2/4
+L:1/4
+Q:1/4=88
+K:A
+% --- 1. stih
+A (G/F/) | E2 | D2 | C z | c c | B B | A z |
+w: Nov__ Glas no-sim, va-mi Pa-sti-ri,
+w: U__ Bet-le-mu hod-te mo-tri-ti,
+w: Na__ vi-sti-telj An-đeo na-vi-sti,
+w: Sin__ Ma-ri-je I-sus na-zva se,
+w: Rad__ nas ka-da jest se ro-di-o,
+% --- 2. stih (ponavljanje prvog dijela)
+A (G/F/) | E2 | D2 | C z | c c | B B | A z |
+w: stoj__ te pro-sim, stal-ni u vi-ri;
+w: i__ go-le-mu svit-lost vi-di-ti,
+w: da__ Spa-si-telj ro-di se i-sti,
+w: na__ še gri-he sve pri-mi na se,
+w: i__ nas sa-da već po-ho-di-o,
+% --- 3. stih
+c A | c e | (e/d/) (d/c/) | B2 |
+w: No-ćas se je zgo_ di_ lo,
+w: Po-klon-te se Di_ vi_ ci,
+w: Po pri-či-stoj Di_ vi_ ci,
+w: On ho-ti se ro_ di_ ti,
+w: Daj-mo mu sla-va_ di_ ku
+% --- 4. stih
+c A | c e | (e/d/) (d/c/) | B2 |
+w: ne-bo se o-tvo_ ri_ lo,
+w: ka ro-di u šta_ li_ ci,
+w: i le-ži na sla_ mi_ ci.
+w: nas s'~Bo-gom sje-di_ ni_ ti.
+w: u na-še-mu svem_ vi_ ku.
+% --- 5. stih
+A (G/F/) | E2 | F F | E2 |
+w: A! a!_ a! za Bo-ga,
+w: E! e!_ e! Di-teš-ce,
+w: I! i!_ i! na sla-mi,
+w: O! o!_ o! pri-dra-go,
+w: U! u!_ u! či-nje-nju,
+% --- 6. stih
+A (G/F/) | E2 | F F | E z |
+w: A! a!_ a! dra-go-ga!
+w: E! e!_ e! Su-naš-ce,
+w: I! i!_ i! drag na-mi,
+w: O! o!_ o! svim bla-go,
+w: U! u!_ u! miš-le-nju!
+% --- 7. stih
+d B | c A | B ^d | e2 |
+w: Što će bi-ti od to-ga,
+w: Dal pri-čud-ne Di-vi-ce,
+w: Lip-ši jest od svih lju-dih,
+w: Bog se je po-ni-zi-o,
+w: Da mi Ot-ku-pi-te-lju
+% --- 8. stih
+d B | c A | (B/d/) (B/G/) | A2 |
+w: mog' vi-đe-nja mlo_ go_ ga?
+w: jer ro-di brez kri_ vi_ ce.
+w: ja-ga da-rom po_ nu_ di!
+w: čo-vik pak uz-vi_ si_ o,
+w: da-mo i Spa-si_ te_ lju.
+% --- 9. stih (ponavljanje zadnjeg dijela)
+A (G/F/) | E2 | F F | E2 |
+w: A! a!_ a! od to-ga,
+w: E! e!_ e! jas-li-ce,
+w: I! i!_ i! do-ji-ti,
+w: O! o!_ o! pri-želj-no,
+w: U! u!_ u! mo-le-nju,
+% --- 10. stih
+A (G/F/) | E2 | F F | E z |
+w: A! a!_ a! svit-lo-ga,
+w: E! e!_ e! sla-mi-ce,
+w: I! i!_ i! po-vi-ti,
+w: O! o!_ o! te-melj-no,
+w: U! u!_ u! ho-te-nju,
+% --- 11. stih
+d B | c A | B ^d | e2 |
+w: što će bit' od ne-be-sah,
+w: I još dvi ži-vi-ni-ce
+w: Po pri-či-stoj Di-vi-ci
+w: svi-ju lju-dih ve-se-lje,
+w: Da-de-mo i pot-pu-nu,
+% --- 12. stih
+d B | c A | (B/d/) (B/G/) | A2 |]
+w: vi-de mi se ču_ de_ sa!
+w: gri-ju Si-na Di_ vi_ ce.
+w: mil Si-nak u šta_ li_ ci.
+w: sad pri-stan-te, sve_ že_ lje.
+w: do-bi-je-mo svi_ kru_ nu.

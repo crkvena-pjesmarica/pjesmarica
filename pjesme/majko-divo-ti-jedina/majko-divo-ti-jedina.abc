@@ -1,0 +1,37 @@
+%abc-2.1
+%
+% Majko Divo, ti jedina – pučki napjev, tri kitice s pripjevom.
+%
+% Napjev i tekst: Ivan Sučić, Narodne pjesme iz Čađavice (1953.–1957.),
+% rukopis IEF N 152, br. 94 (pjevala Mara Pračić, r. Klarić, 1911.;
+% Slavonski Kobaš, 19. kolovoza 1958.), prema izdanju Tradicijske crkvene
+% pučke pjesme na području Požeške biskupije, Požega 2020., br. 148, str. 163.
+% Prepisan je gornji glas dvoglasnog zapisa. U izvoru je napjev zapisan
+% jednom, sa znakom ponavljanja i dvama redcima teksta (kitica, zatim
+% pripjev „Tebe moli …”); ovdje je ispisan dvaput.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Majko Divo, ti jedina
+M:3/4
+L:1/8
+Q:1/4=96
+K:G
+% --- kitica, 1. i 2. stih
+B c B2 A2 | B c (dB) B2 | B c B2 A2 | c B (dB) B2 |
+w: Maj-ko Di-vo, ti je-di_ na pra-va Ma-ti Bo-žjeg Si_ na,
+w: Po-gle-daj nas s~vi-si-ne__ tu-žne kće-ri, tu-žne si_ ne,
+w: Ah, od nas se ne o-glu_ ši, po-moć ti-lu daj i du_ ši,
+% --- kitica, 3. i 4. stih
+c c d2 (dB) | e e (d2 A2) | c d B2 (cB) | A (A/B/) G4 |
+w: ti je-di-na_ Di-vi-ce_ bez i-sto-čne_ kri-vi_ ce.
+w: vi-diš i znaš_ ti bo-lje_ na-še, Maj-ko,_ ne-vo_ lje.
+w: jer 'ko će nas_ po-mo-ći,_ ak' od-vra-tiš_ ti o_ či.
+% --- pripjev (isti napjev)
+B c B2 A2 | B c (dB) B2 | B c B2 A2 | c B (dB) B2 |
+w: Te-be mo-li svit taj ci_ li, bla-go-slov mu ti u-di_ li,
+c c d2 (dB) | e e (d2 A2) | c d B2 (cB) | A (A/B/) G4 |]
+w: o Ma-ri-jo,_ dan i noć,_ bu-di na-ma_ u po_ moć.
+

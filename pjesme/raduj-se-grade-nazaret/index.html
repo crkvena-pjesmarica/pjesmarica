@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Raduj se, grade Nazaret – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Raduj se, grade Nazaret – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 196–197, br. 6).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Raduj se, grade Nazaret</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/raduj-se-grade-nazaret.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 196–197, br. 6 (sken: <a href="https://archive.org/details/KantualA4/page/n220/mode/1up">str. 196</a>, <a href="https://archive.org/details/KantualA4/page/n221/mode/1up">str. 197</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Kantual 1934., str. 196–197</dd>
+          <dt>Riječi</dt><dd>Autor nije naveden u izvoru.</dd>
+          <dt>Napjev</dt><dd>Kantual navodi „Cithara octochorda 1701.” (str. 196).</dd>
+          <dt>Harmonizacija</dt><dd>Harmonizator nije naveden uz notni zapis. Četveroglasni stavak ovdje nije preuzet.</dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu (2010.), br. 371, str. 314 („HC Kantual, Harm: M. Lešćan”). Slijed tonova je isti, u D-duru (ovdje F-dur). Zapisan je u mjeri 6/8, s upola kraćim trajanjima i s jednim taktom 3/8. <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=314">Pjevajte Gospodu, str. 314</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.</li>
+          <li>Obje kitice otisnute su pod notama. U 3. stihu 2. kitice („O Marijo, Majko preblaga”) slog „bla” pjeva se na dvije note, kako je podloženo u izvoru.</li>
+          <li>U 5. i 7. taktu stoji h (razrješnica ispred note).</li>
+          <li>Iste dvije kitice donose Božje dijete (1959., str. 237), Kruh nebeski (1961., adventske pjesme, II.) i Mali misal (2020., A5). Razlike: u 3. stihu 1. kitice ondje stoji „svem ljudstvu” (Mali misal „svim ljud’ma”), u 4. stihu Božje dijete ima „Iz tebe nam dođe Spas”, a u 4. stihu 2. kitice „Budi mati dobra nam”. Ovdje je zadržan tekst Kantuala.</li>
+          <li>Oznaka tempa u izvorniku: „Umjereno”. Snimka je izrađena u tempu od 96 četvrtinki u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="raduj-se-grade-nazaret.abc">raduj-se-grade-nazaret.abc</a>. Snimka: <a href="zvuk/raduj-se-grade-nazaret.mp3">raduj-se-grade-nazaret.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>
+

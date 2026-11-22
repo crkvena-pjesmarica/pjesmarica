@@ -1,0 +1,31 @@
+%abc-2.1
+%
+% Zdrav budi, mili gost – bunjevački božićni napjev, dvije kitice i pripjev.
+%
+% Izvor: Bela Tumbas, „Božićne popijevke kod Bunjevaca”, Sveta Cecilija,
+% br. 6 (1931.), str. 204. Pjesma se u crkvi pjeva „obično poslije
+% podizanja”. Note su tiskane uz riječi; pod notama su obje kitice, a
+% ispod drugog crtovlja pripjev.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Zdrav budi, mili gost
+M:3/4
+L:1/4
+Q:1/4=100
+K:A
+% --- 1. dio kitice
+A A c | B B B | c d c | B B2 |
+w: Zdrav bu-di mi-li gost, I-su-se ma-li,
+w: Ho-di-te sa_ da pa-sti-ri sta-ri,
+% --- 2. dio kitice
+A A c | B B2 | c d c | B B2 |
+w: kog' smo o-da-vno želj-no če-ka-li.
+w: mla-di vo-la-ri, sku-pa boj-ta-ri.
+% --- Pripjev (isti za obje kitice)
+"^Pripjev"(c/d/) e c | (c/d/) e c | (c/d/) e c | (c/d/) e c |
+w: Ho_ di-te, vi_ di-te, hva_ li-te, sla_ vi-te
+c B B | e z2 | c B B | A3 |]
+w: I-su-sa sad, I-su-sa sad!

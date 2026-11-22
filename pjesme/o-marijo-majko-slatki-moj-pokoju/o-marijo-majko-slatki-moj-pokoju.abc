@@ -1,0 +1,36 @@
+%abc-2.1
+%
+% O Marijo, Majko, slatki moj pokoju – napjev i šest kitica (dvostiha).
+%
+% Napjev: Ivan Sučić, Narodne pjesme iz Čađavice (1953.–1957.), rukopis
+% IEF N 152, br. 97; objavljeno u zbirci Tradicijske crkvene pučke pjesme
+% Požeške biskupije (Požega 2020.), br. 160, str. 175. Prepisan je gornji
+% glas dvoglasnog zapisa. Mjera u izvoru nije ispisana (prazne zagrade),
+% pa je M:none; taktne crte su kao u izvoru.
+% Riječi: Anđeosko cvijeće 1938. (br. 331) i Mali misal 2020. (M14).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Tempo u izvoru nije naveden; Q: je izbor za učenje.
+%
+X:160
+T:O Marijo, Majko, slatki moj pokoju
+M:none
+L:1/8
+Q:1/8=168
+K:Eb
+% --- 1. stih (12 slogova)
+G2 G (GF) (GB) | (A2G) F3 | c2 c (B2A) | c2 (B2A) G3 |
+w: O Ma-ri-_jo_ Maj-_ko, slat-ki moj_ po-ko-_ju,
+w: Zvat ću Te-_be,_ Maj-_ko, Ti ćeš me_ po-mo-_ći
+w: Ma-ri-jo,_ Ma-_ri-_jo! Tvo-je slat-_ko I-_me
+w: Ti si Maj-_ka_ mi-_la, Ti mo-je_ u-fa-_nje,
+w: Ah, da bih_ na_ smr-_ti ta-ko sre-_tan bi-_o:
+w: Kad s~o-vo-_ga_ svije-_ta mo-ja du-_ša po-_đe,
+% --- 2. stih (11 slogova)
+G2 G (GF) (GB) | (A2G) F3 | c2 c B2 A2 G3 |]
+w: Te-be, Maj-_ku_ svo-_ju, ja ću vaz-da zvat.
+w: i mo-joj_ sla-_bo-_ći Ti ćeš ja-kost dat.
+w: Me-ni po_ sve_ vrije-_me u sr-cu će bit.
+w: Du-ši u-_ži-_va-_nje, o-bra-na i štit.
+w: „I-su-se,_ Ma-_ri-_jo!” da bih mo-go reć.
+w: Maj-ko, daj_ da_ do-_đe me-đu sve-tih broj.

@@ -1,0 +1,55 @@
+%abc-2.1
+%
+% Narode moj ljubljeni – pjevačka melodija i osam kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 279, br. 3
+% („Narode moj židovski.”, „(Cithara octochorda g. 1701.)”, „Harm. Franjo Dugan.”,
+% Allegretto). Prepisan je gornji glas četveroglasnog stavka. Pod notama je
+% 1. kitica; kitice 2–8 otisnute su ispod nota.
+% Prvi stih je prema Malom misalu („ljubljeni”; Kantual „židovski”).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje.
+%
+X:3
+T:Narode moj ljubljeni
+M:C
+L:1/4
+Q:1/4=100
+K:Gm
+d d c d | c B A2 |
+w: Na-ro-de moj lju-blje-ni,
+w: Na-ro-de moj, re-ci Mi,
+w: Iz-ve-doh te iz rop-stva
+w: Kroz to mo-re Cr-ve-no
+w: A ti Me-ne kroz mo-re
+w: Če-tr-de-set pu-nih ljet'
+w: I ču-de-sa stva-ro sam
+w: A za sve to, pu-če moj,
+G F G A | (cB) !fermata!A2 |
+w: me-đu svim od-bra-_ni,
+w: a na ču-do se-_bi:
+w: te-ška mi-sir-sko-_ga,
+w: vo-dah te po su-_hom,
+w: smrt-nih go-niš ja-_da,
+w: u pu-sti-nji hra-_nu
+w: međ' to-bom ži-vu-_ći,
+w: ta-ko Me o-bru-_ži,
+G A B A | G G !fermata!D2 |
+w: I od O-ca mo-je-ga
+w: Kak-vu li sam ne-prav-du
+w: A ti kru-to sve-za Me,
+w: Fa-ra-o-na u-to-pih
+w: U kr-vi Me vla-sti-toj
+w: Da-vo sam ti o-bil-nu,
+w: Bo-le-sne oz-drav-lja-juć,
+w: K~dr-vu kri-žnom pri-bi Me,
+G F G B | A2 !fermata!G2 |]
+w: na služ-bu iz-bra-ni!
+w: u-či-ni-o te-bi?
+w: ka-o ro-ba svo-ga!
+w: u va-lov-lju mor-skom:
+w: u-to-pit si ra-da.
+w: an-đe-o-sku ma-nu.
+w: mr-tve po-di-žu-ći.
+w: žed-nom oc-ta pru-ži.

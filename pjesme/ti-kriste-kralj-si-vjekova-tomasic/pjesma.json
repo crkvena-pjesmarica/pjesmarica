@@ -1,0 +1,139 @@
+{
+  "naslov": "Ti, Kriste, Kralj si vjekova (njemački napjev, obr. Đ. Tomašić)",
+  "pocetniStih": "Ti, Kriste, Kralj si vjekova, ti vladar sviju naroda",
+  "teme": [
+    "Krist Kralj"
+  ],
+  "izvor": {
+    "naziv": "Pjevajte Gospodu pjesmu novu",
+    "mjesto": "Zagreb",
+    "godina": 2010,
+    "stranice": "164–165",
+    "broj": "183",
+    "skenovi": [
+      {
+        "oznaka": "Str. 164–165, br. 183",
+        "poveznica": "https://kateheza.wordpress.com/wp-content/uploads/2015/12/1-200.pdf#page=164"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev i obrada",
+      "podatak": "Njemački napjev kitica iz 1669. Đuro Tomašić obradio ga je za hrvatski tekst. Pjeva se gornja dionica njegova zapisa u C-duru."
+    },
+    {
+      "uloga": "Stariji notni zapis",
+      "podatak": "Ista je melodija svih četiriju stihova otisnuta u D-duru uz latinsku pjesmu „Cor dulce, cor amabile” u zbirci The Pius X Hymnal (Boston, 1953.), str. 4, br. 4. Iznad nota stoji „German, 1669”. Taj zapis sadrži samo napjev kitica.",
+      "poveznica": "https://www.villa1929.org/uploaded/photos/Alumni/Alumni_Corner/PiusXHymnal_Full_Version.pdf#page=28",
+      "oznakaPoveznice": "The Pius X Hymnal, str. 4"
+    },
+    {
+      "uloga": "Pripjev",
+      "podatak": "Nova crkvena pjesmarica (Zagreb, 1974.) donosi cijelu pjesmu na str. 23, br. 27, a sam pripjev s istom melodijom i ritmom na str. 34, br. 43. Za napjev pripjeva izričito navodi 17. stoljeće, za harmonizaciju Đuru Tomašića. U br. 27 označeni su tekst i obrada Đure Tomašića. Godina nastanka hrvatskih riječi pripjeva nije utvrđena.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2017/11/Nova-crkvena-pjesmarica-KS-1974-03-vrijeme-kroz-godinu.pdf#page=21",
+      "oznakaPoveznice": "Nova crkvena pjesmarica, str. 34"
+    },
+    {
+      "uloga": "Tempo",
+      "podatak": "U Novoj crkvenoj pjesmarici (1974.), br. 27, uz oznaku „Gipko” stoji 88 četvrtinki u minuti.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2017/11/Nova-crkvena-pjesmarica-KS-1974-03-vrijeme-kroz-godinu.pdf#page=10",
+      "oznakaPoveznice": "Nova crkvena pjesmarica, str. 23"
+    },
+    {
+      "uloga": "Stariji hrvatski tekst",
+      "podatak": "Hrvatski crkveni kantual (1934.), str. 459, sadrži osam kitica uz gregorijanski napjev. U ovdje donesenoj drugoj kitici Pjevajte Gospodu spaja prva dva stiha šeste kitice i zadnja dva stiha druge kitice iz 1934. godine.",
+      "poveznica": "https://archive.org/details/KantualA4/page/n483/mode/1up",
+      "oznakaPoveznice": "Hrvatski crkveni kantual, str. 459"
+    },
+    {
+      "uloga": "Uporaba u crkvi",
+      "podatak": "Devet zborova iz Splita i okolice zajednički je otpjevalo Tomašićevu obradu na svetkovinu Krista Kralja 2017.",
+      "poveznica": "https://ika.hkm.hr/novosti/sesti-susret-crkvenih-zborova-splita-i-okolice/",
+      "oznakaPoveznice": "Izvještaj sa susreta zborova"
+    },
+    {
+      "uloga": "Snimka napjeva",
+      "podatak": "Ivan Marković, orgulje. Na snimci pleterničke izvedbe iz 2017. označena je obrada Đure Tomašića.",
+      "poveznica": "https://www.youtube.com/watch?v=_v9rhIJCqS8",
+      "oznakaPoveznice": "Poslušaj na YouTubeu"
+    },
+    {
+      "uloga": "Drugi napjev",
+      "podatak": "U Hrvatskom crkvenom kantualu iz 1934. otisnuto je osam hrvatskih kitica uz gregorijanski himan.",
+      "poveznica": "../ti-kriste-kralj-si-vjekova/index.html",
+      "oznakaPoveznice": "Gregorijanski napjev"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2010.), str. 164–165",
+      "tekst": [
+        "Ti, Kriste, Kralj si vjekova,",
+        "ti vladar sviju naroda,",
+        "ti sudac si jedincati",
+        "svih umova i srdaca.",
+        "Kriste, Kralju, mir i jedinstvo,",
+        "podaj Crkvi svojoj kršćanskoj."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2010.), str. 164–165",
+      "tekst": [
+        "Glavari svih te naroda",
+        "pred svijetom javno častili,",
+        "a mi ti evo kličemo:",
+        "ti višnji Kralj si sviju nas!",
+        "Kriste, Kralju, mir i jedinstvo,",
+        "podaj Crkvi svojoj kršćanskoj."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2010.), str. 164–165",
+      "tekst": [
+        "O Kriste, mira vladaru,",
+        "pokori srca buntovna,",
+        "u jedno stado skupi sve",
+        "od tebe što odlutaše.",
+        "Kriste, Kralju, mir i jedinstvo,",
+        "podaj Crkvi svojoj kršćanskoj."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2010.), str. 164–165",
+      "tekst": [
+        "Ti zato ruke šireći,",
+        "sa križa visiš krvavog",
+        "i probijeno sulicom",
+        "u plamu Srce otkrivaš.",
+        "Kriste, Kralju, mir i jedinstvo,",
+        "podaj Crkvi svojoj kršćanskoj."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2010.), str. 164–165",
+      "tekst": [
+        "Ta zato kruha, vina lik",
+        "na žrtveniku krije te,",
+        "i s probodenih grudi ti",
+        "spas djeci tvojoj izvire.",
+        "Kriste, Kralju, mir i jedinstvo,",
+        "podaj Crkvi svojoj kršćanskoj."
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu pjesmu novu (2010.), str. 164–165",
+      "tekst": [
+        "Sva slava tebi, Isuse,",
+        "što vlašću svijetom upravljaš,",
+        "i Ocu s Duhom preblagim",
+        "u vječne vijeke vjekova.",
+        "Kriste, Kralju, mir i jedinstvo,",
+        "podaj Crkvi svojoj kršćanskoj."
+      ]
+    }
+  ],
+  "napomene": [
+    "Nakon svake od šest kitica pripjev se pjeva dvaput, prema znakovima ponavljanja u kantualu. Kitica je u mjeri 3/4, a pripjev u mjeri 2/2."
+  ]
+}

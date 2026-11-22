@@ -1,0 +1,60 @@
+%abc-2.1
+%
+% Svem svitu – napjev, osam kitica i pripjev puka.
+%
+% Izvor napjeva: Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah, Budim
+% 1850., str. 45, Pisma XIII. Božićna („Svem svitu.” „Ovo piva: prim, i
+% secund.”, Moderato). Prepisan je gornji glas (prim). Pripjev pjeva puk
+% („A ovo Puk, za svakim redkom, odpiva.”).
+% Kitice: Vinac bogoljubnih pisamah, 1852., str. 59–60, Pisma XIII.
+% Pod notama je samo 1. kitica; svaki stih počinje predtaktom od dviju
+% osminki pod lukom.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Moderato”).
+%
+X:1
+T:Svem svitu
+M:3/4
+L:1/4
+Q:1/4=100
+K:F
+% --- 1. stih
+(A/B/) | c c d | c (c/A/) (B/G/) | A (A/F/) (G/E/) | F z
+w: Svem_ svi-tu glav-no se,_ ve_ se-lje_ zgo_ di;
+w: Pri_ pro-stoj u šta-li_ ro_ di se_ na_ mi,
+w: Di_ vi-ca Ma-ri-ja_ ko_ ja ga_ ro_ di,
+w: Bet_ lem se svit-lja-še,_ po_ no-ći_ ja_ ko,
+w: Sla_ vu su pi-va-li_ An_ đe-li_ Bo_ gu,
+w: Ka_ za-še pa-sti-rom_ tu_ ra-dost_ i_ stu,
+w: Ži_ vi-ne što-va-še_ I_ su-sa_ da_ rom,
+w: I_ mi t'~se kla-nja-mo_ I_ su-se_ dra_ gi,
+% --- 2. stih
+(A/B/) | c c d | c (c/A/) (B/G/) | A (A/F/) (G/E/) | F z
+w: Sin_ Bo-ži kad-no se_ za_ nas po_ ro_ di.
+w: ja_ sli-cah u ma-lih,_ na_ go-loj_ sla_ mi.
+w: bi_ Maj-ka brez gri-ha,_ i_ tad mu_ go_ di.
+w: ko_ sun-ce kad na-še_ svi_ ti se_ žar_ ko.
+w: mir_ ljud-ma na-zva-li,_ u_ li-pom_ slo_ gu.
+w: nji_ vo-deć sve ši-rom,_ k~re_ če-nom_ mi_ stu.
+w: ka_ da ga gri-ja-še_ vla_ sti-tom_ pa_ rom.
+w: sla_ ve-ći u Te-bi_ dan_ o-vi_ bla_ gi.
+% --- Pripjev (puk)
+"^Puk"(E/F/) | G G A | G (G/F/) (F/E/) | G G A | G2
+w: Pri_ sve-to i slav-no_ nje_ go-vo I-me
+w: Pri_ sve-to i slav-no_ nje_ go-vo I-me
+w: Pri_ sve-to i slav-no_ nje_ go-vo I-me
+w: Pri_ sve-to i slav-no_ nje_ go-vo I-me
+w: Pri_ sve-to i slav-no_ nje_ go-vo I-me
+w: Pri_ sve-to i slav-no_ nje_ go-vo I-me
+w: Pri_ sve-to i slav-no_ nje_ go-vo I-me
+w: Pri_ sve-to i slav-no_ nje_ go-vo I-me
+(A/c/) | c c d | c (c/A/) (B/G/) | A (A/F/) (G/E/) | !fermata!F z |]
+w: Fa_ li-mo u sva-ko_ na_ svi-tu_ vri_ me.
+w: Fa_ li-mo u sva-ko_ na_ svi-tu_ vri_ me.
+w: Fa_ li-mo u sva-ko_ na_ svi-tu_ vri_ me.
+w: Fa_ li-mo u sva-ko_ na_ svi-tu_ vri_ me.
+w: Fa_ li-mo u sva-ko_ na_ svi-tu_ vri_ me.
+w: Fa_ li-mo u sva-ko_ na_ svi-tu_ vri_ me.
+w: Fa_ li-mo u sva-ko_ na_ svi-tu_ vri_ me.
+w: Fa_ li-mo u sva-ko_ na_ svi-tu_ vri_ me.

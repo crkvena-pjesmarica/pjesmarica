@@ -1,0 +1,65 @@
+%abc-2.1
+%
+% O goruća ljubav Božja – napjev iz Cithare octochorde, devet kitica.
+%
+% Izvor: Cithara octochorda, Zagreb 1757., str. 118–119. Jednoglasni napjev
+% (rombovi na četiri crte); C-ključ na drugoj crti odozdo.
+% Stari kajkavski tekst prenesen je današnjim slovopisom.
+% Visine iz 1757.; trajanja su odabrana prema frazama (izvor ih ne bilježi):
+% spojene note (ligature) pjevaju se kao dvije osminke na jedan slog,
+% a kraj fraze kao polovinka.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:O goruća ljubav Božja
+M:none
+L:1/4
+Q:1/4=96
+K:C
+% --- 1. i 2. stih
+E F G G F E D D2 | D E F F E D (D/E/) D2 |
+w: O go-ru-ća lju-bav Bo-žja, ko-ja vle-češ Bo-ga zgo-_ra
+w: O! lju-blje-na mo-ja di-ka, kak te zi-ma mu-či brit-_ka!
+w: Ko-i v~ne-bu ne-mre sta-ti, nit ga zem-lja vsa ob-stre-_ti,
+w: O vi si-ni Iz-ra-el-ski, dvor po-glej-te Sa-lo-mon-_ski,
+w: O moj Je-zus pre-lju-blje-ni, od-ku-pi-tel moj ser-če-_ni;
+w: O do-bro-ta nez-go-vor-na! o mi-lo-ča ne-pre-sež-_na;
+w: O moj Jo-žef! o ja-sel-ce! o pa-sti-ri i ple-ni-_ce;
+w: Ka-kov dar ti ho-ču da-ti? kaj za lju-bav pri-ka-za-_ti,
+w: A-le-lu-ja po-pe-vaj-te, Bo-gu hva-lu vsi skup daj-_te
+% --- 3., 4. i 5. stih
+G G G (G/F/) E (E/D/) C C2 | C C D B, B,2 | C C D B, B,2 |
+w: vu ja-sle po-_leg Bet-_le-ma: člo-vek je po-stal, ves gol je o-stal;
+w: go-la go-leh-na na sla-_mi-ce: svet-lost po-tem-ne, sun-ce po-čer-ne,
+w: vu šta-li-cu_ je htêl_ vle-sti: di-ku od-ver-kši, a Bož-tvo vzem-ši;
+w: kak-va di-ka,_ kak-vi_ slu-gi? dvo-ri ga vo-lek, to-pi ga o-slek,
+w: mo-ja ra-dost_ i ve-_se-lje: di-ka ne-bes-ka, sla-va an-gel-ska,
+w: kak te či-ni_ za nas_ sker-bna: lju-bav te vle-če na oš-tro sen-ce,
+w: o ti ter-nja_ pu-no_ sen-ce: no-vo-mu Kra-lju daj-te vsi hva-lu;
+w: o moj lju-blje-ni Zve-li-_či-tel? vo-lju ti da-jem, ho-te-nje vla-žem,
+w: za pre-ču-dno_ po-ro-_đe-nje: v~Bet-le-hem te-ci, i ser-cem re-ci:
+% --- 6. i 7. stih
+E D C D D2 | F E D E E2 |
+w: ov-de zi-mu je, mi-lo tu-gu je,
+w: su-zi-ce to-či Bog člo-vek z~o-či,
+w: si-ro-mah po-sta, ki i-ma do-sta,
+w: pa-stir-ska ra-dost, Jo-že-fa ža-lost,
+w: duš od-ku-plen-je, sve-ta zvi-še-nje,
+w: a tvo-ju svet-lost po-čer-ni tem-nost:
+w: poz-dra-vi Si-na, Bo-ga je-di-na,
+w: du-šu al-du-jem, ser-ce da-ru-jem,
+w: zdrav, Kralj an-gel-ski, Go-spon ne-bes-ki,
+% --- 8. i 9. stih
+G G G G G2 | (G/F/) E F (E/D/) C2 |]
+w: naš pre-lju-blje-ni Zve-_li-či-tel.__
+w: te-lo od zi-me mal'_ ne zgi-ne.__
+w: za-volj' na-še-ga zve-_li-če-nja.__
+w: o-vo su Bož-ji sad dvor-ja-ni-ki.__
+w: Ma-ri-e pra-vo po-_ko-le-nje.__
+w: gre-hov na-ših_ mer-ska o-dur-nost.__
+w: ki je ro-đen,_ od Maj-ke do-jen.__
+w: i vsa ti mo-ja pri-_ka-žu-jem.__
+w: zdrav bud' moj ma-li Zve-_li-či-tel.__
+

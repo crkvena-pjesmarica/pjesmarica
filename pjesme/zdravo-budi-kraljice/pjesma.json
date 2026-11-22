@@ -1,0 +1,88 @@
+{
+  "naslov": "Zdravo budi, Kraljice",
+  "pocetniStih": "Zdravo budi, Kraljice, zdravo, Majko sveta",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "486–487",
+    "broj": "10",
+    "skenovi": [
+      {
+        "oznaka": "str. 486",
+        "poveznica": "https://archive.org/details/KantualA4/page/n510/mode/1up"
+      },
+      {
+        "oznaka": "str. 487",
+        "poveznica": "https://archive.org/details/KantualA4/page/n511/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Iz zbirke Đure (Gjure) Vejkovića, 1807. prema zaglavlju notne stranice; oba kazala Kantuala navode 1816. (harm. Franjo Dugan)."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 194, ima iste četiri kitice; Pjevajte Gospodu pjesmu novu (2010.), br. 604, ima prve dvije.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n85/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće, str. 156"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 604, str. 507 („Zdravo budi, Kraljice”, iz zbirke Đ. Vejkovića, harm. S. Golenić), mala terca niže (e-mol), u mjeri 4/4 s dvostruko duljim notama. Slijed tonova i ritam jednaki su u svih osam taktova.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=507",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 507"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 486–487 (pod notama)",
+      "tekst": [
+        "Zdravo budi, Kraljice,",
+        "zdravo, Majko sveta,",
+        "Ti si naša nada sva,",
+        "Ti si sunce svijeta!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 487",
+      "tekst": [
+        "K Tebi oči dižemo,",
+        "na pomoć nam budi,",
+        "i privini svakog nas",
+        "na majčinske grudi."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 487",
+      "tekst": [
+        "Hrabri nas smalaksale,",
+        "žalosne nas tješi,",
+        "teškim putem kreposti",
+        "korak nam pospješi!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 487",
+      "tekst": [
+        "Slatka naša utjeho,",
+        "Majko Božjeg Sina,",
+        "tek po Tebi čeka nas",
+        "rajska domovina!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Orguljski uvod, međuigra i završetak nisu prepisani.",
+    "Godina Vejkovićeve zbirke nije sigurna: zaglavlje notne stranice (str. 486) ima „iz god. 1807.”, a Kantualov sadržaj marijanskih pjesama (br. 10) i abecedno kazalo (br. 203) imaju „g. 1816”. Ista je godina, 1816., navedena i uz sljedeću pjesmu, „Marijo, pogledaj”.",
+    "Kantual u bilješci kaže: „Ako tu pjesmu pjeva puk, neka se transponira za jedan ton dublje.”",
+    "Na prvi slog posljednjeg stiha („Ti” u 1. kitici) pjevaju se dvije šesnaestinke pod lukom.",
+    "„svijeta” se pjeva tako da je „ije” jedan slog.",
+    "Oznaka tempa u izvorniku: „Mirno”. Snimka je izrađena u tempu od 66 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

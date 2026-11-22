@@ -1,0 +1,83 @@
+{
+  "naslov": "Majko draga, Djevo sveta",
+  "pocetniStih": "Majko draga, Djevo sveta, slušaj svoje djece glas",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Majko draga, Djevo sveta, pučka, harm. Marin Römer, notni list Ureda za crkvenu glazbu Varaždinske biskupije",
+    "mjesto": "Varaždin",
+    "godina": 2022,
+    "stranice": "1",
+    "skenovi": [
+      {
+        "oznaka": "notni list (PDF)",
+        "poveznica": "https://glazba.biskupija-varazdinska.hr/userdocsimages/skladbe/20220308-180350-Majko%20draga%2C%20Djevo%20sveta.pdf"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Pučki napjev („Pučka”), harmonizacija Marin Römer; notni list objavljen 2022. na stranicama Ureda za crkvenu glazbu Varaždinske biskupije. Autor riječi nije naveden; riječi o „bojnom vihoru” i stradanju upućuju na ratno vrijeme."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "U zbirci Tradicijske crkvene pučke pjesme Požeške biskupije (Požega 2020., str. 250) zabilježena je izvedba iz Kaptola.",
+      "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=251",
+      "oznakaPoveznice": "Požeška zbirka, str. 250"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "notni list, pod notama",
+      "tekst": [
+        "Majko draga, Djevo sveta,",
+        "slušaj svoje djece glas!",
+        "Bojni vihor, mržnja kleta",
+        "uništiti hoće nas.",
+        "Pripjev: Dom nam čuvaj, Božja mati,",
+        "i sinova naših cvijet.",
+        "Tvojom molbom nek' se vrati",
+        "Božji mir na cijeli svijet. (2×)"
+      ]
+    },
+    {
+      "izvor": "notni list, ispod nota",
+      "tekst": [
+        "Dragi naši redom ginu",
+        "na bojnim poljanama.",
+        "Majko, daj po svome Sinu",
+        "lijeka našim ranama.",
+        "Dom nam čuvaj …"
+      ]
+    },
+    {
+      "izvor": "notni list, ispod nota",
+      "tekst": [
+        "Grad za gradom ljuto strada,",
+        "mirna sela mori strah,",
+        "smrt i pustoš svuda vlada,",
+        "plačuć' padamo u prah.",
+        "Dom nam čuvaj …"
+      ]
+    },
+    {
+      "izvor": "notni list, ispod nota (= Mali misal 2020., M 16, 2. kitica)",
+      "tekst": [
+        "Neće više mir nam cvasti",
+        "ako se ne smiluješ,",
+        "dom i narod, sve će pasti",
+        "ako Ti ne pomogneš!",
+        "Dom nam čuvaj …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je prepisan iz notnog lista (D-dur, 3/4, „Mirno”); prepisan je gornji glas Römerova stavka. Napjev kitice izvor bilježi sa znakom ponavljanja i dvama redcima teksta, a drugi dio pripjeva („Tvojom molbom …”) također sa znakom ponavljanja; ovdje su ispisani.",
+    "ovo je suvremeni zapis (2022.) pučkog napjeva; stariji notni zapis i godina nastanka riječi nisu pronađeni.",
+    "Mali misal (2020., M 16) ima prvu i četvrtu kiticu i „Božja Mati”.",
+    "„lijeka” i „cijeli” pjevaju se tako da je „ije” jedan slog.",
+    "Snimka je izrađena u tempu od 88 četvrtinki u minuti; izvor ima oznaku „Mirno”."
+  ]
+}

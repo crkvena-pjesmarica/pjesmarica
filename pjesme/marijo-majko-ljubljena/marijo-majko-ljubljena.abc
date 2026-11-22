@@ -1,0 +1,43 @@
+%abc-2.1
+%
+% Marijo, Majko ljubljena – napjev i četiri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 476, br. 1
+% („Marijo, Majko ljubljena.”, „(Cithara octochorda g. 1701.)”,
+% „Harm. Franjo Dugan.”, „Allegretto”). Prepisan je gornji glas
+% četveroglasnog stavka; orguljski uvod (4 takta) nije prepisan.
+% Napjev je zapisan s tri povisilice, a završava na fis.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Allegretto”).
+%
+X:1
+T:Marijo, Majko ljubljena
+M:3/4
+L:1/4
+Q:1/4=108
+K:A
+% --- 1. stih
+c A F | B2 A | G2 F | F2 z |
+w: Ma-ri-jo, Maj-ko lju-blje-na,
+w: Ma-ri-je i-me mi-le-no
+w: I mi Ti, slat-ka Maj-či-ce,
+w: Daj da Te ja ne o-sta-vim,
+% --- 2. stih
+G A B | c2 A | B2 A | A2 z |
+w: Ti Maj-ko dra-gog spo-me-na!
+w: nek bu-de svag-da hva-lje-no;
+w: pje-va-mo skrom-ne pje-smi-ce;
+w: da svag-dje Te-be pro-sla-vim,
+% --- 3. stih
+E E D | C2 A | G2 F | E2 z |
+w: S~Tvog, Dje-vo, sve-tog i-me-na
+w: nek sla-ve svi ga stvo-ro-vi
+w: i ko što dije-te ne-vi-no
+w: da du-ša mo-ja sna-gom svom
+% --- 4. stih
+G A B | c2 B | (A G) F | F2 z |]
+w: u sr-cu slast je mi_ le-na.
+w: ko an-đe-o-ski zbo_ ro-vi!
+w: od sveg Te sr-ca lju_ bi-mo!
+w: u sr-cu na-đe za_ klon Tvoj!

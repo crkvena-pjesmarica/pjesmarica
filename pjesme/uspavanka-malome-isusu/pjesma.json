@@ -1,0 +1,102 @@
+{
+  "naslov": "Uspavanka malome Isusu",
+  "pocetniStih": "Sklopi blage očice tu na krilu Majčice",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "240",
+    "broj": "14",
+    "skenovi": [
+      {
+        "oznaka": "str. 240",
+        "poveznica": "https://archive.org/details/KantualA4/page/n264/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Stara božićna pjesma iz Lupoglava (Kantual, str. 240; harm. Franjo Dugan)."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 76, i Pjevajte Gospodu pjesmu novu (2010.), br. 820, imaju istih pet kitica s pripjevom.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n29/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće 1938."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 820, str. 720 („Sklopi blage očice”, Lupoglav, harm. F. Dugan), velika terca niže (Es-dur). Slijed tonova, ritam i lukovi jednaki su u sva četiri takta kitice i u osam taktova pripjeva, i završetak kitice na trećem stupnju ljestvice.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=720",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 720"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 240 (pod notama)",
+      "tekst": [
+        "Sklopi blage očice",
+        "tu na krilu Majčice!",
+        "Tebe Majka ogrijeva,",
+        "Tebi milo pripijeva:",
+        "Pripjev: Oj Djetešce moje drago, Ti si svega svijeta blago,",
+        "Ti si dobrog neba dar, za Te gori srca žar!",
+        "Tebe Majka u san njiše, uspavankom tiše, tiše:",
+        "anđeli će k Tebi doć, spavkaj, spavkaj cijelu noć!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 240",
+      "tekst": [
+        "Sinko, slatko snivaj Ti,",
+        "neka Ti se duši sni:",
+        "svijet za spasom vapije,",
+        "da ga ljubav ogrije!",
+        "Oj Djetešce …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 240",
+      "tekst": [
+        "Vjeđice Ti padaju,",
+        "sanku sad se nadaju,",
+        "oči Ti se sklapaju,",
+        "u lik mili stapaju.",
+        "Oj Djetešce …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 240",
+      "tekst": [
+        "Anđeli već dolijeću,",
+        "kao dah u proljeću,",
+        "snivaj, moje srdašce,",
+        "dok ne grane sunašce!",
+        "Oj Djetešce …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 240",
+      "tekst": [
+        "Gle već san Te zahvati,",
+        "sad će Majka prestati,",
+        "smješak lice obrubi,",
+        "duh se sankom poljubi!",
+        "Oj Djetešce …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "U Kantualu se kitica (4 takta, „Soli”) i pripjev (8 taktova, „Tutti”) pjevaju dvaput, s drugim riječima (znakovi ponavljanja). Ovdje je ponavljanje ispisano: kitica ima dva prolaza, a pripjev nakon svake kitice dva prolaza. Kantual uz to bilježi: „Prvi put mf, drugi put p”.",
+    "Kitica i pripjev završavaju na h (gornji glas), a ne na g.",
+    "Na treći slog drugog i četvrtog stiha kitice i na prvi slog posljednjeg stiha („Maj” u Majčice, „sr” u srca) pjevaju se dvije note pod lukom.",
+    "Pjevajte Gospodu ima „pripjeva” (Kantual „pripijeva”) i u 5. kitici „smiješak” (Kantual „Smješak”); zadržan je Kantual.",
+    "„svijeta”, „svijet”, „cijelu” i „pripijeva” pjevaju se tako da je „ije” jedan slog; „dolijeću” ima tri sloga (do-lije-ću).",
+    "Oznaka tempa u izvorniku: „Polagano”. Snimka je izrađena u tempu od 50 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

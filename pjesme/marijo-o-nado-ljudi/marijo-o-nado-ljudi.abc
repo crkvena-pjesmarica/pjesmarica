@@ -1,0 +1,32 @@
+%abc-2.1
+%
+% Marijo, o nado ljudi – napjev i pet kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 480, br. 5
+% („Marijo, o nado ljudi.”, „(Cithara octochorda g. 1701.)”,
+% „Harm. Franjo Dugan.”). Prepisan je gornji glas četveroglasnog stavka.
+% Druga polovica kitice je između znakova ponavljanja i pjeva se dvaput.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Marijo, o nado ljudi
+M:C
+L:1/4
+Q:1/2=60
+K:G
+% --- 1. i 2. stih
+E2 G2 | E2 D2 | D2 G2 | A2 B2 | B2 d2 | c2 B2 | A2 B2 | A2 G2 |
+w: Ma-ri-jo, o na-do lju-di, bla-ga Maj-ko, zdra-vo bu-di.
+w: An-đe-li-ma vla-daš svi-ma, u-tje-ha si grije-šni-ci-ma;
+w: Po-daj, Go-spo, me-ni sna-ge, da se ču-vam sva-ke lja-ge,
+w: Za ži-vo-ta sa-mrt-no-ga, u-sred svije-ta o-pa-ko-ga
+w: A kad smr-tni do-đu ča-si, tad se, Maj-ko, Ti o-gla-si;
+% --- 3. i 4. stih (ponavljaju se)
+|: B2 A2 | A2 E2 | ^F2 G2 | E2 D2 | D2 G2 | A2 B2 | A2 G2 | ^F2 E2 :|
+w: Dje-vi-čan-stva Ti si kru-na, lju-ba-vi si Bo-žje pu-na.
+w: o i me-ne tje-ši, vo-di, zlih me grije-ha o-slo-bo-di.
+w: daj da vje-ra, lju-bav, na-da sveđ mi ja-če sr-cem vla-da.
+w: pra-vim pu-tem me-ne kre-ći, što-no i-de k~vječ-noj sre-ći.
+w: Do-đi tad po svo-je dije-te, vo-di me-ne me-đu sve-te.

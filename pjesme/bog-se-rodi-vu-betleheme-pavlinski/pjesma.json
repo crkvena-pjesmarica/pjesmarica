@@ -1,0 +1,163 @@
+{
+  "naslov": "Bog se rodi vu Betleheme (Pavlinski zbornik)",
+  "pocetniStih": "Bog se rodi vu Betleheme, vragu silu on polomi",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Pavlinski zbornik, fol. 102r (napjev „Dete se rodi vu Betleheme”), prema Virtualnom svitku Hrvatskoga katoličkog sveučilišta",
+    "mjesto": "Zagreb",
+    "godina": 1644,
+    "stranice": "fol. 102r",
+    "skenovi": [
+      {
+        "oznaka": "HKS, Virtualni svitak (prijepis i tekst)",
+        "poveznica": "https://unicath.hr/povijest/virtualni-svitak/najstarija-hrvatska-bozicna-popijevka"
+      },
+      {
+        "oznaka": "Pavlinski zbornik 1644. (Wikimedia Commons)",
+        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf"
+      },
+      {
+        "oznaka": "Dobrinj, 1955. (snimka)",
+        "poveznica": "https://stin.hr/wp-content/uploads/2021/06/CD-16-8.ogg"
+      },
+      {
+        "oznaka": "Lanišće, 1957. (snimka)",
+        "poveznica": "https://stin.hr/wp-content/uploads/2021/06/CD-34-7.ogg"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Pavlinski zbornik (1644.), fol. 102r: „Eadem [Dete se rodi vu Betleheme]”, menzuralna notacija na četiri crte. Zbornik bilježi tri napjeva pjesme „Dete se rodi vu Betleheme” (kajkavske inačice pjesme „Puer natus in Betlehem”). Za „Bog se rodi vu Betleheme” upućuje da se pjeva na jedan od njih. Prepisan je suvremeni prijepis jednoga od triju napjeva, kako ga donosi Hrvatsko katoličko sveučilište (A. Štuban, Virtualni svitak).",
+      "poveznica": "https://unicath.hr/povijest/virtualni-svitak/najstarija-hrvatska-bozicna-popijevka",
+      "oznakaPoveznice": "HKS, Virtualni svitak"
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Kajkavska popijevka „Bog se rodi vu Betleheme” iz Pavlinskog zbornika (1644.), u obliku koji donosi HKS, s 15 dvostiha. To je kajkavska inačica srednjovjekovne čakavske pjesme „Bog se rodi v Vitliomi”, zapisane oko 1380. u Pariškoj pjesmarici (Code slave 11). Usporedbu starih zapisa donosi A. Kapetanović.",
+      "poveznica": "https://hrcak.srce.hr/file/78918",
+      "oznakaPoveznice": "Kapetanović"
+    },
+    {
+      "uloga": "Snimke čakavske inačice",
+      "podatak": "Staroslavenski institut čuva snimke čakavske inačice „Bog se rodi v Vitliomi” iz Dobrinja (1955., CD 16/8) i Lanišća (1957., CD 34/7).",
+      "poveznica": "https://stin.hr/sadrzaj/8639/",
+      "oznakaPoveznice": "fonoteka STIN"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Pavlinski zbornik 1644. (prema HKS)",
+      "tekst": [
+        "Bog se rodi vu Betleheme,",
+        "vragu silu on polomi."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644. (prema HKS)",
+      "tekst": [
+        "Tu pastiri blizu stahu,",
+        "pri ovčicah, i ne spahu."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644. (prema HKS)",
+      "tekst": [
+        "Svetlost Božja na nih pride,",
+        "prekonočna tma odide."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644. (prema HKS)",
+      "tekst": [
+        "Jeden angel k nim poteče",
+        "i pastirom tako reče:"
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644. (prema HKS)",
+      "tekst": [
+        "„Potečete k Betlehemu,",
+        "šetujte k Božjemu domu."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644. (prema HKS)",
+      "tekst": [
+        "Vam se je rodil Gospon denes,",
+        "ki je prišel za vas z nebes.”"
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644. (prema HKS)",
+      "tekst": [
+        "Pastiri se zgovoriše,",
+        "jednem glasom vsi rekoše:"
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644. (prema HKS)",
+      "tekst": [
+        "„Pogledajmo Božja grada,",
+        "pozdravemo krala mlada!”"
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644. (prema HKS)",
+      "tekst": [
+        "Oni tamo dotekoše,",
+        "čudo veliko najdoše."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644. (prema HKS)",
+      "tekst": [
+        "Deva sina povijaše",
+        "i sence mu prostiraše."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644. (prema HKS)",
+      "tekst": [
+        "Volek zimu odganaše,",
+        "a ludi ga ne spoznaše!"
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644. (prema HKS)",
+      "tekst": [
+        "O, Ježuše, Božji sinu,",
+        "spasi, duša da ne zginu!"
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644. (prema HKS)",
+      "tekst": [
+        "Ti si prišel z nebes dole,",
+        "za nas terpet vnoge boli."
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644. (prema HKS)",
+      "tekst": [
+        "Reči nam se smiluvati",
+        "i raj nebeski nam dati,"
+      ]
+    },
+    {
+      "izvor": "Pavlinski zbornik 1644. (prema HKS)",
+      "tekst": [
+        "kam nas včini dopelati",
+        "Otec, Sin i Duh Sveti! Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "Podloga riječi je urednička. Napjev ima četiri dijela: prvi stih (9 nota), ponovljen kraj prvoga stiha (6 nota) i dvaput drugi stih (po 10 nota), kao u tekstu „Dete se rodi vu Betleheme, rodi v Betleheme, komu se veseli Jeruzalem, komu se veseli Jeruzalem”.",
+    "Pravilo podloge: osmerac prvoga stiha pjeva prvi slog na dvije note. Za ponavljanje se uzimaju posljednje cijele riječi prvoga stiha do najviše šest slogova, a višak nota pripada njihovim prvim slogovima. U drugom stihu šesti i posljednji slog dobivaju po dvije note. U prvom dvostihu ponavljanje glasi „rodi v Betleheme”, kao u izvoru napjeva. U posljednjem dvostihu „Amen” se pjeva samo u ponovljenom drugom stihu.",
+    "Prijepis ima ključ C na četiri crte; ovdje je zapisan violinskim ključem s osmicom, s jednom snizilicom i završetkom na g. Izvor nema taktova; okomite crte ovdje označavaju dahove iz prijepisa. Snimka je izrađena u tempu od 112 četvrtinki u minuti."
+  ]
+}

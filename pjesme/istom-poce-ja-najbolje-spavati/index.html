@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Istom poče ja najbolje spavati – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Istom poče ja najbolje spavati – note i zvuk za učenje pjevanja (Sveta Cecilija, br. 6, Zagreb 1931., str. 204).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Istom poče ja najbolje spavati</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/istom-poce-ja-najbolje-spavati.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Sveta Cecilija</cite>, br. 6, Zagreb 1931., str. 204 (sken: <a href="https://archive.org/download/sveta_cecilija_br_1922_1939/sveta_cecilija_br_6_1931_text.pdf#page=18">str. 204</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Sveta Cecilija 1931/6, str. 204</dd>
+          <dt>Riječi i napjev</dt><dd>Božićna pastirska pjesma Bunjevaca u Bačkoj, „jedna od najviše omiljelih”. Autor nije naveden.</dd>
+          <dt>Članak</dt><dd>Bela Tumbas, „Božićne popijevke kod Bunjevaca”, Sveta Cecilija, br. 6 (1931.), str. 202–204. Pjesma je „proširena i po čitavoj Slavoniji”; tekst je i u molitveniku Lajče Budanovića „Velika slava Božja” (str. 469).</dd>
+          <dt>Usporedni notni zapis</dt><dd>Jaićevi Napivi (1850.), str. 44, Pisma XII, donose srodnu pjesmu s drukčijim napjevom i tekstom („sanjati mlogočudne sne … u srid šume zelene”). Vinac (1852.), str. 58–59, donosi njezine kitice. Tumbas navodi i Kindlein-Kolanderovu inačicu u Pjevniku (str. 181), s „nešto promijenjenim napjevom i s drugim kiticama”.</dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Otisnuta je samo jedna kitica. Jaićeva inačica (Vinac 1852.) ima više kitica, ali drugog oblika i na drugi napjev, pa ovdje nisu dodane; ta se inačica može obraditi zasebno.</li>
+          <li>Na „spa-”, „sa-” i „le-” pjevaju se dvije osminke c – h (h s razrješilicom).</li>
+          <li>„sne” je polovinka b; završni „vo” polovinka f.</li>
+          <li>Srednji dio izvornik bilježi znakom ponavljanja s dva retka teksta („al opazi ja trčećeg, / ovo meni govorećeg”). Ovdje je ponavljanje ispisano i tako odsvirano.</li>
+          <li>Na „o-” (u „opazi”) i „vo-” (u „ovo”) pjevaju se dvije šesnaestinke h – d, a na „tr-” i „vo-” (u „govorećeg”) a – h.</li>
+          <li>„zvijezda” se pjeva tako da je „ije” jedan slog. Pravopis je prema članku („srid”, „trčećeg”).</li>
+          <li>Članak ne navodi tempo. Snimka je izrađena u tempu od 72 četvrtinke u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="istom-poce-ja-najbolje-spavati.abc">istom-poce-ja-najbolje-spavati.abc</a>. Snimka: <a href="zvuk/istom-poce-ja-najbolje-spavati.mp3">istom-poce-ja-najbolje-spavati.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

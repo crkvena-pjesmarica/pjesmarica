@@ -1,0 +1,41 @@
+%abc-2.1
+%
+% Sred te se pećine – lurdski napjev, šest kitica i pripjev.
+%
+% Napjev: Hrvatski crkveni kantual, Zagreb 1934., str. 502, br. 21
+% („Nebeska se Gospa.”, „Harm. Franjo Dugan.”). Prepisan je gornji glas
+% četveroglasnog stavka. Anđeosko cvijeće 1938. (br. 205) za „Nebeska se
+% Gospa” kaže: „Pjeva se kao: Sred te se pećine. (Hrv. Crkv. Kantual 502.)”
+% Riječi: Mali misal 2020., M21 (= Anđeosko cvijeće 1938., br. 363).
+% Taktovi prelaze preko granice redaka (predtakt na kraju retka).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Tempo u izvoru nije naveden; Q: je izbor za učenje.
+%
+X:21
+T:Sred te se pećine
+M:3/4
+L:1/4
+Q:1/4=112
+K:G
+% --- 1. stih
+D | G G B | G G B | A A (B/A/) | G z
+w: Sred te se pe-ći-ne Ma-ri-ja ja-_vi,
+w: Dje-voj-če mo-le-ći hi-tru uz Ga-_vu
+w: Ma-ri-ja bez-gre-šna zo-ve se Dje-_va,
+w: Svud na-rod vijest o-vu br-zo do-ču-_je
+w: Hr-va-ti se, e-vo, k~Te-bi u-ti-_ču
+w: Čuj, Maj-ko, nas bije-da kad do-đe prije-_ka
+% --- 2. stih
+D | G G B | G G B | A A (B/A/) | G z
+w: iz raj-ske vi-si-ne svak je po-zdra-_vi:
+w: tu gle-da ne-be-ske Ma-ri-je sla-_vu.
+w: Ber-nar-da pr-va joj hva-lu tu pje-_va.
+w: i sa svi-ju stra-na k~Lur-du pu-tu-_je.
+w: i s~pje-smom Ti, Dje-vo, ve-se-lo kli-_ču:
+w: da bu-de-mo dje-ca Tvo-ja do-vije-_ka.
+% --- Pripjev
+"^Pripjev"G | c2 c | B2 B | A A A | d z
+w: Zdra-vo, zdra-vo, zdra-vo, Ma-ri-jo!
+B | c2 c | B2 B | A A (B/A/) | G2 |]
+w: Zdra-vo, zdra-vo, zdra-vo, Ma-ri-_jo!

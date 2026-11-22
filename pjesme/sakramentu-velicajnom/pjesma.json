@@ -1,0 +1,92 @@
+{
+  "naslov": "Sakramentu veličajnom",
+  "pocetniStih": "Sakramentu veličajnom pojmo u sav glas",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "434–435",
+    "broj": "3",
+    "skenovi": [
+      {
+        "oznaka": "str. 434",
+        "poveznica": "https://archive.org/details/KantualA4/page/n458/mode/1up"
+      },
+      {
+        "oznaka": "str. 435",
+        "poveznica": "https://archive.org/details/KantualA4/page/n459/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi",
+      "podatak": "V. Gjurin („Spjevao V. Gjurin.”, Kantual, str. 434)."
+    },
+    {
+      "uloga": "Napjev",
+      "podatak": "O. Anselmo Canjuga (Kantual, str. 434)."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 162, i Mali misal (2020.), S9, imaju istih pet kitica.",
+      "poveznica": "https://archive.org/download/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/aneosko%20cvijece%20crkvena%20pjesmarica%201938%20-%20franjo%20perse.pdf#page=76",
+      "oznakaPoveznice": "Anđeosko cvijeće 1938."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 243, str. 220 („Sakramentu veličajnom”, A. Canjuga), velika terca niže (C-dur), u istoj mjeri (4/2). Slijed tonova, ritam i lukovi jednaki su u svih osam taktova; uvod i međuigra ondje su drukčiji.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=220",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 220"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 434–435 (pod notama)",
+      "tekst": [
+        "Sakramentu veličajnom pojmo u sav glas,",
+        "što ga vjernim kao hranu dijeli Isus Spas."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 434–435 (pod notama)",
+      "tekst": [
+        "On za hranu dušam slabim daje nam se sam,",
+        "i grud naša namah biva Božji tajni hram."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 435",
+      "tekst": [
+        "Sveto Tijelo i Krv sveta duši nam je lijek,",
+        "slatko milje i štit snažan, čuvar stalan vijek."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 435",
+      "tekst": [
+        "S hvale harne duše naše plamte u sav žar,",
+        "štono, Kriste, sama sebe daješ nam za dar."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 435",
+      "tekst": [
+        "Amo k nama rado slaziš Ti u svaki čas,",
+        "k Sebi jednom primi gore svakog vjernog nas!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Uvod, međuigra i pratnja nisu prepisani.",
+    "Na treći, četvrti, šesti i jedanaesti slog prvog stiha te na sedmi slog drugog stiha pjevaju se dvije note pod lukom.",
+    "Posljednji slog svakog stiha („glas”, „Spas” i odgovarajući slogovi) traje cijelu notu vezanu s polovinkom.",
+    "Kraj 2. kitice glasi u Kantualu i Anđeoskom cvijeću (1938.) „Božji tajni hram”; Kruh nebeski (1961.), Pjevajte Gospodu (2010.) i Mali misal imaju „tajni Božji hram”. Zadržan je Kantual.",
+    "Mali misal drugi stih svake kitice bilježi s ponavljanjem (|: :|); Kantual i Pjevajte Gospodu ne ponavljaju ga, pa ni ovdje nije ponovljen.",
+    "„Tijelo”, „dijeli”, „lijek” i „vijek” pjevaju se tako da je „ije” jedan slog.",
+    "Oznaka u izvorniku: „Alla breve”. Snimka je izrađena u tempu od 66 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

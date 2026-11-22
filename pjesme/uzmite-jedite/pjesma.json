@@ -1,0 +1,84 @@
+{
+  "naslov": "Uzmite, jedite",
+  "pocetniStih": "Uzmite, jedite, moje vam tijelo to je",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "129",
+    "broj": "7",
+    "skenovi": [
+      {
+        "oznaka": "str. 129",
+        "poveznica": "https://archive.org/details/KantualA4/page/n153/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "O. Anselmo Canjuga (Kantual, str. 129). Autor riječi nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Srce Isusovo – spasenje naše (1932.), Anđeosko cvijeće (1938.), br. 26, Kruh nebeski (1941.) i Mali misal (2020.), S2, imaju iste četiri kitice.",
+      "poveznica": "https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=257",
+      "oznakaPoveznice": "Srce Isusovo 1932."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 247, str. 224 („Uzmite, jedite”, A. Canjuga, harm. prilagodio dvoglasju A. Klobučar), u C-duru, cijeli ton niže. Mjera, ritam i slijed tonova jednaki su u svih osam taktova; ondje napjev završava na tonici (c1), a ondje je i orguljski uvod i završetak.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=224",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 224"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 129 (pod notama)",
+      "tekst": [
+        "Uzmite, jedite,",
+        "moje vam tijelo to je,",
+        "uzmite, pijte svi,",
+        "evo vam krvi moje!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 129",
+      "tekst": [
+        "Spasitelj reče to,",
+        "njegova riječ bi dosta;",
+        "Tijelo i sveta krv",
+        "u taj čas namah posta."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 129",
+      "tekst": [
+        "Danas, kroz vijekove,",
+        "u Crkvi isto biva;",
+        "međ nama, sretni smo,",
+        "imamo Krista živa!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 129",
+      "tekst": [
+        "Kada nas žića put",
+        "hoće da jadom smrvi,",
+        "štita gle Kristova:",
+        "Tijela mu, svete krvi!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "8. takt: posljednja nota („je!”) u Kantualu je otisnuta ispod crtovlja bez pomoćne crte, otprilike na mjestu h. Završni je akord u stavku D-dur, a Pjevajte Gospodu (br. 247) napjev završava na tonici, pa je ovdje d1.",
+    "Na slogovima „to” (to je), „kr” (krvi) i „vi”, „mo” (moje) te na odgovarajućim slogovima ostalih kitica pjevaju se dvije note pod lukom.",
+    "Tekst je prema Kantualu, osim što je „Crkvi” (3. kitica) napisano velikim slovom, kao u Malom misalu (Kantual „crkvi”). Mali misal piše i „Tijelo”, „Krvi”, „Krv” velikim slovom, a Kantual malim; ovdje je Kantual. Mali misal u 3. kitici ima „Danas kroz vjekove”; ovdje je Kantual („vijekove”, pjeva se vije-ko-ve).",
+    "Riječi „tijelo” i „Tijela” pjevaju se dvosložno (tije-lo, Tije-la).",
+    "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 88 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

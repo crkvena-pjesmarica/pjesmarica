@@ -1,0 +1,27 @@
+%abc-2.1
+%
+% Našao sam – napjev i tri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 131–132, br. 10
+% („Našao sam.”, „Spjevao dr. Ivan Ev. Šarić.”, „Zlatko Špoljar.”, „Moderato”).
+% Prepisan je gornji glas četveroglasnog stavka. Orguljski uvod nije prepisan.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Moderato”).
+%
+X:1
+T:Našao sam
+M:C
+L:1/4
+Q:1/4=92
+K:E
+% --- 1. stih
+B2 c2 | B2 G2 | B2 (GF) | E2 (FG) | (AG) (FE) | (FE/F/) G2 |
+w: Na-ša-o sam I-su-_so-ve_ bla-_ge_ zje-__ne,
+w: Na-ša-o sam, ko-ga_ žu-dim,_ ko-_ga_ lju-__bim,
+w: I-sus i ja: on me_ gle-da,_ ja_ ga_ gle-__dam,
+% --- 2. stih
+G2 B2 | c2 d2 | (ed) (cB) | B2 G2 | F2 (GA) | (G2 F2) | E4 |]
+w: tu će I-sus raj-_skim_ hlje-bom hra-nit_ me-_ne.
+w: ču-vat ću ga, da_ ga_ ni-kad ne iz-_gu-_bim.
+w: za sve bla-go to-_ga_ svije-ta ja ga_ ne_ dam.

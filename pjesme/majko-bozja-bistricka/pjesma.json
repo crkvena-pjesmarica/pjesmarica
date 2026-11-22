@@ -1,0 +1,70 @@
+{
+  "naslov": "Majko Božja Bistrička",
+  "pocetniStih": "Majko Božja Bistrička, moli se za nas",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Pjevajte Gospodu pjesmu novu",
+    "mjesto": "Zagreb",
+    "godina": 2010,
+    "stranice": "695–696",
+    "broj": 784,
+    "skenovi": [
+      {
+        "oznaka": "PG br. 784, str. 695",
+        "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=695"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Pučka hodočasnička pjesma Majci Božjoj Bistričkoj; autor nije naveden. Najstarija pronađena potvrda pjevanja: Mijo Tumpić, „Naša Bistrica”, Obnovljeni život 26 (1971.), str. 309, prenosi sjećanje hodočasnika na 1933. i stihove „Majko Božja Bistrice, moli se za nas! Mi smo Tvoji putnici, pogledaj na nas!” Prema Tomislavu Habulinu („O napjevu ‘Majko Božja Bistrička’”, 2024.) prvi objavljeni zapis napjeva potječe iz 1976.; ovdje su note i riječi iz službene pjesmarice (2010.), br. 784.",
+      "poveznica": "https://hrcak.srce.hr/en/file/88648#page=5",
+      "oznakaPoveznice": "Tumpić 1971., str. 309"
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "A. Klobučar (PG br. 784). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Povijest napjeva",
+      "podatak": "Habulin opisuje prvi objavljeni zapis iz 1976. i mjesne inačice napjeva.",
+      "poveznica": "https://postcity.ffzg.unizg.hr/wp-content/uploads/2024/07/Knjiga-sazetaka_09-1.pdf",
+      "oznakaPoveznice": "Habulin 2024. (sažetak)"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "PG 2010., br. 784",
+      "tekst": [
+        "Majko Božja Bistrička, moli se za nas.",
+        "Mi smo Tvoji putnici, blagoslovi nas.",
+        "Pripjev I: Mi Ti ruke pružamo, srcem Te pozdravljamo:",
+        "zdravo, zdravo, zdravo, Marijo! (2×)",
+        "Pripjev II: Umnoži našu vjeru, učvrsti ufanje,",
+        "povrati, mila Majčice, izgubljene sve."
+      ]
+    },
+    {
+      "izvor": "PG 2010., br. 784",
+      "tekst": [
+        "Majko Božja Bistrička, moli se za nas.",
+        "S Tobom nam se rastati žalostan je čas.",
+        "Mi Ti ruke pružamo, srcem Te pozdravljamo:",
+        "zbogom, zbogom, zbogom, Marijo! (2×)",
+        "Umnoži našu vjeru, učvrsti ufanje,",
+        "rasplamti, mila Majčice, ljubavlju nas sve."
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je prepisan iz PG (2010.), C-dur; prepisan je gornji glas Klobučarova stavka. Prvi dio (četiri takta) i „zdravo, zdravo…” u izvoru su zapisani sa znakom ponavljanja; ovdje su ispisani. Pripjev II ima u izvoru oznaku mjere „4+6/4”: taktovi od četiri i šest doba izmjenjuju se, a pripjev počinje polovinkom.",
+    "note i riječi su iz službene pjesmarice (2010.). Godina 1933. pripada svjedočanstvu o pjevanju (Tumpić 1971.), a prvi objavljeni notni zapis potječe iz 1976. (Habulin 2024.).",
+    "PG kao drugu mogućnost za drugu kiticu navodi „S Marijom se rastati žalostan je čas”. Mali misal (2020., M10) ima u prvoj kitici „obrati, mila Majčice, sve izgubljene”, a u drugoj „rasplamti, mila Majčice, ljubavlju nas sve”. Ovdje je tekst iz PG.",
+    "Staro svjedočanstvo (1933., prema Tumpiću 1971.) ima „Majko Božja Bistrice … Mi smo Tvoji putnici, pogledaj na nas!”.",
+    "„S Tobom” se pjeva kao dva sloga (s~To-bom).",
+    "Snimka je izrađena u tempu od 100 četvrtinki u minuti; izvor nema oznake tempa."
+  ]
+}

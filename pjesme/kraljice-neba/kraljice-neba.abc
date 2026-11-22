@@ -1,0 +1,38 @@
+%abc-2.1
+%
+% Kraljice neba – pjevačka melodija i četiri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 382, br. 8
+% („Kraljice neba.”, „Harm. Franjo Dugan.”, Allegretto). Prepisan je gornji
+% glas četveroglasnog stavka. Pod notama je 1. kitica; kitice 2–4 otisnute su
+% ispod nota (svaka s dva jednaka stiha i „Aleluja!”).
+% Podloga kitica 2–4 prema Pjevajte Gospodu br. 561 (isti stavak, s
+% isprekidanim lukovima za kitice s više slogova). Isprekidani luk (.( )) ovdje
+% označuje note koje se u nekim kiticama pjevaju na jedan, a u drugima na dva sloga.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje.
+%
+X:8
+T:Kraljice neba
+M:3/4
+L:1/8
+Q:1/4=108
+K:Bb
+% --- 1. stih
+F3 E D2 | .(B2 A2) G2 | F3 G (FE) | D6 |
+w: Kra-lji-ce ne-_ba, ra-_duj_ se!
+w: Jer, kog si do-stoj-na bi-la no-_sit,
+w: U-skr-snu, ka-ko je re-_ka-_o,
+w: Mo-li, mo-li_ Bo-ga_ za_ nas!
+% --- 2. stih
+B2 A2 B2 | .(c2 B2) c2 | .(d2 e2) d2 | c4 z2 |
+w: Kra-lji-ce ne-_ba, ra-_duj se!
+w: jer, kog si do-stoj-na bi-la no-sit.
+w: U-skr-snu, ka-ko je re-_ka-o.
+w: Mo-li, mo-li_ Bo-ga_ za nas!
+% --- Aleluja (isti za sve kitice)
+"^Aleluja"(F2 E2) D2 | (B2 A2) G2 | F3 G (FE) | D4 z2 |
+w: A-_le-lu-_ja, a-le-lu-_ja,
+(B2 A2) B2 | (c2 B2) c2 | d2 e2 A2 | B4 z2 |]
+w: a-_le-lu-_ja, a-le-lu-ja!

@@ -1,0 +1,73 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tri kralja jahahu – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Tri kralja jahahu – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 254, br. 1).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Tri kralja jahahu</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/tri-kralja-jahahu.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 254, br. 1 (sken: <a href="https://archive.org/details/KantualA4/page/n278/mode/1up">str. 254</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Kantual 1934., str. 254</dd>
+          <dt>Riječi i napjev</dt><dd>Pučka pjesma; uz naslov u Kantualu stoji „Istarska.” (str. 254). Autor nije naveden.</dd>
+          <dt>Harmonizacija</dt><dd>Franjo Dugan („Harm. Franjo Dugan.”, str. 254). Četveroglasni stavak ovdje nije preuzet.</dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.</li>
+          <li>U Kantualu je pod notama 1. kitica; kitice 2–9 otisnute su ispod nota. Drugi dio kitice ponavlja se.</li>
+          <li>Napjev počinje predtaktom („Tri”); i drugi dio počinje predtaktom.</li>
+          <li>Mali misal (2020., B10) donosi istih devet kitica s pravopisnim razlikama (npr. „Jeruzalem”, „Sutradan”). Ovdje je zadržan tekst Kantuala.</li>
+          <li>Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 104 četvrtinke u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="tri-kralja-jahahu.abc">tri-kralja-jahahu.abc</a>. Snimka: <a href="zvuk/tri-kralja-jahahu.mp3">tri-kralja-jahahu.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

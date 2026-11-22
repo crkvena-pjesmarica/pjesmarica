@@ -1,0 +1,90 @@
+{
+  "naslov": "Gospodin danas uskrsnu",
+  "pocetniStih": "Gospodin danas uskrsnu, aleluja",
+  "teme": [
+    "Uskrs"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "375",
+    "broj": 2,
+    "skenovi": [
+      {
+        "oznaka": "str. 375",
+        "poveznica": "https://archive.org/details/KantualA4/page/n399/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Uz naslov u Kantualu stoji „(Cithara octochorda g. 1757.)” (str. 375). Autor nije naveden."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”, str. 375). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 555, str. 464 („Gospodin slavno uskrsnu”, Cithara octochorda, harm. F. Dugan). Isti tonalitet (C-dur) i isti slijed tonova u cijeloj kitici; zapisan je u 6/8, pa je omjer duge i kratke note (polovinka i četvrtinka u 3/4) ondje četvrtinka i osminka. Razlika: u 1. stihu ondje „slav-no” umjesto „da-nas”, pa je podloga slogova u 2. i 3. taktu malo drukčija.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=464",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 464"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 375 (pod notama)",
+      "tekst": [
+        "Gospodin danas uskrsnu,",
+        "Aleluja, aleluja.",
+        "Na ljudsku sreću beskrajnu.",
+        "Ale, aleluja."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 375",
+      "tekst": [
+        "On slavno svrši ljuti boj,",
+        "Aleluja, aleluja.",
+        "Od grijeha spasi narod svoj.",
+        "Ale, aleluja."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 375",
+      "tekst": [
+        "Ko janje na križ pribit bi,",
+        "Aleluja, aleluja.",
+        "Na križu đavla pobijedi.",
+        "Ale, aleluja."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 375",
+      "tekst": [
+        "Ko cio raj mu srce sja,",
+        "Aleluja, aleluja.",
+        "I sve nas milo ogrijeva.",
+        "Ale, aleluja."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 375",
+      "tekst": [
+        "Sveđ hvala Kristu uskrslom,",
+        "Aleluja, aleluja.",
+        "Nek ječi zemljom spasenom.",
+        "Ale, aleluja."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Pod notama je 1. kitica; kitice 2–5 otisnute su ispod nota (s „Aleluja …” na kraju svakog stiha).",
+    "Mali misal (2020., U2) donosi istih pet kitica s naslovom „Gospodin slavno uskrsnu” i napomenom da se na Uskrs pjeva „danas uskrsnu”. Ovdje je, kao u Kantualu, „danas”. Ostale razlike su pravopisne; u 5. kitici Mali misal ima „spašenom”, a Kantual „spasenom”.",
+    "Napjev počinje predtaktom („Go-”).",
+    "Oznaka tempa u izvorniku: „Allegretto”. Snimka je izrađena u tempu od 132 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

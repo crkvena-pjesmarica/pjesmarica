@@ -1,0 +1,57 @@
+%abc-2.1
+%
+% Hajte braćo da idemo – bunjevački božićni napjev i osam kitica.
+%
+% Izvor: Bela Tumbas, „Božićne popijevke kod Bunjevaca”, Sveta Cecilija,
+% br. 6 (1931.), str. 203 („Druga popijevka sličnog sadržaja”). Note su
+% tiskane uz riječi 1. kitice; ostalih sedam kitica otisnuto je ispod.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Hajte braćo da idemo
+M:C
+L:1/4
+Q:1/4=104
+K:G
+% --- 1. stih
+B (d/e/) d c | c (B/c/) B A |
+w: Haj-te_ bra-ćo da i_ de-mo,
+w: Što ćeš_ po-net, bra-to_ Ma-to,
+w: Ja ću_ u-zet fri-šak_ si-rac
+w: Sva-ki_ što-god nek go_ vo-ri,
+w: Pi-vaj,_ Mi-šo, ti pi_ smi-ce,
+w: An-dro,_ uz-mi tvo-je_ gaj-de,
+w: Ma-to,_ uz-mi tam-bu_ ri-ce
+w: Sa-da_ gla-sno po-pi_ vaj-mo,
+% --- 2. stih
+B (d/e/) d c | c (B/c/) B A |
+w: da da_ ro-ve po-ne_ se-mo,
+w: što li_ da-ti, se-stro_ Ka-to?
+w: i kaj_ ma-ka pu-ni_ lo-nac,
+w: Kra-lja_ no-vog raz-go_ vo-ri,
+w: gu-deć_ mi-lo u gu_ sli-ce,
+w: te-re_ br-zo s~na-ma_ haj-de,
+w: i za_ te-gni no-ve_ ži-ce,
+w: te-re_ Bo-gu hva-lu_ daj-mo,
+% --- 3. stih
+B B A G | e e d2 |
+w: Ma-le-no-mu Kra-lji-ću,
+w: Na put na-ma u tor-bu
+w: I još dva tri ple-će-ta
+w: Jer je o-vo Di-teš-ce
+w: Li-po ti-ho po-gu-di,
+w: I po-svi-raj ve-se-lo,
+w: Da s'~ne bu-du ki-da-ti,
+w: Na to-li-koj lju-ba-vi,
+% --- 4. stih
+c c B B | A (A/B/) G2 |]
+w: na-šem dra-gom Bo-ži_ ću.
+w: jed-nu ko-koš na čor_ bu.
+w: i ču-tu-ru šer-be_ ta.
+w: pra-vo Bo-žje ja-nješ_ ce.
+w: ne-ka ču-ju svi lju_ di!
+w: ne-ka i-gra sve se_ lo!
+w: kad poč-ne-mo i-gra_ ti.
+w: jer nas od zla iz-ba_ vi!

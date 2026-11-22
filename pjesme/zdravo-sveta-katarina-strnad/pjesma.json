@@ -1,0 +1,60 @@
+{
+  "naslov": "Zdravo, sveta Katarina",
+  "pocetniStih": "Zdravo, sveta Katarina;",
+  "teme": [
+    "svetačke"
+  ],
+  "izvor": {
+    "naziv": "Crkvena pjesmarica za ženska srednja učilišta",
+    "mjesto": "Zagreb",
+    "godina": 1909,
+    "stranice": "73",
+    "broj": "79",
+    "skenovi": [
+      {
+        "oznaka": "Note i sve kitice, str. 73",
+        "poveznica": "https://glazba.biskupija-varazdinska.hr/UserDocsImages/file/Pjesmarica_Vilka_Novaka.pdf#page=71"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Skladatelj",
+      "podatak": "J. Strnad (potpis u izvorniku)."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 79, str. 73.",
+      "tekst": [
+        "Zdravo, sveta Katarina;",
+        "puna umnih darova,",
+        "koju božja luč jedina",
+        "trgnu s mračnih okova.",
+        "Zdravo, jerbo Tvoje znanje",
+        "mudroznancem za ravnanje",
+        "služi mnogo vijekova,",
+        "služi mnogo vijekova."
+      ]
+    },
+    {
+      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 79, str. 73.",
+      "tekst": [
+        "Zdravo, jer si zaslužila,",
+        "Spasitelja što Te Tvog",
+        "Riječ vrijednom učinila",
+        "Za našeg učitelja;",
+        "Zdravo, jer si ojačila",
+        "Crkvu božju i vidjela",
+        "Prognana tlačitelja,",
+        "Prognana tlačitelja."
+      ]
+    }
+  ],
+  "napomene": [
+    "Za pjevanje je prepisana gornja dionica. Broj otkucaja u minuti odabran je za vježbanje.",
+    "Drugi od dvaju napjeva nosi oznaku „Svečano”. U ovoj inačici otisnuto je „umnih” i „Tvog”.",
+    "U posljednjem retku, između riječi „ravnanje” i „služi”, Novak je otisnuo četvrtinsku stanku i u pjevačkom crtovlju i u pratnji. S tom stankom takt ima pet četvrtinki."
+  ],
+  "napjev": "J. Strnad"
+}

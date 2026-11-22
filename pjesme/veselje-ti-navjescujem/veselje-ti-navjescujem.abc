@@ -1,0 +1,55 @@
+%abc-2.1
+%
+% Veselje ti navješćujem – pjevačka melodija i četiri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 228–229, br. 5
+% („Harm. Franjo Dugan.”). Prepisan je gornji glas četveroglasnog stavka.
+% Prva četiri takta pjevaju se dvaput (dva retka teksta pod istim notama, znak
+% ponavljanja). Pod notama je 1. kitica, kitice 2 i 3 otisnute su na str. 229;
+% 4. kitica iz Kruha nebeskog (1961.). U 14. taktu mjera se mijenja u 2/4.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Oznaka tempa u izvorniku: „Andante”; Q: je izbor za učenje.
+%
+X:5
+T:Veselje ti navješćujem
+M:C
+L:1/8
+Q:1/4=84
+K:D
+% --- 1. dio, 1. redak teksta
+A2 d2 c2 B2 | A3 B A2 G2 | (FE) (FG) A2 C2 | D6 z2 |
+w: Ve-se-lje ti na-vje-šću-jem, pu-_če_ kr-šćan-ski,
+w: Po-red Nje-ga sto-ji Maj-ka Dje-_va_ Ma-ri-ja,
+w: A pa-sti-ri do-šli skrom-no, pad-_nu_ ni-či-ce;
+w: Maj-ko Bo-žja i Jo-si-pe, mo-_li-_te za nas,
+% --- 1. dio, 2. redak teksta (isti napjev)
+A2 d2 c2 B2 | A3 B A2 G2 | (FE) (FG) A2 C2 | D6 z2 |
+w: Jer-bo se kralj u Be-tle-mu ro-_di_ ne-be-ski.
+w: Pa sveg svije-ta Spa-si-te-lja lije-_po_ po-vi-ja,
+w: Oj Pa-sti-ru svih pa-sti-ra, k~nam_ o-_bra-ti se:
+w: Ko-ji smo se kod Be-tle-ma sku-_pi-_li da-nas,
+% --- 2. dio, 1. redak
+(F2A2) E2 E2 | (F2A2) E2 E2 |
+w: Još_ ma-li u_ šta-li,
+w: Njeg_ do-ji i_ go-ji,
+w: Do-_đo-smo, do-_nije-smo:
+w: Daj da na-še sr-_da-šce
+% --- 2. dio, 2. redak
+A2 (AB) A2 G2 | F2 (FG) F2 E2 |
+w: kog stvo-_re-nje sva-ko_ sla-vi,
+w: u-spa-_vlju-je nje-gu-_ju-ći:
+w: se-be_ Te-bi žr-tvo-_va-ti,
+w: po-voj_ bu-de Bo-žjem_ Si-nu
+% --- 2. dio, 3. redak
+A2 (AB) A2 G2 | F2 (FG) F2 E2 |
+w: štu-je,_ di-či, jer je_ pra-vi
+w: Spav-kaj,_ spav-kaj, pje-va-_ju-ći
+w: Te-be,_ Bo-že, da-ri-_va-ti,
+w: I-su-_kr-stu Go-spo-_di-nu
+% --- 2. dio, 4. redak
+F3 G F2 E2 | [M:2/4] (D3 E) | [M:C] F3 G F2 E2 | D6 z2 |]
+w: On naš Spa-si-telj_ i Ot-ku-pi-telj.
+w: u toj šta-li-ci,_ sve na sla-mi-ci.
+w: slat-ki I-su-se,_ po-mi-luj nas sve!
+w: u vije-ke, a-men,_ u vije-ke, a-men!

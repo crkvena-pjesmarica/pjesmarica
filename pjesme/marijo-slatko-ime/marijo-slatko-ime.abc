@@ -1,0 +1,54 @@
+%abc-2.1
+%
+% Marijo, slatko ime – napjev i pet kitica s pripjevom.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 478, br. 3
+% („Marijo, slatko ime.”, „(Iz zbirke Gjure Vejkovića iz god. 1807.)”,
+% „Harm. Franjo Dugan.”, „Maestoso”). Prepisan je gornji glas
+% četveroglasnog stavka.
+% Prvih osam taktova pjeva se dvaput (u Kantualu dva retka riječi pod
+% notama); ovdje je ponavljanje ispisano. Pripjev je između znakova
+% ponavljanja i pjeva se dvaput.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Maestoso”).
+%
+X:1
+T:Marijo, slatko ime
+M:3/4
+L:1/4
+Q:1/4=88
+K:Bb
+% --- 1. i 2. stih
+d c d | (G B) c | B3 | A3 |
+w: Ma-ri-jo, slat_ ko i-me,
+w: Sve-to-sti iz_ gled sjaj-ni,
+w: Sva-ki to i_ me že-li
+w: Mo-li-tve tvo_ me Si-nu
+w: Ma-ri-jo, slat_ ko i-me,
+d c d | (G B) c | (B2 A) | G2 z |
+w: po-moć nam sti_ že s~nji_ me,
+w: ra-do-sti uz_ rok taj_ ni,
+w: što-va-ti ži_ vot cije_ li,
+w: za nas ne-ka_ se vi_ nu,
+w: u-mrije-ti daj_ nam s~Nji_ me!
+% --- 3. i 4. stih (isti napjev)
+d c d | (G B) c | B3 | A3 |
+w: kli-če Ti bi_ će sva-ko,
+w: Grje-šne nas O_ na gle-da,
+w: s~an-đe-li mol_ be slije-vat,
+w: Ti si Mu Maj_ ka mi-la,
+w: Dok će nam sun_ ce sja-ti,
+d c d | (G B) c | (B2 A) | G2 z |
+w: s~To-bom nam sr_ ce ja_ ko.
+w: se-bi nas o_ tet ne_ da.
+w: Maj-či-ce, Te_ bi pje_ vat:
+w: pat-ni-ca s~Njim_ si bi_ la.
+w: mi će-mo Te_ be zva_ ti:
+% --- Pripjev (ponavlja se)
+|: "^Pripjev"(d/c/) B d | (B/A/) (G/B/) A | d c d | (G B) (A/c/) | (B2 A) | G2 z :|
+w: Ma_ ri-jo, Ma_ ri_ jo, šti-ti nas, dra_ ga_ Maj_ ko!
+w: Ma_ ri-jo, Ma_ ri_ jo, šti-ti nas, dra_ ga_ Maj_ ko!
+w: Ma_ ri-jo, Ma_ ri_ jo, šti-ti nas, dra_ ga_ Maj_ ko!
+w: Ma_ ri-jo, Ma_ ri_ jo, šti-ti nas, dra_ ga_ Maj_ ko!
+w: Ma_ ri-jo, Ma_ ri_ jo, šti-ti nas, dra_ ga_ Maj_ ko!

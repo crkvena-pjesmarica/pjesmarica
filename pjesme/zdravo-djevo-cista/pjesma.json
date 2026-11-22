@@ -1,0 +1,80 @@
+{
+  "naslov": "Zdravo, Djevo čista",
+  "pocetniStih": "Zdravo, Djevo čista, milosti svih puna",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "491",
+    "broj": 13,
+    "skenovi": [
+      {
+        "oznaka": "str. 491",
+        "poveznica": "https://archive.org/details/KantualA4/page/n515/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Uz naslov u Kantualu stoji „(Cithara octochorda g. 1701.)” (str. 491). Autor nije naveden."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”). Četveroglasni stavak i orguljski uvod ovdje nisu preuzeti."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 602, str. 506 („Zdravo, Djevo čista”, Cithara octochorda, harm. A. Klobučar). Zapis je u D-duru, cijeli ton niže; slijed tonova i ritam jednaki su u svih osam taktova, uključujući završetak na drugom stupnju.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=506",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 506"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 491 (pod notama)",
+      "tekst": [
+        "Zdravo, Djevo čista,",
+        "milosti svih puna!",
+        "Zdravo, Majko Krista,",
+        "slave rajske kruna."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 491",
+      "tekst": [
+        "Puk Tvoj k Tebi hrli,",
+        "Majku blagu gleda,",
+        "Gdjeno Sinka grli",
+        "I za spas naš preda."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 491",
+      "tekst": [
+        "Ponizno Te moli:",
+        "Čuvaj ga i brani,",
+        "Zloći da odoli,",
+        "Da ga grijeh ne rani."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 491",
+      "tekst": [
+        "Već da srca čista",
+        "Svijetom ovim brodi,",
+        "Daj, o Majko Krista,",
+        "Ti ga brižno vodi!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja i orguljski uvod nisu prepisani.",
+    "Iste četiri kitice donose Anđeosko cvijeće 1938. (br. 197) i Pjevajte Gospodu (br. 602).",
+    "Mali misal (2020., M15) pod istim naslovom ima drugu pjesmu: „Zdravo, Djevo čista, izvor milosti! Zdravo, Majko Krista, vrelo radosti! …” (tri kitice s duljim stihovima). Taj tekst ne odgovara ovom napjevu; s drugim napjevom nalazi se u Pjevajte Gospodu, br. 600 (str. 504, „Cithara octochorda”, harm. A. Klobučar). Ta inačica još nije obrađena.",
+    "Oznaka tempa u izvorniku: „Gipko”. Snimka je izrađena u tempu od 104 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

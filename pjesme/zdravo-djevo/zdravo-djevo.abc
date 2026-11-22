@@ -1,0 +1,65 @@
+%abc-2.1
+%
+% Zdravo, Djevo – pjevačka melodija s pripjevom i svih pet kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 495–496, br. 16.
+% U Kantualu je pjesma otisnuta u četveroglasnom stavku („Harm. Franjo Dugan”).
+% Ovdje je prepisan samo gornji (pjevački) glas. Prva kitica i pripjev stoje
+% pod notama, a kitice 2–5 otisnute su ispod notnog zapisa i ovdje su podložene
+% pod istu melodiju.
+%
+% Kako je zapis složen:
+% - Svaki glazbeni redak odgovara jednom stihu.
+% - Ispod retka idu stihovi svih kitica redom (1. do 5. kitica), po jedan w: redak.
+% - Ako je ispod retka samo jedan w: redak, taj tekst vrijedi za sve kitice (pripjev).
+% - „_” znači da se slog produljuje na sljedeću notu (luk u izvorniku).
+% - „~” spaja riječi u jedan slog (npr. „ljan~—”).
+% - Dvoglas „ije” (dugi jat) pjeva se kao jedan slog: „Zvije-zda”, „grije-ha”…
+%
+% Tempo u izvorniku nije naveden; Q: je izbor za učenje.
+% Izvor, autori, teme i napomene: pjesma.json (u istoj mapi).
+% Nakon izmjene ovog zapisa pokrenite alat u mapi alati/ (vidi alati/README.md).
+%
+X:16
+T:Zdravo, Djevo
+M:C
+L:1/8
+Q:1/4=80
+K:C
+% --- 1. stih (taktovi 0–2)
+GE | C2C2 CEGc | c2B2 z2
+w: Zdra-vo, Dje-vo, svih mi-lo-sti pu-na,
+w: Bla-že-na si, jer-bo sva si či-sta,
+w: Hr-vat za križ bo-jak bi-o sve-ti:
+w: Ne-vje-ra se od I-su-sa dije-li,
+w: Kad nam o-ko zad-nju su-zu ro-ni,
+% --- 2. stih (taktovi 2–4)
+Bc | d3c BAGG | (F2E2) z2
+w: vje-čnog sun-ca o-gr-nu Te sjaj;_
+w: zmi-jin dah ne o-ku-ži Ti grud!_
+w: vo-di-o ga lji-ljan~— bar-jak Tvoj!_
+w: na puk Bo-žji si-pa strije-la roj:_
+w: zad-nji bor-be za-hva-ti nas val:_
+% --- 3. stih (taktovi 4–6)
+GE | C2C2 CEGc | c2B2 z2
+w: O-ko če-la zvje-zda-na ti kru-na,
+w: Zvije-zda sre-će i na-ma da bli-sta,
+w: No-va ne-man kri-žu ča-snom prije-ti:
+w: Ti nad na-ma plašt ra-za-stri bije-li,
+w: Na grud svo-ju, Maj-ko, nas pri-slo-ni,
+% --- 4. stih (taktovi 6–8)
+Bc | d3c BAGG | (F2E2) z2
+w: is-pod no-gu ste-nje pa-kla zmaj._
+w: no-ći grije-ha mrak ras-pr-ši hud!_
+w: sil-na Dje-vo, na bra-ni-ku stoj!_
+w: bra-ni, Go-spo, bra-ni na-rod svoj!_
+w: u ne-be-skog do-ma no-si žal!_
+% --- Pripjev (isti za sve kitice)
+"^Pripjev"GG | c2G2 EGA3/2G/ | G2F2 z2
+w: Raj-ska Dje-vo, Kra-lji-ce Hr-va-ta,
+Bc | d3c BAGF | (EG)c2 z2
+w: Na-ša Maj-ko, na-ša zo-ro zla-_ta,
+cc | A2A2 ABcA | G4 z2
+w: O-da-nih ti sr-ca pri-mi dar,
+EF | G2G2 AGAB | c6 z2 |]
+w: pri-mi či-ste lju-ba-vi nam žar.

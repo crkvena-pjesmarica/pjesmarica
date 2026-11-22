@@ -1,0 +1,110 @@
+{
+  "naslov": "Pjevaj hvale, Magdaleno",
+  "pocetniStih": "Pjevaj hvale, Magdaleno, jer uskrsnu Janješce",
+  "teme": [
+    "Uskrs"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "378–379",
+    "broj": 5,
+    "skenovi": [
+      {
+        "oznaka": "str. 378",
+        "poveznica": "https://archive.org/details/KantualA4/page/n402/mode/1up"
+      },
+      {
+        "oznaka": "str. 379",
+        "poveznica": "https://archive.org/details/KantualA4/page/n403/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Uz naslov u Kantualu stoji „(Cithara octochorda g. 1757.)” (str. 378). Autor nije naveden."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Vinko Žganec („Harm. V. Žganec.”, str. 378). Četveroglasni stavak i orguljski uvod ovdje nisu preuzeti."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 557, str. 466 („Pjevaj hvale, Magdaleno”, Cithara octochorda, harm. V. Žganec). Zapis je u g-molu, veliku sekundu niže; slijed tonova, trajanja i lukovi jednaki su u svih osam taktova kitice i svih devet taktova pripjeva. Ondje su prvi i drugi stih zapisani jednom sa znakom ponavljanja, kao u Kantualu.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=466",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 466"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 379 (pod notama)",
+      "tekst": [
+        "Pjevaj hvale, Magdaleno,",
+        "Jer uskrsnu Janješce,",
+        "Trgnu iz sna ljudstvo sneno,",
+        "Svlada tmine moći zle.",
+        "Pripjev: Zdravo, zdravo, Spasa cijeno,",
+        "Zdravo Janje pomirbeno!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 379",
+      "tekst": [
+        "Svršila se krvna žrtva,",
+        "Krist pobijedi svijeta grijeh;",
+        "Obnovi nam carstva mrtva,",
+        "Pade pakla bijes i smijeh.",
+        "Zdravo …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 379",
+      "tekst": [
+        "Svim uskrsnu život duše,",
+        "Usta Gospod, mira car;",
+        "Potoci se krvi suše,",
+        "Otkad grije Njegov žar.",
+        "Zdravo …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 379",
+      "tekst": [
+        "Suza sreće nek ti reče,",
+        "Magdaleno, s oka tvog,",
+        "Usta Gospod kako reče",
+        "Usta s groba velji Bog.",
+        "Zdravo …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 379",
+      "tekst": [
+        "Srce ljudsko, gore, gore,",
+        "Jer uskrsnu Isus spas,",
+        "Nek u Njegve rajske dvore,",
+        "Naše pjesme dopre glas!",
+        "Zdravo …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 379",
+      "tekst": [
+        "Sinu duši uskrsnuće,",
+        "Kriste, daj nam žrtve plod,",
+        "O ispuni to čeznuće:",
+        "O uskrsni ljudski rod!",
+        "Zdravo …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja i orguljski uvod nisu prepisani.",
+    "Napjev 1. i 2. stiha u izvoru se ponavlja za 3. i 4. stih (znak ponavljanja); ovdje je ispisan dvaput jer ponovljeni dio ima drugi tekst. Pripjev se ponavlja, kao u izvoru i Malom misalu („2x”).",
+    "Dvoglas „ije” (pobijedi, svijeta, bijes, smijeh, cijeno) pjeva se kao jedan slog, a „grije” u 3. kitici kao dva.",
+    "Mali misal (2020., U10) donosi istih šest kitica. Razlike: 5. kitica „njeg’ve” (Kantual „Njegve”), 6. kitica „o uskrisi ljudski rod” (Kantual „O uskrsni”; Pjevajte Gospodu „i uskrisi”). Ovdje je zadržan tekst Kantuala.",
+    "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 72 polovinke u minuti, a za vježbu se može usporiti."
+  ]
+}

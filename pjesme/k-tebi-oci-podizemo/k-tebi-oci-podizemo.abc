@@ -1,0 +1,43 @@
+%abc-2.1
+%
+% K Tebi oči podižemo – napjev i četiri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 492, br. 14
+% („Iz zbirke Gjure Vejkovića iz g. 1816.”, „Harm. Franjo Dugan.”,
+% „Polagano”). Prepisan je gornji glas četveroglasnog stavka; orguljski
+% uvod nije prepisan. Bilješka u izvoru: „Ako tu pjesmu pjeva puk unisono,
+% neka se transponira za jedan ton dublje.” Ovdje je zadržan tonalitet izvora.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Polagano”).
+%
+X:14
+T:K Tebi oči podižemo
+M:2/4
+L:1/16
+Q:1/4=66
+K:G
+% --- 1. stih
+G4 B4 | d4 d4 | (d2c2) B4 | (c2B2) A4 |
+w: K~Te-bi o-či po-_di že-_mo,
+w: Kad nas stra-sti bu-_ra vi-_je,
+w: Grij nas, grij nas: s~Tvog_ nam ža-_ra
+w: Ta-mo, ta-mo, gdje_ je vječ-_no
+% --- 2. stih
+G4 B4 | d4 d4 | (d2c2) B4 | (c2B2) A4 |
+w: Dje-vo sve-ta, Dje-_vo či-_sta:
+w: Kad nas stu-den grije-_ha bi-_je,
+w: Zlat-nim plo-dom du-_ša ro-_di!
+w: Pro-ljet mi-ra du-_šev-no-_ga,
+% --- 3. stih
+z4 A2 B2 | (d2B2) (c3A) | (G2A2) B4 | A4 G4 |
+w: Ti si sjaj-_na_ o-_na zvije-zda,
+w: Ti si, Dje-_vo,_ sun-_ce na-še,
+w: Bli-staj, Dje-_vo,_ bli-_staj zvije-zdo,
+w: Ta-mo, Maj-_ko,_ gdje_ je car-stvo
+% --- 4. stih
+z4 G2 B2 | (d2B2) (c3A) | (G2A2) B4 | A4 G4 |]
+w: ko-ja spa-_som_ na-_ma bli-sta.
+w: Što nas zlat-_nom_ zo-_rom gri-je.
+w: U raj sve-_ti_ Ti_ nas vo-di!
+w: Bo-žan-sko-_ga_ Si-_na Tvo-ga!

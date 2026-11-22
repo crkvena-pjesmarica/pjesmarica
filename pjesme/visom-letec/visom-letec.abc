@@ -1,0 +1,38 @@
+%abc-2.1
+%
+% Visom leteć – pjevačka melodija, šest kitica i pripjev.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 195–196, br. 5
+% („Harm. Rudolf Taclik.”). Bilješka uz naslov: „Stara hrvatska adventska
+% popijevka; uzeta iz rukopisne pjesmarice Kamila Kumpfa. Tekst priredio
+% Milan Pavelić, D. I.” Prepisan je gornji glas četveroglasnog stavka.
+% Pod notama je 1. kitica s pripjevom; kitice 2–6 otisnute su ispod nota.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Pravila zapisa kao u zdravo-djevo.abc. Tempo u izvoru nije naveden.
+%
+X:5
+T:Visom leteć
+M:C
+L:1/8
+Q:1/4=92
+K:F
+% --- 1. stih (taktovi 1–2)
+c2 (cB) A2 A2 | (GF) (GA) F2 F2 |
+w: Vi-som_ le-teć pti-_ce_ ma-le
+w: Ko-re_ o-ne lije-_ne_ lju-de,
+w: Grije-he_ svo-je o-_pla-_či-mo,
+w: Kraj nek_ bu-de sva-_koj_ zlo-ći,
+w: Već ga_ no-si mi-_la_ Ma-ti,
+w: Zdra-vo,_ pu-na svih_ mi-_li-na,
+% --- 2. stih (taktovi 3–4)
+c2 (cB) A2 A2 | (GF) (GA) F2 F2 |
+w: na-šem_ do-mu za-_pje-_va-le:
+w: Do-zi-_vlju ih, od_ sna_ bu-de:
+w: Du-šu_ lije-po o-_či-_sti-mo:
+w: Sin će_ Bo-žji k~na-_ma_ do-ći:
+w: O-na_ će ga na-_ma_ da-ti:
+w: Kli-či-_mo joj iz_ ni-_zi-na:
+% --- Pripjev (taktovi 5–6), isti za sve kitice
+"^Pripjev"A2 B2 (dc) c2 | (cB) A2 G2 !fermata!F2 |]
+w: Sr-ca go-_re, e-_vo zo-re!

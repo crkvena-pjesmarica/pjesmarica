@@ -1,0 +1,40 @@
+%abc-2.1
+%
+% Poškropi me, Gospodine – antifona pri blagoslovu naroda blagoslovljenom vodom
+% (Asperges me), s psalmom 50 i „Slava Ocu”.
+%
+% Napjev i tekst: Hrvatski crkveni kantual, Zagreb 1934., str. 33–34,
+% „Blagoslov naroda blagoslovljenom vodom u obične nedelje u godini”,
+% Ant. VII, harm. O. Anselmo Canjuga. Prepisan je gornji glas (sopran).
+% Napjev je slobodnog ritma, bez mjere; kratka okomita crta u izvoru
+% (predah) zapisana je kao taktna crta.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Poškropi me, Gospodine
+M:none
+L:1/8
+Q:1/8=160
+K:G
+% --- antifona
+"^Svećenik"(DE) (GFE) (FG) A2 |
+w: Po _ škro _ _ pi _ me,
+"^Zbor"B (Bcd) (dc) (BA) | B (AG) (FG) (AGE) F (DE) D D2 |
+w: Go-spo _ _ di _ ne, _ hi-so _ pom, _ da _ _ se o _ či-stim,
+(DE) (GFE) (FG) A2 | (ABcBA) (GF) E G (FG) (AGEF) (DED) D2 ||
+w: o _ pe _ _ ri _ me, da _ _ _ _ bu _ dem bje-lji _ od _ _ _ snije _ _ ga.
+% --- psalam 50
+"^Pjevač"(DGF) (GA) (Ac) B (BA) (AB) |
+w: Smi _ _ luj _ mi _ se, Bo _ že, _
+"^Zbor"(AF) (GA) A A A (ABc) A G G3 (ED2) ||
+w: po _ ve _ li-kom mi-lo _ _ sr-đu svo-jem. _
+% --- Slava Ocu
+"^Pjevač"(DGF) (GA) A A A A A | A (Ac) B B (BA) (AB) ||
+w: Sla _ _ va _ O-cu i Si-nu i Du _ hu sve-to _ mu: _
+"^Zbor"(AF) (GA) A A A A A A A | A A A (Ac) B B (BA) (AB) |
+w: Ka _ ko _ bi-ja-še na po-če-tku, ta-ko i sa _ da i va _ zda _
+(AF) (GA) A A (ABc) A G G3 (ED2) |]
+w: i _ u _ vije-ke vje _ _ ko-va. A-men. _
+

@@ -1,0 +1,92 @@
+{
+  "naslov": "Ja se kajem (zapis Vilka Novaka)",
+  "pocetniStih": "Ja se kajem, Bože mili",
+  "teme": [
+    "korizma"
+  ],
+  "izvor": {
+    "naziv": "Crkvena pjesmarica za ženska srednja učilišta",
+    "mjesto": "Zagreb, oko",
+    "godina": 1900,
+    "stranice": "48",
+    "broj": 32,
+    "skenovi": [
+      {
+        "oznaka": "str. 48",
+        "poveznica": "https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n49/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Stariji zapis",
+      "podatak": "Vilko Novak priredio je troglasni stavak s orguljama, br. 32, str. 48. Uz napjev stoji oznaka „Tužno”. Otisak ne navodi godinu.",
+      "poveznica": "https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n49/mode/1up",
+      "oznakaPoveznice": "Novakova pjesmarica, str. 48"
+    },
+    {
+      "uloga": "Usporedni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu, br. 460, uz napjev navodi „V. Novak”. Prva dva stiha ponavljaju istu melodiju. Završna se dva stiha zajedno ponavljaju u oba zapisa.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=392",
+      "oznakaPoveznice": "Pjevajte Gospodu, br. 460"
+    },
+    {
+      "uloga": "Tekst",
+      "podatak": "Svih pet kitica donosi pjesmarica Anđeosko cvijeće (1938.), str. 66, br. 104. Isti se tekst pjeva uz oba zapisa radi usporedbe.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n40/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće, str. 66"
+    },
+    {
+      "uloga": "Izvedbe",
+      "podatak": "Hrvatska katolička mreža donosi pregled pjesme i izvedbe zborova iz Zagreba i Mostara te klape Žrnovica.",
+      "poveznica": "https://hkm.hr/glazba/korizmene-pjesme-ja-se-kajem-2-10/",
+      "oznakaPoveznice": "HKM, 2. ožujka 2022."
+    }
+  ],
+  "kitice": [
+    {
+      "tekst": [
+        "Ja se kajem, Bože mili,",
+        "od svakoga grijeha moga;",
+        "Moje srce gorko cvili,",
+        "jer uvrijedih Tebe Boga."
+      ]
+    },
+    {
+      "tekst": [
+        "Milosrđe Tvoje veće,",
+        "nego moje sve krivine;",
+        "Tvoja milost pustit ne će,",
+        "skrušen grešnik da pogine."
+      ]
+    },
+    {
+      "tekst": [
+        "Ja Te ljubim, dobri Bože,",
+        "iz dna srca ljubim Tebe,",
+        "što mi više duša može,",
+        "više nego samog sebe."
+      ]
+    },
+    {
+      "tekst": [
+        "Ja sam spravan svekoliko",
+        "izgubiti i umrijeti,",
+        "nego Tebe, rajska diko,",
+        "unapredak uvrijediti."
+      ]
+    },
+    {
+      "tekst": [
+        "Grijehe svoje i prikore",
+        "namjesniku Tvom otkrit ću,",
+        "i štogod mi da pokore,",
+        "bogoljubno izvršit ću."
+      ]
+    }
+  ],
+  "napomene": [
+    "Svira gornji, pjevački glas. Oba zapisa prikazana su u e-molu i u istoj brzini radi usporedbe. Školska je pjesmarica zapisana u g-molu, a Pjevajte Gospodu u e-molu.",
+    "U posljednjem stihu prve kitice, na „jer uvrijedih Tebe Boga”, razlikuju se kraj riječi „uvrijedih” i broj tonova na „Te-”. Dalmatinski napjev iz Kantuala (1934., str. 286) donesen je na zasebnoj stranici."
+  ]
+}

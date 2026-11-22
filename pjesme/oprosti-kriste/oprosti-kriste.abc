@@ -1,0 +1,54 @@
+%abc-2.1
+%
+% Oprosti, Kriste – napjev i sedam kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 474
+% („Oprosti, Kriste.”, „O. Anselmo Canjuga.”, „Andante”). Prepisan je
+% gornji glas četveroglasnog stavka. Svaki redak počinje predtaktom pa
+% takt prelazi preko granice retka.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Andante”).
+%
+X:1
+T:Oprosti, Kriste
+M:3/4
+L:1/4
+Q:1/4=76
+K:C
+% --- 1. stih
+E | (E F) G | A2 G | c2 B | (A G)
+w: O-pro_ sti, Kri-ste, slu-ga-ma,_
+w: I vi,_ o če-te bla-že-ne_
+w: O a_ po-sto-li, pro-ro-ci,_
+w: Vi, mu_ če-ni-ci ru-me-ni,_
+w: Ti, či_ sto ko-lo dje-vi-ca_
+w: Vi ne_ vje-ru o-da-lji-te,_
+w: Sva sla_ va O-cu vječ-no-mu_
+% --- 2. stih
+c | e2 d | c2 A | d2 c | B2
+w: za ko-je O-ca pre-bla-gog
+w: an-đel-skih de-vet zbo-ro-va,
+w: pred Su-cem vi nas pra-ved-nim
+w: vi u o-dije-lu pre-bije-lom
+w: i zbo-re ča-sni, o-da-zvan
+w: za-me-ti-te joj kod nas trag,
+w: i slav-nom Si-nu je-di-nom
+% --- 3. stih
+B | c2 G | A2 G | F2 E | (D C)
+w: nas šti-teć mo-li Dje-vi-ca_
+w: zla od-ga-njaj-te mi-nu-la_
+w: za-go-va-raj-te, mo-li-te,_
+w: pri-zna-va-o-ci, zo-vi-te_
+w: iz pu-sti-nje u zvje-zdan kraj,_
+w: da svo-jim sta-dom je-di-nim_
+w: sa Tje-ši-te-ljem Pre-sve-tim_
+% --- 4. stih
+c | c2 G | c2 d | e2 d | !fermata!c2 |]
+w: kod prije-sto-lja Ti mi-lo-snog.
+w: i sa-da-nja i bu-du-ća.
+w: da smi-lu-je se skru-še-nim.
+w: iz pro-gon-stva nas u naš dom.
+w: u-ve-di-te nas u svoj stan.
+w: je-din-cat vla-da Pa-stir blag.
+w: nek vječ-no-šću se gla-si Svom.

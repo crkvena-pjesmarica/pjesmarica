@@ -1,0 +1,74 @@
+{
+  "naslov": "Oče naš dobri",
+  "pocetniStih": "Oče naš dobri, u Te vjerujemo",
+  "teme": [
+    "misne"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "113",
+    "broj": "2",
+    "skenovi": [
+      {
+        "oznaka": "str. 113",
+        "poveznica": "https://archive.org/details/KantualA4/page/n137/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Cithara octochorda 1701. („(Cithara octochorda g. 1701.)”), harm. Franjo Dugan (Kantual, str. 113). Autor riječi nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), Božje dijete (1959.) i Mali misal (2020.), R13, imaju iste tri kitice.",
+      "poveznica": "https://archive.org/download/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/aneosko%20cvijece%20crkvena%20pjesmarica%201938%20-%20franjo%20perse.pdf#page=15",
+      "oznakaPoveznice": "Anđeosko cvijeće 1938."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 224, str. 204 („Oče naš dobri”, Cithara octochorda, harm. F. Dugan), u Es-duru, cijeli ton niže. Mjera, ritam i slijed tonova jednaki su u svih 14 taktova; ondje je dodan orguljski uvod.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=204",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 204"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 113 (pod notama)",
+      "tekst": [
+        "Oče naš dobri, u Te vjerujemo,",
+        "koj' si na nebu kao i na zemlji:",
+        "jedan u Boštvu, a troj si u Trojstvu,",
+        "sav na svem svijetu."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 113",
+      "tekst": [
+        "Mi Tvoji sluge stvoreni od Tebe,",
+        "po Tvom smo Sinu spaseni od pakla,",
+        "od Svetog Duha krstom posvećeni",
+        "za djecu Tvoju."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 113",
+      "tekst": [
+        "Od sviju zala Ti nas, Bože, brani,",
+        "vodi nas stazom kreposnog života,",
+        "k nebeskoj slavi daj nam doći svima",
+        "živjeti s Tobom!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Kitice su sapfičke: tri stiha od jedanaest slogova i jedan od pet.",
+    "Kantual osobne zamjenice za Boga piše malim slovom („u te”, „tvoji”, „od tebe”); ovdje su velikim slovom, kao u Malom misalu. Mali misal ima „boštvu” (Kantual „Boštvu”).",
+    "Riječ „svijetu” pjeva se dvosložno (svije-tu).",
+    "Oznaka tempa u izvorniku: „Andante”. Snimka je izrađena u tempu od 84 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

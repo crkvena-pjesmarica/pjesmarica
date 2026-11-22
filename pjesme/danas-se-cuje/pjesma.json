@@ -1,0 +1,83 @@
+{
+  "naslov": "Danas se čuje",
+  "pocetniStih": "Danas se čuje događaj novi",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Napivi bogoljubnih cerkvenih pisamah (Marijan Jaić)",
+    "mjesto": "Budim",
+    "godina": 1850,
+    "stranice": "42–43",
+    "broj": "VII",
+    "skenovi": [
+      {
+        "oznaka": "str. 42 (predigra)",
+        "poveznica": "https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n60/mode/1up"
+      },
+      {
+        "oznaka": "str. 43",
+        "poveznica": "https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n61/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Pučka pjesma; u Jaića „Pisma VII. Božićna” (predigra na str. 42: „Pridigra za VII. božičnu Pismu „Danas se čuje” na listu 49.”). Autor nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Kruh nebeski (1961.), str. 382, br. IV: tri kitice s pripjevom, iste kao u Malom misalu (2020., B16).",
+      "poveznica": "https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=197",
+      "oznakaPoveznice": "Kruh nebeski 1961."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu, br. 810, str. 713 („Podunavlje”, harm. A. Klobučar) donosi isti tekst uz drugi napjev u D-duru i mjeri 4/4.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=713",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 713"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kruh nebeski 1961., str. 382, br. IV (= Mali misal 2020., B16)",
+      "tekst": [
+        "Danas se čuje događaj novi,",
+        "U zemlji našoj i jeste ovi:",
+        "Braćo pastiri, pohitite",
+        "K betlemskoj štali i vidite:",
+        "Jedno nebesko Djetešce",
+        "U krilu Majke Djevice."
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 382, br. IV (= Mali misal 2020., B16)",
+      "tekst": [
+        "To vam se danas sreća dogodi,",
+        "Što vam se Janje nebesko rodi:",
+        "Ovo je Janje ono milo,",
+        "Koje je sav svijet izbavilo:",
+        "Jedno nebesko …"
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., str. 382, br. IV (= Mali misal 2020., B16)",
+      "tekst": [
+        "Zato svi dare njemu nosimo",
+        "I milost ovu od njeg' prosimo:",
+        "Neka nam grijehe sve oprosti,",
+        "Rajske nam dade sad radosti:",
+        "Jedno nebesko …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Glas je u Jaića zapisan na zasebnom crtovlju iznad orguljske pratnje; prepisan je on. Predigra (str. 42), pratnja i međuigra orgulja nakon 16. takta nisu prepisane.",
+    "Jaić tiska samo 1. kiticu, s drukčijim 3. i 4. stihom: „Hodite k'nami! oh čobani, / pohitite, i vidite!” (ikavski: „Ditešce”, „u kriloj Majke Divice”). Kitice su ovdje prema Kruhu nebeskom 1961. Mali misal ima iste tri kitice uz sitne razlike: „Ta vam se sreća danas dogodi” i „od njeg prosimo”.",
+    "U Kruhu nebeskom 4. stih u sve tri kitice ima devet slogova („k bet-lem-skoj šta-li i vi-di-te”), a u Jaića osam („po-hi-ti-te, i vi-di-te”). Zato je u 16. taktu četvrtinka cis2 podijeljena na dvije osminke.",
+    "Pripjev se ponavlja (znak ponavljanja u izvoru; u Malom misalu „2x”).",
+    "U 4. i 8. taktu iza osminke stoji osminska stanka, kao u izvoru. Korona je u 16. taktu; u snimci je produljena za pola trajanja note.",
+    "Tempo u izvoru nije naveden. Snimka je izrađena u tempu od 88 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

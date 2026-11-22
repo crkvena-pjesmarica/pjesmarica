@@ -1,0 +1,76 @@
+{
+  "naslov": "Našao sam",
+  "pocetniStih": "Našao sam Isusove blage zjene",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "131–132",
+    "broj": "10",
+    "skenovi": [
+      {
+        "oznaka": "str. 131",
+        "poveznica": "https://archive.org/details/KantualA4/page/n155/mode/1up"
+      },
+      {
+        "oznaka": "str. 132",
+        "poveznica": "https://archive.org/details/KantualA4/page/n156/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi",
+      "podatak": "dr. Ivan Ev. Šarić („Spjevao dr. Ivan Ev. Šarić.”, Kantual, str. 131)."
+    },
+    {
+      "uloga": "Napjev",
+      "podatak": "Zlatko Špoljar (Kantual, str. 131). Kantual pod br. 11 (str. 132–133) donosi istu pjesmu i na drugi napjev (O. Anselmo Canjuga, 3/4), koji ovdje nije obrađen."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Srce Isusovo – spasenje naše (1932.), br. 98 i Anđeosko cvijeće (1938.) imaju iste tri kitice.",
+      "poveznica": "https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=257",
+      "oznakaPoveznice": "Srce Isusovo 1932."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 757, str. 677 („Našao sam”, Z. Špoljar), u D-duru, cijeli ton niže. Mjera, ritam, lukovi i slijed tonova jednaki su u svih 13 taktova. Ondje je tekst „blage sjene” i „rajskim kruhom hranit mene”.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=677",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 677"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 132 (pod notama); „zjene” prema Srcu Isusovu 1932. i Anđeoskom cvijeću 1938.",
+      "tekst": [
+        "Našao sam Isusove blage zjene,",
+        "tu će Isus rajskim hljebom hranit mene."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 132",
+      "tekst": [
+        "Našao sam, koga žudim, koga ljubim,",
+        "čuvat ću ga, da ga nikad ne izgubim."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 132",
+      "tekst": [
+        "Isus i ja: on me gleda, ja ga gledam,",
+        "za sve blago toga svijeta ja ga ne dam."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Orguljski uvod (četiri takta) i pratnja nisu prepisani.",
+    "u 1. kitici Kantual pod notama ima „blage sjene”, kao i Pjevajte Gospodu 2010. Srce Isusovo 1932., Anđeosko cvijeće 1938. i Mali misal imaju „blage zjene” (zjenice, oči), što odgovara 3. kitici („on me gleda, ja ga gledam”). Ovdje je „zjene”.",
+    "Na slogovima „su”, „ve” (I-su-so-ve), „bla”, „ge”, „zje” u 1. stihu i „raj”, „skim”, „nit”, „me” u 2. stihu te na odgovarajućim slogovima ostalih kitica pjevaju se dvije ili tri note pod lukom.",
+    "Riječ „svijeta” pjeva se dvosložno (svije-ta).",
+    "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 92 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

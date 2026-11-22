@@ -1,0 +1,49 @@
+{
+  "naslov": "Zdravo, Kraljice nebeska",
+  "pocetniStih": "Zdravo, Kraljice nebeska",
+  "teme": [
+    "marijanske",
+    "korizma"
+  ],
+  "izvor": {
+    "naziv": "Hosanna, crkvena pjesmarica (S. Hadrović)",
+    "mjesto": "Zagreb",
+    "godina": 1911,
+    "stranice": "416–417",
+    "broj": "2",
+    "skenovi": [
+      {
+        "oznaka": "str. 416–417",
+        "poveznica": "https://archive.org/details/crkvena_pjesmarica_hosanna-stjepan_hadrovic/page/n212/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "„Antifone Marijanske. 2. Od Svijećnice do Uskrsa.” u Hosanni (1911.): jednoglasni napjev u modernom notnom zapisu (polovinke, G-dur), hrvatski tekst pod notama. Autor prijevoda i obrade nije naveden. Riječi su hrvatski prepjev antifone „Ave Regina caelorum”."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Hosanna 1911., str. 416–417, pod notama",
+      "tekst": [
+        "Zdravo, Kraljice nebeska!",
+        "Zdravo, Gospo anđeoska!",
+        "Zdravo korijen, vrata zvana,",
+        "otkud nam je svjetlost dana!",
+        "Veseli se, o Djevice,",
+        "Djevo skupa i rodice!",
+        "Ti sad milo gledaj na nas,",
+        "i Isusa moli za nas."
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je prepisan iz Hosanne (1911.), bez mjere; taktne crte iz izvora označuju kraj fraze. Notne vrijednosti su polovinke, osim druge i treće note („Zdra-”), koje su četvrtinke.",
+    "U 5. retku („Otkud nam je …”) iza riječi „je” u izvoru stoji kratka dvostruka okomita crta (predah); ovdje je zapisana kao taktna crta.",
+    "Visine su očitane na skenu pune razlučivosti (archive.org) uz označene crte crtovlja. Dvojbeno: u 2. retku „be-” (c² ili h¹) i treća nota iza nje (a¹ ili g¹); zapisano c² i a¹ (postupan silazak prema završnom g¹).",
+    "Pravopis je prilagođen: „angjeoska” → „anđeoska”. Oblik „kor'jen” u notama (u tekstu „korijen”) zadržan je kako je otisnut.",
+    "Snimka je izrađena u tempu od 72 polovinke u minuti; izvor nema oznake tempa."
+  ]
+}

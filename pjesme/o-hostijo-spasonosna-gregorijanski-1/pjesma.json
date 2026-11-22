@@ -1,0 +1,70 @@
+{
+  "naslov": "O Hostijo spasonosna (gregorijanski napjev I)",
+  "pocetniStih": "O Hostijo spasonosna, što otvaraš nam širom raj",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "O Hostijo spasonosna I, gregorijanski napjev, s pratnjom za orgulje (notni list objavljen na crkvena-glazba.hr)",
+    "mjesto": "Zagreb",
+    "godina": 2016,
+    "stranice": "1",
+    "skenovi": [
+      {
+        "oznaka": "notni list (PDF)",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2016/02/O-HOSTIJO-SPASONOSNA-I-Gregorijanski-napjev.pdf"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Gregorijanski napjev I („Gregorijanski napjev”, bez imena priređivača). Hrvatske riječi svih triju kitica i „Amen” otisnuti su pod notama. Prepisan je gornji glas, a pratnja za orgulje nije prepisana."
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Hrvatski prepjev himna „O salutaris Hostia”; prevoditelj nije naveden. Iste tri kitice ima Mali misal (2020., S5). Prve dvije kitice i doksologija „Gospodinu Trojedinom” tiskane su i u Hrvatskom crkvenom kantualu (1934., str. 427), uz drukčiji napjev."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Stranica „O Hostijo spasonosna” (Kantual 1934., str. 427, harm. F. Dugan) ima drukčiji napjev u D-duru. Gregorijanski napjev II ima zasebnu stranicu."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Mali misal 2020., S5 (notni list, 1. kitica pod notama: „ti jači nas i očuvaj”)",
+      "tekst": [
+        "O Hostijo spasonosna,",
+        "što otvaraš nam širom raj,",
+        "sred hrvanja sudbonosna",
+        "Ti jačaj nas i očuvaj."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., S5 (= notni list, 2. kitica)",
+      "tekst": [
+        "O Hostijo najsvetija,",
+        "što hraniš duše nevine,",
+        "udijeli jakost onima",
+        "što traže pomoć s visine."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., S5 (= notni list, 3. kitica)",
+      "tekst": [
+        "Gospodinu Trojedinom",
+        "nek bude slava vječita,",
+        "koj život vječni puku svom",
+        "u rajskom domu neka da.",
+        "Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "Notni list zapisan je u Es-duru, u osminkama i bez mjere. Ovdje je jedan redak lista zapisan kao jedan takt. Napjev je pretežno slogovni: samo na slogovima „-so-” (spasonosna), „o-” (očuvaj) i odgovarajućim slogovima ostalih kitica pjevaju se po dvije note. Osminska stanka na početku prvog retka izostavljena je, a stanka između dviju polovica kitice zadržana.",
+    "Mali misal ponavlja drugu polovicu svake kitice (|: … :|), ali notni list ne ponavlja. Ovdje je zapis jednak notnom listu.",
+    "Notni list u prvoj kitici ima „ti jači nas”, a ovdje je preuzeto „Ti jačaj nas” iz Malog misala. „Amen” se pjeva samo nakon treće kitice.",
+    "Snimka je izrađena u tempu od 160 osminki u minuti."
+  ]
+}
+

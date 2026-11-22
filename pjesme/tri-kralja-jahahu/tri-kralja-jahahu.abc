@@ -1,0 +1,40 @@
+%abc-2.1
+%
+% Tri kralja jahahu – pjevačka melodija i devet kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 254, br. 1 (Bogojavljenje;
+% „Istarska.”, „Harm. Franjo Dugan.”). Prepisan je gornji glas četveroglasnog
+% stavka. Pod notama je 1. kitica; kitice 2–9 otisnute su ispod nota.
+% Drugi dio („Tri dara nošahu …”) ponavlja se (|: :|).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Oznaka tempa u izvorniku: „Moderato”; Q: je izbor za učenje.
+%
+X:1
+T:Tri kralja jahahu
+M:3/4
+L:1/4
+Q:1/4=104
+K:E
+% --- 1. dio (predtakt i taktovi 1–6)
+B, | E2 G | F2 A | G2 G | F2 G | B2 (A/G/) | F2
+w: Tri kra-lja ja-ha-hu, s~o-nih sun-ča-nih_ stran,
+w: Tri kra-lja do-đo-še pred grad Je-ru-so-_lim
+w: U pa-la-či sto-jeć’ od-go-vo-ri I-_rud:
+w: A-ko Ga na-đe-te, na-trag se vra-ti-_te
+w: I-ru-de pre-hu-di, I-ru-de pre-kru-_ti,
+w: Al im od an-đe-la u snu na-uk je_ dan,
+w: Sju-tra-dan po-đo-še, I-rud ni-je zna-_o,
+w: Ma-ri-ji re-ko-še: Zdra-vo, oj Dje-vi-_ce,
+w: I-sus dig-ne ru-ke: dra-go im hva-lja-_še,
+% --- 2. dio (predtakt i taktovi 7–12), ponavlja se
+|: B | B2 c | (c B) A | G2 G | F2 A | G2 F | E2 :|
+w: Tri da-ra no-_ša-hu mir, zla-to, ta-mi-jan.
+w: Pi-ta-juć za_ mje-sto, gdje se ro-di I-sus.
+w: Na-ći Ga ne_ će-te, za-lud je sav vaš trud.
+w: I me-ni I-_ru-du gla-se do-ne-si-te.
+w: Kri-sta ho-ćeš_ u-bit’, to nam sr-ce slu-ti.
+w: Ne-ka da-lje_ kre-nu i-ska-ti dru-gi stan.
+w: Pra-vi put na-_đo-še, Bog im po-ma-ga-o.
+w: Zdra-vo, oj Maj-_či-ce, Ne-be-ska Kra-lji-ce.
+w: I ne-be-ske_ dvo-re nji-ma o-be-ća-še.

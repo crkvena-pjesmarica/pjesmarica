@@ -1,0 +1,49 @@
+%abc-2.1
+%
+% S nebesa anđel sišao – napjev i četiri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 231–232, br. 7
+% („S nebesa anđel sišao.”, „(Cithara Octochorda 1701.)”, „Harm. Franjo Dugan.”,
+% „Andante”). Prepisan je gornji glas četveroglasnog stavka.
+% Pjesma počinje predtaktom; „Aleluja, Bogu hvala!” na kraju svake kitice
+% je u četveročetvrtinskoj mjeri (C).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Andante”).
+%
+X:1
+T:S nebesa anđel sišao
+M:3/4
+L:1/4
+Q:1/4=96
+K:Gm
+% --- 1. stih
+d | (dc) B | A2 d | B2 c |
+w: S~ne-be_ sa an-đel si-ša-
+w: Nad Da_ vi-do-vim Bet-le-
+w: Iz div_ nog mi-lo-sr-đa
+w: Čuj mol_ be, Kri-ste, svi-ju
+% --- 2. stih
+d2 d | c2 d | B2 c | (BA) G |
+w: o, i do-bre gla-se do_ ni-
+w: mom za-si-nu zvije-zda ob_ zo-
+w: Svog sad do-ša-o je k~na_ ma
+w: nas, jer Go-spod si nam, bla_ gi
+% --- 3. stih
+A2 G | B2 B | (AB) c | (BA) G |
+w: o, a lju-di svi_ se ra_ du-
+w: rom, da na-vje-sti_ mu-dra_ ci-
+w: Bog, od grije-ha da_ nas iz_ ba-
+w: Spas, o čuj kad puk_ Te mo_ li
+% --- 4. stih
+A2 G | B2 B | (AB) c | (BA) G | A3 ||
+w: ju i Bo-gu svo_ me kli_ ku-ju.
+w: ma, gdje Spas se ro_ di lju_ di-ma.
+w: vi i šti-ti svo_ jom lju_ ba-vi.
+w: Tvoj, i po-daj bla_ go-slov_ mu Svoj.
+% --- Aleluja
+[M:C] G2 A2 | B2 A2 | G2 G2 | ^F2 G2 |]
+w: A-le-lu-ja, Bo-gu hva-la!
+w: A-le-lu-ja, Bo-gu hva-la!
+w: A-le-lu-ja, Bo-gu hva-la!
+w: A-le-lu-ja, Bo-gu hva-la!

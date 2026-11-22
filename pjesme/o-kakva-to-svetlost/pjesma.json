@@ -1,0 +1,76 @@
+{
+  "naslov": "O kakva to svetlost",
+  "pocetniStih": "O, kakva to svetlost s kom Betlem gori",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "O kakva to svetlost, Međimurje, obr. M. Martinjak, za mješoviti zbor (notni list objavljen na crkvena-glazba.hr)",
+    "mjesto": "Zagreb",
+    "godina": 2016,
+    "stranice": "1–2",
+    "skenovi": [
+      {
+        "oznaka": "notni list (PDF)",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2016/02/O-kakva-to-svetlost-Me%C4%91imurje-M.-Martinjak.pdf"
+      },
+      {
+        "oznaka": "starije čitanje: Sveta Cecilija 1931., str. 203",
+        "poveznica": "https://archive.org/download/sveta_cecilija_br_1922_1939/sveta_cecilija_br_6_1931_text.pdf#page=17"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Kajkavska božićna pučka pjesma iz Međimurja; obradio Miroslav Martinjak za mješoviti zbor (notni list na crkvena-glazba.hr, bez godine izdanja). Napjev nosi prvo crtovlje; ostali glasovi ulaze kasnije, kanonski."
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Tri kitice pod notama Martinjakove obrade; iste su u Malom misalu (2020.), B 19. Starija potvrda pjesme: B. Tumbas, Sveta Cecilija 25 (1931.), sv. 6, str. 203, navodi „onu kajkavsku popijevku »Kakva je to svetlost s kum Betlem gori?«” koju je priopćio kanonik Milan Kučenjak u članku „Božić u sretno staro doba” (Sveta Cecilija 1916., str. 182), i donosi njezin svršetak: „Jezušek pak srce najrajši ima, / koi' mu ga daruje, najviše mu da; / sim' anda šetujte, mu srce aldujte, / to malomu, malomu Jezušu bu.”",
+      "poveznica": "https://archive.org/download/sveta_cecilija_br_1922_1939/sveta_cecilija_br_6_1931_text.pdf#page=17",
+      "oznakaPoveznice": "Sveta Cecilija 1931., str. 203"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Kučenjak je opisao pjesmu u Svetoj Ceciliji (1916.)."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Martinjak, pod notama (= Mali misal 2020., B 19)",
+      "tekst": [
+        "O, kakva to svetlost s kom Betlem gori?",
+        "Glas čuden veselja po zraku zvoni.",
+        "Čast Bogu v visini, mir ljudem v nizini,",
+        "v radosti, v radosti to saki kriči. (2×)"
+      ]
+    },
+    {
+      "izvor": "Martinjak, pod notama (= Mali misal 2020., B 19)",
+      "tekst": [
+        "Jen starec vu štali naslonjen stoji,",
+        "med oslom i volom Detešce leži.",
+        "Ga mati odeva ter milo popeva:",
+        "o Jezuš, o Jezuš, predragi moj Sin. (2×)"
+      ]
+    },
+    {
+      "izvor": "Martinjak, pod notama (= Mali misal 2020., B 19)",
+      "tekst": [
+        "Jezušek pak srce najrajši ima,",
+        "koj njemu ga daje, najviše mu da:",
+        "čast Bogu spevajmo i hvalu svi dajmo,",
+        "naj dika, poštenje od svih nas bude. (2×)"
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je prepisan iz Martinjakove obrade (G-dur, 3/4), u zapisanoj visini prvoga crtovlja. Zadnji dio („v radosti, v radosti …”) u izvoru ima znak ponavljanja s prvim i drugim završetkom; ovdje je ispisan dvaput.",
+    "Godina 2016. je godina objave notnog lista na mrežnim stranicama crkvena-glazba.hr; godina nastanka obrade nije navedena.",
+    "Inačica i starije čitanje: Kučenjakov zapis (1916.), prema Tumbasu (1931.), počinje „Kakva je to svetlost s kum Betlem gori?” i ima zadnju kiticu „Jezušek pak srce najrajši ima, / koi' mu ga daruje, najviše mu da; / sim' anda šetujte, mu srce aldujte, / to malomu, malomu Jezušu bu.” U toj se pjesmi pastiri pozivaju da donesu darove (maslac, med, sir, mlijeko …); te kitice ovdje nisu pronađene u cijelosti.",
+    "notni zapis je suvremena obrada pučkog napjeva; stariji notni zapis nije pronađen.",
+    "„s kom”, „v visini”, „v nizini” i „v radosti” pjevaju se s predlogom spojenim uz idući slog.",
+    "Snimka je izrađena u tempu od 100 četvrtinki u minuti; izvor nema oznake tempa."
+  ]
+}

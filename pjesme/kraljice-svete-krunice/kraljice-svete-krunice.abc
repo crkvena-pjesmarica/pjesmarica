@@ -1,0 +1,63 @@
+%abc-2.1
+%
+% Kraljice svete krunice – napjev, osam kitica i pripjev.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 498–499, br. 18
+% („Kraljice svete Krunice.”, „Spjevao dr. Velimir Deželić st.”,
+% „O. Jordan Viculin O. P.”, „Umjereno”). Prepisan je gornji glas
+% četveroglasnog stavka. Pripjev se ponavlja (znak ponavljanja kao u izvoru).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Umjereno”).
+%
+X:18
+T:Kraljice svete krunice
+M:C|
+L:1/4
+Q:1/2=66
+K:G
+% --- 1. stih
+G2 D D | G2 A2 | B2 G2 | A3 z |
+w: Kra-lji-ce sve-te kru-ni-ce,
+w: Div-no si ču-do stvo-ri-la,
+w: Zr-nci-ma sve-te kru-ni-ce
+w: Ru-že te div-no mi-ri-šu,
+w: Drh-ću na sva-koj ru-ži toj
+w: Kri-že-ve teš-ke no-si-mo,
+w: Tko će nam, Maj-ko, po-mo-ći,
+w: Po-sljed-nji kad nam smra-či vid,
+% --- 2. stih
+A2 A B | c2 (BA) | (G2 E2) | D3 z |
+w: bes-kraj-ne sre-će_ mo-_re!
+w: kru-ni-cu kad_ si da-_la,
+w: cva-tu nam bije-_le ru-_že,
+w: ra-dost su vječ-_nog ra-_ja,
+w: su-ze nam cr-_nih da-_na.
+w: o-ko-vi sve_ nas ti-_šte,
+w: a-ko ne Ti_ s~vi-si-_na?
+w: pre-kri-je smr-_ti ta-_ma,
+% --- 3. stih
+G2 D D | G2 A2 | B2 B2 | A3 z |
+w: Te-bi se pu-ci kla-nja-ju,
+w: ne-bo i zem-lja pje-va-ju:
+w: No-se ih k~Tvo-me prije-sto-lju
+w: Sva-ka ta ru-ža ču-de-sna
+w: Ne-ka Te, Maj-ko, sje-ća-ju
+w: Svi smo mi su-žnji ne-volj-ni,
+w: Kra-lji-ce sve-ga sve-mi-ra,
+w: Maj-či-ce, do-đi, mo-li, daj
+% --- 4. stih
+d2 A B | A2 (DE) | (F2 E2) | D3 z ||
+w: an-đe-li Te-bi_ dvo-_re.
+w: bi-la Ti čast_ i hva-_la!
+w: An-đe-li, što_ te kru-_že.
+w: Ne-bo sa zem-_ljom spa-_ja.
+w: Kr-va-vih na-_ših ra-_na.
+w: Sva-ki Te po-_moć i-_šte.
+w: Kra-lju-ješ sr-_cem Si-_na.
+w: Kru-ni-cu za-_dnju s~na-_ma!
+% --- Pripjev (ponavlja se)
+|: "^Pripjev"B2 B B | c B A2 | A A (GB) | A3 z |
+w: Kra-lji-ce kru-ni-ce, mo-li za_ nas!
+B2 B B | c B A2 | B B A2 | G3 z :|
+w: Kra-lji-ce kru-ni-ce, bu-di nam spas!

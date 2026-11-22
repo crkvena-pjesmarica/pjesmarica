@@ -1,0 +1,56 @@
+%abc-2.1
+%
+% Blagoslovljen budi Bog – Pohvale Imenu Božjemu (zazivi pri blagoslovu
+% s Presvetim Sakramentom).
+%
+% Napjev i tekst: Hrvatski crkveni kantual, Zagreb 1934., str. 450,
+% „Pohvale Imenu Božjemu. 2.”, harm. Franjo Pokaz, „Tempo recitativo”,
+% jednoglasni zbor s orguljama. Kantual zapisuje napjev za prva dva zaziva
+% (recitacijski ton i završne obrate) i ispod nota svih jedanaest zaziva;
+% ovdje su svi zazivi ispisani (raspodjela slogova je urednička). Posljednji
+% zaziv pjeva se do znaka ⊕, zatim „Amen”.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+X:1
+T:Blagoslovljen budi Bog
+M:none
+L:1/8
+Q:1/4=80
+K:E
+% --- 1. zaziv
+G2  G2 F2 G2 | B2 B2 A4 |
+w: Bla-go-slov-ljen bu-di Bog!
+% --- 2. zaziv
+G G G G G G G G | F4 E4 | F4 !fermata!G4 ||
+w: bla-go-slov-lje-no nje-go-vo sve-to I-me!
+% --- 3. zaziv
+G2 G G G G G G G G | G2 F2 G2 | B2 B2 A4 |
+w: Bla-go-slov-ljen I-sus Krist, pra-vi Bog i pra-vi čo-vjek!
+% --- 4. zaziv
+G G G G G G G | F4 E4 | F4 !fermata!G4 ||
+w: bla-go-slov-lje-no I-me I-su-so-vo!
+% --- 5. zaziv
+G2 G G G G G G G | G2 F2 G2 | B2 B2 A4 |
+w: Bla-go-slov-lje-no pre-sve-to Sr-ce I-su-so-vo!
+% --- 6. zaziv
+G G G G G G G G G G G G G | F4 E4 | F4 !fermata!G4 ||
+w: bla-go-slov-ljen I-sus u pre-sve-tom ol-tar-skom Sa-kra-men-tu!
+% --- 7. zaziv
+G2 G G G G G G G G G G G G G G G | G2 F2 G2 | B2 B2 A4 |
+w: Bla-go-slov-lje-na ve-li-ka Bo-go-ro-di-ca, pre-sve-ta Dje-vi-ca Ma-ri-ja!
+% --- 8. zaziv
+G G G G G G G G G G G G G G G | F4 E4 | F4 !fermata!G4 ||
+w: bla-go-slov-lje-no sve-to i ne-o-skvr-nje-no nje-zi-no Za-če-će!
+% --- 9. zaziv
+G2 G G G G G G G G G | G2 F2 G2 | B2 B2 A4 |
+w: Bla-go-slov-lje-no i-me Ma-ri-je, Dje-vi-ce i Maj-ke!
+% --- 10. zaziv
+G G G G G G G G G G G G | F4 E4 | F4 !fermata!G4 ||
+w: bla-go-slov-ljen sve-ti Jo-sip, nje-zin pre-či-sti za-ruč-nik!
+% --- 11. zaziv
+G2 G G G G G G G G G G G G | G2 F2 G2 | B2 B2 A4 |
+w: Bla-go-slov-ljen Bog u svo-jim an-đe-li-ma i u svo-jim sve-ci-ma!
+% --- Amen
+G8 | F4 E4 | F8 | !fermata!E8 |]
+w: A_ _ _ men.
+

@@ -1,0 +1,64 @@
+{
+  "naslov": "Ne ostavi nas nigdar",
+  "pocetniStih": "Ne ostavi nas nigdar, blagoslovi nas svigdar",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "438–439",
+    "broj": 5,
+    "skenovi": [
+      {
+        "oznaka": "str. 438",
+        "poveznica": "https://archive.org/details/KantualA4/page/n462/mode/1up"
+      },
+      {
+        "oznaka": "str. 439",
+        "poveznica": "https://archive.org/details/KantualA4/page/n463/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Drugi dio pjesme „5. Svet.” u Kantualu (1934.); autor napjeva nije naveden. Zagrebačka nadbiskupija pjesmu povezuje sa starom bistričkom predajom i navodi Kantual iz 1934. kao izvor.",
+      "poveznica": "https://zg-nadbiskupija.hr/print.aspx?id=24903&url=print",
+      "oznakaPoveznice": "Zagrebačka nadbiskupija"
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”, Kantual, str. 437). Četveroglasni stavak za orgulje ovdje nije preuzet."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjesmu donosi i Pjevajte Gospodu pjesmu novu, br. 263, str. 232.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=232",
+      "oznakaPoveznice": "Pjevajte Gospodu, br. 263"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 438–439, pod notama (= Mali misal 2020., str. 167)",
+      "tekst": [
+        "Ne ostavi nas nigdar,",
+        "blagoslovi nas svigdar;",
+        "budi s nama svaki čas,",
+        "Isus, Spasitelju naš!",
+        "Slavno budi ime Isus,",
+        "slavno ime Marija!",
+        "Ime Isus slavno budi,",
+        "slavno ime Marija."
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je prepisan iz Kantuala (1934.), F-dur, mjera C; prepisan je gornji glas Duganova stavka. Kajkavski oblici „nigdar” i „svigdar” zadržani su.",
+    "Prva dva stiha imaju isti napjev; isto vrijedi za „Slavno budi ime Isus” i „Ime Isus slavno budi” te za oba „Slavno ime Marija”.",
+    "„s nama” se pjeva kao jedan slog.",
+    "Visine su očitane na uvećanom skenu uz crte crtovlja. Dvojbeno: druga nota u „bu-di” i „slav-no” (prvi stih drugog dijela), zapisano a¹ (moguće b¹).",
+    "Snimka je izrađena u tempu od 56 polovinki u minuti; izvor nema oznake tempa."
+  ]
+}

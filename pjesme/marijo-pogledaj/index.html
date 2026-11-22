@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Marijo, pogledaj – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Marijo, pogledaj – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 487–489, br. 11).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Marijo, pogledaj</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/marijo-pogledaj.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 487–489, br. 11 (sken: <a href="https://archive.org/details/KantualA4/page/n511/mode/1up">str. 487</a>, <a href="https://archive.org/details/KantualA4/page/n512/mode/1up">str. 488</a>, <a href="https://archive.org/details/KantualA4/page/n513/mode/1up">str. 489</a>)</dd>
+          <dt>1. kitica</dt><dd>Kantual 1934., str. 488–489</dd>
+          <dt>Kitice 2–5</dt><dd>Kantual 1934., str. 489</dd>
+          <dt>Napjev</dt><dd>Iz zbirke Đure (Gjure) Vejkovića, 1816. (prema Kantualu, str. 487; harm. Franjo Dugan).</dd>
+          <dt>Kitice</dt><dd>Anđeosko cvijeće (1938.), br. 195, ima istih pet kitica s nekoliko manjih razlika (vidi napomene). <a href="https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n85/mode/1up">Anđeosko cvijeće, str. 156–157</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu (2010.), br. 780, str. 692 („Marijo, pogledaj nas”, iz zbirke Đ. Vejkovića, harm. F. Dugan, „Suzdržano”), cijeli ton niže (C-dur), s oznakom mjere 3+2/4. Slijed tonova i ritam jednaki su u svim taktovima. <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=692">Pjevajte Gospodu, str. 692</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Orguljski uvod („Lento”), međuigra i svršetak nisu prepisani.</li>
+          <li>Mjera se izmjenjuje: prva dva stiha imaju po dva takta u 3/4 i četiri u 2/4; srednji dio je u 3/4, a zaziv „o Marijo!” u 2/4. Pjesmarica Pjevajte Gospodu to bilježi oznakom 3+2/4.</li>
+          <li>Tekst kitica je prema Kantualu. Anđeosko cvijeće (1938.) ima u 2. kitici „Kako sjaje se” i „Nek nam siju”, a u 5. kitici „pobožnoga sveta”; „Nek” i „pobožnoga” ne odgovaraju broju nota pa su zadržani Kantualovi oblici.</li>
+          <li>Pjevajte Gospodu (2010.) ima „pogled naš kreće”, „naša je volja”, „boli ublaži” i „dovijek’ te štovati”; ovdje su zadržani Kantualovi oblici „skreće”, „velja” i „brige ublaži”.</li>
+          <li>„Lijepa”, „cvijeće”, „cvijeta” i „dovijek” pjevaju se tako da je „ije” jedan slog.</li>
+          <li>Oznaka tempa u izvorniku: „Sostenuto”. Snimka je izrađena u tempu od 72 četvrtinke u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="marijo-pogledaj.abc">marijo-pogledaj.abc</a>. Snimka: <a href="zvuk/marijo-pogledaj.mp3">marijo-pogledaj.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

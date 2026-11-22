@@ -1,0 +1,48 @@
+%abc-2.1
+%
+% O pastiri, čudo novo – pjevačka melodija i pet kitica.
+%
+% Izvor napjeva: Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta,
+% 1900., str. 41, br. 24 („Oj pastiri, čudo novo”). Prepisan je gornji glas
+% dvoglasnog zbora (pratnja orgulja nije prepisana). Pod notama su 1. i 2. kitica.
+% Kitice: Božje dijete 1959., str. 243–244 (pet kitica; prve tri kao u Malom misalu, B18).
+% Znak ponavljanja na kraju u izvoru vodi na sljedeću kiticu; zadnji stih se
+% u Novaka ne ponavlja (u Malom misalu da).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Tempo u izvoru nije naveden; Q: je izbor za učenje.
+%
+X:24
+T:O pastiri, čudo novo
+M:C
+L:1/8
+Q:1/4=92
+K:D
+% --- 1. stih (taktovi 1–2)
+A2 d2 A2 F2 | (AG) (EC) D2 D2 |
+w: Oj pa-sti-ri, ču-_do_ no-vo,
+w: Bet-lem e-vo ni-_je da-le-ko,
+w: Lju-bav Bo-žja pre-_ve-_li-ka
+w: Hajd-mo da-kle u_ ve-_se-lju
+w: O I-su-se, Bo-_žji_ Si-ne,
+% --- 2. stih (taktovi 3–4)
+E2 (EG) (FA) (FD) | (EG) E C D2 D2 |
+w: ni-ste_ ni-_gda_ vi-_dje-li o-vo:
+w: znaj-te,_ da_ vam_ i-_sti-nu re-koh:
+w: pri-mi_ pra-_vu_ put_ čo-_vje-ka;
+w: kla-nja-_ti_ se_ Spa-_si-_te-lju!
+w: spa-se-_nje_ nam_ s~To-_bom_ si-ne;
+% --- 3. stih (taktovi 5–6)
+D E F G E2 E2 | D E F G A4 |
+w: u ja-sli-cam pro-stim ro-di-o se Bog,
+w: u šta-li-ci pro-stoj le-ži Dje-te-šce,
+w: s~ne-ba si-đe do-lje ra-di grje-šni-ka,
+w: No-si-mo mu ta-mo da-re lju-ba-vi;
+w: za-to za sve vije-ke o-rit će se glas
+% --- 4. stih (taktovi 7–8)
+B B B d A2 F2 | A G F E D4 |]
+w: ko-ji s~ne-ba si-đe ra-di pu-ka svog.
+w: na sla-mi-ci o-štroj ka-o ja-nje-šce.
+w: ro-di se u šta-li ra-di čo-vje-ka.
+w: on sve nas si-ro-te ne za-bo-ra-vi.
+w: slav-ne tvo-je di-ke, što iz-ba-vi nas.

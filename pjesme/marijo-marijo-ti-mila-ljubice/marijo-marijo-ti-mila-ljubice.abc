@@ -1,0 +1,50 @@
+%abc-2.1
+%
+% Marijo, Marijo, ti mila ljubice – marijanska hodočasnička pjesma, 17 kitica.
+%
+% Napjev: Tradicijske crkvene pučke pjesme na području Požeške biskupije,
+% Požega 2020., br. 152, str. 167 (ženska skupina, Slavonski Kobaš,
+% 13. veljače 2003.; transkripcija M. Hadžihusejnović Valašek).
+% Prepisan je gornji glas dvoglasnog zapisa. U svakoj kitici mijenja se samo
+% druga polovica prvog stiha; pripjev („O Marijo, čuj naš glas …”) zapisan
+% je u izvoru jednom, sa znakom ponavljanja i trima redcima teksta, a ovdje
+% je ispisan triput.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Marijo, Marijo, ti mila ljubice
+M:4/4
+L:1/4
+Q:1/4=100
+K:D
+% --- prvi stih (druga polovica se mijenja)
+F A A2 | G F (EF) | G F G F | (EF) D2 |
+w: Ma-ri-jo, Ma-ri-jo_ ti mi-la lju-bi_ ce.
+w: Ma-ri-jo, Ma-ri-jo_ ti di-vna ru-ži_ ce.
+w: Ma-ri-jo, Ma-ri-jo_ bez tr-nja sva-ko_ ga.
+w: Ma-ri-jo, Ma-ri-jo_ raj ti se ve-se_ li.
+w: Ma-ri-jo, Ma-ri-jo_ sa cvije-ta tak-vo_ ga.
+w: Ma-ri-jo, Ma-ri-jo_ od snije-ga či-sti_ ja.
+w: Ma-ri-jo, Ma-ri-jo_ od zvije-zda sjaj-ni_ ja.
+w: Ma-ri-jo, Ma-ri-jo_ ra-do-sna Da-ni_ ce.
+w: Ma-ri-jo, Ma-ri-jo_ sun-cem o-gr-nje_ na.
+w: Ma-ri-jo, Ma-ri-jo_ zvije-zdom o-kru-nje_ na.
+w: Ma-ri-jo, Ma-ri-jo_ ne-be-ska Kra-lji_ ce.
+w: Ma-ri-jo, Ma-ri-jo_ tko te u ne-mo_ ći,
+w: Ma-ri-jo, Ma-ri-jo_ mo-le-ći po-mo_ ći,
+w: Ma-ri-jo, Ma-ri-jo_ u-fa-no poz-dra_ vlja
+w: Ma-ri-jo, Ma-ri-jo_ i te-be za-zi_ va,
+w: Ma-ri-jo, Ma-ri-jo_ za-vjet pri-ka-zi_ va,
+w: Ma-ri-jo, Ma-ri-jo_ od bo-li oz-dra_ vlja.
+% --- pripjev, 1. redak
+F A B A | ^G =F (E=F) | =G F G F | E E D2 |
+w: O Ma-ri-jo, čuj naš glas,_ ne o-sta-vi, Maj-ko, nas,
+% --- pripjev, 2. redak
+F A B A | ^G =F (E=F) | =G F G F | E E D2 |
+w: ne o-sta-vi Maj-ko, nas,_ sa-da i na smr-tni čas,
+% --- pripjev, 3. redak
+F A B A | ^G =F (E=F) | =G F G F | E E D2 |]
+w: ne o-sta-vi ni-ko-ga,_ sve nas vo-di pred Bo-ga.
+

@@ -1,0 +1,46 @@
+%abc-2.1
+%
+% Uskrsnu Isus doista – pjevačka melodija, šest kitica i aleluja.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 374, br. 1
+% („Cithara octochorda g. 1701.”, „Harm. Franjo Dugan”), prva pjesma u
+% odjeljku „Uskrsne pjesme”. Prepisan je gornji glas četveroglasnog stavka.
+% Pod notama je 1. kitica s aleluja-pripjevom; kitice 2–6 otisnute su ispod nota.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Pravila zapisa kao u zdravo-djevo.abc. 1. i 2. stih dijele 5. takt
+% („-sta, | u”), pa glazbeni redak završava usred takta.
+%
+% Oznaka tempa u izvorniku: „Maestoso”; Q: je izbor za učenje.
+%
+X:1
+T:Uskrsnu Isus doista
+M:C|
+L:1/4
+Q:1/2=66
+K:G
+% --- 1. stih (predtakt i taktovi 1–5)
+E2 | B2 e2 | d2 B2 | d2 c2 | B4- | B2
+w: Us-kr-snu I-sus do-i-sta,_
+w: U ra-nu zo-ru us-kr-snu,_
+w: Kad sun-ca pr-vi si-nu trak,_
+w: I an-đe-o nam na-vije-sti_
+w: U dvo-re u-đe ne-be-ske_
+w: Koj nad-bi si-le pa-kle-ne_
+% --- 2. stih (taktovi 5–10)
+E2 | B2 e2 | d2 B2 | d2 c2 | B4- | B2 z2 |
+w: u ra-nu zo-ru us-kr-snu!_
+w: U slav-lju naš Ot-ku-pi-telj._
+w: Tad ras-pa-de se grije-ha mrak._
+w: Spa-se-nja tu vijest ve-se-lu._
+w: U-skr-snu-li naš Spa-si-telj._
+w: Te slav-no sa-da kra-lju-je._
+% --- Aleluja (isti za sve kitice), taktovi 11–14
+"^Aleluja"d3 c | B2 A2 | B3 A | G2 F2 |
+w: A-le-lu-ja, a-le-lu-ja,
+% --- taktovi 15–18
+E2 G2 | F4 | E4- | E2 z2 |
+w: a-le-lu-ja,_
+% --- taktovi 19–22
+E2 G2 | F4 | E4- | E4 |]
+w: a-le-lu-ja._

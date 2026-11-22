@@ -1,0 +1,74 @@
+{
+  "naslov": "Majko Divo, ti jedina",
+  "pocetniStih": "Majko Divo, ti jedina prava Mati Božjeg Sina",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Tradicijske crkvene pučke pjesme na području Požeške biskupije (zapis Ivana Sučića, Slavonski Kobaš 1958.)",
+    "mjesto": "Požega",
+    "godina": 2020,
+    "stranice": "163",
+    "broj": 148,
+    "skenovi": [
+      {
+        "oznaka": "str. 163",
+        "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=164"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Pučki napjev. Pjevala Mara Pračić, rođena Klarić 1911., u Slavonskom Kobašu 19. kolovoza 1958. Zapisao Ivan Sučić (Narodne pjesme iz Čađavice, 1953.–1957., rukopis IEF N 152, br. 94). Objavljeno u zbirci Požega 2020., br. 148, str. 163. Prepisan je gornji glas dvoglasnog zapisa.",
+      "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=164",
+      "oznakaPoveznice": "zbirka, str. 163"
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Autor nije naveden. Prema zbirci, tekst potječe iz Staroga kantuala iz 1895. Pjesmarica Hvalimo Gospodina (1984.), br. 271, objavila je šest kitica. Sučićev zapis ima tri kitice i pripjev „Tebe moli svit taj cili”, koji se pjeva iza svake kitice.",
+      "poveznica": "https://hrcak.srce.hr/en/file/110143",
+      "oznakaPoveznice": "Kanižlić i Jaić"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Sučić, Slavonski Kobaš 1958. (zbirka 2020., br. 148, pod notama)",
+      "tekst": [
+        "Majko Divo, ti jedina",
+        "prava Mati Božjeg Sina,",
+        "ti jedina Divice",
+        "bez istočne krivice.",
+        "Pripjev: Tebe moli svit taj cili,",
+        "blagoslov mu ti udili,",
+        "o Marijo, dan i noć,",
+        "budi nama u pomoć."
+      ]
+    },
+    {
+      "izvor": "Sučić 1958. (zbirka 2020., br. 148)",
+      "tekst": [
+        "Pogledaj nas s visine",
+        "tužne kćeri, tužne sine,",
+        "vidiš i znaš ti bolje",
+        "naše, Majko, nevolje.",
+        "Tebe moli …"
+      ]
+    },
+    {
+      "izvor": "Sučić 1958. (zbirka 2020., br. 148)",
+      "tekst": [
+        "Ah, od nas se ne ogluši,",
+        "pomoć tilu daj i duši,",
+        "jer ’ko će nas pomoći,",
+        "ak’ odvratiš ti oči.",
+        "Tebe moli …"
+      ]
+    }
+  ],
+  "napomene": [
+    "U izvoru je napjev zapisan jednom, sa znakom ponavljanja i dvama redcima teksta. Prvi put se pjeva kitica, a drugi put pripjev. Ovdje je napjev ispisan dvaput.",
+    "Pod notama su samo prva kitica i pripjev. prvi stih druge kitice („Pogledaj nas s visine”) ima slog manje, pa se „-ne” pjeva na trima notama drugog takta (d–h–h).",
+    "Tekst je zadržan u ikavskom obliku iz zapisa („svit”, „cili”, „udili”, „tilu”). Snimka je izrađena u tempu od 96 četvrtinki u minuti."
+  ]
+}

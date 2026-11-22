@@ -1,0 +1,79 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>O Isuse, daj da pjevam – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="O Isuse, daj da pjevam – note i zvuk za učenje pjevanja (Crkvena pjesmarica za ženska srednja učilišta (Vilko Novak), Zagreb 1900., str. 48–49, br. 33).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>O Isuse, daj da pjevam</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/o-isuse-daj-da-pjevam.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Crkvena pjesmarica za ženska srednja učilišta (Vilko Novak)</cite>, Zagreb 1900., str. 48–49, br. 33 (sken: <a href="https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n49/mode/1up">str. 48</a>, <a href="https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n50/mode/1up">str. 49</a>)</dd>
+          <dt>Kitice 1–2</dt><dd>Anđeosko cvijeće 1938., br. 276 (= Mali misal, K3)</dd>
+          <dt>Kitice 3–4</dt><dd>Anđeosko cvijeće 1938., br. 276</dd>
+          <dt>5. kitica</dt><dd>Anđeosko cvijeće 1938., br. 276 (= Mali misal, K3)</dd>
+          <dt>6. kitica</dt><dd>Anđeosko cvijeće 1938., br. 276</dd>
+          <dt>7. kitica</dt><dd>Anđeosko cvijeće 1938., br. 276 (= Mali misal, K3)</dd>
+          <dt>Napjev</dt><dd>U Novaka bez oznake podrijetla. Pjevajte Gospodu (2010., br. 856) napjev označuje: „Katedrala Sv. Stjepana, Beč 1774.”</dd>
+          <dt>Troglasni stavak</dt><dd>Vilko Novak (godina izdanja nije otisnuta, u digitaliziranoj zbirci navedena je 1900.). Ovdje je prepisan samo gornji glas.</dd>
+          <dt>Kitice</dt><dd>Anđeosko cvijeće (1938.), str. 210, br. 276: sedam kitica s pripjevom, uz uputu „Novak 31, Mag. 76.” Mali misal (2020., K3) donosi 1., 2., 5. i 7. kiticu. <a href="https://archive.org/download/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/aneosko%20cvijece%20crkvena%20pjesmarica%201938%20-%20franjo%20perse.pdf#page=113">Anđeosko cvijeće 1938.</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu (2010.), br. 856, str. 753, u Es-duru (velika terca niže), s istim tekstom kitice i pripjeva. Slijed tonova i ritam jednaki su u 1.–5. i 7. taktu. Razlike: kraj 6. takta (u PG četvrtinka i stanka umjesto polovinke) i prvi ton 8. takta („mu-če-na”, „vje-čni raj”), koji je u PG terca, a u Novaka kvarta ljestvice (preračunato u G-dur: g1 umjesto c2). <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=753">Pjevajte Gospodu, str. 753</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji glas Novakova troglasnog stavka. Donji glasovi i pratnja orgulja nisu prepisani. Novak napominje: „Napjeve br. 33, 34 i 35 pjeva iznajprije jedan glas, onda cijeli zbor.”</li>
+          <li>Novak pod notama ima drukčiji tekst iste pjesme: „O Isuse, muku Tvoju / daj da pjevam, jer za moju / dušu htjede ti umrijet, / da u raj može dospijet.” i pripjev „Isukrste, svoju muku / tisni u srca svome puku, / da oplakav grijehe sve, / dijelnik bude dike Tve.” Oba retka teksta stoje pod istim notama, pa se i pripjev pjeva na napjev kitice.</li>
+          <li>Kitice i pripjev ovdje su prema Anđeoskom cvijeću 1938., koje za note upućuje na Novaka („Novak 31”; u digitaliziranom izdanju pjesma je br. 33 na str. 48). Mali misal donosi četiri od sedam kitica, s malim razlikama: „dobar pastir” (AC „Dobri pastir”) i „Kad mi dođe smrtni čas” (AC „Kad mi smrtni dođe čas”). Ovdje je zadržan tekst Anđeoskog cvijeća.</li>
+          <li>U pripjevu se „tisni u” pjeva na jednoj noti (kao u Novaka „tis-ni u”), a dvoglas „ije” pjeva se kao jedan slog (lije-vam, o-blije-va, po-slije).</li>
+          <li>Tempo u izvoru nije naveden. Snimka je izrađena u tempu od 84 četvrtinke u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="o-isuse-daj-da-pjevam.abc">o-isuse-daj-da-pjevam.abc</a>. Snimka: <a href="zvuk/o-isuse-daj-da-pjevam.mp3">o-isuse-daj-da-pjevam.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+{
+  "naslov": "Svet, svet, svet",
+  "pocetniStih": "Svet, svet, svet, svet i presvet",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "437",
+    "broj": 5,
+    "skenovi": [
+      {
+        "oznaka": "str. 437",
+        "poveznica": "https://archive.org/details/KantualA4/page/n461/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "„5. Svet.” u Kantualu (1934.), u odjeljku pjesama Presvetom Sakramentu; autor napjeva nije naveden. Kantual ovaj dio i „Ne ostavi nas nigdar” tiska kao jednu pjesmu; Mali misal (2020.) ih razdvaja: prvi dio pjeva se pri izlaganju, drugi pri pohrani Presvetoga Sakramenta."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”, Kantual, str. 437). Četveroglasni stavak za orgulje ovdje nije preuzet."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 437, pod notama",
+      "tekst": [
+        "Svet, svet, svet,",
+        "svet i presvet",
+        "Isus u oltarskomu",
+        "Otajstvu presvetomu."
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je prepisan iz Kantuala (1934.), F-dur, mjera C; prepisan je gornji glas Duganova stavka.",
+    "Mali misal (2020., str. 165) ima „Isus u oltarskomu / Sakramentu svetomu! (3x)”, tj. tekst se ponavlja triput. Ovdje je Kantualov tekst „Otajstvu presvetomu”; za izvedbu po Malom misalu pjesma se ponovi triput.",
+    "Nastavak „Ne ostavi nas nigdar” (Kantual, str. 438–439) nalazi se na zasebnoj stranici.",
+    "Snimka je izrađena u tempu od 56 polovinki u minuti; izvor nema oznake tempa."
+  ]
+}

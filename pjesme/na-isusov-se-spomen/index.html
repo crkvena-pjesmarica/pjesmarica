@@ -1,0 +1,75 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Na Isusov se spomen sâm – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Na Isusov se spomen sâm – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 260).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Na Isusov se spomen sâm</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/na-isusov-se-spomen.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 260 (sken: <a href="https://archive.org/details/KantualA4/page/n284/mode/1up">str. 260</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Kantual 1934., str. 260</dd>
+          <dt>Napjev</dt><dd>Gregorijanski napjev himna „Jesu dulcis memoria” („Na blagdan Imena Isusova”), harm. Franjo Dugan (Kantual, str. 260). Prevoditelj nije naveden.</dd>
+          <dt>Kitice</dt><dd>Kruh nebeski (1941.) i Mali misal (2020.), R9, imaju istih pet kitica. <a href="https://archive.org/download/KruhNebeskiCrkveniMolitvenik1941/kruh%20nebeski%20crkveni%20molitvenik%201941.pdf#page=213">Kruh nebeski 1941.</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu (2010.), br. 188, str. 169 („Na Isusov se spomen sâm”, gregorijanski napjev, harm. A. Milanović), u g-molu, cijeli ton niže. Slijed tonova i trajanja jednaki su u sva četiri stiha i u „Amen”. Pod br. 282 (str. 245) ondje je drugi napjev (S. Preprek). <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=169">Pjevajte Gospodu, str. 169</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja i latinski tekst („Jesu dulcis memoria”) nisu prepisani.</li>
+          <li>Kantual pjesmu donosi „Na blagdan Imena Isusova”, koji se slavio u božićnom vremenu (između Nove godine i Bogojavljenja), pa je ovdje uvrštena među božićne.</li>
+          <li>„Amen” se pjeva samo nakon 5. kitice, kako je otisnuto u izvoru.</li>
+          <li>Kantual u 1. kitici piše „spomen sam”; ovdje je „sâm” (= Mali misal, Pjevajte Gospodu), da se ne zamijeni s glagolom. Mali misal ima „a vrh milinama” (Kantual „al&#39; vrh”), „badava peru cio trud” (Kantual „sav je trud”) i „Tko kuša” (Kantual „Tko skuša”); ovdje je tekst Kantuala.</li>
+          <li>Na posljednjem slogu 3. stiha pjevaju se tri osminke pod lukom.</li>
+          <li>Tempo u izvoru nije naveden. Snimka je izrađena u tempu od 160 osminki u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="na-isusov-se-spomen.abc">na-isusov-se-spomen.abc</a>. Snimka: <a href="zvuk/na-isusov-se-spomen.mp3">na-isusov-se-spomen.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

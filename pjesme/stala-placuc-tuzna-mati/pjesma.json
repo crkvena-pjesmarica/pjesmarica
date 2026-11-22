@@ -1,0 +1,223 @@
+{
+  "naslov": "Stala plačuć tužna Mati",
+  "pocetniStih": "Stala plačuć tužna Mati",
+  "teme": [
+    "korizma",
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "272–275",
+    "skenovi": [
+      {
+        "oznaka": "str. 272",
+        "poveznica": "https://archive.org/details/KantualA4/page/n296/mode/1up"
+      },
+      {
+        "oznaka": "str. 273",
+        "poveznica": "https://archive.org/details/KantualA4/page/n297/mode/1up"
+      },
+      {
+        "oznaka": "str. 274",
+        "poveznica": "https://archive.org/details/KantualA4/page/n298/mode/1up"
+      },
+      {
+        "oznaka": "str. 275",
+        "poveznica": "https://archive.org/details/KantualA4/page/n299/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi",
+      "podatak": "Hrvatski prijevod sekvence „Stabat Mater” (pripisuje se Jacoponeu da Todi, 13. st.); prevoditelj u Kantualu nije naveden."
+    },
+    {
+      "uloga": "Napjev",
+      "podatak": "Gregorijanski napjev sekvence „Stabat Mater”, u Kantualu ritmiziran (str. 272: „Stabat Mater. Sekvenca.”)."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”, str. 272). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 482, str. 408–409 („Gregorijanski napjev, harm. F. Dugan”). Isti stavak u istom tonalitetu (F-dur): gornji glas jednak je u svih deset dijelova, a i ondje svaki par kitica ima svoj napjev. Kitice 1–4, 9 i 13–20 provjerene su i prema skenu Kantuala. Razlike su samo u tekstu (npr. 9. kitica „gorku”, Kantual „gorko”).",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=408",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 408"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 272 (pod notama)",
+      "tekst": [
+        "Stala plačuć tužna Mati,",
+        "gledala je, kako pati",
+        "Sin joj na križ uzdignut."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 272 (pod notama)",
+      "tekst": [
+        "Dušom njenom razboljenom,",
+        "rastuženom, ražaljenom",
+        "prolazio mač je ljut."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 273 (pod notama)",
+      "tekst": [
+        "O koliko ucviljena",
+        "bješe ona uzvišena",
+        "Majka Sina jedinog."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 273 (pod notama)",
+      "tekst": [
+        "Bol bolova sve to ljući",
+        "blaga Mati gledajući",
+        "muke slavnog Čeda svog."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 273 (pod notama)",
+      "tekst": [
+        "Koji čovjek ne bi plako",
+        "Majku Božju videć tako",
+        "u tjeskobi tolikoj?"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 273 (pod notama)",
+      "tekst": [
+        "Tko protužit ne će s Čistom,",
+        "kada vidi gdje za Kristom",
+        "razdire se srce njoj?"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 273 (pod notama)",
+      "tekst": [
+        "Zarad grjeha svoga puka",
+        "gleda Njega usred muka,",
+        "i gdje bičem bijen bi."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 273 (pod notama)",
+      "tekst": [
+        "Gleda svoga milog Sina",
+        "ostavljena sred gorčina,",
+        "gdje se s dušom podijeli."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 274 (pod notama)",
+      "tekst": [
+        "Vrelo milja, slatka Mati,",
+        "bol mi gorko osjećati",
+        "daj, da s tobom procvilim."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 274 (pod notama)",
+      "tekst": [
+        "Neka ljubav srca moga",
+        "gori sveđ za Krista Boga,",
+        "da Mu u svem omilim."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 274 (pod notama)",
+      "tekst": [
+        "Rane drage, Majko sveta,",
+        "Spasa za me razapeta",
+        "tisni usred srca mog."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 274 (pod notama)",
+      "tekst": [
+        "Neka dođu i na mene",
+        "patnje za me podnesene,",
+        "Sina tvoga ranjenog."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 274 (pod notama)",
+      "tekst": [
+        "Daj mi s tobom suze livat,",
+        "raspetoga oplakivat,",
+        "dok na svijetu budem ja."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 274 (pod notama)",
+      "tekst": [
+        "U tvom društvu uz križ stati,",
+        "s tobom jade jadovati",
+        "želja mi je jedina."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 275 (pod notama)",
+      "tekst": [
+        "Kruno djeva, Djevo divna,",
+        "budi meni milostivna,",
+        "daj mi s tobom dijelit plač."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 275 (pod notama)",
+      "tekst": [
+        "Daj mi nosit po sve dane",
+        "Isusovu smrt i rane,",
+        "osjećati muka mač."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 275 (pod notama)",
+      "tekst": [
+        "Neka rane izrane me,",
+        "neka svega opoje me",
+        "Sina tvoga križ i krv."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 275 (pod notama)",
+      "tekst": [
+        "Ti na sudu za me zbori,",
+        "Djevo sveta, da ne mori",
+        "pakleni me vječni crv."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 275 (pod notama)",
+      "tekst": [
+        "Kad mi dođu smrtni časi,",
+        "Kriste Bože, nek me spasi",
+        "majke tvoje zagovor."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 275 (pod notama)",
+      "tekst": [
+        "Kad mi zemlja tijelo primi,",
+        "dušu onda uzmi ti mi",
+        "u nebeski blažen dvor."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Kantual uz latinski tekst sekvence tiska hrvatski prijevod (dvadeset kitica). Kao u gregorijanskoj sekvenci, svaki par kitica ima svoj napjev: 1. i 2. kitica pjevaju se na prvi, 3. i 4. na drugi napjev i tako dalje. Zato se note mijenjaju kad se odabere druga kitica. U Kantualu uz 1. kiticu stoji „Tutti”, a uz 2. „Soli”, tj. kitice mogu naizmjence pjevati svi i pjevači solisti.",
+    "Mali misal (2020., K1) donosi šesnaest kitica: kitice 1–14 Kantuala te 19. i 20. kao 15. i 16.; kitice 15–18 Kantuala („Kruno djeva, Djevo divna”, „Daj mi nosit po sve dane”, „Neka rane izrane me”, „Ti na sudu za me zbori”) ondje nema. Ovdje su uvrštene sve Kantualove kitice.",
+    "Razlike u tekstu prema Malom misalu: 6. kitica „neće” (Kantual „ne će”), 7. „Zarad grijeha” (Kantual „grjeha”), 9. „bol mi gorku osjećati” (Kantual „gorko”), 13. „dokle diso budem ja” (Kantual „dok na svijetu budem ja”), Malog misala 15. „Kada dođu smrtni časi” (Kantual 19. „Kad mi dođu”). Ovdje je zadržan tekst Kantuala.",
+    "Mjera u izvoru nije ispisana; svaki redak (stih) je jedan takt. Stihovi od osam slogova imaju jednu notu više zbog dviju nota na četvrtom slogu (u 15. kitici i na drugom).",
+    "Iza posljednje kitice Kantual ima „Amen.” i „Alleluia.” s vlastitim notama; ovdje nisu prepisani.",
+    "Tempo u izvoru nije naveden. Snimka je izrađena u tempu od 168 osminki u minuti, a za vježbu se može usporiti."
+  ]
+}

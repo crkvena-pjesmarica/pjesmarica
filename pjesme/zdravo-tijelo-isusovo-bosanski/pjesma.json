@@ -1,0 +1,167 @@
+{
+  "naslov": "Zdravo Tijelo Isusovo (bosanski napjev, br. 252)",
+  "pocetniStih": "Zdravo Tijelo Isusovo, na oltaru posvećeno",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Pjevajte Gospodu pjesmu novu",
+    "mjesto": "Zagreb",
+    "godina": 2013,
+    "stranice": "226–227",
+    "broj": 252,
+    "skenovi": [
+      {
+        "oznaka": "početak",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=226"
+      },
+      {
+        "oznaka": "završetak",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=227"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Bosanski pučki napjev, br. 252. U izdanju je kao harmonizator naveden Izak Špralja. Čuje se gornji glas od ulaska pjevanja."
+    },
+    {
+      "uloga": "Drugi notni izvor",
+      "podatak": "Na riječima „Zdravo Tijelo” podudaraju se sva četiri tona nakon transpozicije. U drugome stihu isti je osnovni slijed od „oltaru” do završetka. Zapisi se razlikuju na „I-”, na „na” i u završnim ukrasima.",
+      "poveznica": "https://hrcak.srce.hr/file/316751#page=3",
+      "oznakaPoveznice": "Usporedi drugi zapis"
+    },
+    {
+      "uloga": "Tekst",
+      "podatak": "Sljedeće kitice pjevaju se na isti napjev. Tekst je dopunjen prema starijem tiskanom izdanju sa svih šesnaest kitica.",
+      "poveznica": "https://archive.org/download/sveta_cecilija_br_1922_1939/sveta_cecilija_br_3_1932_text.pdf#page=26",
+      "oznakaPoveznice": "Sveta Cecilija, 1932., str. 104"
+    }
+  ],
+  "kitice": [
+    {
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "na oltaru posvećeno."
+      ],
+      "izvor": "Pjevajte Gospodu pjesmu novu (2013.), str. 226–227, br. 252."
+    },
+    {
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "svetim Duhom upućeno."
+      ],
+      "izvor": "Sveta Cecilija (1932.), br. 3, str. 104."
+    },
+    {
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "od Djevice porođeno."
+      ],
+      "izvor": "Sveta Cecilija (1932.), br. 3, str. 104."
+    },
+    {
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "u jaslice položeno."
+      ],
+      "izvor": "Sveta Cecilija (1932.), br. 3, str. 104."
+    },
+    {
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "vele gorko izmučeno."
+      ],
+      "izvor": "Sveta Cecilija (1932.), br. 3, str. 104."
+    },
+    {
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "za nas na križ pribijeno."
+      ],
+      "izvor": "Sveta Cecilija (1932.), br. 3, str. 104."
+    },
+    {
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "mrtvo u grob sahranjeno."
+      ],
+      "izvor": "Sveta Cecilija (1932.), br. 3, str. 104."
+    },
+    {
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "treći danak uskrsnulo."
+      ],
+      "izvor": "Sveta Cecilija (1932.), br. 3, str. 104."
+    },
+    {
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "po svem svijetu proslavljeno."
+      ],
+      "izvor": "Sveta Cecilija (1932.), br. 3, str. 104."
+    },
+    {
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "na nebesa uznešeno."
+      ],
+      "izvor": "Sveta Cecilija (1932.), br. 3, str. 104."
+    },
+    {
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "s desna Oca posađeno."
+      ],
+      "izvor": "Sveta Cecilija (1932.), br. 3, str. 104."
+    },
+    {
+      "tekst": [
+        "Zdravo Tijelo Isusovo,",
+        "nam’ za hranu svima dano."
+      ],
+      "izvor": "Sveta Cecilija (1932.), br. 3, str. 104."
+    },
+    {
+      "tekst": [
+        "Zdrav od meda slađi kruše,",
+        "kim se hrane vjerne duše."
+      ],
+      "izvor": "Sveta Cecilija (1932.), br. 3, str. 104."
+    },
+    {
+      "tekst": [
+        "Zdravo Trojstvo u jedinstvu,",
+        "zdrav Isuse u božanstvu."
+      ],
+      "izvor": "Sveta Cecilija (1932.), br. 3, str. 104."
+    },
+    {
+      "tekst": [
+        "Tebi hvala, Tebi dika,",
+        "Tebi slava prevelika."
+      ],
+      "izvor": "Sveta Cecilija (1932.), br. 3, str. 104."
+    },
+    {
+      "tekst": [
+        "O Isuse, budi hvaljen,",
+        "po sve vijeke vijekom. Amen."
+      ],
+      "izvor": "Sveta Cecilija (1932.), br. 3, str. 104."
+    }
+  ],
+  "napomene": [
+    "Isti početni motiv Raguž je zabilježio 1912. Njegov je notni zapis prikazan niže.",
+    "Na kraju 16. kitice riječ „Amen” ostaje u tekstu, kako je otisnuta 1932. Za nju taj izvor ne daje zasebne note.",
+    "U Raguževu je zapisu na prvom slogu riječi „Isusovo” dopušten izbor između tonova d i h. U drugom prozoru čuje se gornji ton d."
+  ],
+  "usporedba": {
+    "prvi": "Bosanski napjev · Pjevajte Gospodu, br. 252",
+    "drugi": "Ravno · zapis Ivana Raguža, 1912.",
+    "mapa": "usporedba-zdravo-tijelo-ravno-1912",
+    "razlika": "Zapisi različito pjevaju prvi slog imena „Isusovo” te početak drugoga stiha („na oltaru”). Usporedi i ukrase na završnim slogovima „posvećeno”."
+  }
+}

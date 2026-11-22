@@ -1,0 +1,117 @@
+{
+  "naslov": "Narode moj ljubljeni",
+  "pocetniStih": "Narode moj ljubljeni, među svim odbrani",
+  "teme": [
+    "korizma"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "279",
+    "broj": 3,
+    "skenovi": [
+      {
+        "oznaka": "str. 279",
+        "poveznica": "https://archive.org/details/KantualA4/page/n303/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Uz naslov u Kantualu stoji „(Cithara octochorda g. 1701.)” (str. 279). Autor nije naveden."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”, str. 279). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 490, str. 412 („Narode moj ljubljeni”, Cithara octochorda, harm. A. Klobučar). Zapis je u e-molu, malu tercu niže; slijed tonova i ritam jednaki su u svih osam taktova. I ondje je osam kitica s istim tekstom, uz „ljubljeni” u 1. stihu.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=412",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 412"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 279 (pod notama); 1. stih prema Malom misalu 2020., K8",
+      "tekst": [
+        "Narode moj ljubljeni,",
+        "Među svim odbrani,",
+        "I od Oca mojega",
+        "Na službu izbrani!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 279",
+      "tekst": [
+        "Narode moj, reci Mi,",
+        "A na čudo sebi:",
+        "Kakvu li sam nepravdu",
+        "Učinio tebi?"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 279",
+      "tekst": [
+        "Izvedoh te iz ropstva",
+        "Teška misirskoga,",
+        "A ti kruto sveza Me,",
+        "Kao roba svoga!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 279",
+      "tekst": [
+        "Kroz to more Crveno",
+        "Vodah te po suhom,",
+        "Faraona utopih",
+        "U valovlju morskom:"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 279",
+      "tekst": [
+        "A ti Mene kroz more",
+        "Smrtnih goniš jada,",
+        "U krvi Me vlastitoj",
+        "Utopit si rada."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 279",
+      "tekst": [
+        "Četrdeset punih ljet'",
+        "U pustinji hranu",
+        "Davo sam ti obilnu,",
+        "Anđeosku manu."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 279",
+      "tekst": [
+        "I čudesa stvaro sam",
+        "Međ' tobom živući,",
+        "Bolesne ozdravljajuć,",
+        "Mrtve podižući."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 279",
+      "tekst": [
+        "A za sve to, puče moj,",
+        "Tako Me obruži,",
+        "K drvu križnom pribi Me,",
+        "Žednom octa pruži."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Kantual (1934.), Božje dijete (1959.) i Kruh nebeski (1961.) imaju u 1. stihu „Narode moj židovski”. Mali misal (2020.) i Pjevajte Gospodu (2010.) imaju „Narode moj ljubljeni”. Ovdje je 1. stih prema Malom misalu, a ostale kitice prema Kantualu.",
+    "Mali misal donosi kitice 1–5; kitice 6–8 („Četrdeset punih ljet'”, „I čudesa stvaro sam”, „A za sve to, puče moj”) su iz Kantuala. Razlike prema Malom misalu u kiticama 1–5 su pravopisne („od'brani”, „iz'brani”, „mene”).",
+    "Korone na kraju 2., 4. i 6. takta, kao u izvoru, u snimci su produljene za pola trajanja note.",
+    "Oznaka tempa u izvorniku: „Allegretto”. Snimka je izrađena u tempu od 100 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

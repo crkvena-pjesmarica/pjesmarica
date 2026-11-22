@@ -1,0 +1,84 @@
+{
+  "naslov": "Josipe, o oče sveti",
+  "pocetniStih": "Josipe, o oče sveti, čuvaj kuću i posveti",
+  "teme": [
+    "svetačke"
+  ],
+  "izvor": {
+    "naziv": "Nova crkvena pjesmarica (Kršćanska sadašnjost)",
+    "mjesto": "Zagreb",
+    "godina": 1974,
+    "stranice": "195",
+    "broj": 232,
+    "skenovi": [
+      {
+        "oznaka": "str. 195, br. 232",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2017/11/Nova-crkvena-pjesmarica-KS-1974-06-svetacka-slavlja.pdf#page=33"
+      },
+      {
+        "oznaka": "Pjevajte Gospodu, str. 532, br. 631",
+        "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=532"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "V. Mikulčić (Nova crkvena pjesmarica, 1974.: „N: V. Mikulčić”). Predigru, harmonizaciju i završetak izradio je A. Klobučar."
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Autor nije naveden. Prve tri kitice tiskane su 1974. Četvrta kitica („Josipe, o oče sveti, / sve nas redom daj posveti …”) nalazi se samo u Malom misalu (2020., R 18). Ovdje nije pronađena ni u jednom starijem izvoru. Pjevajte Gospodu ima iste tri kitice kao izdanje iz 1974."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 631, str. 532 („V. Mikulčić, Harm: A. Klobučar”). Napjev je isti, nota po nota: C-dur, mjera 3+2/4, a drugi dio se ponavlja. Prema požeškoj zbirci (Požega 2020., str. 250, bilj. 4), izvedba snimljena u Buku odgovara zapisu u toj pjesmarici.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=532",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 532"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Mali misal 2020., R 18 (= Nova crkvena pjesmarica 1974., br. 232, pod notama)",
+      "tekst": [
+        "Josipe, o oče sveti,",
+        "čuvaj kuću i posveti,",
+        "sva obitelj da se složi,",
+        "ljubav sveta da se množi."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., R 18 (= 1974., br. 232)",
+      "tekst": [
+        "Neka u njoj uvijek cvjeta",
+        "nazaretska ljubav prava.",
+        "Ti je čuvaj od zla svijeta,",
+        "nek je u njoj tebi slava!"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., R 18 (= 1974., br. 232)",
+      "tekst": [
+        "Daj upali srca naša",
+        "ljubavlju božanskog Krista,",
+        "da nam uvijek bude duša,",
+        "Josipe, ko tvoja čista."
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., R 18 (samo u Misalu)",
+      "tekst": [
+        "Josipe, o oče sveti,",
+        "sve nas redom daj posveti,",
+        "svako srce nek ti kliče,",
+        "Josipe, o zaštitniče."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji glas pjevanog dijela. Orguljska predigra i završetak u mjeri 3/4 nisu prepisani.",
+    "Mjera je zapisana kao u izvoru („3+2/4”): taktovi od tri i od dvije četvrtinke izmjenjuju se. Drugi dio kitice ponavlja se u oba notna izvora, iako Mali misal ponavljanje ne označava.",
+    "Oznaka tempa u izvoru: „Umjereno”. Snimka je izrađena u tempu od 92 četvrtinke u minuti."
+  ]
+}
+

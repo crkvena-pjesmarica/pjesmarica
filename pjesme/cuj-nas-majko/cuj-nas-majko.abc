@@ -1,0 +1,35 @@
+%abc-2.1
+%
+% Čuj nas, Majko – napjev, tri kitice i pripjev.
+%
+% Napjev: Pjevajte Gospodu pjesmu novu, Zagreb 2010., br. 773, str. 689
+% („Harm: A. Klobučar”). Prepisan je gornji glas stavka. Mjera se izmjenjuje
+% (u kitici 3/4 i 4/4, u pripjevu 4/4 i 2/4), kao u izvoru.
+% U izvoru se 1. i 2. stih te dva stiha pripjeva pjevaju na isti napjev s
+% voltama; budući da ponovljeni dio ima drugi tekst, ovdje je ispisan dvaput.
+% Riječi: Kruh nebeski, Zagreb 1961., str. 434–435 (= Mali misal, M5).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Tempo u izvoru nije naveden; Q: je izbor za učenje.
+%
+X:773
+T:Čuj nas, Majko
+M:3/4
+L:1/4
+Q:1/4=100
+K:D
+% --- 1. stih
+A/G/ F F |[M:4/4] E/F/ G/F/ E2 |[M:3/4] G/F/ E E |[M:4/4] F/G/ (AF2) |
+w: Čuj nas, Maj-ko, na-do na-_ša, k~te-bi va-pi-mo mi svi,_
+w: Sre-tan o-naj, tko te ho-_će svo-jom zva-ti maj-či-com,_
+w: Bra-ni i nas, Maj-ko slat-_ka, bu-di na-ma u po-moć,_
+% --- 2. stih
+[M:3/4] A/G/ F F |[M:4/4] E/F/ G/F/ E2 | E/F/ G/B/ A G |[M:3/4] F3 ||
+w: Svak' ti sr-ca sad iz-na-_ša, sr-ce pu-no lju-ba-vi.
+w: Jer od sva-ke ti ćeš zlo-_će za-šti-tom ga bra-nit svom.
+w: A naj-već-ma o-nog sa-_ta, kad nam s~tog je svije-ta poć.
+% --- Pripjev
+[M:4/4] "^Pripjev"A A B/B/B/B/ |[M:2/4] A F |[M:4/4] G3/2 G/ A G |[M:2/4] F2 |
+w: Pri-mi, pri-mi, mi-la Maj-ko, na-ša sr-da-šca,
+[M:4/4] A A B/B/B/B/ |[M:2/4] A F |[M:4/4] G3/2 F/ E G |[M:2/4] F2 |]
+w: To je sve, što mo-gu da-ti tvo-ja dje-či-ca.

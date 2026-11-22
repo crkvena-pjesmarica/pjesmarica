@@ -1,0 +1,40 @@
+%abc-2.1
+%
+% O kakva to svetlost – kajkavska božićna pjesma iz Međimurja, tri kitice.
+%
+% Napjev: „O kakva to svetlost (Za mješoviti zbor)”, Međimurje, obr. M. Martinjak
+% (notni list, crkvena-glazba.hr), G-dur, 3/4; prepisan je glas s napjevom
+% (prvo crtovlje, zapisano violinskim ključem s osmicom, tj. oktavu niže).
+% Ponavljanje zadnjeg dijela (|: v radosti … :|) ovdje je ispisano.
+% Tekst: Mali misal (2020.), B 19, tri kitice (jednake kiticama pod notama).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:O kakva to svetlost
+M:3/4
+L:1/4
+Q:1/4=100
+K:G
+D | G G (A/c/) | (B/A/) B (c/e/) | (d/c/) B A | G2 D |
+w: O ka-kva to_ sve_ tlost s~kom_ Be_ tlem go-ri, glas
+w: Jen sta-rec vu_ šta_ li na_ slo_ njen sto-ji, med
+w: Je-zu-šek pak_ sr_ ce naj_ raj_ ši i-ma, koj
+G G (A/c/) | (B/A/) B (c/e/) | (d/c/) B A | G2 B |
+w: ču-den ve_ se_ lja po_ zra_ ku zvo-ni. Čast
+w: o-slom i_ vo_ lom de_ te_ šce le-ži. Ga
+w: nje-mu ga_ da_ je naj_ vi_ še mu da: čast
+A A B | A A B | d c B | A A D |
+w: Bo-gu v~vi-si-ni, mir lju-dem v~ni-zi-ni, v~ra-
+w: ma-ti o-de-va ter mi-lo po-pe-va: o
+w: Bo-gu spe-vaj-mo i hva-lu svi daj-mo, naj
+G G (A/c/) | (B/A/) B (c/e/) | (d/c/) B A | G2 D |
+w: do-sti, v~ra_ do_ sti to_ sa_ ki kri-či, v~ra-
+w: Je-zuš, o_ Je_ zuš, pre_ dra_ gi moj Sin, o
+w: di-ka, po_ šte_ nje od_ svih_ nas bu-de, naj
+G G (A/c/) | (B/A/) B (c/e/) | (d/c/) B A | G3- | G2 |]
+w: do-sti, v~ra_ do_ sti to_ sa_ ki kri-či. _
+w: Je-zuš, o_ Je_ zuš, pre_ dra_ gi moj Sin. _
+w: di-ka, po_ šte_ nje od_ svih_ nas bu-de. _
+

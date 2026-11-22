@@ -1,0 +1,49 @@
+%abc-2.1
+%
+% K suncu prosi vsaka roža – napjev i dvije kitice.
+%
+% Napjev: Pjevajte Gospodu pjesmu novu, Zagreb 2010., br. 785, str. 696
+% („K suncu prosi”, „R. Matz”). Prepisan je gornji glas stavka.
+% Anđeosko cvijeće 1938. (br. 316) za note upućuje na Svetu Ceciliju 1930.,
+% sv. 4; taj svezak nije dostupan (vidi pjesma.json).
+% Riječi: Anđeosko cvijeće, Zagreb 1938., br. 316 (= Mali misal, M6).
+% Drugi dio kitice ponavlja se s istim riječima (znak ponavljanja).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Tempo u izvoru nije naveden; Q: je izbor za učenje.
+%
+X:785
+T:K suncu prosi vsaka roža
+M:2/4
+L:1/8
+Q:1/4=88
+K:C
+% --- 1. stih
+E3 E | G G F E | E F D2 |
+w: K~sun-cu pro-si vsa-ka ro-_ža,
+w: Čuj mo-li-tve vru-će o-_ve,
+% --- 2. stih
+F G A A | G2 F2 |
+w: k~sun-cu tra-va vsa-ka.
+w: dra-ga na-ša Ma-ti,
+% --- 3. stih
+E3 E | G G F E | E F D2 |
+w: Tak i k~Te-bi, Maj-ka Bo-_žja,
+w: Tvoj Te vez-da na-rod zo-_ve,
+% --- 4. stih
+F G A A | E2 E2 ||
+w: sr-ce si-ro-ma-ka.
+w: ro-ma-ri Hr-va-ti.
+% --- 5.–8. stih (ponavljaju se)
+|: A3 B | c c B d | A2 A2 |
+w: Mi-lo-sti-va vsa-kom Ti si,
+w: Do-bra nam na-vek o-sta-ni,
+F G A c | B2 A2 |
+w: vse Ti vra-čiš bo-li,
+w: zmo-li nam pri Si-nu,
+F3 G | A c B A | G2 E2 |
+w: od-bi-la još ni-kog ni-si,
+w: da od vse-ga zla On bra-ni
+D E F G | E2 E2 :|
+w: tko za po-moć mo-li.
+w: nas i do-mo-vi-nu.

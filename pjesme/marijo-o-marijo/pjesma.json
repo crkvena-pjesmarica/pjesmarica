@@ -1,0 +1,76 @@
+{
+  "naslov": "Marijo, o Marijo",
+  "pocetniStih": "Marijo, o Marijo! Marijo, o Marijo, o kako lijepa si",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Pjevajte Gospodu pjesmu novu",
+    "mjesto": "Zagreb",
+    "godina": 2010,
+    "stranice": "684",
+    "broj": 765,
+    "skenovi": [
+      {
+        "oznaka": "str. 684",
+        "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=684"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "J. Gržinčić („J. Gržinčić”, Pjevajte Gospodu, br. 765). Sveta Cecilija (2019., br. 3–4) smješta nastanak pjesme u prvu četvrtinu 20. stoljeća.",
+      "poveznica": "https://www.kbf.unizg.hr/wp-content/uploads/2020/03/SVETA-CECILIJA-3-4-2019.pdf",
+      "oznakaPoveznice": "Sveta Cecilija 3–4/2019"
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "M. Crnković („Harm: M. Crnković”). Stavak ovdje nije preuzet."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Mali misal 2020., M25 (= Pjevajte Gospodu br. 765)",
+      "tekst": [
+        "Pripjev: Marijo, o Marijo! Marijo, o Marijo, o kako lijepa si!",
+        "Zvijezde sjaju oko Tvoje glave,",
+        "anđeli Te svojom pjesmom slave.",
+        "Marijo, o Marijo, o kako lijepa si!"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M25 (= Pjevajte Gospodu br. 765)",
+      "tekst": [
+        "Pripjev: Marijo, o Marijo! …",
+        "Tvoj je smiješak melem mojih rana,",
+        "Tvoje srce sreća mojih dana.",
+        "Marijo, o Marijo, o kako lijepa si!"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M25 (= Pjevajte Gospodu br. 765)",
+      "tekst": [
+        "Pripjev: Marijo, o Marijo! …",
+        "Kad se našeg žića svijeća gasi,",
+        "Ti kod Sina Krista sve nas spasi.",
+        "Marijo, o Marijo, o kako lijepa si!"
+      ]
+    },
+    {
+      "izvor": "Mali misal 2020., M25 (= Pjevajte Gospodu br. 765)",
+      "tekst": [
+        "Pripjev: Marijo, o Marijo! …",
+        "Na čas smrti s Kristom uz nas da si,",
+        "nek nam tada milost dušu krasi.",
+        "Marijo, o Marijo, o kako lijepa si!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas stavka iz Pjevajte Gospodu (2010.).",
+    "Pripjev je u izvoru označen „1.–5.”: pjeva se na početku, prije svake od četiriju kitica i na kraju. Ovdje je ispisan na početku svake kitice; nakon 4. kitice pjeva se još jednom.",
+    "Svaka kitica završava stihom „Marijo, o Marijo, o kako lijepa si!” na vlastiti napjev.",
+    "Tempo u izvoru nije naveden; snimka je izrađena u tempu od 96 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

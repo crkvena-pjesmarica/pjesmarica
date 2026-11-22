@@ -1,0 +1,46 @@
+%abc-2.1
+%
+% O Betleme – pjevačka melodija i pet kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 235, br. 10 („O Betleheme …”,
+% „Harm. Franjo Dugan.”). Prepisan je gornji glas četveroglasnog stavka.
+% Prvi stih pjeva se dvaput (u izvoru dva retka teksta pod istim notama), a
+% 3. i 4. stih ponavljaju se. Kitice 1–4 prema Kantualu, 5. iz Kruha nebeskog 1961.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Oznaka tempa u izvorniku: „Allegretto”; Q: je izbor za učenje.
+%
+X:10
+T:O Betleme
+M:C
+L:1/8
+Q:1/4=100
+K:F
+% --- 1. stih
+F3 G A2 B2 | c3 B A2 d2 | c4 B4 | A6 z2 |
+w: O Be-tle-me, gra-de slav-ni od Bo-ga,
+w: Ma-ri-ja Ga, dje-va či-sta, po-ro-di
+w: Zdrav mi bi-o, Sin-ko dra-gi, mi-le-ni,
+w: Ra-duj-mo se i mi da-kle svi da-nas,
+w: Pu-ni sre-će i ve-se-lja po-đi-mo,
+% --- 2. stih
+F3 G A2 B2 | c3 B A2 d2 | c4 B4 | A6 z2 |
+w: Naj-ve-ći si ti od gra-da sva-ko-ga,
+w: I u ja-sle o-na Nje-ga po-lo-ži,
+w: Tu na sla-mi pla-češ slab od stu-de-ni.
+w: Jer se ro-di I-sus sla-tki i za nas.
+w: Sa pa-sti-rim pred svog Bo-ga do-đi-mo!
+% --- 3. stih
+|: c3 d c2 B2 | A3 G A2 =B2 | c4 =B4 | c6 z2 |
+w: Jer iz te-be nam i-za-đe voj-vo-da,
+w: Do-sto-jno se o-na Nje-mu po-kla-nja
+w: Ti si na-da, spas i sre-ća svije-ta tog.
+w: Hajd-mo, bra-ćo, k~slav-nom gra-du Be-tle-mu,
+w: Nje-mu svi po-klo-ni-mo se du-bo-ko,
+% --- 4. stih
+B3 A G2 A2 | B3 A c2 B2 | A4 G4 | F6 z2 :|
+w: I-sus dra-gi Da-vi-do-va po-ro-da.
+w: I s~ve-se-ljem sr-ca svo-ga poz-dra-vlja:
+w: Ti si Si-nak O-ca vječ-nog, pra-vi Bog!
+w: Po-klo-nit se Spa-si-te-lju na-še-mu!
+w: Jer O-taj-stvo to je sve-to, ve-li-ko!

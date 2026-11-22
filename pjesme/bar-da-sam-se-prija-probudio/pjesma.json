@@ -1,0 +1,52 @@
+{
+  "naslov": "Bar da sam se prija probudio",
+  "pocetniStih": "Bar da sam se prija probudio, čudne glase u snu sam ćutio",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Sveta Cecilija",
+    "svezak": "br. 6",
+    "mjesto": "Zagreb",
+    "godina": 1931,
+    "stranice": "204",
+    "skenovi": [
+      {
+        "oznaka": "str. 204",
+        "poveznica": "https://archive.org/download/sveta_cecilija_br_1922_1939/sveta_cecilija_br_6_1931_text.pdf#page=18"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Božićna pjesma Bunjevaca u Bačkoj, koja se „mnogo pjeva” u crkvi. Autor nije naveden."
+    },
+    {
+      "uloga": "Članak",
+      "podatak": "Bela Tumbas, „Božićne popijevke kod Bunjevaca”, Sveta Cecilija, br. 6 (1931.), str. 202–204. „Tu je pjesmu pjevala uvijek jedna pjevačica u predstavi »Rodjenje Isusovo«, koja se predstava obično izvodila na Božić.”"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Uredništvo časopisa daje početak napjeva slovačke pjesme „Pod Muranom stoji lipka zelena” iz zbirke Ludvíka Kube „Slovanstvo ve svých zpěvěch” kao mogući predložak."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Sveta Cecilija 1931/6, str. 204 (pod notama)",
+      "tekst": [
+        "Bar da sam se prija probudio,",
+        "čudne glase u snu sam ćutio,",
+        "još mi zvuče u ušima pisme anđeoske:",
+        "Slava Bogu pivajuće sve nebeske vojske."
+      ]
+    }
+  ],
+  "napomene": [
+    "Otisnuta je samo jedna kitica.",
+    "Bilješka uredništva: „I ta popijevka nije naša, već slovačka, koja je valjda preko Madjarske dospjela u Bačku.” Prema popisu pjesama ovdje se čuva hrvatska bunjevačka inačica kako je otisnuta.",
+    "Napjev je zapisan s dvije povisilice (D-dur), a kreće se u h-molu i završava na malom h.",
+    "Pod notama piše „an-gje-o-ske”; ovdje je „anđeoske”. Sačuvani su ikavski i stariji oblici („prija”, „ćutio”, „pisme”, „pivajuće”).",
+    "Članak ne navodi tempo. Snimka je izrađena u tempu od 80 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

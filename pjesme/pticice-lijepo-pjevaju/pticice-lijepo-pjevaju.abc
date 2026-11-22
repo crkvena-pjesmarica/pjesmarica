@@ -1,0 +1,54 @@
+%abc-2.1
+%
+% Ptičice lijepo pjevaju – napjev i pet kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 192–193, br. 2
+% („Ptičice lijepo pjevaju.”, „(Cithara octochorda 1723.)”, „Harm. V. Žganec.”,
+% „Allegreto”). Prepisan je gornji glas četveroglasnog stavka.
+% Kantual na početku t. 15 („Takova ptica”) ima znak početka ponavljanja,
+% a na kraju samo završnu crtu bez točaka. Ponavljanje je ovdje zatvoreno na
+% kraju (:|), kao u Virgini Matri (1921.), str. 26.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Allegreto”).
+%
+X:1
+T:Ptičice lijepo pjevaju
+M:C
+L:1/4
+Q:1/4=112
+K:A
+% --- 1. stih
+c2 B A | G2 A2 | B2 c2 | A4 |
+w: Pti-či-ce lije-po pje-va-ju,
+w: Ga-bri-el o-ro le-te-ći,
+w: So-ko, što le-ti od Bo-ga,
+w: A la-bud čist ko lji-lja-ni,
+w: I-sus Krist vi-šnji pe-li-kan,
+% --- 2. stih
+c2 B A | G2 A2 | B2 c2 | A3 z |
+w: ob-noć na gnije-zda sje-da-ju.
+w: iz ne-ba gla-se no-se-ći;
+w: do-no-si gla-se lju-di-ma.
+w: bijel ka-no snijeg na po-lja-ni,
+w: kra-ljem je pti-ca na-zi-van,
+% --- 3. stih
+A2 B2 | c2 B2 | A2 G2 | F2 E2 | A2 G2 | F2 E2 |
+w: Ju-trom ra-no tra-že hra-nu i-za-bra-nu.
+w: Do-lje le-ti ja-vlja-ju-ći, pje-va-ju-ći:
+w: Lju-di sve to lije-po štu-ju i vje-ru-ju.
+w: Bo-gu no-si mi-lo Dije-te Maj-ke sve-te.
+w: Jer ko pti-ce mi smo ma-le, što Ga hva-le.
+% --- 4. i 5. stih (ponavljaju se)
+|: A2 A A | A2 B2 | c2 d2 | c4 |
+w: Ta-ko-va pti-ca je-sam ja,
+w: Na ne-bu sla-va Vi-šnje-mu,
+w: Sve to su spa-sa nam gla-si,
+w: Što Sin se Bo-žji na-zi-va,
+w: S~Ma-ri-jom za-to pje-vaj-mo,
+c2 B A | G2 A2 | B2 c2 | A4 :|
+w: koj pje-vam: Zdra-vo Ma-ri-ja.
+w: O-cu nas svi-ju mo-žno-mu!
+w: Ni-tko se bez njih ne spa-si.
+w: Ko Kralj ne-be-ski pri-zi-va.
+w: Ho-sa-na Sin-ku kli-či-mo.

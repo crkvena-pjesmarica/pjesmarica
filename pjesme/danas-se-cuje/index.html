@@ -1,0 +1,75 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Danas se čuje – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Danas se čuje – note i zvuk za učenje pjevanja (Napivi bogoljubnih cerkvenih pisamah (Marijan Jaić), Budim 1850., str. 42–43, br. VII).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Danas se čuje</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/danas-se-cuje.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Napivi bogoljubnih cerkvenih pisamah (Marijan Jaić)</cite>, Budim 1850., str. 42–43, br. VII (sken: <a href="https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n60/mode/1up">str. 42 (predigra)</a>, <a href="https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n61/mode/1up">str. 43</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Kruh nebeski 1961., str. 382, br. IV (= Mali misal 2020., B16)</dd>
+          <dt>Riječi i napjev</dt><dd>Pučka pjesma; u Jaića „Pisma VII. Božićna” (predigra na str. 42: „Pridigra za VII. božičnu Pismu „Danas se čuje” na listu 49.”). Autor nije naveden.</dd>
+          <dt>Kitice</dt><dd>Kruh nebeski (1961.), str. 382, br. IV: tri kitice s pripjevom, iste kao u Malom misalu (2020., B16). <a href="https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=197">Kruh nebeski 1961.</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu, br. 810, str. 713 („Podunavlje”, harm. A. Klobučar) donosi isti tekst uz drugi napjev u D-duru i mjeri 4/4. <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=713">Pjevajte Gospodu, str. 713</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Glas je u Jaića zapisan na zasebnom crtovlju iznad orguljske pratnje; prepisan je on. Predigra (str. 42), pratnja i međuigra orgulja nakon 16. takta nisu prepisane.</li>
+          <li>Jaić tiska samo 1. kiticu, s drukčijim 3. i 4. stihom: „Hodite k&#39;nami! oh čobani, / pohitite, i vidite!” (ikavski: „Ditešce”, „u kriloj Majke Divice”). Kitice su ovdje prema Kruhu nebeskom 1961. Mali misal ima iste tri kitice uz sitne razlike: „Ta vam se sreća danas dogodi” i „od njeg prosimo”.</li>
+          <li>U Kruhu nebeskom 4. stih u sve tri kitice ima devet slogova („k bet-lem-skoj šta-li i vi-di-te”), a u Jaića osam („po-hi-ti-te, i vi-di-te”). Zato je u 16. taktu četvrtinka cis2 podijeljena na dvije osminke.</li>
+          <li>Pripjev se ponavlja (znak ponavljanja u izvoru; u Malom misalu „2x”).</li>
+          <li>U 4. i 8. taktu iza osminke stoji osminska stanka, kao u izvoru. Korona je u 16. taktu; u snimci je produljena za pola trajanja note.</li>
+          <li>Tempo u izvoru nije naveden. Snimka je izrađena u tempu od 88 četvrtinki u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="danas-se-cuje.abc">danas-se-cuje.abc</a>. Snimka: <a href="zvuk/danas-se-cuje.mp3">danas-se-cuje.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+%abc-2.1
+%
+% Na gozbu Kralja Jaganjca – napjev i osam kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 373 („Ad regias. (Himan.)”,
+% „Harm. Franjo Dugan.”). Prepisan je gornji glas četveroglasnog stavka.
+% U izvoru nema taktova; kratke okomite crte na pola stiha i na kraju stiha
+% ovdje su zapisane kao taktne crte. Svaki slog ima osminku ili dvije
+% šesnaestinke pod lukom; posljednji slog stiha ima četvrtinku.
+% Nevidljiva crta [|] na polovici stiha (iza 4. sloga, kao cezura latinskog
+% izvornika) nije u izvoru; na njoj se stih lomi na uskom zaslonu.
+% Pod notama je 1. kitica; kitice 2–8 otisnute su ispod nota.
+% „Amen” se pjeva samo nakon 8. kitice (u ostalim kiticama w: *).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Na gozbu Kralja Jaganjca
+M:none
+L:1/16
+Q:1/8=112
+K:C
+% --- 1. stih
+(GA) (cB) (AG) (cB) [|] (cd) c2 B2 A4 |
+w: Na_ goz-_bu_ Kra-_lja_ Ja-ganj-ca
+w: U_ svo-_joj_ di-_vnoj_ lju-ba-vi
+w: Od_ kr-_vi_ se_ na_ vra-ti-ma
+w: Naš_ Va-_zam_ od-_sad_ I-sus je,
+w: O_ raj-_ska_ Žr-_tvo_ is-tin-ska,
+w: Nad-_vla-_dav_ pa-_ko_ slav-no Krist
+w: Da_ bu-_deš_ vaz-_da,_ I-su-se,
+w: Sva_ sla-_va_ O-_cu_ vječ-no-mu
+% --- 2. stih
+A2 (AG) (EF) G2 [|] (EG) F2 E2 D4 |
+w: u bije-_lom_ ru-hu_ i-di-mo,
+w: On pit_ nam_ da-je_ sve-tu Krv,
+w: stra-ho-_vit_ pla-ši_ an-đe-o,
+w: vaz-mè-_no_ na-še_ Ja-nje On
+w: što pa-_ko_ si po-_ko-ri-la,
+w: bar-ja-_ke_ svo-je_ raz-vi-ja,
+w: ve-se-_lje_ na-še_ us-kr-sno,
+w: i us-_kr-_slo-mu_ Si-nu mu
+% --- 3. stih
+E2 F2 (ED) G2 [|] (GA) c2 c2 B4 |
+w: kroz mo-re_ pro-šav_ cr-ve-no
+w: ta lju-bav_ tije-lo_ nje-go-vo
+w: put u mo-_ru se_ o-tva-ra,
+w: i či-stim_ ljud-skim_ du-ša-ma
+w: što pre-tr-_gla si_ smrt-ni vez
+w: raj ot-va-_ra i_ po-vla-či
+w: pre-po-ro-_đe-ne_ iz-ba-vi
+w: sa Tje-ši-_te-ljem_ Pre-sve-tim
+% --- 4. stih
+(cd) (cB) (AG) B2 [|] (AB) A2 A2 G4 ||
+w: Vla-_da-_ru_ Kri-stu_ pje-vaj-mo.
+w: ko_ sve-_će-_nik pri-_ka-zu-je.
+w: duš-_ma-_na_ va-li_ gu-ta-ju.
+w: ne-_o-_ka-_lja-ni_ či-sti kruh.
+w: i_ dar_ ži-_vo-ta_ do-nije-la!
+w: ko_ su-_žnja_ kra-lja_ tmin-sko-ga.
+w: od_ grije-_ha_ smr-ti_ u-žas-ne.
+w: U_ vječ-_ne_ vije-ke_ vje-ko-va.
+% --- Amen (samo nakon 8. kitice)
+(G2A2G2) (F4G4) |]
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: A-__men._

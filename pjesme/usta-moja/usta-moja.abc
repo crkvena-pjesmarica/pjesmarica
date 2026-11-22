@@ -1,0 +1,43 @@
+%abc-2.1
+%
+% Usta moja – napjev i šest kitica.
+%
+% Izvor napjeva: Hrvatski crkveni kantual, Zagreb 1934., str. 430
+% („Usta moja.”, „(Cithara octochorda g. 1757.)”, „Harm. Franjo Dugan.”,
+% „Odriješito”). Prepisan je gornji glas četveroglasnog stavka.
+% Kantual ima tri kitice (1., 5. i 6. ovdje); 2.–4. kitica su iz
+% molitvenika Srce Isusovo, spasenje naše (1932.), br. 79, gdje je svih šest.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Odriješito”).
+%
+X:1
+T:Usta moja
+M:C
+L:1/4
+Q:1/4=100
+K:F
+% --- 1. i 2. stih
+F c c G | A G F E | F G A (B/A/) | G G F2 |
+w: U-sta mo-ja, uz-di-ži-te k~pre-slav-no-me_ Tije-lu glas
+w: Dan je svi-ma smrt-ni-ci-ma, Dje-va nam ga_ po-ro-di,
+w: Kad je s~bra-ćom ve-če-ra-o Spas na goz-bi_ po-sljed-njoj,
+w: Go-spod zbo-ri i kruh bi-va sve-tim Tije-lom_ Nje-go-vim,
+w: Div-noj da-kle Taj-ni o-voj kla-nja-mo se_ smjer-no mi,
+w: Bo-gu O-cu, Bo-gu Si-nu hva-la s~pje-smom_ ra-do-snom,
+% --- 3. i 4. stih
+c A B _e | d (c/B/) (A/G//F//) E | A B c d | c B A2 |
+w: i Krv dra-gu pro-sla_ vi__ te, što je pro-li za sve nas
+w: i On pro-đe si-juć_ tli__ ma zr-nje rije-či Bo-ži-jih,
+w: sav je za-kon ob-dr_ ža__ o On u hra-ni vaz-me-noj
+w: li-kom vi-na krv se_ skri__ va, o-kom to-ga ne vi-dim,
+w: sta-ri za-kon žr-tvi_ no__ voj nek se sa-da u-klo-ni,
+w: sla-vi-mo im ve-li_ či__ nu, ča-sti-mo ih du-šom svom,
+% --- 5. i 6. stih
+F c c G | A G F E | F G A (B/A/) | G G F2 |]
+w: Če-do Maj-ke ple-me-ni-te, ljud-skog ro-da_ Kralj i Spas.
+w: a na kra-ju vjer-ni-ci-ma di-van spo-men_ o-sta-vi.
+w: i ko hra-nu tad je da-o sa-ma se-be_ druž-bi svoj.
+w: a-li sa-ma vje-ra ži-va ka-zu-je be_ za-zle-nim.
+w: vje-ra du-ši čo-vje-ko-voj nek spo-zna-nje_ do-pu-ni.
+w: k~Du-hu Sve-tom nek se vi-nu gla-si s~di-kom_ jed-na-kom.

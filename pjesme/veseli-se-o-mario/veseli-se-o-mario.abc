@@ -1,0 +1,80 @@
+%abc-2.1
+%
+% Veseli se, o Mario – napjev i trinaest kitica.
+%
+% Izvor napjeva: Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah, Budim
+% 1850., str. 71, Pisma II. Uskèrsnja („Veselise o Mario!” — „na l. 86.”).
+% Prepisan je gornji glas dvoglasnog zapisa s pratnjom.
+% Kitice: Vinac bogoljubnih pisamah, 1852., str. 97–98, Pisma II.
+% Iza svakog poluretka pjeva se „Alleluja” (Vinac: „Alleluja.” uz rub).
+% Taktovi prelaze preko granica redaka (predtakt na kraju retka).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Veseli se, o Mario
+M:3/8
+L:1/16
+Q:3/8=50
+K:C
+% --- 1. polustih
+c2 | c4 B2 | (c2e2) d2 | (c2B2) A2 | G4
+w: Ve-se-li-se_ o Ma_ ri-o,
+w: Jer ko-ga si_ ti no_ si-la,
+w: Sin tvoj dra-gi_ I-sus_ slav-ni
+w: Si-lu smr-ti_ on pri_ do-bi,
+w: Us-kr-snu-o_ je Sin_ Bo-ga
+w: Da bi i mi_ us-kr_ snu-li,
+w: I-su-kr-ste_ Kra-lju_ vič-nji,
+w: Ka-da i mi_ us-kr_ sne-mo,
+w: Mo-li Maj-ko_ za nas_ Bo-ga,
+w: Da nam gri-he_ on o_ pro-sti,
+w: U tom us-kr_ snom ve_ se-lju
+w: Sla-va bu-di_ O-cu_ Bo-gu,
+w: Sla-va i Du_ hu sve_ to-mu,
+% --- Alleluja
+A2 | G4 (AB) | c4 A2 | G4 F2 | E4
+w: Al-le-lu_ ja, Al-le-lu-ja;
+w: Al-le-lu_ ja, Al-le-lu-ja;
+w: Al-le-lu_ ja, Al-le-lu-ja;
+w: Al-le-lu_ ja, Al-le-lu-ja;
+w: Al-le-lu_ ja, Al-le-lu-ja;
+w: Al-le-lu_ ja, Al-le-lu-ja;
+w: Al-le-lu_ ja, Al-le-lu-ja;
+w: Al-le-lu_ ja, Al-le-lu-ja;
+w: Al-le-lu_ ja, Al-le-lu-ja;
+w: Al-le-lu_ ja, Al-le-lu-ja;
+w: Al-le-lu_ ja, Al-le-lu-ja;
+w: Al-le-lu_ ja, Al-le-lu-ja;
+w: Al-le-lu_ ja, Al-le-lu-ja;
+% --- 2. polustih
+D2 | E4 A2 | G4 (Bc) | G4 (GF) | E4
+w: ko-ja tu-žna je_ si bi_ la,
+w: či-stim mli-kom o_ do-i_ la:
+w: jest do-i-sto u_ sto na_ mi,
+w: su-žnje pa-kla o_ slo-bo_ di.
+w: za spa-se-nje pu_ ka svo_ ga.
+w: i u ne-bo s'~njim_ do-spi_ li.
+w: daj u ne-bo nam_ u-ni_ ći.
+w: daj da k'~te-bi svi_ doj-de_ mo.
+w: je-di-no-ga Sin_ ka tvo_ ga.
+w: mi-lost svo-ju svim_ do-pu_ sti.
+w: mi svi Bo-gu daj_ mo fa_ lu.
+w: sla-vu Si-nu daj_ mo mlo_ gu.
+w: Troj-stvu, Bo-gu je_ di-no_ mu.
+% --- Alleluja
+D2 | E4 A2 | G4 c2 | G4 G2 | E4 |]
+w: Al-le-lu-ja, Al-le-lu-ja.
+w: Al-le-lu-ja, Al-le-lu-ja.
+w: Al-le-lu-ja, Al-le-lu-ja.
+w: Al-le-lu-ja, Al-le-lu-ja.
+w: Al-le-lu-ja, Al-le-lu-ja.
+w: Al-le-lu-ja, Al-le-lu-ja.
+w: Al-le-lu-ja, Al-le-lu-ja.
+w: Al-le-lu-ja, Al-le-lu-ja.
+w: Al-le-lu-ja, Al-le-lu-ja.
+w: Al-le-lu-ja, Al-le-lu-ja.
+w: Al-le-lu-ja, Al-le-lu-ja.
+w: Al-le-lu-ja, Al-le-lu-ja.
+w: Al-le-lu-ja, Al-le-lu-ja.

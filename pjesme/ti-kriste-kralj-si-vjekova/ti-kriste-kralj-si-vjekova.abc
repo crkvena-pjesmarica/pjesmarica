@@ -1,0 +1,77 @@
+%abc-2.1
+%
+% Ti, Kriste, Kralj si vjekova (Te saeculorum Principem) – napjev i osam kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 459 („Te saeculorum
+% Principem. (Himan.)”, „Harm. Franjo Dugan.”). Prepisan je gornji glas
+% četveroglasnog stavka; ispod nota su latinski i hrvatski tekst, ovdje je
+% samo hrvatski. Napjev je u e-doru (završava na e1); c2 u 1. stihu je bez
+% povisilice (razrješnica u izvoru).
+% U izvoru nema taktova; kratke okomite crte na kraju 1. i 3. stiha ovdje su
+% taktne crte, a dodane su i na kraju 2. i 4. stiha. Svaki slog ima osminku
+% ili dvije do tri osminke pod lukom; posljednji slog 2. i 4. stiha ima dvije
+% četvrtinke pod lukom.
+% Nevidljiva crta [|] na polovici stiha nije u izvoru; na njoj se stih lomi
+% na uskom zaslonu.
+% Pod notama je 1. kitica; kitice 2–8 otisnute su ispod nota.
+% „Amen” se pjeva samo nakon 8. kitice (u ostalim kiticama w: *).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Ti, Kriste, Kralj si vjekova
+M:none
+L:1/8
+Q:1/8=160
+K:Edor
+% --- 1. stih
+(DE) (EB=c) B B [|] (BA) (AB) A (AG) |
+w: Ti,_ Kri-__ste, Kralj si_ vje-_ko-va,_
+w: Svijet_ o-__pa-ki po-_vi-_ku-je:_
+w: O_ Kri-__ste, mi-ra_ vla-_da-ru,_
+w: Ta_ za-__to, ru-ke_ ši-_re-ći,_
+w: Ta_ za-__to kru-ha,_ vi-_na lik_
+w: Gla-_va-__ri svih Te_ na-_ro-da_
+w: Znak_ bli-__sta-o se_ vla-_dar-ski,_
+w: Sva_ sla-__va Ti, o_ I-_su-se,_
+% --- 2. stih
+B B A (GF) [|] E (FG) (ED) (D2E2) |
+w: Ti vla-dar svi-_ju na-_ro-_da,_
+w: »Mi ne će-mo,_ da vla-_da_ Krist!«_
+w: Po-ko-ri sr-_ca bun-_tov-_na,_
+w: Sa kri-ža vi-_siš kr-_va-_vog_
+w: Na žr-tve-ni-_ku kri-_je_ Te,_
+w: Pred svije-tom jav-_no ča-_sti-_li,_
+w: Što smjer-no Ti_ je po-_sve-_ćen:_
+w: Što vla-šću svije-_ta u-_prav-_ljaš,_
+% --- 3. stih
+B, (DE) E (EG) [|] (GE) F E D |
+w: Ti su-_dac si_ je-_din-ca-ti
+w: A mi_ Ti e-_vo_ kli-če-mo:
+w: U jed-_no sta-_do_ sku-pi sve,
+w: I pro-_bi-je-_no_ su-li-com
+w: I s~pro-_bo-de-_nih_ gru-di Ti
+w: Po-šti-_va-la_ Te_ ško-la, sud,
+w: Pod-lo-_ži bla-_gom_ že-zlu svom
+w: I O-_cu s~Du-_hom_ pre-bla-gim
+% --- 4. stih
+A A G (ABA) [|] (FE) (FG) (ED) (D2E2) ||
+w: Svih u-mo-va__ i_ sr-_da-_ca._
+w: »Ti vi-šnji Kralj__ si_ svi-_ju_ nas!«_
+w: Od Te-be što__ od-_lu-_ta-_še._
+w: U pla-mu Sr-__ce_ ot-_kri-_vaš._
+w: Spas dje-ci Tvo-__joj_ iz-_vi-_re._
+w: Pri-zna-vo za-__kon,_ um-_jet-_nost._
+w: Do-mo-vi-nu__ i_ sva-_ki_ dom._
+w: U vječ-ne vije-__ke_ vje-_ko-_va._
+% --- Amen (samo nakon 8. kitice)
+(EFE) (D2E2) |]
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: *
+w: A-__men._

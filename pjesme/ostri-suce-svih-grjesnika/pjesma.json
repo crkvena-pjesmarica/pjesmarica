@@ -1,0 +1,91 @@
+{
+  "naslov": "Oštri suče svih grješnika",
+  "pocetniStih": "Oštri suče svih grješnika,",
+  "teme": [
+    "misne"
+  ],
+  "izvor": {
+    "naziv": "Crkvena pjesmarica za ženska srednja učilišta",
+    "mjesto": "Zagreb",
+    "godina": 1909,
+    "stranice": "43",
+    "broj": "49",
+    "skenovi": [
+      {
+        "oznaka": "Note i sve kitice, str. 43",
+        "poveznica": "https://glazba.biskupija-varazdinska.hr/UserDocsImages/file/Pjesmarica_Vilka_Novaka.pdf#page=41"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Usporedni zapis",
+      "podatak": "Terenski zapis Marije Dukanić i ženske skupine, Podvrško, 27. veljače 2010., u zbirci „Tradicijske crkvene pučke pjesme na području Požeške biskupije”, br. 203. To je mjesna inačica za blagoslov žita na Markovo. U bilješci se navodi i Magnifikat (1931.), br. 113.",
+      "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=220",
+      "oznakaPoveznice": "Notni zapis, str. 219"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 49, str. 43.",
+      "tekst": [
+        "Oštri suče svih grješnika,",
+        "Blagi oče pokornika,",
+        "koj na nebu stanuješ,",
+        "prijetiš, karaš, miluješ.",
+        "Bože mira i milosti,",
+        "Svim pokornim gr’jehe prosti.",
+        "Usliši, usliši,",
+        "naše molbe usliši,",
+        "Kugu, glad, boj utiši.",
+        "Bože mira i milosti,",
+        "Svim pokornim gr’jehe prosti.",
+        "Usliši, usliši,",
+        "naše molbe usliši,",
+        "Kugu, glad, boj utiši."
+      ]
+    },
+    {
+      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 49, str. 43.",
+      "tekst": [
+        "Tvoja ruka sve nas brani,",
+        "Svak’ dan svijet i zvjerad hrani,",
+        "Jer plod svake naravi",
+        "Dar je Tvoje ljubavi.",
+        "Bože mira i milosti,",
+        "Svim pokornim gr’jehe prosti.",
+        "Usliši, usliši,",
+        "naše molbe usliši,",
+        "Kugu, glad, boj utiši.",
+        "Bože mira i milosti,",
+        "Svim pokornim gr’jehe prosti.",
+        "Usliši, usliši,",
+        "naše molbe usliši,",
+        "Kugu, glad, boj utiši."
+      ]
+    },
+    {
+      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 49, str. 43.",
+      "tekst": [
+        "Blago sunce, kiša plodna,",
+        "Kad nam čine polja rodna,",
+        "Kad nè gine trud, ni znoj,",
+        "Blagoslov je Bože Tvoj.",
+        "Bože mira i milosti,",
+        "Svim pokornim gr’jehe prosti.",
+        "Usliši, usliši,",
+        "naše molbe usliši,",
+        "Kugu, glad, boj utiši.",
+        "Bože mira i milosti,",
+        "Svim pokornim gr’jehe prosti.",
+        "Usliši, usliši,",
+        "naše molbe usliši,",
+        "Kugu, glad, boj utiši."
+      ]
+    }
+  ],
+  "napomene": [
+    "Za pjevanje je prepisana gornja dionica. Broj otkucaja u minuti odabran je za vježbanje.",
+    "U zbirci je naslov odjeljka „Za prosne dane”, a oznaka tempa „Umjereno”. Pripjev „Bože mira i milosti” ispisan je dvaput prema znakovima ponavljanja."
+  ]
+}

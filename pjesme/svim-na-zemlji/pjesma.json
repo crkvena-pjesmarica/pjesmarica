@@ -1,0 +1,96 @@
+{
+  "naslov": "Svim na zemlji",
+  "pocetniStih": "Svim na zemlji mir, veselje",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "226",
+    "broj": 2,
+    "skenovi": [
+      {
+        "oznaka": "str. 226",
+        "poveznica": "https://archive.org/details/KantualA4/page/n250/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Autor i podrijetlo nisu navedeni u Kantualu."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Dugan („Harm. Franjo Dugan.”, str. 226). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "5. kitica",
+      "podatak": "Kruh nebeski (1961.), božićne pjesme, 5. kitica; ista je u Malom misalu (2020., B4).",
+      "poveznica": "https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=202",
+      "oznakaPoveznice": "Kruh nebeski 1961."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 401, str. 342 („HC Kantual”, harm. A. Klobučar). Isti slijed tonova i ritam u sva četiri stiha, uključujući ponavljanje drugog dijela; zapisano za cijeli ton niže (Es-dur). Razlika: na kraju 1., 2. i 4. stiha zadnji je ton polovinka umjesto četvrtinke sa stankom.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=342",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 342"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 226 (pod notama)",
+      "tekst": [
+        "Svim na zemlji mir, veselje,",
+        "Budi polag Božje volje!",
+        "To sad nebo navješćuje,",
+        "I glas s neba potvrđuje."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 226",
+      "tekst": [
+        "Dobre volje svaka duša",
+        "Grijeha neka već ne kuša,",
+        "Nego hvali, diči Boga",
+        "Što je poslo Sinka svoga."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 226",
+      "tekst": [
+        "Sinka svoga, Boga moga,",
+        "S Ocem, Duhom jednakoga,",
+        "Duhom svetim začetoga,",
+        "Od Marije rođenoga."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 226",
+      "tekst": [
+        "O grješniče, to promisli,",
+        "Što učini Otac višnji:",
+        "Sinak njegov, dijete milo,",
+        "Za sve nas se porodilo."
+      ]
+    },
+    {
+      "izvor": "Kruh nebeski 1961., božićne pjesme (str. 392–393) – u Kantualu nije otisnuta",
+      "tekst": [
+        "Vrhu kralja koj’ kraljuje,",
+        "Vrh gospode gospoduje,",
+        "Ubog evo u štalici,",
+        "Povit leži na slamici."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "U Kantualu je pod notama 1. kitica; kitice 2–4 otisnute su ispod nota. 5. kitica nije u Kantualu; preuzeta je iz Kruha nebeskog (1961.), a ista je i u Malom misalu (B4).",
+    "Drugi dio kitice (3. i 4. stih) ponavlja se.",
+    "U 4. i 8. taktu napjev se spušta na c (ispod crtovlja), kao u izvoru.",
+    "Oznaka tempa u izvorniku: „Allegretto”. Snimka je izrađena u tempu od 108 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

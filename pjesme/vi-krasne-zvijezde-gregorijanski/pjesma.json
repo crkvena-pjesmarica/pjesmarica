@@ -1,0 +1,110 @@
+{
+  "naslov": "Vi krasne zvijezde doma svog (gregorijanski napjev)",
+  "pocetniStih": "Vi krasne zvijezde doma svog",
+  "teme": [
+    "svetačke"
+  ],
+  "izvor": {
+    "naziv": "Antiphonale sacrosanctae Romanae Ecclesiae (Antiphonale Romanum)",
+    "mjesto": "Rim",
+    "godina": 1912,
+    "stranice": "654–655",
+    "skenovi": [
+      {
+        "oznaka": "str. 654 – gregorijanski napjev",
+        "poveznica": "https://s9.imslp.org/files/imglnks/usimg/7/72/IMSLP52088-PMLP29411-A4_Proprium_Sanctorum.pdf#page=170"
+      },
+      {
+        "oznaka": "str. 655 – latinske kitice",
+        "poveznica": "https://s9.imslp.org/files/imglnks/usimg/7/72/IMSLP52088-PMLP29411-A4_Proprium_Sanctorum.pdf#page=171"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "„Lux o decora patriae”, himan za Hvale svetih Ćirila i Metoda, tada 7. srpnja. Sedmi gregorijanski modus.",
+      "poveznica": "https://s9.imslp.org/files/imglnks/usimg/7/72/IMSLP52088-PMLP29411-A4_Proprium_Sanctorum.pdf#page=170"
+    },
+    {
+      "uloga": "Hrvatski prepjev",
+      "podatak": "Milan Pavelić, Crkveni himni, Zagreb 1945., str. 198–199. Svih sedam kitica slijedi to izdanje, uključujući „I pastirsku vam dade vlast” i „U stranama, gdje vlado mrak”.",
+      "poveznica": "https://archive.org/download/crkveni_himni-milan_pavelic/crkveni_himni-milan_pavelic.pdf#page=119"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Javor Genov, notni primjer 9 na str. 51. Melodija i neume provjerene su i u vatikanskom antifonaru iz 1912.",
+      "poveznica": "https://artstudies.bg/books/Yavor_Genov_Latin.pdf#page=51"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Milan Pavelić, Crkveni himni, Zagreb 1945., str. 198–199.",
+      "tekst": [
+        "Vi krasne zvijezde doma svog",
+        "I cijelog svijeta slavenskog,",
+        "O braćo sveta, godišnjom",
+        "Veličamo vas popijevkom."
+      ]
+    },
+    {
+      "izvor": "Milan Pavelić, Crkveni himni, Zagreb 1945., str. 198–199.",
+      "tekst": [
+        "Ususret Rim vam pohrli,",
+        "Ko otac djecu izgrli",
+        "I pastirsku vam dade vlast",
+        "I blagoslov i velju čast."
+      ]
+    },
+    {
+      "izvor": "Milan Pavelić, Crkveni himni, Zagreb 1945., str. 198–199.",
+      "tekst": [
+        "U stranama, gdje vlado mrak,",
+        "Vi podigoste Kristov znak,",
+        "Množinu duša, mnogi kraj",
+        "Razasja svete vjere sjaj."
+      ]
+    },
+    {
+      "izvor": "Milan Pavelić, Crkveni himni, Zagreb 1945., str. 198–199.",
+      "tekst": [
+        "Gdje stezo srca grijeha jad,",
+        "Zaplamsala je ljubav sad,",
+        "Gdje rasto trn i korov klet,",
+        "Nebeski stao cvasti cvijet."
+      ]
+    },
+    {
+      "izvor": "Milan Pavelić, Crkveni himni, Zagreb 1945., str. 198–199.",
+      "tekst": [
+        "Domovinom vam sad je raj,",
+        "O čujte vruć nam uzdisaj:",
+        "Vrh roda bdijte slavenskog,",
+        "Da ostane uz Boga svog."
+      ]
+    },
+    {
+      "izvor": "Milan Pavelić, Crkveni himni, Zagreb 1945., str. 198–199.",
+      "tekst": [
+        "U ovčarnici Kristovoj",
+        "Nek stan se nađe braći svoj,",
+        "Da sveđ u vjeri rastu tu",
+        "I s pređima se natječu."
+      ]
+    },
+    {
+      "izvor": "Milan Pavelić, Crkveni himni, Zagreb 1945., str. 198–199.",
+      "tekst": [
+        "O Trojstvo sveto, čuj nam glas",
+        "I ljubavlju potakni nas,",
+        "Da krenemo se snagom svom",
+        "Po slavnom tragu otačkom."
+      ]
+    }
+  ],
+  "napomene": [
+    "Podlaganje hrvatskoga teksta latinskim neumama uredničko je. Svaki hrvatski osmerac nosi frazu odgovarajućega latinskog stiha.",
+    "Na ovoj se stranici pjeva gregorijanska melodija s finalisom g i izvornim rasponom f–g′. Trajanja i tempo za vježbanje urednički su izbor. „Ije” u riječima poput „zvijezde” i „grijeha” ovdje se pjeva kao jedan slog.",
+    "Pavelićev hrvatski prepjev završava stihom „Po slavnom tragu otačkom.” Antifonar na str. 655 iza latinske doksologije tiska „Amen” bez zasebnog notnog zapisa."
+  ]
+}

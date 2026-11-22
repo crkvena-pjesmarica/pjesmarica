@@ -1,0 +1,74 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Blagoslovljen budi Bog – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Blagoslovljen budi Bog – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 450, br. 2).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Blagoslovljen budi Bog</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/blagoslovljen-budi-bog.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 450, br. 2 (sken: <a href="https://archive.org/details/KantualA4/page/n474/mode/1up">str. 450</a>, <a href="https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=238">Pjevajte Gospodu pjesmu novu (2013.), br. 272, str. 238</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Kantual 1934., str. 450 (prva dva zaziva pod notama, ostali ispod nota)</dd>
+          <dt>Napjev</dt><dd>„Pohvale Imenu Božjemu. 2.” u Kantualu (1934.), „Tempo recitativo”, za jednoglasni zbor i orgulje: recitacijski napjev u kojem se zazivi pjevaju naizmjence na dva obrasca. Autor napjeva nije naveden. Kantual na str. 446 donosi i drugu, umjetničku skladbu istih pohvala (br. 1, Franjo pl. Lučić); ona ovdje nije prepisana.</dd>
+          <dt>Harmonizacija</dt><dd>Franjo Pokaz („Harm. Franjo Pokaz.”, str. 450). Pratnja orgulja ovdje nije preuzeta.</dd>
+          <dt>Noviji zapis</dt><dd>Pjesmarica Pjevajte Gospodu pjesmu novu donosi prošireni tekst i srodan napjev u harmonizaciji Anđelka Klobučara. <a href="https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=238">Pjevajte Gospodu pjesmu novu (2013.), br. 272, str. 238</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Napjev je prepisan iz Kantuala (1934.), E-dur. Neparni zazivi pjevaju se na prvi obrazac: početni ton gis¹, recitacija na gis¹ i završetak gis¹ – fis¹ – gis¹ | h¹ – h¹ – a¹. Parni zazivi pjevaju se na drugi obrazac: recitacija na gis¹ i završetak fis¹ – e¹ | fis¹ – gis¹ (s koronom). Posljednji zaziv pjeva se na prvi obrazac (do znaka ⊕), a zatim slijedi „Amen” (gis¹ | fis¹ e¹ | fis¹ | e¹).</li>
+          <li>Kantual pod notama ima samo prva dva zaziva, a ostale ispisuje ispod nota. Ovdje su svi zazivi ispisani tako da na završni obrazac dolaze posljednja tri (prvi obrazac: šest) odnosno posljednja četiri sloga (drugi obrazac), a ostali slogovi na recitacijski ton. Recitacijski ton u izvoru je zapisan jednom notom između okomitih crtica; ovdje je svaki slog zapisan osminkom.</li>
+          <li>„Srce” se pjeva s dva sloga (Sr-ce).</li>
+          <li>Mali misal (2020., str. 167) ima novije oblike („Blagoslovljen Isus Krist, pravi Bog i pravi Čovjek”, „Blagoslovljena velika Bogorodica, Presveta Djevica Marija”, „bezgrešno njezino Začeće”, „Blagoslovljen Duh Sveti Utješitelj” i dr.). Ovdje je tekst iz Kantuala.</li>
+          <li>Snimka je izrađena u tempu od 80 četvrtinki u minuti; izvor ima oznaku „Tempo recitativo”.</li>
+          <li>Zapis u obliku ABC: <a href="blagoslovljen-budi-bog.abc">blagoslovljen-budi-bog.abc</a>. Snimka: <a href="zvuk/blagoslovljen-budi-bog.mp3">blagoslovljen-budi-bog.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

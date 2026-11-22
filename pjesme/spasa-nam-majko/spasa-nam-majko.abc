@@ -1,0 +1,34 @@
+%abc-2.1
+%
+% Spasa nam Majko (Majci spasa) – napjev i tri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 481, br. 6
+% („Majci spasa.”, „(Cithara octochorda g. 1701).”, „Harm. Franjo Dugan.”).
+% Prepisan je gornji glas četveroglasnog stavka. Druga polovica napjeva
+% („Tisuć put zdravo… Zdravo Marijo!”) je između znakova ponavljanja.
+% Sken je malo nagnut; visine su očitane nakon ispravljanja nagiba.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Spasa nam Majko
+M:C
+L:1/4
+Q:1/4=92
+K:G
+% --- 1. stih
+B2 A G | (A3/2 c/) c2 | c B c (d/c/) | (B A) G2 |
+w: Spa-sa nam Maj_ ko, Ma-ri-jo Ti_ sve_ ta,
+w: Ti po-vrh svi_ ju bla-že-na si_ Maj_ ko,
+w: Sjaj-na ne-be_ sa kra-lji-com Te_ sla_ ve,
+% --- 2. stih
+A2 A E | (F3/2 E/) D2 | G3/2 A/ G F | E2 D2 |
+w: ti-suć put zdra_ vo, tje-ši-telj-ko tuž-nih!
+w: Tvo-ja či-sto_ ća nad sve hva-le sja-ji,
+w: Go-spo-đom svo_ jom po-zdra-vlja Te ze-mlja
+% --- 3. stih i „Zdravo Marijo” (ponavljaju se)
+|: (B c/d/) c B | c2 A2 | B3/2 A/ G F | E2 D2 | (G A/B/) A G | A2 G2 :|
+w: Ti__ suć put zdra-vo, za-šti-tni-ce bije-dnih, Zdra__ vo Ma-ri-jo!
+w: Po__ su-do zlat-na, pu-na raj-skih ča-ra, Zdra__ vo Ma-ri-jo!
+w: I__ grom-ko pje-va po-zdrav-nu Ti pje-smu: Zdra__ vo Ma-ri-jo!

@@ -1,0 +1,46 @@
+%abc-2.1
+%
+% Vidjeh vodu – uskrsna antifona pri blagoslovu naroda blagoslovljenom vodom
+% (Vidi aquam), s psalmom 117 i „Slava Ocu”.
+%
+% Napjev i tekst: Hrvatski crkveni kantual, Zagreb 1934., str. 35–36,
+% „Od Uskrsa do Duhova uključivo”, Ant. VIII, harm. O. Anselmo Canjuga.
+% Prepisan je gornji glas (sopran). Predznaci kao u izvoru (b i es);
+% napjev završava na f (VIII. modus prenesen za ton niže).
+% Napjev je slobodnog ritma, bez mjere; kratka okomita crta u izvoru
+% (predah) zapisana je kao taktna crta.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Vidjeh vodu
+M:none
+L:1/8
+Q:1/8=160
+K:Bb
+% --- antifona
+"^Svećenik"(FG) (GEGF) (FGF) F2 |
+w: Vi _ djeh _ _ _ vo _ _ du
+"^Zbor"F (FGBA) (AG) (B2GA) (FG) | (FB2cG) (GFGAG2) |
+w: gdje iz _ _ _ la _ zi _ _ iz _ hra _ _ _ ma _ _ _ _
+(FGFB2c) (GG) (FGBF) (GFE2) | F (FGEF) (FGBGA) (G2F2) ||
+w: s~de _ _ _ _ sne _ stra _ _ _ ne, _ _ al le _ _ _ lu _ _ _ _ ja: _
+(FG) (FGAB) B (AG) (AB) A2 | (B2BA) (Gc) (BA) (BcBABAGF) (G2F2) |
+w: i _ spa _ _ _ si še _ se _ svi do _ _ ko _ jih _ do _ _ _ _ _ _ _ đe _
+F (B2Bc) B (BcdcBAG) G2 | (GF) (GB) (FG) (F2E2) |
+w: o _ _ _ va vo _ _ _ _ _ _ da i _ re _ ći _ će, _
+(FG) G (GAG) G2 | (GFE) (FGB2GAB) (FGF) F2 |]
+w: al _ le lu _ _ ja, al _ _ le _ _ _ _ _ lu _ _ ja.
+% --- psalam 117 i Slava Ocu
+"^Pjevač"F (GF) (FB) B B B (BA) (Bc) c (Bc) B2 ||
+w: Hva-li _ te _ Go-spo-di-na, _ jer _ je do _ bar:
+"^Zbor"(BG) (GB) B B B B (BA) (FG) (BA) G F F2 ||
+w: jer _ je _ do-vije-ka mi-lo _ sr _ đe _ nje-go-vo.
+"^Pjevač"F (GF) (FB) B B B B (BA) (Bc) c (Bc) B B2 ||
+w: Sla-va _ O _ cu i Si-nu i _ Du _ hu Sve _ to-mu.
+"^Zbor"(BG) (GB) B B B B B B B | B B B (BA) (Bc) c (Bc) B2 |
+w: Ka _ ko _ bi-ja-še na po-če-tku, ta-ko i sa _ da _ i va _ zda
+(BG) (GB) B B (BA) (FG) (BA) G F2 |]
+w: i _ u _ vije-ke vje _ ko _ va. _ A-men.
+

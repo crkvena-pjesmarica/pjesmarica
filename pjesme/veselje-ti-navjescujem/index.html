@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Veselje ti navješćujem – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Veselje ti navješćujem – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 228–229, br. 5).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Veselje ti navješćujem</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/veselje-ti-navjescujem.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 228–229, br. 5 (sken: <a href="https://archive.org/details/KantualA4/page/n252/mode/1up">str. 228</a>, <a href="https://archive.org/details/KantualA4/page/n253/mode/1up">str. 229</a>)</dd>
+          <dt>1. kitica</dt><dd>Kantual 1934., str. 228–229</dd>
+          <dt>Kitice 2–3</dt><dd>Kantual 1934., str. 229</dd>
+          <dt>Riječi i napjev</dt><dd>Autor i podrijetlo nisu navedeni u Kantualu.</dd>
+          <dt>Harmonizacija</dt><dd>Franjo Dugan („Harm. Franjo Dugan.”, str. 228). Četveroglasni stavak ovdje nije preuzet.</dd>
+          <dt>4. kitica</dt><dd>Kruh nebeski (1961.), str. 396, 4. kitica; ista je u Malom misalu (2020., B7), ondje s početkom 3. stiha „Da naše srdašce”. <a href="https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=204">Kruh nebeski 1961.</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu (2010.), br. 403, str. 344 („HC Kantual”, harm. A. Klobučar). Isti slijed tonova i ritam u oba dijela, zapisano za cijeli ton niže (C-dur). Razlika u 14. taktu („-telj”): ondje je jedan ton produljen kroz cijeli takt od 4/4, a u Kantualu je takt od 2/4 s točkanom četvrtinkom i osminkom (d–e). Ni PG ne ponavlja drugi dio. <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=344">Pjevajte Gospodu, str. 344</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.</li>
+          <li>Prva četiri takta pjevaju se dvaput, s 1. i 2. stihom. Drugi dio („Još mali u štali …”) u Kantualu nema znaka ponavljanja i pjeva se jedanput; u Malom misalu (B7) stoji znak ponavljanja.</li>
+          <li>U 14. taktu („-telj”) mjera je 2/4, zatim se vraća u C, kako je otisnuto.</li>
+          <li>U 4. kitici 1. takt drugog dijela ima slog više („Daj da na-še”), pa se dvije note pod lukom pjevaju na dva sloga. Mali misal ondje ima „Da naše srdašce”.</li>
+          <li>Oznaka tempa u izvorniku: „Andante”. Snimka je izrađena u tempu od 84 četvrtinke u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="veselje-ti-navjescujem.abc">veselje-ti-navjescujem.abc</a>. Snimka: <a href="zvuk/veselje-ti-navjescujem.mp3">veselje-ti-navjescujem.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

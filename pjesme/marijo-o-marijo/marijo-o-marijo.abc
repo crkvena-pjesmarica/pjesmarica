@@ -1,0 +1,40 @@
+%abc-2.1
+%
+% Marijo, o Marijo – napjev, pripjev i četiri kitice.
+%
+% Napjev: Pjevajte Gospodu pjesmu novu, Zagreb 2010., br. 765, str. 684
+% („Marijo, o Marijo”, „J. Gržinčić”, „Harm: M. Crnković”). Prepisan je
+% gornji glas stavka. Pripjev („1.–5.”) pjeva se na početku, prije svake
+% kitice i na kraju; ovdje je ispisan na početku svake kitice.
+% Riječi: Mali misal 2020., M25.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Tempo u izvoru nije naveden; Q: je izbor za učenje.
+%
+X:765
+T:Marijo, o Marijo
+M:C
+L:1/8
+Q:1/4=96
+K:C
+% --- Pripjev
+"^Pripjev"E E E E G2 (ED) | C6 z2 |
+w: Ma-ri-jo, o Ma-ri-_jo,
+A A A A c2 (BA) | G3 E G3 E | D2 E2 C4 ||
+w: Ma-ri-jo, o Ma-ri-_jo, o ka-ko lije-pa si!
+% --- 1. i 2. stih kitice
+A A A A A A c c | B2 G4 z2 |
+w: Zvije-zde sja-ju o-ko Tvo-je gla-ve,
+w: Tvoj je smije-šak me-lem mo-jih ra-na,
+w: Kad se na-šeg ži-ća svije-ća ga-si,
+w: Na čas smr-ti s~Kri-stom uz nas da si,
+F F F F F F A A | G2 E4 z2 |
+w: an-đe-li Te svo-jom pje-smom sla-ve.
+w: Tvo-je sr-ce sre-ća mo-jih da-na.
+w: Ti kod Si-na Kri-sta sve nas spa-si.
+w: nek nam ta-da mi-lost du-šu kra-si.
+% --- završetak kitice (isti tekst u svim kiticama)
+G G c c d2 (BA) | G6 z E |
+w: Ma-ri-jo, o Ma-ri-_jo, o
+G3 E D2 E2 | C6 z2 |]
+w: ka-ko lije-pa si!

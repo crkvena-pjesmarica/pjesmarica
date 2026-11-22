@@ -1,0 +1,58 @@
+{
+  "naslov": "Ime štujem Trojstva presvetoga",
+  "pocetniStih": "Ime štujem Trojstva presvetoga,",
+  "teme": [
+    "misne"
+  ],
+  "izvor": {
+    "naziv": "Crkvena pjesmarica za ženska srednja učilišta",
+    "mjesto": "Zagreb",
+    "godina": 1909,
+    "stranice": "45",
+    "broj": "51",
+    "skenovi": [
+      {
+        "oznaka": "Note i sve kitice, str. 45",
+        "poveznica": "https://glazba.biskupija-varazdinska.hr/UserDocsImages/file/Pjesmarica_Vilka_Novaka.pdf#page=43"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Skladatelj",
+      "podatak": "Vilko Novak (potpis „V. Novak.”)."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 51, str. 45.",
+      "tekst": [
+        "Ime štujem Trojstva presvetoga,",
+        "Od sve duše, iz sveg srca svoga;",
+        "Jerbo sve, što sve što imam",
+        "Ja od njega njega primam.",
+        "Budi vazda hvaljeno,",
+        "Trojstvo sveto slavljeno!",
+        "Budi vazda hvaljeno,",
+        "Trojstvo sveto slavljeno!"
+      ]
+    },
+    {
+      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 51, str. 45.",
+      "tekst": [
+        "U jedinom bivstva pravog Boga",
+        "Tri su sopstva Trojstva presvetoga,",
+        "Njemu hvala, hvala budi",
+        "Vazda od svih, od svih ljudi!",
+        "Budi vazda hvaljeno,",
+        "Trojstvo sveto slavljeno!",
+        "Budi vazda hvaljeno,",
+        "Trojstvo sveto slavljeno!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Za pjevanje je prepisana gornja dionica. Broj otkucaja u minuti odabran je za vježbanje.",
+    "Oznaka tempa u izvoru glasi „Svečano”. Završni pripjev ponavlja se prema znaku ponavljanja."
+  ]
+}

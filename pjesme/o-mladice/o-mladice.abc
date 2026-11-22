@@ -1,0 +1,34 @@
+%abc-2.1
+%
+% O mladice – napjev i tri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 201, br. 10
+% („O mladice.”, „(Cithara octochorda g. 1701.)”, „Harm. Franjo Dugan.”,
+% „Moderato”). Prepisan je gornji glas četveroglasnog stavka.
+% Napjev nema predznaka i završava na d (dorski obris). Na slogovima „O”
+% (t. 1), „van” (t. 6) i „Tvoj” (t. 9) gornji je glas u uglasju s altom.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Moderato”).
+%
+X:1
+T:O mladice
+M:C|
+L:1/4
+Q:1/2=60
+K:C
+% --- 1. stih
+D2 A2 | G2 A2 | c2 B2 | A2 G2 | A3 z |
+w: O mla-di-ce, Dje-vo Ma-ri-jo,
+w: To ro-si-ca na te pa-la je,
+w: Ko pče-li-ce či-ste, bri-žlji-ve
+% --- 2. stih
+A2 D2 | G2 F2 | E2 D2 | C3 z |
+w: di-van li je cvije-tak tvoj!
+w: ko-jom ro-si sa-mo raj.
+w: e-vo k~nje-mu ra-do nas,
+% --- 3. i 4. stih
+F2 E2 | F2 G2 | A2 G2 | F3 z | F2 G2 | F2 E2 | D3 z |]
+w: Ne-ma ni-gdje lje-pše-ga tu na zem-lji toj!
+w: K~nje-mu doć i mi-rit ga, daj nam, Dje-vo, daj!
+w: U njem nam je slat-ki med, u njem nam je spas.

@@ -1,0 +1,72 @@
+{
+  "naslov": "Blagoslovljen budi Bog",
+  "pocetniStih": "Blagoslovljen budi Bog, blagoslovljeno njegovo sveto Ime",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "450",
+    "broj": 2,
+    "skenovi": [
+      {
+        "oznaka": "str. 450",
+        "poveznica": "https://archive.org/details/KantualA4/page/n474/mode/1up"
+      },
+      {
+        "oznaka": "Pjevajte Gospodu pjesmu novu (2013.), br. 272, str. 238",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=238"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "„Pohvale Imenu Božjemu. 2.” u Kantualu (1934.), „Tempo recitativo”, za jednoglasni zbor i orgulje: recitacijski napjev u kojem se zazivi pjevaju naizmjence na dva obrasca. Autor napjeva nije naveden. Kantual na str. 446 donosi i drugu, umjetničku skladbu istih pohvala (br. 1, Franjo pl. Lučić); ona ovdje nije prepisana."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Franjo Pokaz („Harm. Franjo Pokaz.”, str. 450). Pratnja orgulja ovdje nije preuzeta."
+    },
+    {
+      "uloga": "Noviji zapis",
+      "podatak": "Pjesmarica Pjevajte Gospodu pjesmu novu donosi prošireni tekst i srodan napjev u harmonizaciji Anđelka Klobučara.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=238",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu (2013.), br. 272, str. 238"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 450 (prva dva zaziva pod notama, ostali ispod nota)",
+      "tekst": [
+        "Blagoslovljen budi Bog!",
+        "Blagoslovljeno njegovo sveto Ime!",
+        "Blagoslovljen Isus Krist, pravi Bog i pravi čovjek!",
+        "Blagoslovljeno Ime Isusovo!",
+        "Blagoslovljeno presveto Srce Isusovo!",
+        "Blagoslovljen Isus u presvetom oltarskom Sakramentu!",
+        "Blagoslovljena velika Bogorodica, presveta Djevica Marija!",
+        "Blagoslovljeno sveto i neoskvrnjeno njezino Začeće!",
+        "Blagoslovljeno ime Marije, Djevice i Majke!",
+        "Blagoslovljen sveti Josip, njezin prečisti zaručnik!",
+        "Blagoslovljen Bog u svojim anđelima i u svojim svecima! Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je prepisan iz Kantuala (1934.), E-dur. Neparni zazivi pjevaju se na prvi obrazac: početni ton gis¹, recitacija na gis¹ i završetak gis¹ – fis¹ – gis¹ | h¹ – h¹ – a¹. Parni zazivi pjevaju se na drugi obrazac: recitacija na gis¹ i završetak fis¹ – e¹ | fis¹ – gis¹ (s koronom). Posljednji zaziv pjeva se na prvi obrazac (do znaka ⊕), a zatim slijedi „Amen” (gis¹ | fis¹ e¹ | fis¹ | e¹).",
+    "Kantual pod notama ima samo prva dva zaziva, a ostale ispisuje ispod nota. Ovdje su svi zazivi ispisani tako da na završni obrazac dolaze posljednja tri (prvi obrazac: šest) odnosno posljednja četiri sloga (drugi obrazac), a ostali slogovi na recitacijski ton. Recitacijski ton u izvoru je zapisan jednom notom između okomitih crtica; ovdje je svaki slog zapisan osminkom.",
+    "„Srce” se pjeva s dva sloga (Sr-ce).",
+    "Mali misal (2020., str. 167) ima novije oblike („Blagoslovljen Isus Krist, pravi Bog i pravi Čovjek”, „Blagoslovljena velika Bogorodica, Presveta Djevica Marija”, „bezgrešno njezino Začeće”, „Blagoslovljen Duh Sveti Utješitelj” i dr.). Ovdje je tekst iz Kantuala.",
+    "Snimka je izrađena u tempu od 80 četvrtinki u minuti; izvor ima oznaku „Tempo recitativo”."
+  ],
+  "usporedba": {
+    "prvi": "Hrvatski crkveni kantual (1934.)",
+    "drugi": "Pjevajte Gospodu pjesmu novu (2013.), br. 272",
+    "mapa": "usporedba-blagoslovljen-budi-bog-pgpn",
+    "razlicitTekst": true,
+    "razlika": "Zapis u D-duru ima četrnaest zaziva. Među njima su pohvale predragocjenoj Krvi Isusovoj, Duhu Svetomu Utješitelju i Marijinu uznesenju."
+  }
+}

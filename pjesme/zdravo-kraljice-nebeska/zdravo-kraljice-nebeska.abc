@@ -1,0 +1,38 @@
+%abc-2.1
+%
+% Zdravo, Kraljice nebeska (Ave Regina caelorum) – marijanska antifona
+% od Svijećnice do Uskrsa.
+%
+% Napjev i tekst: Hosanna (S. Hadrović), Zagreb 1911., str. 416–417,
+% „Antifone Marijanske. 2. Od Svijećnice do Uskrsa.” Napjev je zapisan
+% polovinkama (dvije note u 1. retku četvrtinkama), bez mjere; taktne
+% crte označuju kraj fraze. Ovdje M:none i jednake polovinke.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Zdravo, Kraljice nebeska
+M:none
+L:1/4
+Q:1/2=72
+K:G
+G2 F E F2 D2 E2 G2 |
+w: Zdra_ _ _ vo_ _
+G2 A2 B2 A2 B2 c2 B2 A2 G2 |
+w: Kra-lji-ce ne_ be_ _ ska,
+G2 F2 G2 A2 B2 A2 B2 c2 B2 A2 G2 |
+w: Zdra-vo, Go-spo an-đe_ o_ _ ska!
+G2 A2 B2 c2 B2 A2 B2 d2 c2 | B2 A2 G2 A2 G2 |
+w: Zdra_ _ _ _ _ vo kor'-jen, vra-ta_ zva-na,
+G2 D2 G2 A2 G2 | G2 A2 B2 c2 B2 A2 G2 |
+w: Ot-kud nam_ je svjet-lost_ da_ _ na!
+G2 B2 c2 d2 c2 B2 A2 G2 |
+w: Ve-se-li se, o Dje-vi-ce,
+G2 D2 G2 A2 G2 | A2 B2 c2 B2 A2 G2 |
+w: Dje-vo sku_ pa i_ ro_ di-ce!
+G2 A2 B2 c2 B2 A2 B2 | d2 c2 B2 A2 G2 A2 B2 |
+w: Ti sad_ mi_ _ lo gle-daj_ na_ _ nas,
+B2 A2 B2 c2 B2 A2 G2 | A2 G2 A2 B2 c2 B2 A2 A2 G2 |]
+w: i I_ _ su-sa_ mo_ li_ za_ _ nas._
+

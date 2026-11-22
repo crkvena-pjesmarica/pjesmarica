@@ -1,0 +1,36 @@
+%abc-2.1
+%
+% Kirie eleison – pjevačka melodija i tri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 225, br. 1 (Božić,
+% „Pučke pjesme”; „Harm. Franjo Dugan.”). Prepisan je gornji glas
+% četveroglasnog stavka. Pod notama je 1. kitica; kitice 2 i 3 otisnute su
+% ispod nota. Drugi dio („Pojte pastiri …”) ponavlja se (|: :|).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Oznaka tempa u izvorniku: „Andante”; Q: je izbor za učenje.
+%
+X:1
+T:Kirie eleison
+M:C|
+L:1/4
+Q:1/2=56
+K:F
+% --- 1. stih (taktovi 1–4)
+c3/2 c/ c B | A2 G2 | (A2 B2) | A2 G2 |
+w: Ki-ri-e e-lei-son, e-_lei-son!
+w: Kri-_ste e-lei-son, e-_lei-son!
+w: Ki-ri-e e-lei-son, e-_lei-son!
+% --- 2. stih (taktovi 5–8)
+c2 c B | A2 G2 | A2 B2 | A2 G2 |
+w: I-sus se ro-di u šta-li-ci.
+w: On za nas tr-pi čim se ro-di;
+w: U ja-sle mo-ra da se skri-va.
+% --- 3. stih (taktovi 9–10), ponavlja se s 4. stihom
+|: F2 E F | G2 G2 |
+w: Poj-te pa-sti-ri,
+w: Poj-te pa-sti-ri,
+w: Po-đi-te, kra-lji,
+% --- 4. stih (taktovi 11–14), isti u svim kiticama
+A2 A B | (c d) c B | A2 G2 | F3 z :|
+w: ta-mo se Nje-_mu po-klo-ni-te.

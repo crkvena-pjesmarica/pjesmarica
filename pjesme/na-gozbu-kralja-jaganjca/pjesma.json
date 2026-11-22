@@ -1,0 +1,117 @@
+{
+  "naslov": "Na gozbu Kralja Jaganjca",
+  "pocetniStih": "Na gozbu Kralja Jaganjca u bijelom ruhu idimo",
+  "teme": [
+    "Uskrs"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "373",
+    "skenovi": [
+      {
+        "oznaka": "str. 373",
+        "poveznica": "https://archive.org/details/KantualA4/page/n397/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi",
+      "podatak": "Hrvatski prepjev uskrsnog himna „Ad regias Agni dapes”; latinski tekst otisnut je u Kantualu usporedo s hrvatskim. Prevoditelj nije naveden."
+    },
+    {
+      "uloga": "Napjev i harmonizacija",
+      "podatak": "U Kantualu uz pjesmu stoji „(Himan.)” i „Harm. Franjo Dugan.” (str. 373). Pjevajte Gospodu (2010.) napjev naziva gregorijanskim."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 544, str. 455 („Na gozbu Kralja Jaganjca”, „Gregorijanski napjev, Harm: M. Lešćan”). Zapis je s dvije snizilice, veliku sekundu niže; slijed tonova i raspodjela tonova po slogovima jednaki su u sva četiri stiha i u „Amen”. Razlika je u ritmu: ondje su dva tona na jednom slogu dvije osminke, a u Kantualu dvije šesnaestinke, pa u Kantualu svaki slog traje jednako dugo.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=455",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 455"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 373 (pod notama)",
+      "tekst": [
+        "Na gozbu Kralja Jaganjca",
+        "u bijelom ruhu idimo,",
+        "kroz more prošav crveno",
+        "Vladaru Kristu pjevajmo."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 373",
+      "tekst": [
+        "U svojoj divnoj ljubavi",
+        "On pit nam daje svetu Krv,",
+        "ta ljubav tijelo njegovo",
+        "ko svećenik prikazuje."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 373",
+      "tekst": [
+        "Od krvi se na vratima",
+        "strahovit plaši anđeo,",
+        "put u moru se otvara,",
+        "dušmana vali gutaju."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 373",
+      "tekst": [
+        "Naš Vazam odsad Isus je,",
+        "vazmèno naše Janje On",
+        "i čistim ljudskim dušama",
+        "neokaljani čisti kruh."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 373",
+      "tekst": [
+        "O rajska Žrtvo istinska,",
+        "što pako si pokorila,",
+        "što pretrgla si smrtni vez",
+        "i dar života donijela!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 373",
+      "tekst": [
+        "Nadvladav pako slavno Krist",
+        "barjake svoje razvija,",
+        "raj otvara i povlači",
+        "ko sužnja kralja tminskoga."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 373",
+      "tekst": [
+        "Da budeš vazda, Isuse,",
+        "veselje naše uskrsno,",
+        "preporođene izbavi",
+        "od grijeha smrti užasne."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 373",
+      "tekst": [
+        "Sva slava Ocu vječnomu",
+        "i uskrslomu Sinu mu",
+        "sa Tješiteljem Presvetim",
+        "U vječne vijeke vjekova.",
+        "Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Svi stihovi imaju osam slogova. Dvoglas „ije” (bijelom, tijelo, donijela, grijeha, vijeke) pjeva se kao jedan slog.",
+    "„Amen” je otisnut uz note, a u tekstu stoji samo na kraju 8. kitice; zato se pjeva samo nakon posljednje kitice.",
+    "Mali misal (2020., U8) donosi istih osam kitica. Ovdje je zadržan tekst Kantuala.",
+    "Izvor nema oznake tempa ni taktova. Snimka je izrađena u tempu od 112 osminki u minuti, a za vježbu se može usporiti."
+  ]
+}

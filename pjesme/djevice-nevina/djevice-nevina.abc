@@ -1,0 +1,41 @@
+%abc-2.1
+%
+% Djevice nevina – napjev i četiri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 500, br. 19
+% („O. A. Hribar.”, „Andante con moto”). Prepisan je gornji glas
+% četveroglasnog stavka. Drugi dio (3. i 4. stih) ponavlja se s istim
+% riječima (znak ponavljanja kao u izvoru).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Andante con moto”).
+%
+X:19
+T:Djevice nevina
+M:C
+L:1/4
+Q:1/4=84
+K:Bb
+% --- 1. stih
+B2 F G | F E D2 | d2 c B | B2 A2 |
+w: Dje-vi-ce ne-vi-na, Maj-či-ce bla-ga,
+w: Ah ne o-glu-ši se, u-sli-ši, Dje-vo,
+w: Lju-blje-na Dje-vi-ce, Ti sre-ćo na-ša,
+w: Pre-či-sta Dje-vi-ce, I-su-sa mo-li,
+% --- 2. stih
+F2 A B | (AG) F2 | (cB) A G | F3 z ||
+w: po-gle-daj o-_vaj ne-_volj-ni svijet.
+w: Po-ni-zne_ mol-be, smjer-_ni nam glas;
+w: Gdje put je_ pra-vi, vo-_di nas vijek;
+w: Da nas po_ smr-ti pri-_mi u raj,
+% --- 3. i 4. stih (ponavljaju se)
+|: A2 G F | (FG) F2 | c2 B c | d2 B z |
+w: Koj Te za-zi-_va, Maj-či-ce dra-ga,
+w: Za-šti-ti bije-_dne gre-šni-ke e-vo,
+w: Mol-ba nek sve-_ta Tvo-ja do-na-ša
+w: Da nam za pat-_nje su-zne te do-li
+B2 c d | e2 d2 | c2 B A | B3 z :|
+w: i mo-li za Tvoj za-go-vor svet.
+w: Što po-moć i-štu u o-vaj čas.
+w: Bla-go-slov svi-ma, bol-ni-ma lijek.
+w: U car-stvu svo-me u-ti-ša vaj!

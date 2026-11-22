@@ -1,0 +1,53 @@
+%abc-2.1
+%
+% Čuj, jasni glas odjekuje (En clara vox redarguit) – himan u došašću.
+%
+% Napjev: gregorijanski, IV. modus; notni list „Čuj, jasni glas odjekuje”,
+% harm. Ferdinand Portier, Ured za crkvenu glazbu Varaždinske biskupije;
+% prepisan je gornji glas (koralni napjev).
+% Tekst: Milan Pavelić, Crkveni himni, Zagreb 1945., str. 39–40, svih pet kitica.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Čuj, jasni glas odjekuje
+M:none
+L:1/8
+Q:1/8=176
+K:D
+% --- 1. stih
+F D F A A B G A |
+w: Čuj, ja-sni glas od-je-ku-je,
+w: Nek duh se di-že klo-nu-li,
+w: To Bog nam ša-lje Ja-ganj-ca,
+w: Kad iz-no-vi-ce do-đe on
+w: Gos-pod-stvo, sla-va, hva-la, čast
+% --- 2. stih
+A B G A G F E F2 ||
+w: u ta-mi nas o-po-mi-nje:
+w: nek pra-ha vi-še ne gr-li,
+w: da bri-še na-še du-go-ve;
+w: i stra-hom zem-lju na-pu-ni,
+w: sa O-cem Si-nu viš-nje-mu
+% --- 3. stih
+A G E F G F E D |
+w: o-dà sna sad se tr-gni-te,
+w: u vi-su no-va zvije-zda sja,
+w: svi sku-pa sad sa su-za-ma
+w: nek nè ka-zni nas grje-šni-ka,
+w: i s~nji-ma Du-hu Sve-to-mu
+% --- 4. stih
+D F G A G F E F2 ||
+w: s~ne-be-sa I-sus do-la-zi.
+w: od ra-na da nas o-zdra-vlja.
+w: za o-pro-šte-nje mò-li-mo.
+w: nek po-mi-lu-je bla-go nas.
+w: nek bu-de u sve vje-ko-ve.
+% --- Amen (samo nakon 5. kitice)
+(FGF) (E2F2) |]
+w: *
+w: *
+w: *
+w: *
+w: A-__men._

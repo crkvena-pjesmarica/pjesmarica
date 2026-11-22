@@ -1,0 +1,31 @@
+%abc-2.1
+%
+% Bar da sam se prija probudio – bunjevački božićni napjev (jedna kitica).
+%
+% Izvor: Bela Tumbas, „Božićne popijevke kod Bunjevaca”, Sveta Cecilija,
+% br. 6 (1931.), str. 204. „U crkvi se mnogo pjeva i popijevka »Bar da sam
+% se prija probudio«.” Note su tiskane uz riječi jedine otisnute kitice.
+% Uredništvo u bilješci upućuje na mogući slovački predložak (vidi
+% pjesma.json); ovdje je prenesena bunjevačka inačica kako je otisnuta.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Bar da sam se prija probudio
+M:2/4
+L:1/8
+Q:1/4=80
+K:D
+% --- 1. stih
+B2 F2 | G2 F2 | E D C F | B,2 B,2 |
+w: Bar da sam se pri-ja pro-bu-di-o,
+% --- 2. stih
+B2 F2 | G2 F2 | E D C F | B,2 B,2 |
+w: ču-dne gla-se u snu sam ću-ti-o,
+% --- 3. stih
+F E D E | D C B, A, | D D E E | F2 F2 |
+w: još mi zvu-če u u-ši-ma pi-sme an-đe-o-ske:
+% --- 4. stih
+F E D E | D C B, A, | B, B, B, F | B,2 B,2 |]
+w: Sla-va Bo-gu pi-va-ju-će sve ne-be-ske voj-ske.

@@ -1,0 +1,83 @@
+{
+  "naslov": "Odzivam se, Isuse",
+  "pocetniStih": "Odzivam se, Isuse, jer Ti mene zoveš",
+  "teme": [
+    "euharistijske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "130",
+    "broj": "8",
+    "skenovi": [
+      {
+        "oznaka": "str. 130",
+        "poveznica": "https://archive.org/details/KantualA4/page/n154/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Rudolf Taclik („Ave Jesu.”, Kantual, str. 130). Autor riječi nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), Božje dijete (1959.), Kruh nebeski (1961.) i Mali misal (2020.), S3, imaju iste četiri kitice.",
+      "poveznica": "https://archive.org/download/bozje_dijete_molitvenik_1959-frano_kovacevic/bozje_dijete_molitvenik_1959-frano_kovacevic.pdf#page=132",
+      "oznakaPoveznice": "Božje dijete 1959."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 244, str. 221 („Odzivam se, Isuse”, R. Taclik), u istom tonalitetu (D-dur) i mjeri. Slijed tonova, ritam i lukovi jednaki su u svih osam taktova; ondje je dodan orguljski uvod i znak za dah iza „zoveš”.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=221",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 221"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 130 (pod notama)",
+      "tekst": [
+        "Odzivam se, Isuse,",
+        "jer Ti mene zoveš,",
+        "jer Ti mene hoćeš:",
+        "Ave Jesu!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 130",
+      "tekst": [
+        "Dolazim Ti, Isuse,",
+        "jer Ti mene tražiš,",
+        "jer Ti mene paziš:",
+        "Ave Jesu!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 130",
+      "tekst": [
+        "Gledam u Te, Isuse,",
+        "jer Ti mene tješiš,",
+        "jer Ti mene krijepiš:",
+        "Ave Jesu!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 130",
+      "tekst": [
+        "Ljubim Tebe, Isuse,",
+        "jer Ti mene ljubiš,",
+        "jer Ti mene žudiš:",
+        "Ave Jesu!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Na slogovima „ho” (hoćeš), „ve” (Ave) i „Je” (Jesu) te na odgovarajućim slogovima ostalih kitica pjevaju se dvije note pod lukom.",
+    "Kantual osobne zamjenice za Isusa piše velikim slovom („Ti”, „Te”, „Tebe”), kao i Mali misal.",
+    "Riječ „krijepiš” pjeva se dvosložno (krije-piš).",
+    "Oznaka tempa u izvorniku: „Andante”. Snimka je izrađena u tempu od 84 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}

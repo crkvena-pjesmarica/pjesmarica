@@ -1,0 +1,108 @@
+{
+  "naslov": "Djetešce nam se rodilo (napjev F. Pintarić)",
+  "pocetniStih": "Djetešce nam se rodilo, u jasle se položilo",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Pjevajte Gospodu pjesmu novu",
+    "mjesto": "Zagreb",
+    "godina": 2010,
+    "stranice": "726",
+    "broj": 829,
+    "skenovi": [
+      {
+        "oznaka": "str. 726, br. 829",
+        "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=726"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "F. Pintarić (Pjevajte Gospodu pjesmu novu, 2010., br. 829), harmonizirao A. Klobučar. Prepisan je gornji glas. Napjev se svrstava među skladbe za izvanliturgijsku uporabu."
+    },
+    {
+      "uloga": "Riječi",
+      "podatak": "Autor nije naveden. Osam kitica s pripjevom „Isuse mileni, Bože moj”. Iste kitice, u starijem obliku („Bud’ hvala još i djevici”, „Brižno i vjerno gojila”), ima Hadrovićeva Hosanna (1911.), ali s drukčijim napjevom."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Stranica „Djetešce nam se rodilo” (Hosanna 1911., D-dur, 3/4) ima posve drukčiji napjev, pa je ovaj zapis na zasebnoj stranici. Uz to se razlikuju 3., 5. i 8. kitica.",
+      "poveznica": "../djetesce-nam-se-rodilo/index.html",
+      "oznakaPoveznice": "Otvori drugi napjev"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 829 (pod notama)",
+      "tekst": [
+        "Djetešce nam se rodilo,",
+        "u jasle se položilo.",
+        "Pripjev: |: Isuse mileni, Bože moj,",
+        "srce ti dajem da sam tvoj! :|"
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 829",
+      "tekst": [
+        "Sin Boga Oca i Bog sam",
+        "s neba na zemlju siđe k nam.",
+        "Isuse mileni …"
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 829",
+      "tekst": [
+        "Čista ga Djeva rodila",
+        "i svojim mlijekom dojila.",
+        "Isuse mileni …"
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 829",
+      "tekst": [
+        "Isus mu ime Otac da,",
+        "da nas otkupi posla ga.",
+        "Isuse mileni …"
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 829",
+      "tekst": [
+        "On dijeli svijetu radosti,",
+        "darove Božje milosti.",
+        "Isuse mileni …"
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 829",
+      "tekst": [
+        "On vladar neba, zemlje sve,",
+        "podnosi za nas nevolje.",
+        "Isuse mileni …"
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 829",
+      "tekst": [
+        "Čast budi, dika malenom",
+        "Isusu za nas rođenom.",
+        "Isuse mileni …"
+      ]
+    },
+    {
+      "izvor": "Pjevajte Gospodu 2010., br. 829",
+      "tekst": [
+        "Budi hvala i Djevici,",
+        "prečistoj Bogorodici.",
+        "Isuse mileni …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prvi dio pjeva se dvaput, za oba stiha kitice; u izvoru je zapisan jednom, sa znakom ponavljanja. Pripjev se ponavlja.",
+    "Na četvrtom slogu svakoga stiha pjevaju se dvije osminke (c–h). U pripjevu je isto na slogu „da” (dajem).",
+    "Snimka je izrađena u tempu od 60 točkastih četvrtinki u minuti (dva udara u taktu 6/8)."
+  ]
+}

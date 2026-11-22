@@ -1,0 +1,112 @@
+{
+  "naslov": "Svem svitu",
+  "pocetniStih": "Svem svitu glavno se veselje zgodi",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah",
+    "mjesto": "Budim",
+    "godina": 1850,
+    "stranice": "45",
+    "broj": "XIII",
+    "skenovi": [
+      {
+        "oznaka": "str. 45",
+        "poveznica": "https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n63/mode/1up"
+      },
+      {
+        "oznaka": "kitice: Vinac 1852., str. 59–60",
+        "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n84/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Pisma XIII. Božićna u Jaićevim Napivima (1850.), dvoglasno (prim i sekund) s pratnjom; pripjev pjeva puk. Autor nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Vinac bogoljubnih pisamah (1852.), str. 59–60, Pisma XIII, ima osam kitica i pripjev puka.",
+      "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n85/mode/1up",
+      "oznakaPoveznice": "Vinac 1852., str. 60"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Jaić 1850., str. 45 (pod notama); Vinac 1852., str. 59–60",
+      "tekst": [
+        "Svem svitu glavno se veselje zgodi;",
+        "Sin Boži kadno se za nas porodi.",
+        "Puk: Prisveto i slavno njegovo Ime",
+        "falimo u svako na svitu vrime."
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 60",
+      "tekst": [
+        "Priprostoj u štali rodi se nami,",
+        "jaslicah u malih, na goloj slami.",
+        "Prisveto …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 60",
+      "tekst": [
+        "Divica Marija koja ga rodi,",
+        "bi Majka brez griha, i tad mu godi.",
+        "Prisveto …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 60",
+      "tekst": [
+        "Betlem se svitljaše po noći jako,",
+        "ko sunce kad naše sviti se žarko.",
+        "Prisveto …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 60",
+      "tekst": [
+        "Slavu su pivali Anđeli Bogu,",
+        "mir ljudma nazvali u lipom slogu.",
+        "Prisveto …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 60",
+      "tekst": [
+        "Kazaše pastirom tu radost istu,",
+        "nji vodeć sve širom k rečenom mistu.",
+        "Prisveto …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 60",
+      "tekst": [
+        "Živine štovaše Isusa darom,",
+        "kada ga grijaše vlastitom parom.",
+        "Prisveto …"
+      ]
+    },
+    {
+      "izvor": "Vinac bogoljubnih pisamah, 1852., str. 60",
+      "tekst": [
+        "I mi t' se klanjamo, Isuse dragi,",
+        "slaveći u Tebi dan ovi blagi.",
+        "Prisveto …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji glas (prim) Jaićeva dvoglasnog zapisa; sekund i pratnja nisu prepisani.",
+    "Svaki stih počinje predtaktom od dviju osminki pod lukom na prvi slog. Na šesti, sedmi, deveti i deseti slog stiha pjevaju se po dvije osminke.",
+    "Jaić pod notama pripjeva ima „Prisveto, i slavno njegovo Ime”, Vinac (1852.) „Prisveto, i slatko njegovo Ime”; zadržan je Jaić, jer su riječi otisnute uz napjev.",
+    "U pripjevu, iza riječi „Ime”, Jaić ima i dvije male osminke (f i g) za pratnju; one nisu prepisane.",
+    "Kitice su prepisane iz Vinca (1852.) u suvremeni pravopis, uz zadržane ikavske i starije oblike („svitu”, „brez griha”, „Boži”, „kadno”, „ljudma”, „nji”). Jaić pod notama 1. kitice ima „Bošji”.",
+    "Riječi „Marija”, „Anđeli” i „grijaše” pjevaju se s tri sloga (Ma-ri-ja, An-đe-li, gri-ja-še).",
+    "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 100 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

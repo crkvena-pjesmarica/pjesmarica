@@ -1,0 +1,40 @@
+%abc-2.1
+%
+% Lijepa si, lijepa – napjev i tri kitice.
+%
+% Napjev: Pjevajte Gospodu pjesmu novu, Zagreb 2010., br. 767, str. 685
+% („Slovenija”, „Harm: A. Klobučar”). Prepisan je gornji glas stavka.
+% Stariji notni izvor na koji upućuje Anđeosko cvijeće 1938. (Magnifikat,
+% br. 266) nije dostupan; vidi pjesma.json.
+% Riječi: Anđeosko cvijeće, Zagreb 1938., br. 362 (= Mali misal, M1).
+% U izvoru se prvi dio ponavlja s drugim tekstom (ovdje ispisan dvaput),
+% a drugi dio s istim tekstom (znak ponavljanja).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Tempo u izvoru nije naveden; Q: je izbor za učenje.
+%
+X:767
+T:Lijepa si, lijepa
+M:3/4
+L:1/4
+Q:1/4=100
+K:C
+% --- 1. stih
+E E G | (DG) F | E E G | E/F/ D2 |
+w: Lije-pa si, lije-_pa, Dje-vo Ma-ri-_jo,
+w: Po-gle-daj na_ nas, mi-le-na Ma-_ti,
+w: Ti si nam, zvije-_zdo, je-di-na na-_da
+% --- 2. stih (isti napjev)
+E E G | (DG) F | E E G | E/F/ D2 ||
+w: Te-be vijek ča-_sti raj-ska dru-ži-_na.
+w: Svr-ni si-ro-_tam po-gled svoj zlat-_ni,
+w: Po-sred ze-malj-_skih tu-ga i ja-_da.
+% --- 3. i 4. stih (ponavljaju se)
+|: G G c | B2 A/G/ | B2 A | G2 z |
+w: An-đe-li lije-po_ pje-va-ju,
+w: U-sli-ši nas, o_ Maj-či-ce,
+w: Ko-ji se Te-bi_ ut-je-če,
+E G A | G2 F/D/ | G2 F | E2 z :|
+w: Te-bi se, Dje-vo,_ kla-nja-ju.
+w: Ne od-bi svo-je_ dje-či-ce.
+w: Ut-je-hu slat-ku_ na-ći će.

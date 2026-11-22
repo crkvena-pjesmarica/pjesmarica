@@ -1,0 +1,33 @@
+%abc-2.1
+%
+% O Marijo, prejasna zornice – napjev i tri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 200, br. 9
+% („O Marijo, prejasna zornice.”, „(Cithara octochorda g. 1701.)”,
+% „Harm. Franjo Dugan.”, „Moderato”). Prepisan je gornji glas
+% četveroglasnog stavka.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Moderato”).
+%
+X:1
+T:O Marijo, prejasna zornice
+M:3/4
+L:1/4
+Q:1/4=104
+K:F
+% --- 1. stih (s predtaktom) i početak 2.
+c | c2 B | A2 d | c2 B | A2 B | c2 F |
+w: O Ma-ri-jo, ti sjaj-na zor-ni-ce, na
+w: O Ma-ri-jo, ti vra-ta ne-be-ska, O
+w: O Ma-ri-jo, ti mor-ska zvje-zdi-ce, Što
+% --- 2. i 3. stih
+G2 A | B2 G | A2 F | G2 E | F2 C | F2 G | A2 B |
+w: ne-bu mo-drom zlat-na zvije-zdi-ce! Ti svije-tliš nam ko
+w: da-ni-ce ti me-đu zvije-zda-ma, O Dje-vi-ce svih
+w: plo-viš mo-rem sla-ve ne-be-ske: Kroz ži-vot ci-o
+% --- kraj 3. stiha i 4. stih
+A2 G | F2 c | c2 c | G2 A | B2 A | (AG) F | F2 |]
+w: a-lem kam i ka-žeš put u raj ne-be_ ski nam.
+w: dje-vi-ca, Ti pr-va od svi-ju si stvo_ ro-va.
+w: ti nam sjaj, Po-ka-zuj ti nam put u lije_ pi raj!

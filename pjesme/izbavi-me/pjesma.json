@@ -1,0 +1,77 @@
+{
+  "naslov": "Izbavi me",
+  "pocetniStih": "Izbavi me, Bože moćni, smrti vječne, vječne tame",
+  "teme": [
+    "pokojničke"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "173",
+    "broj": "1",
+    "skenovi": [
+      {
+        "oznaka": "str. 173",
+        "poveznica": "https://archive.org/details/KantualA4/page/n197/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Vinko Žganec („Izbavi me.”, Pokojničke Mise, Kantual, str. 173). Autor riječi nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 35, ima iste četiri kitice i upućuje na notni zapis u Svetoj Ceciliji 1931., sv. 4, koji nije u digitaliziranoj zbirci.",
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n18/mode/1up",
+      "oznakaPoveznice": "Anđeosko cvijeće, str. 23"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 173 (pod notama)",
+      "tekst": [
+        "Izbavi me, Bože moćni,",
+        "smrti vječne, vječne tame!",
+        "Kada na sud k Tebi dođem,",
+        "smiluj tad se, Oče, na me!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 173",
+      "tekst": [
+        "Svima podaj da se kaju,",
+        "prije no ćeš svijet taj cijeli",
+        "na dan sudnji ognjem satrt,",
+        "što Sibila, David veli."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 173",
+      "tekst": [
+        "Umorne kad klonu vjeđe,",
+        "kada duša k tebi dođe,",
+        "tad je primi i dopusti,",
+        "da u krilo tvoje pođe."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 173",
+      "tekst": [
+        "Smiluj nam se grešnicima,",
+        "smiluj nam se, Oče dragi;",
+        "a svim vjernim pokojnima",
+        "daj udijeli mir svoj blagi!"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka.",
+    "Kantual oba dijela napjeva bilježi s ponavljanjem: prvi dio pjeva se dvaput (1. i 2. stih), a drugi dio (3. i 4. stih) dvaput s istim riječima. Ovdje su ponavljanja ispisana i tako odsvirana.",
+    "Anđeosko cvijeće (1938.) ima u 1. kitici „Kada na sud Tebi dođem” (bez „k”), a u 4. kitici „grješnicima”; zadržan je Kantualov tekst.",
+    "„cijeli” i „udijeli” pjevaju se tako da je „ije” jedan slog.",
+    "Oznaka tempa u izvorniku: „Larghetto”. Snimka je izrađena u tempu od 60 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

@@ -1,0 +1,32 @@
+%abc-2.1
+%
+% Dvorani neba – pjevačka melodija i pet kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 227–228, br. 4
+% („Harm. Franjo Dugan.”). Prepisan je gornji glas četveroglasnog stavka.
+% Pod notama je 1. kitica; kitice 2–5 otisnute su ispod nota (str. 228).
+% Drugi dio („Isus se rodi …”) ponavlja se (|: :|).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Oznaka tempa u izvorniku: „Moderato”; Q: je izbor za učenje.
+%
+X:4
+T:Dvorani neba
+M:C|
+L:1/4
+Q:1/2=58
+K:F
+% --- 1. dio (taktovi 1–6)
+F2 F E | F2 C2 | A2 A B | (A G) F2 | A2 (B d) | c3 z |
+w: Dvo-ra-ni ne-ba do-nije-še gla-_se na-ro-_dom:
+w: Bet-lem je mje-sto, u ko-me či-_sto dje-teš-_ce
+w: Šta-li-ca pro-sta bi Nje-mu do-_sta pri-god-_na;
+w: Ej stvo-re ma-li, k~Bet-lem-skoj šta-_li sad hr-_li,
+w: Da-re Mu no-si i mi-lost pro-_si ne-bes-_ku,
+% --- 2. dio (taktovi 7–14), ponavlja se
+|: d2 d d | (d c) B2 | c2 c d | (c B) A2 | (B A) (G B) | (A2 c2) | (B A) (G B) | A3 z :|
+w: I-sus se ro-_di, spa-se-nje plo-_di po-_ro-_dom,_ po-_ro-_dom.
+w: Ro-di se za_ nas, ot-ku-pi da_ nas Ja-_nje-_šce,_ Ja-_nje-_šce.
+w: O do-brog kra-_lja, ko-mu je šta-_la u-_god-_na,_ u-_god-_na!
+w: I-su-sa dra-_gog lju-bav-lju žar-_kom pri-_gr-_li,_ pri-_gr-_li.
+w: Hva-lu Mu po-_daj, sla-vu mu pje-_vaj an-_đel-_sku,_ an-_đel-_sku!

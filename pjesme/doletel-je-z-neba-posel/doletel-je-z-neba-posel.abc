@@ -1,0 +1,76 @@
+%abc-2.1
+%
+% Doletel je z neba posel – napjev i sedam kitica.
+%
+% Izvor: Cithara octochorda, Zagreb 1757., str. 66 (napjev s oznakom „Alii:”;
+% kitice ispod njega). Napjev je otisnut rombovima na četiri crte s C-ključem
+% na drugoj crti odozgo i s b na trećem prostoru, bez oznake trajanja. Ovdje je
+% prepisan s c2 na drugoj crti, svaki romb kao polovinka. Taktne crte su
+% okomite crte iz izvora (svaki odsječak zapisan je u svom retku); na kraju svakog retka dodana je polovinska stanka
+% za dah.
+% Na početku drugog retka izvor ima prazan odsječak između dvostrukih crta s
+% riječju „repet.”; ponavljanje ovdje nije zapisano (vidi pjesma.json).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje.
+%
+X:1
+T:Doletel je z neba posel
+M:none
+L:1/4
+Q:1/2=108
+K:F
+% --- 1. redak (1. dio)
+F2 A2 c2 B2 A2 |
+w: Do-le-tel_ je
+w: Ja sem, re_ če:
+w: Ni-štar ma_ nje
+w: Naj se a-da to
+w: Kak to re_ če,
+w: O Ma-ri_ ja,
+w: A-men! Na_ to
+% --- 1. redak (2. dio)
+d2 c2 B2 A2 |
+w: z~ne-ba po-sel,
+w: di-voj-či-ca,
+w: vse u-fa-nje,
+w: do-kon-ča od
+w: tak pri-te-če,
+w: daj nam Si-na,
+w: naj bu ta-ko,
+% --- 1. redak (3. dio)
+c2 d2 c2 B2 A2 G2 G2 z2 |
+w: ko-mu i-me Ga-bri-el:
+w: po-niz-na slu-žbe-ni-ca:
+w: mo-je i-mam vu ne-bu:
+w: ne-bes-ka skrov-na sto-la:
+w: ko-ja be-še vu ne-bu:
+w: i tvu mi-lost pro-si-mo:
+w: vsi re-če-mo ve-se-lo:
+% --- 2. redak (1. dio)
+A2 B2 c2 c2 |
+w: i Ma-ri-ju
+w: Kra-lja to-ga,
+w: ser-ce, vo-lju,
+w: da se Ma-ti
+w: ne-ba svet-lost,
+w: da doj-de-mo
+w: A-men bu-di,
+% --- 2. redak (2. dio)
+G2 A2 B2 B2 |
+w: po-zdrav-lju-je,
+w: Bo-ga mo-ga,
+w: pa-met mo-ju,
+w: i-mam zva-ti,
+w: Bož-ja kre-post,
+w: z~to-bum v~ne-bo,
+w: od vseh lju-dih,
+% --- 2. redak (3. dio)
+F2 G2 A2 B2 A2 G2 F2 F2 z2 |]
+w: Ma-ter ju i-me_ nu-je.
+w: a ne njeg-va ro_ di-ca.
+w: da-jem Bo-gu viš_ nje-mu.
+w: ja prez spo-la muš_ ko-ga.
+w: vu Ma-ri-je vu_ tro-bu.
+w: i da se ve-se_ li-mo.
+w: di-ku Bo-gu spe_ vaj-mo.

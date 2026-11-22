@@ -1,0 +1,101 @@
+{
+  "naslov": "O dođi, Stvorče, Duše Svet (gregorijanski napjev)",
+  "pocetniStih": "O dođi, Stvorče, Duše Svet, pohodi duše vjernika",
+  "teme": [
+    "Duhovi"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "410 (napjev i svih sedam hrvatskih kitica)",
+    "skenovi": [
+      {
+        "oznaka": "str. 410",
+        "poveznica": "https://archive.org/details/KantualA4/page/n434/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Gregorijanski himan „Veni Creator Spiritus”, VIII. način. Hrvatski crkveni kantual donosi napjev s hrvatskim i latinskim tekstom, u harmonizaciji Franje Dugana."
+    },
+    {
+      "uloga": "Usporedni zapis",
+      "podatak": "Graduale Romanum (1908.), str. 121*. Sve se neume četiriju stihova podudaraju s gornjim glasom u Kantualu.",
+      "poveznica": "https://gregobase.selapa.net/chant.php?id=3431",
+      "oznakaPoveznice": "Graduale Romanum, 1908."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 410 (pod notama)",
+      "tekst": [
+        "O dođi, Stvorče, Duše Svet,",
+        "pohodi duše vjernika,",
+        "poteci višnjom milosti",
+        "u grudi, štono stvori ih."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 410",
+      "tekst": [
+        "Ti nazivaš se Tješitelj,",
+        "blagodat Boga svevišnjeg,",
+        "studenac živi, ljubav, plam",
+        "i pomazanje duhovno."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 410",
+      "tekst": [
+        "Darova sedam razdaješ,",
+        "Ti prste desne Očeve,",
+        "od vječnog Oca obećan",
+        "Ti puniš usta besjedom."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 410",
+      "tekst": [
+        "Zapali svijetlo u srcu,",
+        "zadahni dušu ljubavlju,",
+        "u nemoćima tjelesnim",
+        "potkrepljuj nas bez prestanka."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 410",
+      "tekst": [
+        "Dušmana od nas otjeraj",
+        "i postojani mir nam daj,",
+        "ispred nas idi, vodi nas,",
+        "da svakog zla se klonimo."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 410",
+      "tekst": [
+        "Daj Oca da upoznamo",
+        "i Krista, Sina njegova,",
+        "i u Te, Duha Njihova,",
+        "da vjerujemo sveudilj."
+      ]
+    },
+    {
+      "izvor": "Hrvatski crkveni kantual, 1934., str. 410",
+      "tekst": [
+        "Sva slava Ocu vječnomu",
+        "i uskrslomu Sinu Mu,",
+        "sa Tješiteljem Presvetim",
+        "nek bude sad i u vijeke. Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "Melodija i raspored slogova prve kitice prepisani su iz gornjega glasa na str. 410. Sljedećih šest kitica otisnuto je na istoj stranici.",
+    "Osminke i četvrtinke prema Kantualu. Himan se pjeva u slobodnom ritmu; brzina snimke odabrana je za vježbu.",
+    "Amen prema završetku na str. 410, nakon sedme kitice."
+  ]
+}

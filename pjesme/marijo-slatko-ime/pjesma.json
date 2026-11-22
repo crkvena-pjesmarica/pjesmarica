@@ -1,0 +1,98 @@
+{
+  "naslov": "Marijo, slatko ime",
+  "pocetniStih": "Marijo, slatko ime, pomoć nam stiže s njime",
+  "teme": [
+    "marijanske"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "478",
+    "broj": "3",
+    "skenovi": [
+      {
+        "oznaka": "str. 478",
+        "poveznica": "https://archive.org/details/KantualA4/page/n502/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Iz zbirke Đure (Gjure) Vejkovića, 1807. (prema Kantualu, str. 478; harm. Franjo Dugan)."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Anđeosko cvijeće (1938.), br. 188a, i Pjevajte Gospodu pjesmu novu (2010.), br. 607, imaju istih pet kitica s pripjevom.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=510",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 510"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 607, str. 510 („Marijo, slatko ime”, iz zbirke Đ. Vejkovića, harm. F. Dugan), mala terca niže (e-mol). Slijed tonova i ritam jednaki su u svim taktovima kitice i pripjeva, i ponavljanja; ondje 4. takt ima polovinku i stanku umjesto polovinke s točkom.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=510",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 510"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 478 (pod notama)",
+      "tekst": [
+        "Marijo, slatko ime,",
+        "pomoć nam stiže s njime,",
+        "kliče Ti biće svako,",
+        "s Tobom nam srce jako.",
+        "Pripjev: Marijo, Marijo, štiti nas, draga Majko!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 478",
+      "tekst": [
+        "Svetosti izgled sjajni,",
+        "radosti uzrok tajni,",
+        "grješne nas Ona gleda,",
+        "sebi nas otet ne da.",
+        "Marijo, Marijo …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 478",
+      "tekst": [
+        "Svaki to ime želi",
+        "štovati život cijeli,",
+        "s anđeli molbe slijevat,",
+        "Majčice, Tebi pjevat:",
+        "Marijo, Marijo …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 478",
+      "tekst": [
+        "Molitve tvome Sinu",
+        "za nas neka se vinu,",
+        "Ti si Mu Majka mila,",
+        "patnica s Njim si bila.",
+        "Marijo, Marijo …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 478",
+      "tekst": [
+        "Marijo, slatko ime,",
+        "umrijeti daj nam s Njime!",
+        "Dok će nam sunce sjati,",
+        "mi ćemo Tebe zvati:",
+        "Marijo, Marijo …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Kantual pod napjevom kitice ima dva retka riječi: prvih osam taktova pjeva se dvaput (prvi i drugi, zatim treći i četvrti stih kitice). Ovdje je ponavljanje ispisano. Pripjev („Marijo, Marijo”) je između znakova ponavljanja i pjeva se dvaput.",
+    "Napjev je zapisan s dva b, a završava na g (g-mol). Kantual u bilješci kaže: „Ako tu pjesmu pjeva puk, neka se transponira za jedan ton dublje.”",
+    "Na drugi slog drugog takta („slat”) pjevaju se dvije četvrtinke pod lukom, a u pripjevu na nekoliko slogova po dvije osminke ili četvrtinke.",
+    "„umrijeti” se pjeva trosložno (u-mrije-ti); „cijeli” i „slijevat” tako da je „ije” jedan slog.",
+    "Oznaka tempa u izvorniku: „Maestoso”. Snimka je izrađena u tempu od 88 četvrtinki u minuti, a za vježbu se može usporiti."
+  ]
+}

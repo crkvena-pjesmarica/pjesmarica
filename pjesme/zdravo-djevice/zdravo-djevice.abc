@@ -1,0 +1,40 @@
+%abc-2.1
+%
+% Zdravo Djevice – pjevačka melodija, osam kitica i pripjev.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 203, br. 12
+% („Cithara octochorda g. 1701.”, „Harm. Franjo Dugan.”). Prepisan je gornji
+% glas četveroglasnog stavka. Pod notama je 1. kitica s pripjevom; kitice
+% 2–8 otisnute su ispod nota (uz svaku „Ti si lijepi i td.”).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Predznak: četiri snizilice (As-dur). U 10. taktu ispred g stoji razrješnica,
+% koja ne mijenja ton (g u As-duru nije snižen).
+%
+% Oznaka tempa u izvorniku: „Andante”; Q: je izbor za učenje.
+%
+X:12
+T:Zdravo Djevice
+M:3/4
+L:1/4
+Q:1/4=88
+K:Ab
+% --- kitica (taktovi 1–6)
+F2 F | A2 G | F3 | A2 A | B2 c | c3 |
+w: Zdra-vo, Dje-vi-ce, Bo-go-ro-di-ce,
+w: Te-bi, Dje-vi-ce, pje-vam pje-smi-ce.
+w: Te-bi, Dje-vi-ce, ple-tem ki-ti-ce.
+w: Kra-sni u-re-se, mi-li mi-ri-se.
+w: Vi-ru mi-lo-sti, vre-lo ra-do-sti.
+w: Od svih hva-lje-na, svi-ma mi-le-na.
+w: Sveđ na u-sti-ma, vijek u gru-di-ma.
+w: Ni-kad sla-va Ti ne će pre-sta-ti!
+% --- Pripjev (taktovi 7–18), isti za sve kitice
+"^Pripjev"B2 c | A2 B | G3 |
+w: Ti si lije-pi cvijet,
+=G2 A | B2 c | c3 |
+w: Go-spo bla-že-na,
+B2 A | B2 G | F3 |
+w: ru-žo ru-me-na,
+c2 A | B2 G | F3 |]
+w: sve-ta Ma-ri-jo!

@@ -1,0 +1,93 @@
+{
+  "naslov": "Tebe Boga hvalimo (gregorijanski napjev)",
+  "pocetniStih": "Tebe Boga hvalimo, Tebe Gospodinom priznajemo",
+  "teme": [
+    "misne"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "559–566",
+    "skenovi": [
+      {
+        "oznaka": "Br. 180, početak napjeva na str. 559",
+        "poveznica": "https://archive.org/details/KantualA4/page/n583/mode/1up"
+      },
+      {
+        "oznaka": "Svršetak pjevanoga korala na str. 566",
+        "poveznica": "https://archive.org/details/KantualA4/page/n590/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Gregorijanski Te Deum. Hrvatski crkveni kantual navodi harmonizaciju Franje Dugana. Prenesena je melodija gornjega glasa iz njegova stavka."
+    },
+    {
+      "uloga": "Usporedni hrvatski zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu, br. 705, str. 598–601, označeno „Gregorijanski napjev”, „Harm: F. Dugan”. Kasnije izdanje mjestimice drukčije podlaže riječi. Ovdje je zadržano Kantualovo „nisi se plašio” i „Iz dana u dan blagosivamo tebe”.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=598",
+      "oznakaPoveznice": "PGPN, početak na str. 598"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Hrvatski crkveni kantual (Zagreb, 1934.), br. 180, str. 559–566",
+      "tekst": [
+        "Tebe Boga hvalimo,",
+        "Tebe Gospodinom priznajemo,",
+        "Tebe vječnog Oca",
+        "sva zemlja poštuje.",
+        "Tebi svi anđeli,",
+        "tebi nebesa i sve vlasti.",
+        "Tebi kerubi i serafi",
+        "kliču bez prestanka:",
+        "Svet, Svet,",
+        "Svet Gospodin Bog Sabaot.",
+        "Puna su nebesa i zemlja",
+        "veličanstva slave tvoje.",
+        "Tebe hvali slavni Apostola zbor.",
+        "Tebe proroka dična četa:",
+        "Tebe mučenika svjetla vojska.",
+        "Tebe po svem svijetu sveta uzvisuje crkva.",
+        "Oca neizmjernoga veličanstva:",
+        "Časnoga Tvojeg istinog",
+        "i jedinoga Sina.",
+        "I Svetoga Tješitelja Duha.",
+        "Ti Kralju slave Kriste.",
+        "Ti si Očev vjekovječni sin.",
+        "Ti, da za naše spasenje postaneš čovjekom,",
+        "nisi se plašio krila Djevice.",
+        "Ti svladavši oštrinu smrti,",
+        "otvorio si vjernima kraljestvo nebesko.",
+        "Ti sjediš zdesna Bogu",
+        "u slavi Očevoj.",
+        "Vjerujemo da ćeš doći kao sudac.",
+        "Tebe dakle molimo, pomozi svojim slugama,",
+        "koje si otkupio dragocjenom krvlju.",
+        "U vječnoj slavi daj, da se ubrojimo među svete tvoje.",
+        "Spasi puk svoj, Gospodine",
+        "i blagoslovi baštinu svoju.",
+        "I vladaj njima",
+        "i uzdiži ih u sve vijeke.",
+        "Iz dana u dan blagosivamo tebe,",
+        "I hvalimo ime tvoje u vijeke",
+        "i u vijeke vjekova.",
+        "Dostoj se, Gospodine, u dan ovaj",
+        "sačuvati nas od grijeha.",
+        "Smiluj se nama, Gospodine, smiluj se nama,",
+        "Neka bude milosrđe tvoje, Gospodine, nad nama,",
+        "kako se ufamo u tebe.",
+        "U tebe se, Gospodine, ufam:",
+        "o da ne budem postiđen dovijeka."
+      ]
+    }
+  ],
+  "napomene": [
+    "U Kantualu se jedan ili više pjevača (Soli) i zbor (Tutti) izmjenjuju. Za učenje se svira cijela pjevačka dionica bez orguljske pratnje.",
+    "Himan je skladan u slobodnom ritmu. U prijepisu su kraće note zapisane osminkama, a dulje četvrtinkama prema izvoru. Tiskani znakovi nad pojedinim neumama (quilisma) ne dobivaju zaseban dodatni ton u zvuku za učenje.",
+    "Na str. 566 poslije završnih riječi „o da ne budem postiđen dovijeka” počinje zasebna strofna pjesma „Zahvalnica” s drugim napjevom."
+  ]
+}

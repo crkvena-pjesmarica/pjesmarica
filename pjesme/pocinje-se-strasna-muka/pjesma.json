@@ -1,0 +1,133 @@
+{
+  "naslov": "Počinje se strašna muka",
+  "pocetniStih": "Počinje se strašna muka, koju trpi Isus Bog",
+  "teme": [
+    "korizma"
+  ],
+  "izvor": {
+    "naziv": "Crkvena pjesmarica Vilka Novaka",
+    "mjesto": "Zagreb",
+    "godina": 1909,
+    "stranice": "30–31",
+    "broj": "34",
+    "skenovi": [
+      {
+        "oznaka": "početak",
+        "poveznica": "https://glazba.biskupija-varazdinska.hr/UserDocsImages/file/Pjesmarica_Vilka_Novaka.pdf#page=28"
+      },
+      {
+        "oznaka": "nastavak i pripjev",
+        "poveznica": "https://glazba.biskupija-varazdinska.hr/UserDocsImages/file/Pjesmarica_Vilka_Novaka.pdf#page=29"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Tekst",
+      "podatak": "Franjo Perše, Anđeosko cvijeće (1938.), br. 277, str. 210–211, svih devet kitica. U našem Malom misalu na str. 224 odabrane su kitice 1, 2, 3 i 6.",
+      "poveznica": "https://archive.org/download/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/aneosko%20cvijece%20crkvena%20pjesmarica%201938%20-%20franjo%20perse.pdf#page=113"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu, br. 855, navodi Jaićev Pjevnik. Gornji glas pod naslovom „Počinje se slavna muka” podudara se s Novakovim u početku, ponovljenoj frazi i pripjevu, uključujući razriješeni g u pripjevu.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pocinje-se-i-O-Isuse-daj-da-pjevam.pdf"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Franjo Perše, Anđeosko cvijeće, 1938., str. 210–211.",
+      "tekst": [
+        "Počinje se strašna muka,",
+        "koju trpi Isus Bog.",
+        "Na što njega samo nuka",
+        "naroda grijeh nevoljnog.",
+        "Daj, nebeski, sveti Oče, da nam srce proplače! (2×)"
+      ]
+    },
+    {
+      "izvor": "Franjo Perše, Anđeosko cvijeće, 1938., str. 210–211.",
+      "tekst": [
+        "Židovi su nemilosni,",
+        "okrutno ga mučili,",
+        "pa ga svega pogrđena",
+        "pod križ teški skučili.",
+        "Daj, nebeski, sveti Oče, da nam srce proplače! (2×)"
+      ]
+    },
+    {
+      "izvor": "Franjo Perše, Anđeosko cvijeće, 1938., str. 210–211.",
+      "tekst": [
+        "Uhvatiše ga u vrtu,",
+        "kad se Ocu molio,",
+        "gdje mu krvav znoj od muke",
+        "blago lice polio.",
+        "Daj, nebeski, sveti Oče, da nam srce proplače! (2×)"
+      ]
+    },
+    {
+      "izvor": "Franjo Perše, Anđeosko cvijeće, 1938., str. 210–211.",
+      "tekst": [
+        "Zatim k Ani povedoše",
+        "Spasitelja Gospoda,",
+        "a od njega opet Kajfi,",
+        "svećeniku naroda.",
+        "Daj, nebeski, sveti Oče, da nam srce proplače! (2×)"
+      ]
+    },
+    {
+      "izvor": "Franjo Perše, Anđeosko cvijeće, 1938., str. 210–211.",
+      "tekst": [
+        "K Irudu Ga i Pilatu",
+        "svezana su poveli",
+        "te Ga onda sva ranjena",
+        "na sud strogi doveli.",
+        "Daj, nebeski, sveti Oče, da nam srce proplače! (2×)"
+      ]
+    },
+    {
+      "izvor": "Franjo Perše, Anđeosko cvijeće, 1938., str. 210–211.",
+      "tekst": [
+        "Ah, što Isus tad podnese,",
+        "neće nitko dovijeka!",
+        "Nit izreći to ne mogu",
+        "usta bijedna čovjeka.",
+        "Daj, nebeski, sveti Oče, da nam srce proplače! (2×)"
+      ]
+    },
+    {
+      "izvor": "Franjo Perše, Anđeosko cvijeće, 1938., str. 210–211.",
+      "tekst": [
+        "U sudnici Isus stoji,",
+        "a sav puk Mu ruga se,",
+        "al On mirno kao janje",
+        "šuteć snosi muke sve.",
+        "Daj, nebeski, sveti Oče, da nam srce proplače! (2×)"
+      ]
+    },
+    {
+      "izvor": "Franjo Perše, Anđeosko cvijeće, 1938., str. 210–211.",
+      "tekst": [
+        "Napokon Ga izvan grada",
+        "povedu na Golgotu",
+        "da Ga raspnu, da na križu",
+        "kraj Mu bude životu.",
+        "Daj, nebeski, sveti Oče, da nam srce proplače! (2×)"
+      ]
+    },
+    {
+      "izvor": "Franjo Perše, Anđeosko cvijeće, 1938., str. 210–211.",
+      "tekst": [
+        "I tu na križ propet bude",
+        "i završi život svoj,",
+        "iza glasa kadno reče:",
+        "„Primi, Oče, Ti duh moj!“",
+        "Daj, nebeski, sveti Oče, da nam srce proplače! (2×)"
+      ]
+    }
+  ],
+  "napomene": [
+    "Pjeva se gornja dionica iz Novakova zapisa s oznakom „Lagano”. Za vježbanje su odabrane 72 polovinke u minuti.",
+    "Napjev prvih dvaju stihova ponavlja se za druga dva. Pripjev se iza svake kitice pjeva dvaput prema Malom misalu.",
+    "U četirima kiticama koje ima Mali misal primijenjen je njegov tekst. Ostalih pet i redoslijed svih devet preuzeti su od Peršea."
+  ]
+}

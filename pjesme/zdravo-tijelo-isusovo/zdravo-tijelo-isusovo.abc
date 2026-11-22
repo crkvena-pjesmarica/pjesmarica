@@ -1,0 +1,60 @@
+%abc-2.1
+%
+% Zdravo Tijelo Isusovo – kreševski napjev, šesnaest kitica.
+%
+% Izvor: Sveta Cecilija (Zagreb), br. 3, 1932., str. 104: fra Augustin Kristić,
+% „Pučki crkveni napjevi u Kreševu” (str. 103–106). Prema bilješci na str. 104
+% napjeve je zapisao fra Mladen Momčinović u Kreševu. Note su otisnute u jednom
+% retku s 1. kiticom; kitice 2–12 ponavljaju početak „Zdravo Tijelo Isusovo”
+% (u izvoru znakom »), a kitice 13–16 imaju vlastiti tekst u oba polustiha.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Pravila zapisa kao u zdravo-djevo.abc. Ovdje je jedan stih podijeljen u dva
+% glazbena retka (polustihove) po 8 slogova; više nota na jednom slogu označeno
+% je znakom „_” (po jedan za svaku dodatnu notu).
+%
+% Predznak u izvoru: jedna snizilica (b); napjev završava na g.
+% Oznaka tempa u izvorniku: „Oduševljeno”; Q: je izbor za učenje.
+%
+X:1
+T:Zdravo Tijelo Isusovo
+M:3/4
+L:1/8
+Q:1/4=88
+K:Gdor
+% --- 1. polustih (taktovi 1–4)
+G4 A2 | A2 G2 (cd) | (c3 d) (cB) | !fermata!A2
+w: Zdra-vo Tije-lo I-_su-_so-_vo,
+w: Zdra-vo Tije-lo I-_su-_so-_vo,
+w: Zdra-vo Tije-lo I-_su-_so-_vo,
+w: Zdra-vo Tije-lo I-_su-_so-_vo,
+w: Zdra-vo Tije-lo I-_su-_so-_vo,
+w: Zdra-vo Tije-lo I-_su-_so-_vo,
+w: Zdra-vo Tije-lo I-_su-_so-_vo,
+w: Zdra-vo Tije-lo I-_su-_so-_vo,
+w: Zdra-vo Tije-lo I-_su-_so-_vo,
+w: Zdra-vo Tije-lo I-_su-_so-_vo,
+w: Zdra-vo Tije-lo I-_su-_so-_vo,
+w: Zdra-vo Tije-lo I-_su-_so-_vo,
+w: Zdrav od me-da sla-_đi_ kru-_še,
+w: Zdra-vo Troj-stvo u_ je-_din-_stvu,
+w: Te-bi hva-la, Te-_bi_ di-_ka,
+w: O I-su-se, bu-_di_ hva-_ljen,
+% --- 2. polustih (taktovi 4–7); okomita crtica iza korone u izvoru (predah) nije prepisana
+A2 (cd) | c2 (BA) G2 | A2 (G2 B2) | A2 !fermata!G2 z2 |]
+w: na__ ol-ta-_ru po-sve-_će-no.
+w: sve-__tim Du-_hom u-pu-_će-no.
+w: od__ Dje-vi-_ce po-ro-_đe-no.
+w: u__ ja-sli-_ce po-lo-_že-no.
+w: ve-__le gor-_ko iz-mu-_če-no.
+w: za__ nas na_ križ pri-bi-_je-no.
+w: mr-__tvo u_ grob sa-hra-_nje-no.
+w: tre-__ći da-_nak us-kr-_snu-lo.
+w: po__ svem svije-_tu pro-sla-_vlje-no.
+w: na__ ne-be-_sa uz-ne-_še-no.
+w: s~des-__na O-_ca po-sa-_đe-no.
+w: nam’__ za hra-_nu svi-ma_ da-no.
+w: kim__ se hra-_ne vjer-ne_ du-še.
+w: zdrav__ I-su-_se u bo-_žan-stvu.
+w: Te-__bi sla-_va pre-ve-_li-ka.
+w: po__ sve vi-_je-ke vi-_je-kom.

@@ -1,0 +1,100 @@
+{
+  "naslov": "Zdravo drobna dečica",
+  "pocetniStih": "Zdravo drobna dečica, protuletni cvetki",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Cithara octochorda",
+    "mjesto": "Zagreb",
+    "godina": 1757,
+    "stranice": "129–130",
+    "skenovi": [
+      {
+        "oznaka": "str. 129",
+        "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n137/mode/1up"
+      },
+      {
+        "oznaka": "str. 130",
+        "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n138/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Prema kajkavskom tekstu i notama iz trećeg izdanja Cithare octochorde (1757.)."
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 129–130.",
+      "tekst": [
+        "Zdravo drobna dečica, protuletni cvetki,",
+        "vu vašem porođenju vekvečni odvetki.",
+        "Nazlobitel Kristušev vas iz sveta tira,",
+        "kakti sever ali mraz rožice vudira."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 129–130.",
+      "tekst": [
+        "Vi se imenujete pervi dar Kristuša,",
+        "ar povoljna njemu je vsaka takva duša.",
+        "Pod tronušem Jezuša, o mila dečica,",
+        "igrajuči gledate kot ovce pastirca."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 129–130.",
+      "tekst": [
+        "Kak be začul Herodeš kralja porod novi,",
+        "i da mesto Davida bu kraljuval ovi.",
+        "Izkriknul je ves serdit: Novi kralj me tira?",
+        "Od sad v mojem kraljevstvu nebum imel mira."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 129–130.",
+      "tekst": [
+        "Gore, slugi, stanete, oružje zdignete,",
+        "i decu Betlehemsku nemilo koljete.",
+        "Poražanu dečicu majke milo plaču,",
+        "želejuči i one s njimi zlevat kervcu."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 129–130.",
+      "tekst": [
+        "Vse deržanje Betlema s kervjum be rumeno,",
+        "nit se neče kervolok smilit gledeč tmeno.",
+        "Kaj ti hasni, kervolok Herodeš, tva stočnost?",
+        "Ali kaj ti pomore velika nazlobnost?"
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 129–130.",
+      "tekst": [
+        "Međ tulikem pomorom Jezuš živ ostaje,",
+        "koga Otec nebeski vu Egiptum šilje.",
+        "Dal bi ti bil pred noge Jezuša korunu,",
+        "bil bi prijel još drugu, nebi zgubil onu."
+      ]
+    },
+    {
+      "izvor": "Cithara octochorda, Zagreb 1757., str. 129–130.",
+      "tekst": [
+        "Deca živu, kraljuju, koju si poražal,",
+        "ti se mučiš, če nesi pokoru podnašal.",
+        "Hvala ada Jezušu, teh ovčic pastircu,",
+        "ke su vredne za njega bile zleat kervcu.",
+        "Amen."
+      ]
+    }
+  ],
+  "napomene": [
+    "Blagdan Nevine dječice. U knjizi se najprije upućuje na napjev „Denes je narođeno” (str. 114). Ovdje se pjeva drugi, otisnut uz sam tekst nakon riječi „Ali”.",
+    "Izvor pod prvim notnim retkom ima dva stiha. Isti se napjev stoga pjeva dvaput. Prijenos u suvremeni slovopis čuva kajkavske oblike. Za vježbu je uzet miran jednolik puls s produljenim završecima polustihova.",
+    "Poslije sedme kitice na str. 130 otisnut je „Amen” bez zasebnih nota."
+  ]
+}

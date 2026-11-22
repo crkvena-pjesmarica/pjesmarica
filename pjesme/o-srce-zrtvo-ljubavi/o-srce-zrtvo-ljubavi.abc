@@ -1,0 +1,48 @@
+%abc-2.1
+%
+% O Srce, žrtvo ljubavi – napjev i četiri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 453–454
+% („O Srce, žrtvo ljubavi.”, „O. Anselmo Canjuga.”, „Andante amabile”).
+% Prepisan je gornji glas četveroglasnog stavka.
+% „Amen” (dvije polovinke, kao u izvoru) pjeva se samo nakon 4. kitice.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Andante amabile”).
+%
+X:1
+T:O Srce, žrtvo ljubavi
+M:C
+L:1/4
+Q:1/4=80
+K:D
+% --- 1. stih
+F2 E F | (A G) (F D) | E2 E2 | F3 z |
+w: O Sr-ce, žr_ tvo_ lju-ba-vi,
+w: Go-le-mom ra_ nom_ lju-bav Te
+w: Svu Krv si, Spa_ se,_ pro-li-o,
+w: O Sr-ce Spa_ sa_ I-su-sa,
+% --- 2. stih
+A2 A A | d2 (c B) | A2 F2 | ^G3 z |
+w: ve-se-lje ra-ja_ vje-či-to,
+w: o-tvo-ri-la ko_ o-štrac ljut,
+w: da grije-šne nas o_ pe-reš njom;
+w: Ti pri-ja-te-lju_ ne-vi-nih,
+% --- 3. stih
+A2 e e | A2 d2 | B2 B2 | A3 z |
+w: Ti u-tje-ha si smr-tni-ka
+w: i s~nje nas zo-ve: U-đi-te,
+w: u Svo-jim po-daj gru-di-ma
+w: nek či-sta sr-ca lju-be Te,
+% --- 4. stih
+d2 A A | (d c) (B G) | (F2 E3/2) D/ | D3 z ||
+w: i u-fa-nje_ im_ je_ di-no.
+w: na-či-ni-la_ sam_ va_ ma put.
+w: vje-ko-vit po_ koj_ pu_ ku svom.
+w: Ti bu-di Kra_ ljem_ sr_ ca svih.
+% --- Amen (samo nakon 4. kitice)
+[M:2/4] A2 | A2 |]
+w: *
+w: *
+w: *
+w: A-men.

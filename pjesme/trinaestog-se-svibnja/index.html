@@ -1,0 +1,73 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Trinaestog se svibnja – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Trinaestog se svibnja – note i zvuk za učenje pjevanja (Mali misal (tekst); napjev: Ave de Fátima, notni list Svetišta u Fatimi, Zagreb 2020., str. 237, br. M 22).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Trinaestog se svibnja</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/trinaestog-se-svibnja.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Mali misal (tekst); napjev: Ave de Fátima, notni list Svetišta u Fatimi</cite>, Zagreb 2020., str. 237, br. M 22 (sken: <a href="https://www.fatima.pt/en/download?file=http%3A%2F%2Fwww.fatima.pt%2Ffiles%2Fupload%2Fcanticos_de_fatima%2FCF001_Ave+de+Fatima.pdf">napjev: Ave de Fátima (CF001, PDF)</a>, <a href="https://github.com/crkvena-pjesmarica/crkvena-pjesmarica.github.io/blob/main/izvori/Mali-misal-2020-napjevi.pdf">tekst: Mali misal 2020., str. 237</a>)</dd>
+          <dt>Tekst svih kitica</dt><dd>Mali misal 2020., M 22</dd>
+          <dt>Napjev</dt><dd>„Ave de Fátima”, fatimska procesijska pjesma; službeni notni list Svetišta (kitica i pripjev „Ave, Maria”, F-dur, 3/4). Godina nastanka napjeva i autor nisu navedeni na notnom listu.</dd>
+          <dt>Tekst</dt><dd>Hrvatski tekst prema Malom misalu (2020.), M 22, sa svih deset kitica i pripjevom.</dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Napjev je prepisan iz službenog notnog lista Svetišta u Fatimi (F-dur, 3/4): kitica od dva stiha s predtaktom i pripjev „Ave, Maria” s predtaktom.</li>
+          <li>Portugalski stihovi imaju po dvanaest slogova (ženski završetak). Hrvatska prva kitica također ima dvanaest slogova po stihu („Tri-nae-stog” s tri sloga), a ostale kitice po jedanaest (muški završetak: „sjaj”, „kraj”, „grom”, „dom” …). U tim se kiticama zadnji slog stiha pjeva na dvije note.</li>
+          <li>„s ljubavlju” i „s neba” pjevaju se kao jedan slog s idućim; „ije” u „sijevnula”, „rasvijetlio” i „svijeta” je jedan slog.</li>
+          <li>Snimka je izrađena u tempu od 120 četvrtinki u minuti; izvor nema oznake tempa.</li>
+          <li>Zapis u obliku ABC: <a href="trinaestog-se-svibnja.abc">trinaestog-se-svibnja.abc</a>. Snimka: <a href="zvuk/trinaestog-se-svibnja.mp3">trinaestog-se-svibnja.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>
+

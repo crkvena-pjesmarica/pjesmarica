@@ -1,0 +1,117 @@
+{
+  "naslov": "Djetešce nam se rodilo",
+  "pocetniStih": "Djetešce nam se rodilo, u jasle se položilo",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Hosanna, crkvena pjesmarica",
+    "mjesto": "Zagreb",
+    "godina": 1911,
+    "stranice": "145",
+    "broj": 9,
+    "skenovi": [
+      {
+        "oznaka": "str. 145",
+        "poveznica": "https://archive.org/details/crkvena_pjesmarica_hosanna-stjepan_hadrovic/page/n76/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Autor nije naveden u izvoru."
+    },
+    {
+      "uloga": "Pjesmarica",
+      "podatak": "Sastavio Stjepan Hadrović, kanonik vrhbosanski (Zagreb: tisak Antuna Scholza, 1911.)."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 829, str. 726 ima drugi napjev („F. Pintarić”, C-dur, 6/8) na iste kitice s pripjevom. Taj je napjev na zasebnoj stranici „Djetešce nam se rodilo (napjev F. Pintarić)”.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=726",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 726"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Hosanna 1911., str. 145",
+      "tekst": [
+        "Djetešce nam se rodilo,",
+        "U jasle se položilo,",
+        "Isuse srdačni Bože moj,",
+        "Srce ti dajem da sam tvoj."
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 145",
+      "tekst": [
+        "Sin Boga Oca i Bog sâm",
+        "S neba na zemlju siđe k nam,",
+        "Isuse srdačni Bože moj,",
+        "Srce ti dajem da sam tvoj."
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 145",
+      "tekst": [
+        "Čista ga djeva rodila",
+        "Brižno i vjerno gojila.",
+        "Isuse srdačni Bože moj,",
+        "Srce ti dajem da sam tvoj."
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 145",
+      "tekst": [
+        "Isus mu ime Otac da,",
+        "Da nas otkupi posla ga.",
+        "Isuse srdačni Bože moj,",
+        "Srce ti dajem da sam tvoj."
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 145",
+      "tekst": [
+        "On d’jeli sv’jetu radosti,",
+        "Darove Božje milosti",
+        "Isuse srdačni Bože moj,",
+        "Srce ti dajem da sam tvoj."
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 145",
+      "tekst": [
+        "On, vladar neba, zemlje sve,",
+        "Podnosi za nas nevolje.",
+        "Isuse srdačni Bože moj,",
+        "Srce ti dajem da sam tvoj."
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 145",
+      "tekst": [
+        "Čast budi, dika malenom",
+        "Isusu, za nas rođenom.",
+        "Isuse srdačni Bože moj,",
+        "Srce ti dajem da sam tvoj."
+      ]
+    },
+    {
+      "izvor": "Hosanna 1911., str. 145",
+      "tekst": [
+        "Bud’ hvala još i djevici,",
+        "Prečistoj Bogorodici.",
+        "Isuse srdačni Bože moj,",
+        "Srce ti dajem da sam tvoj."
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je u izvoru jednoglasan; prepisan je bez promjena. Svih osam kitica otisnuto je pod notama.",
+    "Pravopis je prilagođen: „sigje” → „siđe”, „rogjenom” → „rođenom”. Oblici „d’jeli” i „sv’jetu” zadržani su kako su otisnuti.",
+    "Mali misal (2020., B2) donosi četiri kitice, pripjev „Isuse mileni, Bože moj” (Hosanna: „Isuse srdačni Bože moj”) i u 3. kitici „i svojim mlijekom dojila” (Hosanna: „Brižno i vjerno gojila”). Ovdje je zadržan tekst Hosanne sa svih osam kitica.",
+    "Tempo u izvoru nije naveden; snimka je izrađena u tempu od 104 četvrtinke u minuti, a za vježbu se može usporiti."
+  ]
+}
+

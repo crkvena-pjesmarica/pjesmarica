@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>O pastiri, čudo novo – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="O pastiri, čudo novo – note i zvuk za učenje pjevanja (Crkvena pjesmarica za ženska srednja učilišta (Vilko Novak), Zagreb 1900., str. 41, br. 24).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>O pastiri, čudo novo</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/o-pastiri-cudo-novo.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Crkvena pjesmarica za ženska srednja učilišta (Vilko Novak)</cite>, Zagreb 1900., str. 41, br. 24 (sken: <a href="https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n42/mode/1up">str. 41</a>)</dd>
+          <dt>Kitice 1–3</dt><dd>Božje dijete 1959., str. 243–244 (= Mali misal 2020., B18)</dd>
+          <dt>Kitice 4–5</dt><dd>Božje dijete 1959., str. 243–244</dd>
+          <dt>Riječi i napjev</dt><dd>Pučka pjesma; u Novaka bez oznake autora i podrijetla. Pjevajte Gospodu (2010., br. 811) napjev označuje kao slavonski.</dd>
+          <dt>Troglasni stavak</dt><dd>Vilko Novak („troglasno sa pratnjom orgulja udesio Vilko Novak”, naklada St. Kugli, Zagreb; godina izdanja nije otisnuta, u digitaliziranoj zbirci navedena je 1900.). Ovdje je prepisan samo gornji glas.</dd>
+          <dt>Kitice</dt><dd>Božje dijete (1959.), str. 243–244: pet kitica. Mali misal (2020., B18) donosi prve tri. <a href="https://archive.org/download/bozje_dijete_molitvenik_1959-frano_kovacevic/bozje_dijete_molitvenik_1959-frano_kovacevic.pdf#page=122">Božje dijete 1959.</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu (2010.), br. 811, str. 713 („Slavonija”, prir. I. Špralja). Isti napjev u istom tonalitetu (D-dur), zapisan u 2/4 s dvostruko kraćim vrijednostima. Slažu se 2. stih, početak 3. stiha („u ja-sli-cam”: d–e–fis–g) i cijeli 4. stih (h–h–h–d, a–fis, a–g–fis–e, d). Razlike: „ču-do no-vo” u PG a–fis, g–e | fis–fis, a u Novaka a–g, e–cis | d–d; „pro-stim” u PG e–d, e, a u Novaka („pri-đe”) e, e. U PG se 4. stih ponavlja. <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=713">Pjevajte Gospodu, str. 713</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji glas Novakova troglasnog stavka. Donji glasovi i pratnja orgulja nisu prepisani.</li>
+          <li>Novak pod notama ima dvije kitice, s nekoliko razlika prema kasnijim molitvenicima: „niste nikad vidjeli ovo”, „u jaslice priđe roditi se Bog”, „kano janješce”. Kitice su ovdje prema Božjem djetetu 1959., koje ima pet kitica; prve tri jednake su u Malom misalu (ondje „O pastiri”).</li>
+          <li>Znak ponavljanja na kraju Novakova zapisa vodi na sljedeću kiticu. Mali misal ponavlja zadnji stih; ovdje se, kao u Novaka, pjeva jedanput.</li>
+          <li>Slogovi: u 2. kitici 1. stih ima devet slogova („Bet-lem e-vo ni-je da-le-ko”), pa se druge dvije note 2. takta, kao i u Novaka, pjevaju na dva sloga. U kiticama 3–5 2. stih ima osam slogova, pa se e1–cis1 u 4. taktu pjeva na jednom slogu.</li>
+          <li>Tempo u izvoru nije naveden. Snimka je izrađena u tempu od 92 četvrtinke u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="o-pastiri-cudo-novo.abc">o-pastiri-cudo-novo.abc</a>. Snimka: <a href="zvuk/o-pastiri-cudo-novo.mp3">o-pastiri-cudo-novo.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

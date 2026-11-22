@@ -1,0 +1,38 @@
+%abc-2.1
+%
+% O mila Majko nebeska – napjev i tri kitice.
+%
+% Napjev: Pjevajte Gospodu pjesmu novu, Zagreb 2010., br. 794, str. 703
+% („O mila Majko”, „Gospi kamenitih vrata”, „Ć. Brajša”, „Pobožno”).
+% Prepisan je gornji glas stavka. Drugi dio (3. i 4. stih) ponavlja se s
+% istim riječima (znak ponavljanja kao u izvoru).
+% Riječi: Mali misal 2020., M8 (isti tekst u Pjevajte Gospodu).
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Pobožno”).
+%
+X:794
+T:O mila Majko nebeska
+M:3/4
+L:1/4
+Q:1/4=88
+K:D
+% --- 1. stih
+A | A2 A | F2 B | A2 G | F2
+w: O mi-la Maj-ko ne-be-ska,
+w: Ti raj si nam o-tvo-ri-la
+w: Kad du-ši na-šoj teš-ko je,
+% --- 2. stih
+A | A2 A | F2 B | A2 G | F2 z ||
+w: Ti za-štit-ni-ce bije-dni-ka.
+w: kad I-su-sa si ro-di-la;
+w: kad pri-ti-snu je ne-vo-lje,
+% --- 3. i 4. stih (ponavljaju se)
+|: F E F | G2 z | G F G | A2 z |
+w: slu-šaj naš glas, po-gle-daj nas,
+w: bez nje-ga mi bije-dni bi svi,
+w: Te-bi se tad mo-li svak rad,
+B2 B | A2 A | G A G | F2 z :|
+w: svi-ma na-ma iz-mo-li spas.
+w: vječ-nu sre-ću iz-gu-bi-li.
+w: a Ti bla-žiš bije-du i jad.

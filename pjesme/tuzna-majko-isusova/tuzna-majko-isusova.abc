@@ -1,0 +1,35 @@
+%abc-2.1
+%
+% Tužna Majko Isusova (Tužnoj Majci) – napjev i četiri kitice.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 285, br. 9
+% („Tužnoj Majci.”, „Dr. Vinko Žganec.”). Prepisan je gornji glas
+% četveroglasnog stavka.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor nema oznake tempa).
+%
+X:1
+T:Tužna Majko Isusova
+M:C|
+L:1/4
+Q:1/2=60
+K:C
+% --- 1. redak
+D2 C2 | F2 F2 | G2 A2 | G2 F2 | A2 c2 |
+w: Tu-žna Maj-ko I-su-so-va, tvo-ja
+w: Ti znaš, Maj-ko, na-še tu-ge, i mno-
+w: Ti si, Maj-ko I-su-so-va, Si-nu
+w: A taj me-lem u-tje-ha je, što je
+% --- 2. redak
+d2 d2 | c2 (d c) | B2 A2 | F2 G2 | A2 E2 | F2 E2 |
+w: dje-ca k~te-bi_ vi-ču: u-tje-ha nam tuž-nim
+w: ži-nu na-ših_ su-za, ne od-ba-ci uz-di-
+w: ra-ne za_ vi-ja-la, znaš i na-ših ra-na
+w: lju-bav tvo_ ja ro-si; slu-šaj, Maj-ko tje-ši-
+% --- 3. redak
+D2 C2 | G2 F2 | A2 A2 | G2 F2 | E2 D2 |]
+w: bu-di, po-uz-da-no k~Maj-ci kli-ču.
+w: sa-je ro-bo-va iz zem-nih u-za.
+w: bo-li, kad bi im i me-lem da-la!
+w: telj-ko, što te vje-ran na-rod pro-si!

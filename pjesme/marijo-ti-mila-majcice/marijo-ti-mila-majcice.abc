@@ -1,0 +1,34 @@
+%abc-2.1
+%
+% Marijo, ti mila Majčice – napjev, dvije kitice i pripjev.
+%
+% Napjev i tekst: Crkvena pjesmarica Vilka Novaka (sken Ureda za crkvenu glazbu
+% Varaždinske biskupije), br. 74, str. 68–69, „Uznosito.”, četveroglasno.
+% Prepisan je gornji glas. Kitica je u C-duru (mjere C i 3/4), pripjev
+% „Marijo, Hrvati te zovu” u F-duru (ovdje zapisan s izričitim b umjesto
+% promjene predznaka). Novak iza pripjeva ima „D. C. al fine”.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor ima samo oznaku „Uznosito.”).
+%
+X:1
+T:Marijo, ti mila Majčice
+M:C
+L:1/8
+Q:1/4=88
+K:C
+% --- kitica
+E F |[M:3/4] G3 G A G |[M:C] c3 c G2 E F | G2 G2 (AG) F E | D3/2 D/2 D2 E2 E F |
+w: Ma-ri-jo, Ti mi-la Maj-či-ce, Mi pred To-bom pa_ da-mo ni-či-ce, Čuj, Maj-ko,
+w: Bez grije-ha za-če-ta Maj-či-ce, Ti u za-štit pri_ mi Tve ov-či-ce, Hr-vat-sku
+G4 (^FG) (AG) | c3 c G4 | c2 B A G2 G E | G2 F2 D4 |
+w: čuj bo_ li_ tu-žan glas, ah, spa-si, Maj-či-ce, spa-si nas,
+w: u-sre_ ći,_ po-sve-ti, dom mi-li mi-lost nek pro-svije-ti,
+A2 B c c2 c c | d2 B2 c4 ||
+w: ah, spa-si, Maj-či-ce, spa-si nas!
+w: dom mi-li mi-lost nek pro-svije-ti!
+% --- pripjev (Novak: F-dur; ovdje bez promjene predznaka, s izričitim b)
+"^Pripjev"A2 A2 A2 z A | (_BA) G A F2 C2 | F2 E F G2 z G | G G (AG) G2 z2 |
+w: Ma-ri-jo, Hr-va_ ti te zo-vu, U-sli-ši njim ti pro-šnju o_ vu:
+A2 A2 A2 z A | (_BA) G A F2 C2 | F2 E F D2 G _B | A2 G2 F4 |]
+w: Mi-li dom da bu_ de Tvoj pra-vi, Hr-vat-ska sva Bo-ga da sla-vi!

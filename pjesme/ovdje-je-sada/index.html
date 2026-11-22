@@ -1,0 +1,76 @@
+<!doctype html>
+<!-- Izrađeno alatom alati/izradi.mjs iz predloška alati/predlozak-pjesme.html i datoteke pjesma.json – ne uređivati ručno. -->
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ovdje je sada – Hrvatska crkvena pjesmarica</title>
+  <meta name="description" content="Ovdje je sada – note i zvuk za učenje pjevanja (Hrvatski crkveni kantual, Zagreb 1934., str. 121, br. 1).">
+  <link rel="stylesheet" href="../../zajednicko/pjesma.css">
+</head>
+<body>
+  <div class="okvir">
+    <header class="zaglavlje">
+      <a class="natrag" href="../../">← Sve pjesme</a>
+      <h1>Ovdje je sada</h1>
+    </header>
+    <div class="izbor-kitice" id="izbor-kitice" role="group" aria-label="Izbor kitice"></div>
+  </div>
+
+  <div class="upravljanje">
+    <div class="okvir">
+      <div class="gumbi">
+        <button type="button" id="sviraj">Sviraj</button>
+      </div>
+      <div class="redak-stanja">
+        <label>Brzina
+          <select id="brzina" aria-label="Brzina reprodukcije">
+            <option value="0.65">0,65×</option>
+            <option value="0.8">0,8×</option>
+            <option value="1" selected>1×</option>
+            <option value="1.2">1,2×</option>
+            <option value="1.4">1,4×</option>
+          </select>
+        </label>
+        <p class="stanje" id="stanje" aria-live="polite"></p>
+      </div>
+      <audio id="zvuk" preload="auto" src="zvuk/ovdje-je-sada.mp3"></audio>
+    </div>
+  </div>
+
+  <div class="okvir">
+    <main>
+      <div class="note" id="note" aria-label="Notni zapis odabrane kitice"></div>
+
+      <h2>Tekst</h2>
+      <ol class="tekst-kitice" id="tekst-kitica"></ol>
+
+      <section class="napomene">
+        <h2>Izvor</h2>
+        <dl class="podaci-izvora">
+          <dt>Izvor</dt><dd><cite>Hrvatski crkveni kantual</cite>, Zagreb 1934., str. 121, br. 1 (sken: <a href="https://archive.org/details/KantualA4/page/n145/mode/1up">str. 121</a>)</dd>
+          <dt>1. kitica</dt><dd>Kantual 1934., str. 121</dd>
+          <dt>2. kitica</dt><dd>Kantual 1934., str. 121 (pod notama, 2. redak)</dd>
+          <dt>Napjev</dt><dd>Cithara octochorda, 1701. (prema Kantualu, str. 121; harm. Franjo Dugan). Pjesma poslije podizanja.</dd>
+          <dt>Kitice</dt><dd>Anđeosko cvijeće (1938.), br. 20, i Božje dijete (1959.) imaju iste dvije kitice. <a href="https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n15/mode/1up">Anđeosko cvijeće 1938.</a></dd>
+          <dt>Usporedni notni zapis</dt><dd>Pjevajte Gospodu pjesmu novu (2010.), br. 246, str. 223 („Ovdje je sada”, Cithara octochorda, harm. F. Dugan), cijeli ton niže (Es-dur). Slijed tonova, ritam i lukovi jednaki su u svih četrnaest taktova. <a href="https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=223">Pjevajte Gospodu, str. 223</a></dd>
+        </dl>
+        <h2>O prijepisu</h2>
+        <ul>
+          <li>Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.</li>
+          <li>Sken stranice je malo nagnut; visine su očitane nakon ispravljanja nagiba i provjerene prema Pjevajte Gospodu (2010.).</li>
+          <li>Na „sa” (sada) u prvom i trećem stihu pjevaju se četiri osminke pod lukom, a na nekoliko drugih slogova po dvije ili tri note.</li>
+          <li>Pjevajte Gospodu (2010.) ima i 3. kiticu („Hodite amo, blagujte tu hranu…”); ona nije potvrđena u Kantualu ni u Anđeoskom cvijeću (1938.) pa nije uvrštena.</li>
+          <li>„svijeta” se pjeva tako da je „ije” jedan slog.</li>
+          <li>Oznaka tempa u izvorniku: „Andante”. Snimka je izrađena u tempu od 80 četvrtinki u minuti, a za vježbu se može usporiti.</li>
+          <li>Zapis u obliku ABC: <a href="ovdje-je-sada.abc">ovdje-je-sada.abc</a>. Snimka: <a href="zvuk/ovdje-je-sada.mp3">ovdje-je-sada.mp3</a>.</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script src="../../zajednicko/abcjs-basic-min.js"></script>
+  <script src="podaci.js"></script>
+  <script src="../../zajednicko/pjesma.js"></script>
+</body>
+</html>

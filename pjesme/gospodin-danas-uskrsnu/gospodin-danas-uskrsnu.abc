@@ -1,0 +1,38 @@
+%abc-2.1
+%
+% Gospodin danas uskrsnu – pjevačka melodija i pet kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 375, br. 2
+% („Gospodin danas uskrsnu.”, „(Cithara octochorda g. 1757.)”,
+% „Harm. Franjo Dugan.”, Allegretto). Prepisan je gornji glas četveroglasnog
+% stavka. Pod notama je 1. kitica; kitice 2–5 otisnute su ispod nota.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje.
+%
+X:2
+T:Gospodin danas uskrsnu
+M:3/4
+L:1/4
+Q:1/4=132
+K:C
+% --- 1. stih (predtakt i taktovi 1–4)
+c | c2 c | (Bc) d | (cB) A | G2 |
+w: Go-spo-din da-_nas us-_kr-snu,
+w: On slav-no svr-_ši lju-_ti boj,
+w: Ko ja-nje na_ križ pri-_bit bi,
+w: Ko ci-o raj_ mu sr-_ce sja,
+w: Sveđ hva-la Kri-_stu u-_skr-slom,
+% --- Aleluja (taktovi 4–8)
+G | A2 c | B2 A | G2 F | E2 |
+w: A-le-lu-ja, a-le-lu-ja.
+% --- 3. stih (taktovi 8–12)
+E | E2 F | G2 F | E2 D | C2 |
+w: Na ljud-sku sre-ću bes-kraj-nu.
+w: Od grije-ha spa-si na-rod svoj.
+w: Na kri-žu đa-vla po-bije-di.
+w: I sve nas mi-lo o-grije-va.
+w: Nek je-či ze-mljom spa-se-nom.
+% --- Aleluja (taktovi 12–15)
+E | D2 F | E2 D | C2 z |]
+w: A-le, a-le-lu-ja.

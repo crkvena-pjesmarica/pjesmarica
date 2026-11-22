@@ -1,0 +1,65 @@
+%abc-2.1
+%
+% O Isuse, daj da pjevam – pjevačka melodija, sedam kitica i pripjev.
+%
+% Izvor napjeva: Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta,
+% Zagreb (oko 1900.), str. 48–49, br. 33 („Napjeve br. 33, 34 i 35 pjeva
+% iznajprije jedan glas, onda cijeli zbor.”). Prepisan je gornji glas.
+% Kitice i pripjev: Anđeosko cvijeće 1938., br. 276 („Novak 31, Mag. 76”).
+% Novak pod istim napjevom tiska kiticu i pripjev, pa se i ovdje pripjev
+% pjeva na isti napjev.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Tempo u izvoru nije naveden; Q: je izbor za učenje.
+%
+X:33
+T:O Isuse, daj da pjevam
+M:C
+L:1/8
+Q:1/4=84
+K:G
+% --- 1. stih
+B2 B2 A2 B2 | c3 B B2 A2 |
+w: O I-su-se, daj da pje-vam
+w: Na Ma-slin-skoj mo-liš go-ri,
+w: Gle-dam, gdje Te su-cem tu-že,
+w: Gdje Te bi-ju, psu-ju, ku-nu,
+w: Ah, Ti mir-no križ svoj no-siš,
+w: I naj-po-slije me-đu dvi-ma
+w: Skru-še-no-mu sad i me-ni
+% --- 2. stih
+B2 B2 A2 B2 | c3 B B2 A2 |
+w: mu-ku Tvo-ju, su-ze lije-vam,
+w: tu Te smr-tna mu-ka mo-ri
+w: a voj-ni-ci kru-ti ru-že,
+w: sta-vlja-ju na gla-vu kru-nu,
+w: nit se tu-žiš, ni-ti pro-siš
+w: ra-spi-nju Te zlo-čin-ci-ma,
+w: pro-sti, Kri-ste Bo-žan-stve-ni
+% --- 3. stih
+B3 A (AG) (FG) | (AB) (AG) F4 |
+w: Gle-da-juć_ Te_ ne-_vi-_na,
+w: I o-blije-_va_ kr-_vav_ znoj,
+w: Gdje od lju-_tih_ bi-_če-_va
+w: Kru-nu o-_štru,_ tr-_no-_vu,
+w: Do-bri pa-_stir_ du-_ša_ svih,
+w: A Ti pra-_štaš_ du-_šom_ svom
+w: Kad mi smr-_tni_ do-_đe_ čas,
+% --- 4. stih
+B2 c2 d2 (ec) | c2 A2 G4 |
+w: za nas gre-šne_ mu-če-na!
+w: I-su-se, o_ Bo-že moj!
+w: krv se Tvo-ja_ pro-lije-va;
+w: da Ti ra-ni_ gla-vu svu.
+w: ra-do tr-piš_ sve rad njih.
+w: svi-ma svo-jim_ zlo-tvo-rom.
+w: daj mi ta-da_ vje-čni spas!
+% --- Pripjev: isti napjev, pjeva se iza svake kitice
+"^Pripjev"B2 B2 A2 B2 | c3 B B2 A2 |
+w: I-su-kr-ste, svo-ju mu-ku
+B2 B2 A2 B2 | c3 B B2 A2 |
+w: ti-sni~u sr-ca svo-me pu-ku;
+B3 A (AG) (FG) | (AB) (AG) F4 |
+w: Po toj mu-_ci_ Ti_ nam_ daj
+B2 c2 d2 (ec) | c2 A2 G4 |]
+w: po-slije smr-ti_ vje-čni raj!

@@ -1,0 +1,39 @@
+%abc-2.1
+%
+% O rumena zoro – pjevačka melodija i pet kitica.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 202, br. 11
+% („Cithara octochorda g. 1701.”, „Harm. Franjo Dugan”). Prepisan je gornji
+% glas četveroglasnog stavka. Pod notama je 1. kitica; kitice 2–5 otisnute su
+% ispod nota, a svaka završava stihom „Zdravo budi, Djevo Marijo!”.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Pravila zapisa kao u zdravo-djevo.abc: jedan glazbeni redak je jedan stih,
+% ispod njega po jedan w: redak za svaku kiticu; jedan w: redak vrijedi za sve
+% kitice; „_” produljuje slog na sljedeću notu; „ije” je jedan slog.
+%
+% Oznaka tempa u izvorniku: „Moderato”; Q: je izbor za učenje.
+%
+X:11
+T:O rumena zoro
+M:C|
+L:1/4
+Q:1/2=60
+K:C
+% --- 1. stih (taktovi 1–4)
+G2 A2 | c2 d2 | e2 (dc) | d2 !fermata!A2 |
+w: O ru-me-na zo-ro_ ja-sna,
+w: Zvije-zdo mor-ska či-sta_ sja-ja,
+w: Mi-lo-sti-ma u-re-_še-na,
+w: Ne-be-sko-ga di-ko_ dvo-ra,
+w: Da-ro-vi-ma na-da-_re-na,
+% --- 2. stih (taktovi 5–8)
+d2 c2 | A2 c2 | _B2 A2 | G2 F2 |
+w: Bo-žjeg Si-na Maj-ko ča-sna!
+w: Sta-zo na-ša do sred ra-ja.
+w: Od an-đe-la po-zdra-vlje-na.
+w: An-đe-o-skog sla-vo ko-ra,
+w: Sva-kom sla-vom pro-sla-vlje-na,
+% --- 3. stih (taktovi 9–13), isti u svim kiticama
+F2 (AG) | A2 c2 | G2 A2 | A2 B2 | A4 |]
+w: Zdra-vo_ bu-di, Dje-vo Ma-ri-jo!

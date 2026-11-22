@@ -1,0 +1,127 @@
+{
+  "naslov": "Dođi, Duše Presveti",
+  "pocetniStih": "Dođi, Duše Presveti, sa neba nas posjeti",
+  "teme": [
+    "Duhovi"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "411",
+    "skenovi": [
+      {
+        "oznaka": "str. 411",
+        "poveznica": "https://archive.org/details/KantualA4/page/n435/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "Rudolf Taclik (Kantual, str. 411). Riječi su prijevod posljednice „Veni, Sancte Spiritus”; prevoditelj nije naveden."
+    },
+    {
+      "uloga": "Kitice",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 541, ima istih deset kitica (u 3. kitici treći stih drukčiji).",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=451",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 451"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 541, str. 451 („Dođi, Duše Presveti”, R. Taclik), mala terca niže (D-dur). Slijed tonova, ritam i lukovi jednaki su u svih šesnaest taktova, i ponavljanje trećeg stiha.",
+      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=451",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 451"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 411 (pod notama)",
+      "tekst": [
+        "Dođi, Duše Presveti,",
+        "sa neba nas posjeti",
+        "zrakom svoje milosti."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 411",
+      "tekst": [
+        "Dođi, Oče ubogih,",
+        "djelitelju dara svih,",
+        "dođi srca svjetlosti."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 411",
+      "tekst": [
+        "Tješitelju tako blag,",
+        "Ti nebeski goste drag,",
+        "slatki hlade duša svih."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 411",
+      "tekst": [
+        "Umornima odmore,",
+        "u vrućini lahore,",
+        "razgovore žalosnih."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 411",
+      "tekst": [
+        "Sjaju svijetla blaženog,",
+        "sjaj u srcu puka svog,",
+        "napuni nam dušu svu!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 411",
+      "tekst": [
+        "Bez božanstva Tvojega",
+        "čovjek je bez ičega,",
+        "tone sav u crnom zlu."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 411",
+      "tekst": [
+        "Nečiste nas umivaj,",
+        "suha srca zalivaj,",
+        "vidaj rane ranjenim."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 411",
+      "tekst": [
+        "Mekšaj ćudi kamene,",
+        "zagrij grudi ledene,",
+        "ne daj nama putem zlim."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 411",
+      "tekst": [
+        "Svim što vjeru imaju,",
+        "što se u Te ufaju,",
+        "sedam svojih dara daj."
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 411",
+      "tekst": [
+        "Daj nam krepost zaslužnu",
+        "i smrt lijepu, blaženu,",
+        "daj vjekovit svima raj."
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "Treći stih svake kitice pjeva se dvaput (Kantual to ispisuje pod notama 1. kitice); u kiticama je zapisan jednom.",
+    "U 3. kitici Pjevajte Gospodu ima treći stih „pun miline hlade tih”; Kantual „slatki hlade duša svih”. Zadržan je Kantual.",
+    "Na četvrti slog prvog i drugog stiha te na peti (a u ponavljanju i na treći) slog trećeg stiha pjevaju se dvije četvrtinke pod lukom.",
+    "„svijetla” i „lijepu” pjevaju se tako da je „ije” jedan slog.",
+    "Oznaka tempa u izvorniku: „Andante”. Snimka je izrađena u tempu od 60 polovinki u minuti, a za vježbu se može usporiti."
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "naslov": "Prosti, moj Bože",
+  "pocetniStih": "Prosti, moj Bože, kajem se, prosti",
+  "teme": [
+    "korizma"
+  ],
+  "izvor": {
+    "naziv": "Hrvatski crkveni kantual",
+    "mjesto": "Zagreb",
+    "godina": 1934,
+    "stranice": "287",
+    "broj": 11,
+    "skenovi": [
+      {
+        "oznaka": "str. 287",
+        "poveznica": "https://archive.org/details/KantualA4/page/n311/mode/1up"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Riječi i napjev",
+      "podatak": "Pučka pjesma; uz naslov u Kantualu stoji „(Dalmacija.)” (str. 287). Autor nije naveden."
+    },
+    {
+      "uloga": "Harmonizacija",
+      "podatak": "Ivan Ocvirk („Harm. Ivan Ocvirk.”, str. 287). Četveroglasni stavak ovdje nije preuzet."
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "Pjevajte Gospodu pjesmu novu (2013.), br. 456, str. 390. Isti dalmatinski napjev i harmonizacija Ivana Ocvirka. Pjevački glas u tom je zapisu za cijeli ton niži. Završne note prvih triju stihova traju po dvije dobe umjesto tri. U četvrtom je stihu prva nota četvrtinka, a zadnja polovinka bez korone.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=390",
+      "oznakaPoveznice": "Pjevajte Gospodu, str. 390"
+    },
+    {
+      "uloga": "Usporedba napjeva",
+      "podatak": "Ruža s. Domagoja Ljubičić u članku „Korizmene crkvene pučke popijevke” opisuje sedam taktova inačice br. 456 i pjevanje pripjeva na melodiju kitice. Napjev navodi i u Badurinovoj pjesmarici Pjevajte Gospodinu (Washington, 1968.).",
+      "poveznica": "https://www.klanjateljice.hr/liturgijski-kutak/korizmene-crkvene-pucke-popijevke/",
+      "oznakaPoveznice": "Analiza napjeva br. 456"
+    },
+    {
+      "uloga": "Koncertna izvedba",
+      "podatak": "Vokalisti Lada, crkva sv. Marka u Zagrebu, 7. svibnja 2014. Program za ovu izvedbu navodi Hrvatski crkveni kantual iz 1934. i obradu J. Primorca.",
+      "poveznica": "https://www.youtube.com/watch?v=Gomny5svqJw&t=871s",
+      "oznakaPoveznice": "Lado, početak pjesme (14 min 31 s)"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kantual 1934., str. 287 (pod notama)",
+      "tekst": [
+        "Prosti, moj Bože,",
+        "Kajem se, prosti:",
+        "Gle, u žalosti",
+        "Srce mi mre.",
+        "Pripjev: Prosti, moj Bože,",
+        "Moje slaboće,",
+        "Pakosne zloće",
+        "Prosti mi blag!"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 287",
+      "tekst": [
+        "Bez broja dare",
+        "Meni si dao,",
+        "A ja sam, jao,",
+        "Neharni stvor.",
+        "Prosti, moj Bože …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 287",
+      "tekst": [
+        "Milost mi Tvoja",
+        "Prečesto sinu,",
+        "Ali je rinuh",
+        "Od sebe ja.",
+        "Prosti, moj Bože …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 287",
+      "tekst": [
+        "Nema mi mira,",
+        "Premnoge dane",
+        "Peku me rane,",
+        "Ubog sam, nag.",
+        "Prosti, moj Bože …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 287",
+      "tekst": [
+        "Odavno veće",
+        "Crnu mi pakost,",
+        "Ludu mi mlakost",
+        "Podnosiš Ti.",
+        "Prosti, moj Bože …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 287",
+      "tekst": [
+        "Digoh se na Te",
+        "S paklenim zmajem,",
+        "Kajem se, kajem,",
+        "Isuse moj!",
+        "Prosti, moj Bože …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 287",
+      "tekst": [
+        "Zaslužih pako",
+        "Mnogo već puta,",
+        "Ludo odlutah",
+        "Od Tebe ja.",
+        "Prosti, moj Bože …"
+      ]
+    },
+    {
+      "izvor": "Kantual 1934., str. 287",
+      "tekst": [
+        "Mrzim na grijehe,",
+        "Oprati želim",
+        "Suzama vrelim",
+        "Svaki im trag.",
+        "Prosti, moj Bože …"
+      ]
+    }
+  ],
+  "napomene": [
+    "Prepisan je gornji, pjevački glas četveroglasnog stavka. Pratnja nije prepisana.",
+    "U Kantualu su 1. kitica i pripjev podloženi pod iste note, sa znakom ponavljanja: najprije se pjeva kitica, a zatim pripjev na isti napjev. Tako se pjeva i ovdje, iza svake kitice.",
+    "Mali misal (2020., K9) donosi istih osam kitica i pripjev; razlike su pravopisne (npr. „pak’o”). Ovdje je zadržan tekst Kantuala.",
+    "Mjera se mijenja kao u izvoru: taktovi s „Pro-sti, moj”, „ka-jem se”, „Gle, u ža-” i „sr-ce mi” su u 4/4, ostali u 3/4. Korona na zadnjoj noti u snimci je produljena za pola trajanja note.",
+    "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 88 četvrtinki u minuti, a za vježbu se može usporiti."
+  ],
+  "usporedba": {
+    "prvi": "Hrvatski crkveni kantual (1934.)",
+    "drugi": "Pjevajte Gospodu pjesmu novu (br. 456)",
+    "mapa": "usporedba-prosti-moj-boze-pg",
+    "razlika": "Isti dalmatinski napjev. U drugom zapisu svaka fraza završava kraće, završetak „srce mi mre” pjeva se bez korone, a melodija je za cijeli ton niža."
+  }
+}
+

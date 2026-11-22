@@ -1,0 +1,55 @@
+%abc-2.1
+%
+% Nek mine, Majko – pjevačka melodija, šest kitica i pripjev.
+%
+% Izvor: Hrvatski crkveni kantual, Zagreb 1934., str. 377–378, br. 4
+% („Nek mine, Majko, s lica Tvog.”, „(Cithara octochorda g. 1757.)”,
+% „Harm. dr. Vinko Žganec.”, Andante). Prepisan je gornji glas četveroglasnog
+% stavka. Pod notama je 1. kitica s pripjevom; kitice 2–6 otisnute su na str. 378.
+% Stihovi 3 i 4 pjevaju se na napjev stihova 1 i 2. Takt koji počinje na kraju
+% jednog stiha nastavlja se u sljedećem retku.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje.
+%
+X:4
+T:Nek mine, Majko
+M:3/4
+L:1/4
+Q:1/4=100
+K:F
+% --- 1. stih
+C | F2 G | A2 F | G2 F | E2
+w: Nek mi-ne, Maj-ko, s~li-ca Tvog
+w: Nad-vla-da, Maj-ko, đav-la On
+w: Već bje-ži e-vo cr-ni mrak
+w: On smi-lo-va se pu-ku svom,
+w: Iz sjaj-nih, Maj-ko, ra-na pet
+w: Sa stra-na svih se o-ri glas
+% --- 2. stih
+G | A2 c | c2 =B | c2
+w: ta tu-ga du-bo-ka,
+w: i svr-ši lju-ti boj,
+w: pred svije-tlom Nje-go-vim,
+w: što bje-še mno-go kriv,
+w: svu mi-lost iz-di-še,
+w: iz gru-di pu-ku tvom:
+% --- 3. stih
+C | F2 G | A2 F | G2 F | E2
+w: gle Si-na Tvo-ga pre-mi-log,
+w: Iz gro-ba u-sta na-po-kon
+w: Već sja, o Maj-ko, kri-ža znak
+w: Sad kr-stom ga i po-ko-rom
+w: A Sr-ce Mu je div-ni cvijet
+w: O vo-di, Maj-ko, u raj nas
+% --- 4. stih
+G | A2 c | c2 =B | c2
+w: pun sla-ve On se sja.
+w: po rije-či pro-roč-koj.
+w: nad hra-mom pre-sve-tim.
+w: sveđ pe-re mi-lo-stiv.
+w: s~kog lju-bav mi-ri-še.
+w: k~svom Si-nu u-skr-slom.
+% --- Pripjev (isti za sve kitice)
+"^Pripjev"c | d2 c | B2 A | G2 F | G2 C | F2 G | A2 G | A2 B | c2 c | (c2 B) | A2 A | G3 | F3 |]
+w: Sa Maj-kom Bo-žjom Ma-ri-jom svi poj-mo Kri-stu, Kra-lju svom: On vla-_da, on vla-da!

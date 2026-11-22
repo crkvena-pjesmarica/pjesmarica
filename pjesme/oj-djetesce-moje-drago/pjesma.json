@@ -1,0 +1,110 @@
+{
+  "naslov": "Oj, Djetešce moje drago",
+  "pocetniStih": "Oj, Djetešce moje drago, vesela sam Ti",
+  "teme": [
+    "Božić"
+  ],
+  "izvor": {
+    "naziv": "Karlo Kindlein i Vatroslav Kolander, Pjevnik – Kantuale crkvenih popievaka",
+    "mjesto": "Zagreb",
+    "godina": 1895,
+    "stranice": "176",
+    "skenovi": [
+      {
+        "oznaka": "Kolander 1895., str. 176 (NSK, digitalna zbirka; u pregledniku 183. snimka)",
+        "poveznica": "https://digitalna.nsk.hr/?pr=iiif.v.a&id=556384"
+      },
+      {
+        "oznaka": "tekst: Srce Isusovo 1932., br. 44, str. 481",
+        "poveznica": "https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=242"
+      },
+      {
+        "oznaka": "usporedno: obr. J. Kuničić (PDF)",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2016/02/Oj-djete%C5%A1ce-moje-drago-Prigorje-obr.-J.-Kuni%C4%8Di%C4%87.pdf"
+      }
+    ]
+  },
+  "osobe": [
+    {
+      "uloga": "Napjev",
+      "podatak": "„Oj djetešce.” u Kindlein–Kolanderovu Pjevniku (1895.), str. 176, s oznakom „Veselo.”, četveroglasno za orgulje; autor i podrijetlo nisu navedeni. Kuničićeva obrada isti napjev označuje kao prigorski („N: Prigorje”). Anđeosko cvijeće (1938.), br. 271, upućuje na „Kolander 176”."
+    },
+    {
+      "uloga": "Tekst",
+      "podatak": "Kolander 1895., str. 176: prva kitica pod notama, druga, treća i četvrta ispod nota. Molitvenik Srce Isusovo (1932.), br. 44, ima prve dvije kitice i prvu polovicu četvrte („Oj pastiri svu noć bdeći …”). Anđeosko cvijeće (1938.), br. 271, i Mali misal (2020., B6) imaju prve dvije. Najstarija pronađena potvrda teksta: Luka Ilić Oriovčanin, Narodni slavonski običaji (Zagreb 1846., str. 96–99), uz božićni običaj Betlema („O djetešce moje drago, vesela sam ti”; prema Tradicijskim crkvenim pučkim pjesmama Požeške biskupije, 2020., str. 264).",
+      "poveznica": "https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=242",
+      "oznakaPoveznice": "Srce Isusovo 1932., str. 481"
+    },
+    {
+      "uloga": "Usporedni notni zapis",
+      "podatak": "„Oj, Djetešce moje drago”, za solo i mješoviti zbor, napjev iz Prigorja, harmonizacija o. Jordan Kuničić, OP (crkvena-glazba.hr; godina obrade nije navedena), As-dur, 4/4, s tekstom prvih dviju kitica (= Mali misal): isti slijed tonova i ritam, pola stepena više, osim prve note u frazama „ve-se-la sam” i „sve mo-je si”, gdje Kuničić ima ton tercu više (b¹ = a¹ u G-duru, Kolander fis¹). Dio „Sinak mili …” pjeva zbor, ostalo solo sopran; Kuničić na kraju ima koronu.",
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2016/02/Oj-djete%C5%A1ce-moje-drago-Prigorje-obr.-J.-Kuni%C4%8Di%C4%87.pdf",
+      "oznakaPoveznice": "Kuničićeva obrada (PDF)"
+    }
+  ],
+  "kitice": [
+    {
+      "izvor": "Kolander 1895., str. 176, pod notama (= Srce Isusovo 1932., Mali misal)",
+      "tekst": [
+        "Oj, Djetešce moje drago,",
+        "vesela sam Ti,",
+        "Ti si moje milo blago,",
+        "spavalo bi Ti.",
+        "Sinak mili, moj ljubljeni,",
+        "nuder zaspi Ti,",
+        "oj golube moj mileni,",
+        "sve moje si Ti, sve moje si Ti."
+      ]
+    },
+    {
+      "izvor": "Kolander 1895., str. 176 (= Srce Isusovo 1932., Mali misal)",
+      "tekst": [
+        "Tebe Otac ljubi, slavi",
+        "vrhu svih ljudi;",
+        "jerbo si mu Sinak pravi,",
+        "i nitko drugi.",
+        "Lijepa moja Ti ružice,",
+        "mili Sinak moj!",
+        "Mirisava ljubičice,",
+        "željni golub moj, željni golub moj!"
+      ]
+    },
+    {
+      "izvor": "Kolander 1895., str. 176",
+      "tekst": [
+        "Ljubezan je Sin moj dragi",
+        "u pelenicah,",
+        "kako krotko spava blagi",
+        "sad u jaslicah.",
+        "Na nebesih sve zvijezdice",
+        "Kralju sjevaju,",
+        "i veselo svud ptičice",
+        "Njemu pjevaju, Njemu pjevaju."
+      ]
+    },
+    {
+      "izvor": "Kolander 1895., str. 176 (prva polovica i u Srcu Isusovu 1932.)",
+      "tekst": [
+        "Oj pastiri, svu noć bdeći,",
+        "gori stanite,",
+        "mladom Kralju prihodeći",
+        "dare nosite!",
+        "Oj pastiri, Kralj se vami",
+        "mladi raduje,",
+        "niti mari da gizdami",
+        "Njega svijet štuje, Njega svijet štuje."
+      ]
+    }
+  ],
+  "napomene": [
+    "Napjev je prepisan iz Kolandera (1895.), u izvornom G-duru i mjeri alla breve; prepisan je gornji glas četveroglasnog stavka. Prvi dio (četiri takta) Kolander bilježi sa znakom ponavljanja i dvama redcima teksta; ovdje je ispisan dvaput.",
+    "Kolander prvu notu u frazama „ve-se-la sam” i „sve mo-je si” (taktovi 3, 7, 15 i 17) bilježi kao fis¹, pa slijedi skok na c² (povećana kvarta). Kuničić na tim mjestima ima a¹ (u njegovu As-duru b¹). Prepisan je Kolander; nota je na skenu jasna na sva tri otisnuta mjesta. U 3. taktu Kolander ima i luk od fis¹ prema c², iako su ispod dva sloga; ovdje nije prenesen.",
+    "Zadnji slog 6. stiha proteže se preko dviju nota (h¹–a¹), a zadnji slog 8. stiha pri prvom pjevanju preko četiriju (g¹–h¹–d²–h¹), kao u Kolandera (luk) i Kuničića.",
+    "Ponavljanje zadnjeg polustiha („sve moje si Ti”) Kolander ispisuje samo za prvu kiticu; u ostalima je ponovljen zadnji polustih po istom napjevu, kako to za drugu kiticu bilježi i Mali misal („željni golub moj, željni golub moj”).",
+    "Tekst prema Kolanderu, s pravopisom „ije” i velikim slovima (Ti, Sinak, Kralj) kao u molitveniku Srce Isusovo (1932.). Kolander piše „Liepa”, „zviezdice”, „sviet” i malim slovom „ti”, „sinak”, „kralj”. Oblici „pelenicah”, „jaslicah”, „nebesih”, „vami”, „gizdami”, „gori stanite” i „sjevaju” zadržani su. Molitvenik 1932. ima „Gore stanite”.",
+    "treća i četvrta kitica (Kolander) nisu u Malom misalu ni u Anđeoskom cvijeću; molitvenik 1932. ima samo prvu polovicu četvrte. Uvrštene su kao potvrđene kitice iste inačice.",
+    "„Lijepa”, „zvijezdice” i „svijet” pjevaju se tako da je „ije” jedan slog; „vrhu” ima dva sloga (vr-hu).",
+    "Snimka je izrađena u tempu od 60 polovinki u minuti; izvor ima samo oznaku „Veselo.”, a za vježbu se može usporiti.",
+    "Čađavički napjev (zapis Ivana Sučića iz 1953., s pripjevom „Gloria”) potpuno je drukčiji i nalazi se na zasebnoj stranici „Oj, Djetešce moje drago (Čađavica)”."
+  ]
+}

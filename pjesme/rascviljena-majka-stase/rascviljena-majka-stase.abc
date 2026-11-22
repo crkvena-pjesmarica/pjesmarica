@@ -1,0 +1,80 @@
+%abc-2.1
+%
+% Rascviljena Majka staše – kreševski napjev križnoga puta, petnaest strofa
+% i odgovor.
+%
+% Izvor: fra Augustin Kristić, „Pučki crkveni napjevi u Kreševu”, Sveta
+% Cecilija, br. 3 (1932.), str. 105 („Lagano”). „Napjev za strofe pobožnosti
+% križnoga puta”; napjeve je u Kreševu zapisao fra Mladen Momčinović.
+% Pod notama je 1. strofa. Iza svake strofe pjeva se odgovor „Od bolesti,
+% Majko sveta …”, koji ima isti broj slogova; ovdje se pjeva na isti napjev.
+% Izvor, osobe i napomene: pjesma.json (u istoj mapi).
+%
+% Q: je izbor za učenje (izvor: „Lagano”).
+%
+X:1
+T:Rascviljena Majka staše
+M:2/4
+L:1/16
+Q:1/8=80
+K:C
+% --- 1. stih strofe
+G3 A (BB) A2 | c2 c2 B2 A2 |
+w: Ras-cvi-lje_ na maj-ka sta-še,
+w: Tad tu-ža_ še i pla-ka-še,
+w: Ko-ji čo_ vjek ne~b' pla-ka-o,
+w: Tko se ne_ bi raz-ža-li-o,
+w: Za-rad grije_ ha svo-ga pu-ka
+w: Gle-da Si_ na pre-lju-blje-na,
+w: Vrut-če ži_ vi od lju-ba-vi,
+w: Tvo-ga Si_ na ra-nje-no-ga,
+w: Čim' da s~To_ bom, Maj-ko, tu-žim,
+w: Bli-zu kri_ ža s~To-bom sta-ti,
+w: Dje-vo dje_ va, Ti si di-ka,
+w: Čin' me Sin_ ka križ no-si-ti,
+w: Čin' me ra_ nam na-hra-ni-ti,
+w: Da me pla_ men ne o-pa-li,
+w: Ka-da um_ rem ja, I-su-se,
+% --- 2. stih strofe
+c2 c2 B2 A2 | A2 G2 G2 A2 |
+w: bli-zu kri-ža ter pla-ka-še
+w: i drh-ta-še kad gle-da-še
+w: kad bi maj-ku u-gle-da-o
+w: Maj-ku Bo-žju pro-mi-sli-o
+w: vi-di Sin-ka sad u mu-kah,
+w: u-mi-ru-ći za-pu-šće-na,
+w: Sr-ce mo-je daj da ži-vi
+w: za me ve-le mu-če-no-ga,
+w: pro-pe-to-me vjer-no slu-žim,
+w: me-ne Te-bi sdru-ži-va-ti
+w: već mi ne-moj bi-ti gor-ka,
+w: di-o-ni-kom mu-ke bi-ti,
+w: kr-vlju Si-na na-po-ji-ti
+w: sve-ta Dje-vo, Ti me bra-ni
+w: nek mi Maj-ke Tvo-je su-ze
+% --- 3. stih strofe
+F2 G2 G2 c2 | (B2 A2 G2) A2 | G4 z4 |
+w: mu-ke si-na je__ di-nog.
+w: mu-ke Si-na je__ di-nog.
+w: u to-li-koj ža__ lo-sti?
+w: u to-li-koj ža__ lo-sti?
+w: o-štrim bi-čem pod__ lo-žna.
+w: ka-da gor-ko iz__ da-hnu.
+w: i da s~To-bom pro__ pla-če.
+w: mu-ke sa mnom raz__ dije-li.
+w: do-kle bu-dem ži__ vje-ti.
+w: u ža-lo-sti ja__ že-lim.
+w: čin' me s~To-bom pla__ ka-ti.
+w: ra-ne sve-te što__ va-ti.
+w: i križ Nje-gov no__ si-ti.
+w: na dan su-da stra__ šno-ga.
+w: du-šu ra-jom ob__ da-re.
+% --- Odgovor, 1. stih
+"^Odgovor"G3 A (BB) A2 | c2 c2 B2 A2 |
+w: Od bo-le_ sti, Maj-ko sve-ta,
+% --- Odgovor, 2. stih
+c2 c2 B2 A2 | A2 G2 G2 A2 |
+w: ra-ne Sin-ka Tvog pro-pe-ta
+% --- Odgovor, 3. stih
+F2 G2 G2 c2 | (B2 A2 G2) A2 | G4 z4 |]
+w: nek' nam bu-du u__ sr-cu.
