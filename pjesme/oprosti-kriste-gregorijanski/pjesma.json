@@ -12,7 +12,7 @@
     "stranice": "473",
     "skenovi": [
       {
-        "oznaka": "str. 473 (note i sedam kitica na hrvatskom i latinskom)",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 473 (note i sedam kitica na hrvatskom i latinskom)",
         "poveznica": "https://archive.org/details/KantualA4/page/n497/mode/1up"
       }
     ]
@@ -22,19 +22,19 @@
       "uloga": "Napjev",
       "podatak": "Gregorijanski himan Svih svetih „Placare, Christe, servulis”, VIII. način. Gornji je glas prepisan iz harmonizacije Franje Dugana u Hrvatskom crkvenom kantualu.",
       "poveznica": "https://archive.org/details/KantualA4/page/n497/mode/1up",
-      "oznakaPoveznice": "Kantual, str. 473"
+      "oznakaPoveznice": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 473"
     },
     {
       "uloga": "Riječi",
       "podatak": "Isti hrvatski prijevod objavio je Milan Pavelić u knjizi Crkveni himni, 2. izdanje, Zagreb 1945., str. 112–113 (večernja i jutrenja Svih svetih).",
-      "poveznica": "https://archive.org/download/crkveni_himni-milan_pavelic/crkveni_himni-milan_pavelic.pdf#page=76",
-      "oznakaPoveznice": "Pavelić, str. 112–113"
+      "poveznica": "https://archive.org/details/crkveni_himni-milan_pavelic/page/n75/mode/1up",
+      "oznakaPoveznice": "Milan Pavelić, Crkveni himni, 2. izdanje (Zagreb, 1945.), str. 112–113"
     },
     {
       "uloga": "Usporedni latinski zapis",
       "podatak": "Liber usualis (Solesmes, 1961.), str. 1730–1731, donosi taj napjev u kvadratnoj notaciji. U drugom stihu latinski završetak „-am” ima tri tona; Dugan u Kantualu na završetku toga stiha donosi jedan dulji ton.",
       "poveznica": "https://gregobase.selapa.net/chant.php?id=2829",
-      "oznakaPoveznice": "Liber usualis, sken s početkom na str. 1730"
+      "oznakaPoveznice": "Placare, Christe, servulis (Liber usualis, 1961., str. 1730–1731)"
     }
   ],
   "kitice": [

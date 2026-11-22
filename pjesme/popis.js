@@ -48,7 +48,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "Božić"
   ],
-  "izvor": "Pavlinski zbornik, fol. 102r (napjev „Dete se rodi vu Betleheme”), prema Virtualnom svitku Hrvatskoga katoličkog sveučilišta, Zagreb 1644., str. fol. 102r",
+  "izvor": "Pavlinski zbornik (napjev „Dete se rodi vu Betleheme”), rukopis, Nacionalna i sveučilišna knjižnica u Zagrebu, R 3629, 1644., fol. 102r",
   "zvuk": "pjesme/bog-se-rodi-vu-betleheme-pavlinski/zvuk/bog-se-rodi-vu-betleheme-pavlinski.mp3",
   "pocetak": [
    0,
@@ -384,7 +384,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "korizma"
   ],
-  "izvor": "Pavlinski zbornik, rukopis, NSK, Zagreb 1644., str. fol. 146r–147v",
+  "izvor": "Pavlinski zbornik, rukopis, Nacionalna i sveučilišna knjižnica u Zagrebu, R 3629, 1644., fol. 146r–147v",
   "zvuk": "pjesme/hodte-k-mene-veli-kristus/zvuk/hodte-k-mene-veli-kristus.mp3",
   "pocetak": [
    0,
@@ -426,7 +426,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "misne"
   ],
-  "izvor": "Crkvena pjesmarica za ženska srednja učilišta, Zagreb 1909., str. 45, br. 51",
+  "izvor": "Crkvena pjesmarica za srednje škole, Zagreb 1907., str. 45, br. 51",
   "zvuk": "pjesme/ime-stujem-trojstva-presvetoga/zvuk/ime-stujem-trojstva-presvetoga.mp3",
   "pocetak": [
    0,
@@ -973,7 +973,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "marijanske"
   ],
-  "izvor": "Crkvena pjesmarica Vilka Novaka (I. dio; sken Ureda za crkvenu glazbu Varaždinske biskupije), Zagreb 1909., str. 68–69, br. 74",
+  "izvor": "Crkvena pjesmarica za srednje škole, Zagreb 1907., str. 68–69, br. 74",
   "zvuk": "pjesme/marijo-ti-mila-majcice/zvuk/marijo-ti-mila-majcice.mp3",
   "pocetak": [
    0,
@@ -1029,7 +1029,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "Uzašašće"
   ],
-  "izvor": "Pavlinski zbornik, rukopis, NSK, Zagreb 1644., str. fol. 129v–131r",
+  "izvor": "Pavlinski zbornik, rukopis, Nacionalna i sveučilišna knjižnica u Zagrebu, R 3629, 1644., fol. 129v–131r",
   "zvuk": "pjesme/na-nebesa-jezus-pojde/zvuk/na-nebesa-jezus-pojde.mp3",
   "pocetak": [
    0,
@@ -1326,7 +1326,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "korizma"
   ],
-  "izvor": "Crkvena pjesmarica za ženska srednja učilišta (Vilko Novak), Zagreb 1900., str. 48–49, br. 33",
+  "izvor": "Crkvena pjesmarica za ženska srednja učilišta (Vilko Novak), Zagreb, bez godine, str. 48–49, br. 33",
   "zvuk": "pjesme/o-isuse-daj-da-pjevam/zvuk/o-isuse-daj-da-pjevam.mp3",
   "pocetak": [
    0,
@@ -1397,7 +1397,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "marijanske"
   ],
-  "izvor": "Tradicijske crkvene pučke pjesme Požeške biskupije (zapis Ivana Sučića, Čađavica 1953.–1957.), Požega 2020., str. 175, br. 160",
+  "izvor": "Tradicijske crkvene pučke pjesme na području Požeške biskupije (rukopisni zapis Ivana Sučića), Požega 2020., str. 175, br. 160",
   "zvuk": "pjesme/o-marijo-majko-slatki-moj-pokoju/zvuk/o-marijo-majko-slatki-moj-pokoju.mp3",
   "pocetak": [
    0,
@@ -1467,7 +1467,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "Božić"
   ],
-  "izvor": "Crkvena pjesmarica za ženska srednja učilišta (Vilko Novak), Zagreb 1900., str. 41, br. 24",
+  "izvor": "Crkvena pjesmarica za ženska srednja učilišta (Vilko Novak), Zagreb, bez godine, str. 41, br. 24",
   "zvuk": "pjesme/o-pastiri-cudo-novo/zvuk/o-pastiri-cudo-novo.mp3",
   "pocetak": [
    0,
@@ -1509,7 +1509,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "marijanske"
   ],
-  "izvor": "Crkvena pjesmarica za ženska srednja učilišta, Zagreb 1909., str. 64, br. 70",
+  "izvor": "Crkvena pjesmarica za srednje škole, Zagreb 1907., str. 64, br. 70",
   "zvuk": "pjesme/o-pruzi-mile-ruke/zvuk/o-pruzi-mile-ruke.mp3",
   "pocetak": [
    0,
@@ -1692,7 +1692,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "misne"
   ],
-  "izvor": "Crkvena pjesmarica za ženska srednja učilišta, Zagreb 1909., str. 43, br. 49",
+  "izvor": "Crkvena pjesmarica za srednje škole, Zagreb 1907., str. 43, br. 49",
   "zvuk": "pjesme/ostri-suce-svih-grjesnika/zvuk/ostri-suce-svih-grjesnika.mp3",
   "pocetak": [
    0,
@@ -1804,7 +1804,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "korizma"
   ],
-  "izvor": "Crkvena pjesmarica Vilka Novaka, Zagreb 1909., str. 30–31, br. 34",
+  "izvor": "Crkvena pjesmarica za srednje škole, Zagreb 1907., str. 30–31, br. 34",
   "zvuk": "pjesme/pocinje-se-strasna-muka/zvuk/pocinje-se-strasna-muka.mp3",
   "pocetak": [
    0,
@@ -2044,7 +2044,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "Srce Isusovo"
   ],
-  "izvor": "Virgini Matri: crkvena pjesmarica za dvo- i troglasni ženski zbor uz pratnju orgulja, undefined 1921., str. 84, br. 5",
+  "izvor": "Virgini Matri: crkvena pjesmarica za dvo- i troglasni ženski zbor uz pratnju orgulja, Zagreb 1921., str. 84, br. 5",
   "zvuk": "pjesme/srce-bozansko/zvuk/srce-bozansko.mp3",
   "pocetak": [
    0,
@@ -2231,7 +2231,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "misne"
   ],
-  "izvor": "Virgini Matri: crkvena pjesmarica za dvo- i troglasni ženski zbor uz pratnju orgulja, undefined 1921., str. 123, br. 4",
+  "izvor": "Virgini Matri: crkvena pjesmarica za dvo- i troglasni ženski zbor uz pratnju orgulja, Zagreb 1921., str. 123, br. 4",
   "zvuk": "pjesme/tebe-boga-hvalimo/zvuk/tebe-boga-hvalimo.mp3",
   "pocetak": [
    0,
@@ -2301,7 +2301,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "marijanske"
   ],
-  "izvor": "Mali misal (tekst); napjev: Ave de Fátima, notni list Svetišta u Fatimi, Zagreb 2020., str. 237, br. M 22",
+  "izvor": "Mali misal za tradicionalnu latinsku misu, ur. Igor Jurić, prvo izdanje, Društvo Benedictus, Zagreb 2020., str. 237, br. M 22",
   "zvuk": "pjesme/trinaestog-se-svibnja/zvuk/trinaestog-se-svibnja.mp3",
   "pocetak": [
    0,
@@ -2542,7 +2542,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "svetačke"
   ],
-  "izvor": "Antiphonale sacrosanctae Romanae Ecclesiae (Antiphonale Romanum), Rim 1912., str. 654–655",
+  "izvor": "Antiphonale sacrosanctae Romanae Ecclesiae pro diurnis horis, Rim, Typis Polyglottis Vaticanis, 1912., str. 654–655",
   "zvuk": "pjesme/vi-krasne-zvijezde-gregorijanski/zvuk/vi-krasne-zvijezde-gregorijanski.mp3",
   "pocetak": [
    0,
@@ -2585,7 +2585,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "euharistijske"
   ],
-  "izvor": "Crkvena pjesmarica za ženska srednja učilišta, Zagreb 1909., str. 47, br. 53",
+  "izvor": "Crkvena pjesmarica za srednje škole, Zagreb 1907., str. 47, br. 53",
   "zvuk": "pjesme/za-tobom-mi-vene-dusa/zvuk/za-tobom-mi-vene-dusa.mp3",
   "pocetak": [
    0,
@@ -2826,7 +2826,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "svetačke"
   ],
-  "izvor": "Crkvena pjesmarica za ženska srednja učilišta, Zagreb 1909., str. 73, br. 79",
+  "izvor": "Crkvena pjesmarica za srednje škole, Zagreb 1907., str. 73, br. 79",
   "zvuk": "pjesme/zdravo-sveta-katarina-strnad/zvuk/zdravo-sveta-katarina-strnad.mp3",
   "pocetak": [
    0,
@@ -2840,7 +2840,7 @@ window.POPIS_PJESAMA = [
   "teme": [
    "svetačke"
   ],
-  "izvor": "Crkvena pjesmarica za ženska srednja učilišta, Zagreb 1909., str. 72, br. 78",
+  "izvor": "Crkvena pjesmarica za srednje škole, Zagreb 1907., str. 72, br. 78",
   "zvuk": "pjesme/zdravo-sveta-katarina-novak-78/zvuk/zdravo-sveta-katarina-novak-78.mp3",
   "pocetak": [
    0,

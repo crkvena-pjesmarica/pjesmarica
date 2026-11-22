@@ -5,25 +5,25 @@
     "Božić"
   ],
   "izvor": {
-    "naziv": "Pavlinski zbornik, fol. 102r (napjev „Dete se rodi vu Betleheme”), prema Virtualnom svitku Hrvatskoga katoličkog sveučilišta",
-    "mjesto": "Zagreb",
+    "naziv": "Pavlinski zbornik (napjev „Dete se rodi vu Betleheme”)",
+    "mjesto": "rukopis, Nacionalna i sveučilišna knjižnica u Zagrebu, R 3629,",
     "godina": 1644,
     "stranice": "fol. 102r",
     "skenovi": [
       {
-        "oznaka": "HKS, Virtualni svitak (prijepis i tekst)",
+        "oznaka": "Amalija Štuban, „Najstarija hrvatska božićna popijevka”, Virtualni svitak Hrvatskoga katoličkog sveučilišta",
         "poveznica": "https://unicath.hr/povijest/virtualni-svitak/najstarija-hrvatska-bozicna-popijevka"
       },
       {
-        "oznaka": "Pavlinski zbornik 1644. (Wikimedia Commons)",
-        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf"
+        "oznaka": "Dete se rodi vu Betleheme (Pavlinski zbornik, 1644., NSK R 3629, fol. 102r)",
+        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=265"
       },
       {
-        "oznaka": "Dobrinj, 1955. (snimka)",
+        "oznaka": "Vinko Žganec, „Bog se rodi Vitlijomi”, Dobrinj na Krku, 1955. Fonoteka Staroslavenskoga instituta, CD 16, br. 8",
         "poveznica": "https://stin.hr/wp-content/uploads/2021/06/CD-16-8.ogg"
       },
       {
-        "oznaka": "Lanišće, 1957. (snimka)",
+        "oznaka": "Vinko Žganec, „Bog se rodi Vitlijomi”, Lanišće, 1957. Fonoteka Staroslavenskoga instituta, CD 34, br. 7",
         "poveznica": "https://stin.hr/wp-content/uploads/2021/06/CD-34-7.ogg"
       }
     ]
@@ -33,19 +33,17 @@
       "uloga": "Napjev",
       "podatak": "Pavlinski zbornik (1644.), fol. 102r: „Eadem [Dete se rodi vu Betleheme]”, menzuralna notacija na četiri crte. Zbornik bilježi tri napjeva pjesme „Dete se rodi vu Betleheme” (kajkavske inačice pjesme „Puer natus in Betlehem”). Za „Bog se rodi vu Betleheme” upućuje da se pjeva na jedan od njih. Prepisan je suvremeni prijepis jednoga od triju napjeva, kako ga donosi Hrvatsko katoličko sveučilište (A. Štuban, Virtualni svitak).",
       "poveznica": "https://unicath.hr/povijest/virtualni-svitak/najstarija-hrvatska-bozicna-popijevka",
-      "oznakaPoveznice": "HKS, Virtualni svitak"
+      "oznakaPoveznice": "Amalija Štuban, „Najstarija hrvatska božićna popijevka”, Virtualni svitak Hrvatskoga katoličkog sveučilišta"
     },
     {
       "uloga": "Riječi",
-      "podatak": "Kajkavska popijevka „Bog se rodi vu Betleheme” iz Pavlinskog zbornika (1644.), u obliku koji donosi HKS, s 15 dvostiha. To je kajkavska inačica srednjovjekovne čakavske pjesme „Bog se rodi v Vitliomi”, zapisane oko 1380. u Pariškoj pjesmarici (Code slave 11). Usporedbu starih zapisa donosi A. Kapetanović.",
-      "poveznica": "https://hrcak.srce.hr/file/78918",
-      "oznakaPoveznice": "Kapetanović"
+      "podatak": "Kajkavska popijevka „Bog se rodi vu Betleheme” iz Pavlinskog zbornika (1644.), u obliku koji donosi HKS, s 15 dvostiha. To je kajkavska inačica srednjovjekovne čakavske pjesme „Bog se rodi v Vitliomi”, zapisane oko 1380. u Pariškoj pjesmarici (Bibliothèque nationale de France, Slave 11, fol. 196r–v). Usporedbu starih zapisa donosi A. Kapetanović.",
+      "poveznica": "https://hrcak.srce.hr/file/78918#page=9",
+      "oznakaPoveznice": "Amir Kapetanović, „Odraz najstarije hrvatske pjesmarice (1380.) u petrogradskom Berčićevu zborniku br. 5 (XV. st.)”, Colloquia Maruliana 19 (2010.), str. 26–29"
     },
     {
       "uloga": "Snimke čakavske inačice",
-      "podatak": "Staroslavenski institut čuva snimke čakavske inačice „Bog se rodi v Vitliomi” iz Dobrinja (1955., CD 16/8) i Lanišća (1957., CD 34/7).",
-      "poveznica": "https://stin.hr/sadrzaj/8639/",
-      "oznakaPoveznice": "fonoteka STIN"
+      "podatak": "Staroslavenski institut čuva snimke čakavske inačice „Bog se rodi v Vitliomi” iz Dobrinja (1955., CD 16/8) i Lanišća (1957., CD 34/7)."
     }
   ],
   "kitice": [

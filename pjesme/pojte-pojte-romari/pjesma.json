@@ -12,11 +12,11 @@
     "broj": 259,
     "skenovi": [
       {
-        "oznaka": "napjev: Žganec 1950., br. 259, str. 160",
+        "oznaka": "Vinko Žganec, Narodne popijevke Hrvatskog zagorja, I. Napjevi (Zagreb, 1950.), br. 259, str. 160. „Pojte, pojte, romari”, Luka",
         "poveznica": "https://dizbi.hazu.hr/d17b118n/main/r/mm/38h/rmm38hbpj71o.pdf#page=172"
       },
       {
-        "oznaka": "tekst: Žganec 1952., br. 259, str. 158",
+        "oznaka": "Vinko Žganec, Narodne popijevke Hrvatskog zagorja, II. Tekstovi (Zagreb, 1952.), br. 259, str. 158. Tekst prema Franji Hladu iz Luke, zapisan 26. rujna 1947.",
         "poveznica": "https://dizbi.hazu.hr/d17b118n/main/r/b3/p8t/rb3p8tz45j4e.pdf#page=168"
       }
     ]
@@ -26,19 +26,19 @@
       "uloga": "Napjev",
       "podatak": "Kajkavska hodočasnička pjesma. Zapisao Vinko Žganec 26. IX. 1947. od Franje Hlada (r. 1905.), seljaka iz Luke; pjevač ju je „čuo pjevati romare iz Kraljevca n/S, kotar Klanjec” (Žganec, uvodna studija, bilješka uz br. 259). Dvoglasni zapis u Es-duru, 6/8, ♩. = 55; prepisan je gornji glas.",
       "poveznica": "https://dizbi.hazu.hr/d17b118n/main/r/mm/38h/rmm38hbpj71o.pdf#page=172",
-      "oznakaPoveznice": "Žganec 1950., br. 259"
+      "oznakaPoveznice": "Vinko Žganec, Narodne popijevke Hrvatskog zagorja, I. Napjevi (Zagreb, 1950.), br. 259, str. 160. „Pojte, pojte, romari”, Luka"
     },
     {
       "uloga": "Riječi",
       "podatak": "Žganec, Narodne popijevke Hrvatskog zagorja, sv. II: Tekstovi (1952.), br. 259: prva kitica i dvanaest stihova bez podjele na kitice.",
       "poveznica": "https://dizbi.hazu.hr/d17b118n/main/r/b3/p8t/rb3p8tz45j4e.pdf#page=168",
-      "oznakaPoveznice": "Žganec 1952., br. 259"
+      "oznakaPoveznice": "Vinko Žganec, Narodne popijevke Hrvatskog zagorja, II. Tekstovi (Zagreb, 1952.), br. 259, str. 158. Tekst prema Franji Hladu iz Luke, zapisan 26. rujna 1947."
     },
     {
       "uloga": "Snimka",
       "podatak": "Snimka iz Kaptola od 29. svibnja 2008. donosi izvedbu s nastavkom „Ružmarin je lepi cvet”.",
       "poveznica": "https://www.youtube.com/watch?v=EIga1RHaXVY",
-      "oznakaPoveznice": "izvedba Kaptol 2008."
+      "oznakaPoveznice": "Folklorni ansambl SKUD-a „Ivan Goran Kovačić”, „Pojte pojte romari” i „Ružmarin je lepi cvet”, Kaptol, 29. svibnja 2008. (snimka)"
     }
   ],
   "kitice": [

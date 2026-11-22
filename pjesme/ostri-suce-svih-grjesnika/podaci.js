@@ -5,7 +5,7 @@ window.PJESMA = {
  "teme": [
   "misne"
  ],
- "izvorKratko": "Crkvena pjesmarica za ženska srednja učilišta, Zagreb 1909., str. 43, br. 49",
+ "izvorKratko": "Crkvena pjesmarica za srednje škole, Zagreb 1907., str. 43, br. 49",
  "pocetak": [0,5.805],
  "tempo": 88,
  "mjera": "2/4",
@@ -232,7 +232,7 @@ window.PJESMA = {
  "kitice": [
   {
    "broj": 1,
-   "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 49, str. 43.",
+   "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 49, str. 43.",
    "tekst": [
     "Oštri suče svih grješnika,",
     "Blagi oče pokornika,",
@@ -271,7 +271,7 @@ window.PJESMA = {
   },
   {
    "broj": 2,
-   "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 49, str. 43.",
+   "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 49, str. 43.",
    "tekst": [
     "Tvoja ruka sve nas brani,",
     "Svak’ dan svijet i zvjerad hrani,",
@@ -310,7 +310,7 @@ window.PJESMA = {
   },
   {
    "broj": 3,
-   "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 49, str. 43.",
+   "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 49, str. 43.",
    "tekst": [
     "Blago sunce, kiša plodna,",
     "Kad nam čine polja rodna,",

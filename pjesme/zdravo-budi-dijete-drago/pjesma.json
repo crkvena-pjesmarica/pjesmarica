@@ -12,12 +12,8 @@
     "broj": 803,
     "skenovi": [
       {
-        "oznaka": "str. 709, br. 803",
-        "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=709"
-      },
-      {
-        "oznaka": "Pavlinski zbornik 1644. (Wikimedia Commons)",
-        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf"
+        "oznaka": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), br. 803, str. 709",
+        "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n708/mode/1up"
       }
     ]
   },
@@ -28,13 +24,13 @@
     },
     {
       "uloga": "Riječi",
-      "podatak": "Četiri kitice prema pjesmarici Pjevajte Gospodu, u posuvremenjenu obliku.",
-      "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf",
-      "oznakaPoveznice": "Pavlinski zbornik"
+      "podatak": "Četiri kitice u posuvremenjenom jezičnom obliku preuzete su iz pjesmarice Pjevajte Gospodu pjesmu novu (Zagreb, 2010.), br. 803, str. 709."
     },
     {
       "uloga": "Usporedni notni zapis",
-      "podatak": "Pavlinski zbornik iz 1644. bilježi napjev kvadratnom notacijom na četiri crte."
+      "podatak": "U Pavlinskom zborniku pjesma počinje riječima „Zdravo budi mlado Dete”. Napjev je zapisan na četiri crte. Janko Barlè u knjizi Pavlinska pjesmarica iz godine 1644. (Zagreb, 1917., br. 23, str. 19) navodi da je Franjo Dugan prema tom napjevu izradio harmonizaciju objavljenu u glazbenom prilogu Svete Cecilije 1916., br. 6, str. 22.",
+      "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=293",
+      "oznakaPoveznice": "Zdravo budi mlado Dete (Pavlinski zbornik, 1644., NSK R 3629, fol. 116r–117r)"
     }
   ],
   "kitice": [
@@ -69,7 +65,7 @@
   ],
   "napomene": [
     "Drugi stih svake kitice ponavlja se, kao u izvoru (znak ponavljanja).",
-    "Na „-di” (budi) pjevaju se dvije note pod lukom (a–g), a u drugom stihu dvije note na „-ce” (srce). drugi stih četvrte kitice ima slog manje („koje sve si stvorilo”), pa se ovdje na „-ri-” i „-lo” pjevaju po dvije note.",
+    "Na „-di” (budi) pjevaju se dvije note pod lukom (a–g), a u drugom stihu dvije note na „-ce” (srce). Drugi stih četvrte kitice ima slog manje („koje sve si stvorilo”), pa se ovdje na „-ri-” i „-lo” pjevaju po dvije note.",
     "Prepisan je gornji glas. Snimka je izrađena u tempu od 72 polovinke u minuti."
   ]
 }

@@ -5,7 +5,7 @@ window.PJESMA = {
  "teme": [
   "korizma"
  ],
- "izvorKratko": "Pavlinski zbornik, rukopis, NSK, Zagreb 1644., str. fol. 146r–147v",
+ "izvorKratko": "Pavlinski zbornik, rukopis, Nacionalna i sveučilišna knjižnica u Zagrebu, R 3629, 1644., fol. 146r–147v",
  "pocetak": [0,5.805],
  "tempo": 88,
  "mjera": "4/4",

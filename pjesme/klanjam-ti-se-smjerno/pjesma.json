@@ -11,7 +11,7 @@
     "stranice": "425",
     "skenovi": [
       {
-        "oznaka": "str. 425",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 425",
         "poveznica": "https://archive.org/details/KantualA4/page/n449/mode/1up"
       }
     ]
@@ -24,14 +24,14 @@
     {
       "uloga": "Kitice",
       "podatak": "Srce Isusovo (1932.), br. 83, Anđeosko cvijeće (1938.), br. 155, i Mali misal (2020.), S12, imaju istih sedam kitica.",
-      "poveznica": "https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=255",
-      "oznakaPoveznice": "Srce Isusovo 1932."
+      "poveznica": "https://archive.org/details/srce_isusovo_spasenje_nase_molitvenik_1932/page/n254/mode/1up",
+      "oznakaPoveznice": "Srce Isusovo, spasenje naše, 6. izdanje (Zagreb, 1932.), str. 506–507"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Liber Usualis (1961.), str. 1855 („Adoro te devote”, 5. modus, kvadratna notacija), u F-duru, cijeli ton više. Slijed tonova jednak je u sva četiri stiha, i nota uz latinski slog „A-dó-ro”; neume od dviju nota odgovaraju Kantualovim osminkama pod gredom, a točke na kraju polustihova Kantualovim četvrtinkama. „Amen” ondje nije notiran.",
       "poveznica": "https://archive.org/details/TheLiberUsualis1961/page/n2098/mode/1up",
-      "oznakaPoveznice": "Liber Usualis 1961, str. 1855"
+      "oznakaPoveznice": "Liber usualis (1961.), str. 1855"
     }
   ],
   "kitice": [

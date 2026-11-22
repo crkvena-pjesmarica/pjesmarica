@@ -12,7 +12,7 @@
     "broj": "10",
     "skenovi": [
       {
-        "oznaka": "str. 201",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 201",
         "poveznica": "https://archive.org/details/KantualA4/page/n225/mode/1up"
       }
     ]
@@ -26,13 +26,13 @@
       "uloga": "Kitice",
       "podatak": "Anđeosko cvijeće (1938.), br. 53, i Virgini Matri (1921.), str. 29, imaju iste tri kitice.",
       "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n23/mode/1up",
-      "oznakaPoveznice": "Anđeosko cvijeće 1938."
+      "oznakaPoveznice": "Franjo Perše, Anđeosko cvijeće (Zagreb, 1938.), str. 32–33"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Virgini Matri (1921.), str. 29, br. 5 („O mladice”, „Cithara octochorda g. 1704.”, harm. F. Dugan), mala terca više (c-mol). Slijed tonova i ritam jednaki su u svih šesnaest taktova osim 4. takta: na slogu „ri” (Marijo) ondje je povišen ton (h, što odgovara gis prema ovom zapisu), a u Kantualu g.",
       "poveznica": "https://archive.org/details/virgini_matri_crkvena_pjesmarica_za_dvo_i_troglasni_zenski_zbor_uz_pratnju_orgulja_1921/page/n19/mode/1up",
-      "oznakaPoveznice": "Virgini Matri, str. 29"
+      "oznakaPoveznice": "Virgini Matri, crkvena pjesmarica za dvo- i troglasni ženski zbor (Zagreb, 1921.), str. 29"
     }
   ],
   "kitice": [

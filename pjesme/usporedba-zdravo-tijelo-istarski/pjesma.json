@@ -13,11 +13,11 @@
     "broj": 4,
     "skenovi": [
       {
-        "oznaka": "pjevani dio, str. 125",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 125 (pjevani dio)",
         "poveznica": "https://archive.org/details/KantualA4/page/n149/mode/1up"
       },
       {
-        "oznaka": "kitice, str. 126",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 126 (tekst kitica)",
         "poveznica": "https://archive.org/details/KantualA4/page/n150/mode/1up"
       }
     ]
@@ -31,13 +31,13 @@
       "uloga": "Usporedba zapisa",
       "podatak": "Kantual iz 1934. bilježi isti slijed tonova za oba stiha cijelu veliku sekundu više od kastavskog zapisa u pjesmarici Pjevajte Gospodu. U oba zapisa pjeva se silazni ukras na završetku riječi „oltaru”.",
       "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=225",
-      "oznakaPoveznice": "Usporedi note"
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu, Zagreb, 2013., br. 248, str. 225, „Zdravo Tijelo”, napjev iz Kastva, harm. Izak Špralja"
     },
     {
       "uloga": "Srodna živa izvedba",
       "podatak": "Zbirka Požeške biskupije na str. 27 bilježi pjevanje u Voćinu kao inačicu kastavskog i samoborskog napjeva.",
       "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=28",
-      "oznakaPoveznice": "Notni zapis iz Voćina"
+      "oznakaPoveznice": "Miroslava Hadžihusejnović Valašek, Tradicijske crkvene pučke pjesme na području Požeške biskupije, Požega, 2020., br. 14, str. 27, „Zdravo, tijelo Isusovo”, izvedba iz Voćina, 2014."
     }
   ],
   "kitice": [

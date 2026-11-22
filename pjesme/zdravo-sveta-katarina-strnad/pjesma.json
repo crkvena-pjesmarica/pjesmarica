@@ -5,14 +5,14 @@
     "svetačke"
   ],
   "izvor": {
-    "naziv": "Crkvena pjesmarica za ženska srednja učilišta",
+    "naziv": "Crkvena pjesmarica za srednje škole",
     "mjesto": "Zagreb",
-    "godina": 1909,
+    "godina": 1907,
     "stranice": "73",
     "broj": "79",
     "skenovi": [
       {
-        "oznaka": "Note i sve kitice, str. 73",
+        "oznaka": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 79, str. 73, „Zdravo sveta Katarina”, J. Strnad",
         "poveznica": "https://glazba.biskupija-varazdinska.hr/UserDocsImages/file/Pjesmarica_Vilka_Novaka.pdf#page=71"
       }
     ]
@@ -25,7 +25,7 @@
   ],
   "kitice": [
     {
-      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 79, str. 73.",
+      "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 79, str. 73.",
       "tekst": [
         "Zdravo, sveta Katarina;",
         "puna umnih darova,",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 79, str. 73.",
+      "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 79, str. 73.",
       "tekst": [
         "Zdravo, jer si zaslužila,",
         "Spasitelja što Te Tvog",

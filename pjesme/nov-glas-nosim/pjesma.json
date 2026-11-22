@@ -12,11 +12,11 @@
     "broj": "V",
     "skenovi": [
       {
-        "oznaka": "str. 42",
+        "oznaka": "Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah (1850.), str. 42",
         "poveznica": "https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n60/mode/1up"
       },
       {
-        "oznaka": "kitice: Vinac 1852., str. 51–52",
+        "oznaka": "Marijan Jaić, Vinac bogoljubnih pisamah (Budim, 1852.), str. 51–52 (tekst kitica)",
         "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n76/mode/1up"
       }
     ]
@@ -30,7 +30,7 @@
       "uloga": "Kitice",
       "podatak": "Vinac bogoljubnih pisamah (1852.), str. 51–52, Pisma V, ima pet kitica.",
       "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n77/mode/1up",
-      "oznakaPoveznice": "Vinac 1852., str. 52"
+      "oznakaPoveznice": "Marijan Jaić, Vinac bogoljubnih pisamah (Budim, 1852.), str. 52"
     }
   ],
   "kitice": [

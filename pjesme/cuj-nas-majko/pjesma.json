@@ -12,17 +12,17 @@
     "broj": 773,
     "skenovi": [
       {
-        "oznaka": "str. 689",
-        "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=689"
+        "oznaka": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 689",
+        "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n688/mode/1up"
       }
     ]
   },
   "osobe": [
     {
       "uloga": "Riječi i napjev",
-      "podatak": "U Pjevajte Gospodu i Kruhu nebeskom autor nije naveden. Prema Hrvatskoj katoličkoj mreži autor riječi i napjeva je Mihovil Čurković (1852.–1936.).",
-      "poveznica": "https://hkm.hr/glazba/saznajte-vise-o-autoru-omiljene-pucke-pjesme-cuj-nas-majko-nado-nasa/",
-      "oznakaPoveznice": "HKM"
+      "podatak": "U pjesmaricama Pjevajte Gospodu pjesmu novu i Kruh nebeski ime autora nije navedeno. Prema izvještaju s tribine u Diklu, riječi i napjev napisao je don Mihovil Mijo Ćurković (1852.–1936.), u izvještaju zapisan kao Čurković.",
+      "poveznica": "https://ika.hkm.hr/novosti/blagoslov-spomen-ploce-i-tribina-o-zasluznom-sveceniku-hrvatskom-skladatelju-don-mihovilu-miji-curkovicu/",
+      "oznakaPoveznice": "Informativna katolička agencija, izvještaj s tribine o don Mihovilu Miji Čurkoviću u Diklu, 28. srpnja 2019."
     },
     {
       "uloga": "Harmonizacija",
@@ -31,8 +31,8 @@
     {
       "uloga": "Riječi (izvor kitica)",
       "podatak": "Kruh nebeski, Zagreb 1961., str. 434–435 (Pjesme Bl. Dj. Mariji, III.), tri kitice s pripjevom.",
-      "poveznica": "https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=223",
-      "oznakaPoveznice": "Kruh nebeski 1961."
+      "poveznica": "https://archive.org/details/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/page/n222/mode/1up",
+      "oznakaPoveznice": "Kruh nebeski (Rim, 1961.), str. 434–435"
     }
   ],
   "kitice": [
@@ -63,7 +63,7 @@
     }
   ],
   "napomene": [
-    "Prepisan je gornji, pjevački glas stavka iz Pjevajte Gospodu (2010.). To je zasad jedini dostupni notni zapis.",
+    "Prepisan je gornji, pjevački glas stavka iz pjesmarice Pjevajte Gospodu pjesmu novu (2010.).",
     "U izvoru se 1. i 2. stih pjevaju na isti napjev, a razlikuju se samo završeci (volte); isto vrijedi za dva stiha pripjeva. Ovdje su oba prolaza ispisana redom.",
     "Kitice su prema Kruhu nebeskom (1961.), gdje su tri kao u Malom misalu. Pjevajte Gospodu dodaje kiticu „Iz nebeskih sjajnih dvora” koja u starijim izvorima nije pronađena, pa nije uvrštena.",
     "Razlike u tekstu: Mali misal „Svak Ti srce”, „koj Te hoće”, „Majko zlata”, „kad nam je s tog svijeta poć” (Kruh nebeski: „Svak' ti srca”, „tko te hoće”, „Majko slatka”, „kad nam s tog je svijeta poć”). Mali misal uz pripjev ima oznaku „2x”; ovdje se pripjev pjeva jednom, kao u Pjevajte Gospodu.",

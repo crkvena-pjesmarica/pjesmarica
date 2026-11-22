@@ -12,7 +12,7 @@
     "broj": 152,
     "skenovi": [
       {
-        "oznaka": "str. 167",
+        "oznaka": "Miroslava Hadžihusejnović Valašek, Tradicijske crkvene pučke pjesme na području Požeške biskupije, Požega, 2020., br. 152, str. 167, „Marijo, Marijo, ti mila ljubice”, Slavonski Kobaš, 2003.",
         "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=168"
       }
     ]
@@ -22,17 +22,17 @@
       "uloga": "Napjev",
       "podatak": "Marijanska hodočasnička pučka pjesma. Snimljena 13. veljače 2003. u Slavonskom Kobašu (ženska skupina, dvoglasno), a snimke postoje i iz Golobrdaca i Jasenovca. Snimila i transkribirala Miroslava Hadžihusejnović Valašek; zbirka, Požega 2020., br. 152, str. 167. Prepisan je gornji glas.",
       "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=168",
-      "oznakaPoveznice": "zbirka, str. 167"
+      "oznakaPoveznice": "Miroslava Hadžihusejnović Valašek, Tradicijske crkvene pučke pjesme na području Požeške biskupije, Požega, 2020., br. 152, str. 167, „Marijo, Marijo, ti mila ljubice”, Slavonski Kobaš, 2003."
     },
     {
       "uloga": "Riječi",
-      "podatak": "Autor nije naveden. Prve dvije pjevane kitice zapisane su prema živoj izvedbi. Ostatak teksta zapisao je Antun Baćo, predsjednik KUD-a „Matija Gubec” iz Slavonskog Kobaša.",
-      "poveznica": "https://hrcak.srce.hr/en/file/110143",
-      "oznakaPoveznice": "Kanižlić i Jaić"
+      "podatak": "Antun Kanižlić donosi stariji oblik „Mario, Mario! ti milla Lyubico” u Utočištu Blaženoj Divici Mariji (Mleci, 1759., str. 835–840). Marijan Jaić preuzima skraćeni tekst u Vincu bogoljubnih pisamah (1830., str. 83–85). U inačici iz Slavonskog Kobaša prve su dvije kitice zapisane prema pjevanju, a ostale je zapisao Antun Baćo, predsjednik mjesnoga KUD-a „Matija Gubec”.",
+      "poveznica": "https://hrcak.srce.hr/file/110143#page=28",
+      "oznakaPoveznice": "Zlata Šundalić, „Crtica o Vincu bogoljubnih pisamah ili ponešto o odnosu Jaić – Kanižlić – Mulih”, Dani Hvarskoga kazališta 23 (1997.), str. 444"
     },
     {
       "uloga": "Usporedni notni zapis",
-      "podatak": "Prema zbirci, pjesmarica Magnifikat (1931.), br. 252 i 253, ima dvije pjesme s istim početkom, ali s drukčijim napjevima. Magnifikat ovdje nije bio dostupan."
+      "podatak": "Prema zbirci, pjesmarica Magnifikat (1931.), br. 252 i 253, ima dvije pjesme s istim početkom, ali s drukčijim napjevima."
     }
   ],
   "kitice": [

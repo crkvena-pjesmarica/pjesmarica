@@ -5,7 +5,7 @@ window.PJESMA = {
  "teme": [
   "Srce Isusovo"
  ],
- "izvorKratko": "Virgini Matri: crkvena pjesmarica za dvo- i troglasni ženski zbor uz pratnju orgulja, undefined 1921., str. 84, br. 5",
+ "izvorKratko": "Virgini Matri: crkvena pjesmarica za dvo- i troglasni ženski zbor uz pratnju orgulja, Zagreb 1921., str. 84, br. 5",
  "pocetak": [0,7.85],
  "tempo": 96,
  "mjera": "3/4",

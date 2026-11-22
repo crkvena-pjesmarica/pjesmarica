@@ -12,11 +12,11 @@
     "broj": 5,
     "skenovi": [
       {
-        "oznaka": "str. 280",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 280",
         "poveznica": "https://archive.org/details/KantualA4/page/n304/mode/1up"
       },
       {
-        "oznaka": "str. 281",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 281",
         "poveznica": "https://archive.org/details/KantualA4/page/n305/mode/1up"
       }
     ]
@@ -33,8 +33,8 @@
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 455, str. 390 („Cithara octochorda, harm. A. Klobučar”). Isti tonalitet (F-dur) i isti slijed tonova i ritam u sva četiri stiha, uključujući ponavljanje zadnjeg stiha s dvjema voltama; ondje je zapisan u 4/2, s orguljskim uvodom.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=390",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 390"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n389/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 390"
     }
   ],
   "kitice": [

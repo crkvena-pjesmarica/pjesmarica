@@ -6,32 +6,24 @@
   ],
   "izvor": {
     "naziv": "Pavlinski zbornik",
-    "mjesto": "rukopis, NSK, Zagreb",
+    "mjesto": "rukopis, Nacionalna i sveučilišna knjižnica u Zagrebu, R 3629,",
     "godina": 1644,
     "stranice": "fol. 129v–131r",
     "skenovi": [
       {
-        "oznaka": "napjev I, prvi dio",
+        "oznaka": "Surrexit Christus hodie, prvi napjev (Pavlinski zbornik, 1644., NSK R 3629, fol. 129v–130r)",
         "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=320"
       },
       {
-        "oznaka": "napjev I, nastavak i drugi napjev",
-        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=321"
-      },
-      {
-        "oznaka": "pjesma za Spasovo",
+        "oznaka": "Na nebesa Jezus pojde, hrvatski tekst za Spasovo (Pavlinski zbornik, 1644., NSK R 3629, fol. 130v–131r)",
         "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=322"
       },
       {
-        "oznaka": "nastavak",
-        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=323"
-      },
-      {
-        "oznaka": "Barle, Sv. Cecilija 1917., str. 47, prvi latinski napjev",
+        "oznaka": "Janko Barle, „Pavlinska pjesmarica iz god. 1644.”, Sveta Cecilija (1917.), str. 47. Prvi napjev uz „Surrexit Christus hodie”",
         "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5070341"
       },
       {
-        "oznaka": "Barle, Sv. Cecilija 1917., str. 88, pjesma za Spasovo",
+        "oznaka": "Janko Barle, „Pavlinska pjesmarica iz god. 1644.”, Sveta Cecilija (1917.), str. 88, br. 31. Uputa za pjevanje „Na nebesza Iesus poide”",
         "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5070404"
       }
     ]
@@ -41,7 +33,7 @@
       "uloga": "Napjev",
       "podatak": "Dva napjeva uz „Surrexit Christus hodie” prethode hrvatskom tekstu označenom „ad notam praecedentis”. Izabran je prvi. Janko Barle objavio je njegov notni prijepis u Sv. Ceciliji 1917., str. 47, a uputu uz hrvatski tekst tumači na str. 88.",
       "poveznica": "https://www.dlib.si/details/URN:NBN:SI:DOC-UECCMSVG",
-      "oznakaPoveznice": "Barle, 1917."
+      "oznakaPoveznice": "Janko Barle, Pavlinska pjesmarica iz godine 1644. (Zagreb, 1917.), Digitalna knjižnica Slovenije"
     }
   ],
   "kitice": [

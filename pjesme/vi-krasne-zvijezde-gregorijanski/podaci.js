@@ -5,7 +5,7 @@ window.PJESMA = {
  "teme": [
   "svetačke"
  ],
- "izvorKratko": "Antiphonale sacrosanctae Romanae Ecclesiae (Antiphonale Romanum), Rim 1912., str. 654–655",
+ "izvorKratko": "Antiphonale sacrosanctae Romanae Ecclesiae pro diurnis horis, Rim, Typis Polyglottis Vaticanis, 1912., str. 654–655",
  "pocetak": [0,6.871],
  "tempo": 92,
  "mjera": "4/4",

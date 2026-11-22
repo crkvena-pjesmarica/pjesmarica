@@ -12,27 +12,27 @@
     "broj": 768,
     "skenovi": [
       {
-        "oznaka": "str. 685, br. 768",
-        "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=685"
+        "oznaka": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), br. 768, str. 685",
+        "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n684/mode/1up"
       },
       {
-        "oznaka": "molitvenik 1967., str. 161–162",
-        "poveznica": "https://archive.org/download/majka_bozja_bistricka_molitvenik_1967/majka_bozja_bistricka_molitvenik_1967.pdf#page=82"
+        "oznaka": "Frano Kovačević (prir.), Majka Božja Bistrička. Molitvenik štovatelja i hodočasnika Majke Božje Bistričke (Zagreb – Marija Bistrica, 1967.), str. 161–162",
+        "poveznica": "https://archive.org/details/majka_bozja_bistricka_molitvenik_1967/page/n82/mode/1up"
       }
     ]
   },
   "osobe": [
     {
       "uloga": "Napjev",
-      "podatak": "Pučki napjev. Harmonizirao L. Kilbertus (Pjevajte Gospodu pjesmu novu, br. 768). Ured za crkvenu glazbu Varaždinske biskupije kao izvor napjeva navodi pjesmaricu „Pjevajmo, braćo kršćani” iz 1967.. Prema požeškoj zbirci, napjev snimljen u Slavonskom Kobašu odgovara zapisu u pjesmarici „Pjevajte Gospodu pjesmu novu”. Zbog toga nije posebno objavljen (Tradicijske crkvene pučke pjesme na području Požeške biskupije, Požega 2020., str. 250, bilj. 4).",
+      "podatak": "Pučki napjev. Harmonizirao L. Kilbertus (Pjevajte Gospodu pjesmu novu, br. 768). Ured za crkvenu glazbu Varaždinske biskupije kao izvor napjeva navodi pjesmaricu „Pjevajmo, braćo kršćani” iz 1967. Prema požeškoj zbirci, napjev snimljen u Slavonskom Kobašu odgovara zapisu u pjesmarici „Pjevajte Gospodu pjesmu novu”. Zbog toga nije posebno objavljen (Tradicijske crkvene pučke pjesme na području Požeške biskupije, Požega 2020., str. 250, bilj. 4).",
       "poveznica": "https://glazba.biskupija-varazdinska.hr/o-divna-djevice/sid/13423",
-      "oznakaPoveznice": "Varaždinska biskupija"
+      "oznakaPoveznice": "„O divna Djevice”, katalog Notne riznice Varaždinske biskupije, zapis od 24. rujna 2021., s navodom makarske pjesmarice iz 1967."
     },
     {
       "uloga": "Riječi",
       "podatak": "Autor nije pouzdano utvrđen. Varaždinska biskupija navodi „nepoznat/Zlatko Vidulić”. Najstariji ovdje pronađeni otisak teksta nalazi se u molitveniku „Majka Božja Bistrička” iz 1967., na str. 161–162. Ondje postoje tri kratke kitice: „O divna Djevice …”, „U Te se ufamo / i pomoć prosimo …” i „Daj, dođi, Majko daj …”. Iza svake od njih pjeva se pripjev „Ti znadeš najbolje / sve naše nevolje, / ah, spasi nas!”. Kitica „Od sunca sjajnija” u tom molitveniku ne postoji.",
-      "poveznica": "https://archive.org/download/majka_bozja_bistricka_molitvenik_1967/majka_bozja_bistricka_molitvenik_1967.pdf#page=82",
-      "oznakaPoveznice": "molitvenik 1967."
+      "poveznica": "https://archive.org/details/majka_bozja_bistricka_molitvenik_1967/page/n82/mode/1up",
+      "oznakaPoveznice": "Frano Kovačević (prir.), Majka Božja Bistrička. Molitvenik štovatelja i hodočasnika Majke Božje Bistričke (Zagreb – Marija Bistrica, 1967.), str. 161–162"
     }
   ],
   "kitice": [

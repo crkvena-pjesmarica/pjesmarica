@@ -5,7 +5,7 @@ window.PJESMA = {
  "teme": [
   "korizma"
  ],
- "izvorKratko": "Crkvena pjesmarica Vilka Novaka, Zagreb 1909., str. 30–31, br. 34",
+ "izvorKratko": "Crkvena pjesmarica za srednje škole, Zagreb 1907., str. 30–31, br. 34",
  "pocetak": [0,7.016],
  "tempo": 72,
  "mjera": "4/4",

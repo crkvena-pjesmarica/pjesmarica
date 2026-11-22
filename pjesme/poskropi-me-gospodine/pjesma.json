@@ -11,11 +11,11 @@
     "stranice": "33–34",
     "skenovi": [
       {
-        "oznaka": "str. 33",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 33",
         "poveznica": "https://archive.org/details/KantualA4/page/n57/mode/1up"
       },
       {
-        "oznaka": "str. 34",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 34",
         "poveznica": "https://archive.org/details/KantualA4/page/n58/mode/1up"
       }
     ]
@@ -33,7 +33,7 @@
       "uloga": "Usporedni notni zapis",
       "podatak": "Latinska antifona „Asperges me” (Liber Usualis, 1961., str. 11, Ant. 7) ima isti modus, ali drukčiji broj slogova; usporedba nota po nota s hrvatskim prijepisom nije napravljena.",
       "poveznica": "https://archive.org/details/TheLiberUsualis1961/page/n122/mode/1up",
-      "oznakaPoveznice": "Liber Usualis, str. 11"
+      "oznakaPoveznice": "Liber usualis (1961.), str. 11"
     }
   ],
   "kitice": [
@@ -60,4 +60,3 @@
     "Snimka je izrađena u tempu od 160 osminki u minuti; izvor nema oznake tempa."
   ]
 }
-

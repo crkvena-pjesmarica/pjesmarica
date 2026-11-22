@@ -5,7 +5,7 @@ window.PJESMA = {
  "teme": [
   "misne"
  ],
- "izvorKratko": "Virgini Matri: crkvena pjesmarica za dvo- i troglasni ženski zbor uz pratnju orgulja, undefined 1921., str. 123, br. 4",
+ "izvorKratko": "Virgini Matri: crkvena pjesmarica za dvo- i troglasni ženski zbor uz pratnju orgulja, Zagreb 1921., str. 123, br. 4",
  "pocetak": [0,7.85],
  "tempo": 96,
  "mjera": "3/4",

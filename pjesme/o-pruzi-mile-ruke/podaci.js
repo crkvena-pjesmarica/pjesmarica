@@ -5,7 +5,7 @@ window.PJESMA = {
  "teme": [
   "marijanske"
  ],
- "izvorKratko": "Crkvena pjesmarica za ženska srednja učilišta, Zagreb 1909., str. 64, br. 70",
+ "izvorKratko": "Crkvena pjesmarica za srednje škole, Zagreb 1907., str. 64, br. 70",
  "pocetak": [0,3.684],
  "tempo": 108,
  "mjera": "6/8",
@@ -162,7 +162,7 @@ window.PJESMA = {
  "kitice": [
   {
    "broj": 1,
-   "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 70, str. 64.",
+   "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 70, str. 64.",
    "tekst": [
     "O pruži mile ruke,",
     "kad žića tone brod,",
@@ -193,7 +193,7 @@ window.PJESMA = {
   },
   {
    "broj": 2,
-   "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 70, str. 64.",
+   "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 70, str. 64.",
    "tekst": [
     "Kad srce cvili, plače,",
     "A ne zna pomoć nać,",
@@ -224,7 +224,7 @@ window.PJESMA = {
   },
   {
    "broj": 3,
-   "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 70, str. 64.",
+   "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 70, str. 64.",
    "tekst": [
     "Od Boga milost prosi,",
     "Da mir nam dade svoj,",

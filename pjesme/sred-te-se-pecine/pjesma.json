@@ -12,11 +12,11 @@
     "broj": 21,
     "skenovi": [
       {
-        "oznaka": "Kantual, str. 502",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 502",
         "poveznica": "https://archive.org/details/KantualA4/page/n526/mode/1up"
       },
       {
-        "oznaka": "Anđeosko cvijeće, str. 244",
+        "oznaka": "Franjo Perše, Anđeosko cvijeće (Zagreb, 1938.), str. 244",
         "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n129/mode/1up"
       }
     ]
@@ -33,8 +33,8 @@
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 798, str. 706 („Sred te se pećine”, Francuska, harm. I. Špralja). Zapis je u F-duru, cijeli ton niže. Kitica je jednaka u svim taktovima. U pripjevu je isti slijed tonova (c2–c2–h1–h1–a1–a1–a1), ali drukčiji ritam: ondje pripjev počinje na prvoj dobi (četvrtinka i polovinka), bez predtakta g1, a „Ma-ri-jo” na kraju prvog retka pjeva se d2–c2–h1 umjesto a1–a1–d2.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=706",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 706"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n705/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 706"
     }
   ],
   "kitice": [

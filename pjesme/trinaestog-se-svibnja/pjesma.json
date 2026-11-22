@@ -5,21 +5,18 @@
     "marijanske"
   ],
   "izvor": {
-    "naziv": "Mali misal (tekst); napjev: Ave de Fátima, notni list Svetišta u Fatimi",
-    "mjesto": "Zagreb",
+    "naziv": "Mali misal za tradicionalnu latinsku misu",
+    "mjesto": "Društvo Benedictus, Zagreb",
     "godina": 2020,
     "stranice": "237",
     "broj": "M 22",
     "skenovi": [
       {
-        "oznaka": "napjev: Ave de Fátima (CF001, PDF)",
-        "poveznica": "https://www.fatima.pt/en/download?file=http%3A%2F%2Fwww.fatima.pt%2Ffiles%2Fupload%2Fcanticos_de_fatima%2FCF001_Ave+de+Fatima.pdf"
-      },
-      {
-        "oznaka": "tekst: Mali misal 2020., str. 237",
-        "poveznica": "https://github.com/crkvena-pjesmarica/crkvena-pjesmarica.github.io/blob/main/izvori/Mali-misal-2020-napjevi.pdf"
+        "oznaka": "Santuário de Fátima, „Ave de Fátima”, Cânticos de Fátima, CF001 (note i portugalski tekst)",
+        "poveznica": "https://www.fatima.pt/pt/documentacao/cf001-ave-de-fatima"
       }
-    ]
+    ],
+    "svezak": "ur. Igor Jurić, prvo izdanje"
   },
   "osobe": [
     {
@@ -28,7 +25,7 @@
     },
     {
       "uloga": "Tekst",
-      "podatak": "Hrvatski tekst prema Malom misalu (2020.), M 22, sa svih deset kitica i pripjevom."
+      "podatak": "Svih deset hrvatskih kitica i pripjev preuzeti su iz Malog misala za tradicionalnu latinsku misu (Zagreb, 2020.), M 22, str. 237."
     }
   ],
   "kitice": [

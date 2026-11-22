@@ -11,12 +11,8 @@
     "stranice": "32–33",
     "skenovi": [
       {
-        "oznaka": "Diplomatički prijepis, Sv. Cecilija 1915., sv. 6, str. 127",
+        "oznaka": "Josip Mantuani, „Hrvatska crkvena pjesmarica iz god. 1635.”, Sveta Cecilija 9, br. 6 (1915.), str. 127. „Zdrava budi sad u raju”, napjev i sve kitice",
         "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5069678"
-      },
-      {
-        "oznaka": "Cijeli broj u NSK",
-        "poveznica": "https://digitalna.nsk.hr/?pr=i&id=16618"
       }
     ]
   },
@@ -25,7 +21,7 @@
       "uloga": "Skladatelj",
       "podatak": "Atanazije Jurjević, u prvotisku potpisan kao Atanasio Georgiceo.",
       "poveznica": "https://hbl.lzmk.hr/clanak/jurjevic-atanazije",
-      "oznakaPoveznice": "Hrvatski biografski leksikon"
+      "oznakaPoveznice": "Hana Breko, „Jurjević, Atanazije”, Hrvatski biografski leksikon (2005.). O pjesmarici iz 1635. i akrostihu „Zdrava budi sad u raju”"
     },
     {
       "uloga": "Prijepis",

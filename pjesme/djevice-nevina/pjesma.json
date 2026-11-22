@@ -12,7 +12,7 @@
     "broj": 19,
     "skenovi": [
       {
-        "oznaka": "str. 500",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 500",
         "poveznica": "https://archive.org/details/KantualA4/page/n524/mode/1up"
       }
     ]
@@ -25,8 +25,8 @@
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 766, str. 684 („Djevice nevina”, A. Hribar). Zapis je u G-duru, malu tercu niže; slijed tonova i ritam jednaki su u svih 16 taktova. Jedina je razlika u 12. taktu („dra-ga”): u Kantualu je drugi slog četvrtinka sa stankom, a ondje polovinka.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=684",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 684"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n683/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 684"
     }
   ],
   "kitice": [

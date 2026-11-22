@@ -7,12 +7,12 @@
   "izvor": {
     "naziv": "Crkvena pjesmarica za ženska srednja učilišta (Vilko Novak)",
     "mjesto": "Zagreb",
-    "godina": 1900,
+    "godina": "bez godine",
     "stranice": "41",
     "broj": 24,
     "skenovi": [
       {
-        "oznaka": "str. 41",
+        "oznaka": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, troglasno s orguljama (Zagreb, bez godine), str. 41",
         "poveznica": "https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n42/mode/1up"
       }
     ]
@@ -24,19 +24,19 @@
     },
     {
       "uloga": "Troglasni stavak",
-      "podatak": "Vilko Novak („troglasno sa pratnjom orgulja udesio Vilko Novak”, naklada St. Kugli, Zagreb; godina izdanja nije otisnuta, u digitaliziranoj zbirci navedena je 1900.). Ovdje je prepisan samo gornji glas."
+      "podatak": "Troglasni stavak uz pratnju orgulja priredio je Vilko Novak. Na naslovnici zagrebačkog nakladnika St. Kuglija nema godine izdanja. Katalog izložbe Crkvene pučke popijevke Zagrebačke nadbiskupije bilježi primjerak HGZ 6005 bez godine, a opis digitalizirane knjige okvirno ga datira oko 1900. Ovdje je prepisan gornji glas."
     },
     {
       "uloga": "Kitice",
       "podatak": "Božje dijete (1959.), str. 243–244: pet kitica. Mali misal (2020., B18) donosi prve tri.",
-      "poveznica": "https://archive.org/download/bozje_dijete_molitvenik_1959-frano_kovacevic/bozje_dijete_molitvenik_1959-frano_kovacevic.pdf#page=122",
-      "oznakaPoveznice": "Božje dijete 1959."
+      "poveznica": "https://archive.org/details/bozje_dijete_molitvenik_1959-frano_kovacevic/page/n121/mode/1up",
+      "oznakaPoveznice": "Frano Kovačević, Božje dijete, 2. izdanje (Dubrovnik, 1959.), str. 242–243"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 811, str. 713 („Slavonija”, prir. I. Špralja). Isti napjev u istom tonalitetu (D-dur), zapisan u 2/4 s dvostruko kraćim vrijednostima. Slažu se 2. stih, početak 3. stiha („u ja-sli-cam”: d–e–fis–g) i cijeli 4. stih (h–h–h–d, a–fis, a–g–fis–e, d). Razlike: „ču-do no-vo” u PG a–fis, g–e | fis–fis, a u Novaka a–g, e–cis | d–d; „pro-stim” u PG e–d, e, a u Novaka („pri-đe”) e, e. U PG se 4. stih ponavlja.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=713",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 713"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n712/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 713"
     }
   ],
   "kitice": [

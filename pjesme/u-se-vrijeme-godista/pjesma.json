@@ -12,7 +12,7 @@
     "broj": 6,
     "skenovi": [
       {
-        "oznaka": "str. 230",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 230",
         "poveznica": "https://archive.org/details/KantualA4/page/n254/mode/1up"
       }
     ]
@@ -29,14 +29,14 @@
     {
       "uloga": "Riječi",
       "podatak": "Pučka pjesma; autor nije naveden. 21 kitica, potvrđeno u Božjem djetetu (1959.), str. 241–243, i Kruhu nebeskom (1961.), str. 394–395, br. XXX („U se vrime godišta”).",
-      "poveznica": "https://archive.org/download/bozje_dijete_molitvenik_1959-frano_kovacevic/bozje_dijete_molitvenik_1959-frano_kovacevic.pdf#page=121",
-      "oznakaPoveznice": "Božje dijete 1959."
+      "poveznica": "https://archive.org/details/bozje_dijete_molitvenik_1959-frano_kovacevic/page/n120/mode/1up",
+      "oznakaPoveznice": "Frano Kovačević, Božje dijete, 2. izdanje (Dubrovnik, 1959.), str. 240–241"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 410, str. 351 („U to vrijeme godišta”, Dalmacija, harm. A. Klobučar). Zapis je u F-duru, veliku tercu niže; intervali i ritam jednaki su u svih 16 taktova, a drugi dio se i ondje ponavlja.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=351",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 351"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n350/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 351"
     }
   ],
   "kitice": [

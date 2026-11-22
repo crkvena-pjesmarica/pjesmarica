@@ -13,15 +13,15 @@
     "broj": "VII",
     "skenovi": [
       {
-        "oznaka": "napjev: Jaić 1850., str. 81",
+        "oznaka": "Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah (1850.), str. 81 (napjev)",
         "poveznica": "https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n99/mode/1up"
       },
       {
-        "oznaka": "usporedno: Novak, br. 21, str. 20–21",
+        "oznaka": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 21, str. 20–21, „Zdrava budi, Marijo! Prejasna zornice”",
         "poveznica": "https://glazba.biskupija-varazdinska.hr/UserDocsImages/file/Pjesmarica_Vilka_Novaka.pdf#page=18"
       },
       {
-        "oznaka": "tekst: Anđeosko cvijeće 1938., br. 257",
+        "oznaka": "Franjo Perše, Anđeosko cvijeće (Zagreb, 1938.), br. 257, str. 200–201 (tekst)",
         "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n107/mode/1up"
       }
     ]
@@ -33,15 +33,15 @@
     },
     {
       "uloga": "Tekst",
-      "podatak": "Anđeosko cvijeće (1938.), br. 257, sa svih pet kitica; ondje se navodi „Novak 20, Mag. 22”. U skenu Crkvene pjesmarice Vilka Novaka (Ured za crkvenu glazbu Varaždinske biskupije, bez naslovne stranice; Klobučar navodi izdanje iz 1909.) pjesma je br. 21, otisnute str. 20–21, i ima prve tri kitice. Jaićev stariji tekst (Vinac 1852., str. 131) bitno je drukčiji i ima više kitica.",
+      "podatak": "Anđeosko cvijeće (1938.), br. 257, sa svih pet kitica; ondje se navodi „Novak 20, Mag. 22”. U Novakovoj Crkvenoj pjesmarici za srednje škole (Zagreb, 1907.) pjesma je br. 21, otisnute str. 20–21, i ima prve tri kitice. Jaićev stariji tekst (Vinac 1852., str. 131) bitno je drukčiji i ima više kitica.",
       "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n107/mode/1up",
-      "oznakaPoveznice": "Anđeosko cvijeće, str. 200"
+      "oznakaPoveznice": "Franjo Perše, Anđeosko cvijeće (Zagreb, 1938.), str. 200"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "(1) Prijepis A. Klobučara (napjev iz 1850., tekst iz 1909., harmonizacija Klobučar), u A-duru i mjeri 4/4: isti slijed tonova pola stepena niže; ponovljeni drugi dio ispisan je (taktovi 9–14 jednaki taktovima 3–8). (2) Pjevajte Gospodu pjesmu novu (2010.), br. 763 („V. Novak”), u G-duru i 4/4: isti slijed tonova mala terca niže, drugi dio sa znakom ponavljanja. (3) Novak, br. 21 (četveroglasno, A-dur, 4/4): u prva tri retka sopran ima isti slijed tonova kao Jaić, pola stepena niže, s ritmom kao u Klobučara; u zadnjem retku („Za radost puka svog”) sopran ide tercu iznad napjeva i završava na cis². Razlike u ritmu navedene su u napomenama.",
       "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2020/03/Zdravo-budi-Marijo-prejasna-Zornice-Napivi-bogoljubnih-cerkvenih-pisamah-1850.-A.-Klobu%C4%8Dar.pdf",
-      "oznakaPoveznice": "Klobučarov prijepis (PDF)"
+      "oznakaPoveznice": "„Zdravo budi, Marijo, prejasna Zornice”, harmonizacija Anđelka Klobučara, napjev iz Jaićevih Napiva (1850.)"
     }
   ],
   "kitice": [

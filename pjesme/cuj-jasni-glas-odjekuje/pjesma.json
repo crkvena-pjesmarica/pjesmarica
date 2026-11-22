@@ -11,11 +11,11 @@
     "stranice": "39–40",
     "skenovi": [
       {
-        "oznaka": "tekst: Pavelić 1945., str. 39–40",
-        "poveznica": "https://archive.org/download/crkveni_himni-milan_pavelic/crkveni_himni-milan_pavelic.pdf#page=39"
+        "oznaka": "Milan Pavelić, Crkveni himni, 2. izdanje (Zagreb, 1945.), str. 39–40 (tekst)",
+        "poveznica": "https://archive.org/details/crkveni_himni-milan_pavelic/page/n38/mode/1up"
       },
       {
-        "oznaka": "napjev: notni list, harm. F. Portier (PDF)",
+        "oznaka": "„Čuj, jasni glas odjekuje”, gregorijanski napjev IV. modusa, prepjev Milana Pavelića, harmonizacija Ferdinanda Portiera, Varaždinska biskupija",
         "poveznica": "https://glazba.biskupija-varazdinska.hr/userdocsimages/skladbe/%C4%8Cuj%2C%20jasni%20glas%20odjekuje%20%28harm.%20F.%20Portier%29.pdf"
       }
     ]
@@ -28,8 +28,8 @@
     {
       "uloga": "Riječi",
       "podatak": "Latinski tekst: autor nepoznat, najkasnije 10. stoljeće. Hrvatski prepjev: Milan Pavelić (1878.–1939.), Crkveni himni, Zagreb 1945., str. 39–40 (u odjeljku „Hvale”, pod „En clara vox redarguit!”), svih pet kitica.",
-      "poveznica": "https://archive.org/download/crkveni_himni-milan_pavelic/crkveni_himni-milan_pavelic.pdf#page=39",
-      "oznakaPoveznice": "Pavelić 1945., str. 39"
+      "poveznica": "https://archive.org/details/crkveni_himni-milan_pavelic/page/n38/mode/1up",
+      "oznakaPoveznice": "Milan Pavelić, Crkveni himni, 2. izdanje (Zagreb, 1945.), str. 39"
     }
   ],
   "kitice": [

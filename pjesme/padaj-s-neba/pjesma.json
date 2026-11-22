@@ -12,11 +12,11 @@
     "broj": 7,
     "skenovi": [
       {
-        "oznaka": "str. 197",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 197",
         "poveznica": "https://archive.org/details/KantualA4/page/n221/mode/1up"
       },
       {
-        "oznaka": "str. 198",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 198",
         "poveznica": "https://archive.org/details/KantualA4/page/n222/mode/1up"
       }
     ]
@@ -33,14 +33,14 @@
     {
       "uloga": "3. kitica",
       "podatak": "Potvrđena prije Koncila: Božje dijete (molitvenik, 1959.), str. 234, „Slava b)”; Kruh nebeski (1961.), str. 376, 3. kitica; ista je u Malom misalu (2020.), A9. U Kantualu nije otisnuta.",
-      "poveznica": "https://archive.org/download/bozje_dijete_molitvenik_1959-frano_kovacevic/bozje_dijete_molitvenik_1959-frano_kovacevic.pdf#page=118",
-      "oznakaPoveznice": "Božje dijete 1959."
+      "poveznica": "https://archive.org/details/bozje_dijete_molitvenik_1959-frano_kovacevic/page/n117/mode/1up",
+      "oznakaPoveznice": "Frano Kovačević, Božje dijete, 2. izdanje (Dubrovnik, 1959.), str. 234–235"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 362, str. 305 („J. Vallinger, harm. M. Lešćan”). Isti tonalitet (D-dur) i isti slijed tonova u sva četiri stiha, uključujući ponavljanje i završnu kadencu. Razlike: taktne crte pomaknute su za dvije osminke (bez predtakta), a zadnji ton 1. i 2. stiha produljen je za osminu.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=305",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 305"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n304/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 305"
     }
   ],
   "kitice": [

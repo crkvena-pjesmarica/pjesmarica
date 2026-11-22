@@ -12,7 +12,7 @@
     "broj": 10,
     "skenovi": [
       {
-        "oznaka": "str. 235",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 235",
         "poveznica": "https://archive.org/details/KantualA4/page/n259/mode/1up"
       }
     ]
@@ -29,14 +29,14 @@
     {
       "uloga": "5. kitica",
       "podatak": "Kruh nebeski (1961.), božićne pjesme, 5. kitica; ista je u Malom misalu (2020., B5).",
-      "poveznica": "https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=199",
-      "oznakaPoveznice": "Kruh nebeski 1961."
+      "poveznica": "https://archive.org/details/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/page/n198/mode/1up",
+      "oznakaPoveznice": "Kruh nebeski (Rim, 1961.), str. 386–387"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 408, str. 349 („HC Kantual”, harm. I. Špralja). Isti slijed tonova i ritam u sva četiri stiha, uključujući h (u PG a) u 6. i 7. taktu i ponavljanje drugog dijela; zapisano za cijeli ton niže (Es-dur).",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=349",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 349"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n348/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 349"
     }
   ],
   "kitice": [

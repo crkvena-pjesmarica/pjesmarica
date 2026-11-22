@@ -12,11 +12,11 @@
     "broj": "6",
     "skenovi": [
       {
-        "oznaka": "str. 193",
+        "oznaka": "Stjepan Hadrović, Hosanna. Crkvena pjesmarica (Zagreb, 1911.), str. 193",
         "poveznica": "https://archive.org/details/crkvena_pjesmarica_hosanna-stjepan_hadrovic/page/n100/mode/1up"
       },
       {
-        "oznaka": "str. 194",
+        "oznaka": "Stjepan Hadrović, Hosanna. Crkvena pjesmarica (Zagreb, 1911.), str. 194",
         "poveznica": "https://archive.org/details/crkvena_pjesmarica_hosanna-stjepan_hadrovic/page/n101/mode/1up"
       }
     ]
@@ -29,14 +29,14 @@
     {
       "uloga": "Kitice",
       "podatak": "Anđeosko cvijeće (1938.), br. 252 (uz upute „SC 1908, sv. 1, Novak 8, Virgini 17, Mag. 403–405”), Kruh nebeski (1941.) i Mali misal (2020.), R15, imaju iste četiri kitice, bez ponavljanja posljednjeg stiha.",
-      "poveznica": "https://archive.org/download/KruhNebeskiCrkveniMolitvenik1941/kruh%20nebeski%20crkveni%20molitvenik%201941.pdf#page=183",
-      "oznakaPoveznice": "Kruh nebeski 1941."
+      "poveznica": "https://archive.org/details/KruhNebeskiCrkveniMolitvenik1941/page/n182/mode/1up",
+      "oznakaPoveznice": "Kruh nebeski, 13. izdanje (Zagreb, 1941.), str. 364–365"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Novak, Crkvena pjesmarica za ženska srednja učilišta (oko 1900.), str. 8, br. 4 („Umjereno”, F. Rusan), troglasno, u istom tonalitetu (D-dur) i mjeri. Gornji glas jednak je u svih 24 takta, uključujući ponavljanja na kraju. Ondje je druga inačica teksta („Svemožni Bože, izvor milosti, pogledj iz dike svoje na nas …”, završetak „Tebi ov čas, o Oče naš!”) i korona na posljednjoj noti.",
       "poveznica": "https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n9/mode/1up",
-      "oznakaPoveznice": "Novak, str. 8"
+      "oznakaPoveznice": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, troglasno s orguljama (Zagreb, bez godine), str. 8"
     }
   ],
   "kitice": [

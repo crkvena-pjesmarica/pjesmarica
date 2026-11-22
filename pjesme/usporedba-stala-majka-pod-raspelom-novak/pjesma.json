@@ -13,7 +13,7 @@
     "broj": 34,
     "skenovi": [
       {
-        "oznaka": "str. 49",
+        "oznaka": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, troglasno s orguljama (Zagreb, bez godine), br. 34, str. 49",
         "poveznica": "https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n50/mode/1up"
       }
     ]
@@ -23,25 +23,25 @@
       "uloga": "Notni zapis",
       "podatak": "Vilko Novak priredio je ovu pjesmaricu za tri glasa uz orgulje. Prepisan je najviši glas. Godina izdanja određena je približno.",
       "poveznica": "https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n50/mode/1up",
-      "oznakaPoveznice": "Notni zapis br. 34"
+      "oznakaPoveznice": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, troglasno s orguljama (Zagreb, bez godine), br. 34, str. 49 (notni zapis)"
     },
     {
       "uloga": "Suvremena izvedba",
       "podatak": "Na albumu Magnificat anima mea (2024.) uz ovu su pjesmu kao skladatelj naveden Vilko Novak, a kao obrađivač Alen Kopunović Legetin. Ovdje se pjeva prema starom tiskanom zapisu.",
-      "poveznica": "https://music.apple.com/us/song/stala-majka-pod-raspelom/1775874303",
-      "oznakaPoveznice": "Izvedba i podatci o skladbi"
+      "poveznica": "https://music.apple.com/hr/song/stala-majka-pod-raspelom/1775874303",
+      "oznakaPoveznice": "Alen Kopunović Legetin i suradnici, „Stala Majka pod raspelom”, album Magnificat anima mea, 2024. (snimka i podaci o izdanju)"
     },
     {
       "uloga": "Tekst",
       "podatak": "Prve dvije kitice otisnute su u Novakovu zapisu. Za daljnje kitice poslužili su Hrvatski crkveni kantual (1934.), str. 284, te za riječ „Plam” u desetoj kitici Anđeosko cvijeće (1938.), br. 95.",
       "poveznica": "https://archive.org/details/KantualA4/page/n308/mode/1up",
-      "oznakaPoveznice": "Tekst u Kantualu"
+      "oznakaPoveznice": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 284 (tekst)"
     },
     {
       "uloga": "Deseta kitica",
       "podatak": "Anđeosko cvijeće (1938.), br. 95.",
       "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n37/mode/1up",
-      "oznakaPoveznice": "Tekst iz 1938."
+      "oznakaPoveznice": "Franjo Perše, Anđeosko cvijeće (Zagreb, 1938.), str. 60–61 (tekst)"
     }
   ],
   "kitice": [

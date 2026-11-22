@@ -12,12 +12,12 @@
     "broj": 11,
     "skenovi": [
       {
-        "oznaka": "str. 24",
+        "oznaka": "Miroslava Hadžihusejnović Valašek, Tradicijske crkvene pučke pjesme na području Požeške biskupije, Požega, 2020., br. 11, str. 24, „U Boga našeg srce sveto”, Kaptol, 2014.",
         "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=25"
       },
       {
-        "oznaka": "molitvenik 1932., str. 518",
-        "poveznica": "https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=261"
+        "oznaka": "Srce Isusovo, spasenje naše, 6. izdanje (Zagreb, 1932.), str. 518",
+        "poveznica": "https://archive.org/details/srce_isusovo_spasenje_nase_molitvenik_1932/page/n260/mode/1up"
       }
     ]
   },
@@ -26,19 +26,19 @@
       "uloga": "Napjev",
       "podatak": "Pučki napjev. Snimljen 14. studenoga 2014. u Kaptolu (ženska skupina, dvoglasno, „Živo”). Snimila i transkribirala Miroslava Hadžihusejnović Valašek, a prijepis nota uredili su Mario Večerić i Tomislav Košćak (zbirka, Požega 2020., br. 11, str. 24). Snimljena je samo prva kitica. Prema zbirci, pjesme nema u analiziranim pjesmaricama. Prepisan je gornji glas.",
       "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=25",
-      "oznakaPoveznice": "zbirka, str. 24"
+      "oznakaPoveznice": "Miroslava Hadžihusejnović Valašek, Tradicijske crkvene pučke pjesme na području Požeške biskupije, Požega, 2020., br. 11, str. 24, „U Boga našeg srce sveto”, Kaptol, 2014."
     },
     {
       "uloga": "Riječi",
       "podatak": "Autor nije naveden. Sve četiri kitice tiskane su 1932. u molitveniku „Srce Isusovo spasenje naše” (Uprava Glasnika Srca Isusova, br. 111, str. 518). Pripjev ondje glasi „Isusu ljubav vratimo, / srca mu svog ne kratimo!”, kao i na snimci iz Kaptola. Mali misal (2020., R2, str. 240) ima „Ljubavlju ljubav vratimo”, s jednakim brojem slogova.",
-      "poveznica": "https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=261",
-      "oznakaPoveznice": "molitvenik 1932., str. 518"
+      "poveznica": "https://archive.org/details/srce_isusovo_spasenje_nase_molitvenik_1932/page/n260/mode/1up",
+      "oznakaPoveznice": "Srce Isusovo, spasenje naše, 6. izdanje (Zagreb, 1932.), str. 518"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Lončar, dvoglasno s tipkalom, D-dur, „Polagano”. Rukopisna zbirka „Crkvene pjesme za djecu” u Starom Gradu na Hvaru (VII.337/q, str. 19–20, 20. st.). Katalog donosi samo notni početak prvih četiriju taktova s dvjema kiticama, i to s predtaktom, u mjeri C i s točkastim ritmom.",
       "poveznica": "https://www.gidal.org/katalog/KatalogDsSG2017.pdf#page=275",
-      "oznakaPoveznice": "Katalog Stari Grad, str. 264"
+      "oznakaPoveznice": "Maja Milošević Carić, Katalog muzikalija u arhivu Dominikanskog samostana sv. Petra Mučenika u Starome Gradu na Hvaru (Split, 2017.), str. 263–264, VII.337/q. Lončar, „O Boga našeg”"
     }
   ],
   "kitice": [

@@ -54,15 +54,15 @@
     "stranice": "4",
     "skenovi": [
       {
-        "oznaka": "Ocvirkov zapis, Sveta Cecilija (1923.), glazbeni prilog, str. 4",
+        "oznaka": "Ivan Ocvirk (harm.), „Veseli se, Majko Božja”, Sveta Cecilija 17, br. 1 (1923.), glazbeni prilog, str. 4. Božićna iz Dalmacije",
         "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5072687"
       },
       {
-        "oznaka": "Pjevajte Gospodu pjesmu novu (2013.), br. 812, str. 714",
+        "oznaka": "Pjevajte Gospodu pjesmu novu, Zagreb, 2013., br. 812, str. 714, „Veseli se, Majko Božja”, dalmatinski napjev, harm. Izak Špralja",
         "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=714"
       },
       {
-        "oznaka": "tekst: Anđeosko cvijeće 1938., br. 266, str. 204",
+        "oznaka": "Franjo Perše, Anđeosko cvijeće (Zagreb, 1938.), br. 266, str. 204 (tekst)",
         "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n109/mode/1up"
       }
     ]
@@ -71,14 +71,14 @@
     {
       "uloga": "Dalmatinski napjev",
       "podatak": "Ivan Ocvirk harmonizirao je pučki napjev za četiri glasa. U Svetoj Ceciliji objavljen je s podnaslovom „Božićna iz Dalmacije”. Ovdje se pjeva gornji glas.",
-      "oznakaPoveznice": "Sveta Cecilija (1923.), glazbeni prilog br. 1, str. 4",
+      "oznakaPoveznice": "Ivan Ocvirk (harm.), „Veseli se, Majko Božja”, Sveta Cecilija 17, br. 1 (1923.), glazbeni prilog, str. 4. Božićna iz Dalmacije",
       "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5072687"
     },
     {
       "uloga": "Današnji napjev",
       "podatak": "U pjesmarici Pjevajte Gospodu pjesmu novu, br. 812, zapisan je dalmatinski napjev u harmonizaciji Izaka Špralje. Kad se dovedu u isti tonalitet, Ocvirkov i Špraljin zapis imaju isti slijed tonova u prva dva stiha i na riječima „Boga našega”. Na „jer si noćas” Ocvirk četiri puta ponavlja isti ton, a u današnjem se napjevu melodija podiže na slogu „no-” i vraća na početni ton.",
       "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=714",
-      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu, br. 812"
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu, Zagreb, 2013., br. 812, str. 714, „Veseli se, Majko Božja”, dalmatinski napjev, harm. Izak Špralja"
     }
   ],
   "napomene": [

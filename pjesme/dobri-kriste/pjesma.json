@@ -12,7 +12,7 @@
     "broj": "7",
     "skenovi": [
       {
-        "oznaka": "str. 283",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 283",
         "poveznica": "https://archive.org/details/KantualA4/page/n307/mode/1up"
       }
     ]
@@ -25,14 +25,14 @@
     {
       "uloga": "Kitice",
       "podatak": "Anđeosko cvijeće (1938.), br. 94, i Pjevajte Gospodu pjesmu novu (2010.), br. 491, imaju iste dvije kitice.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=413",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 413"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n412/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 413"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 491, str. 413 („Dobri Kriste”, Cithara octochorda, harm. L. Županović), u istom tonalitetu (dorski na d) i mjeri. Slijed tonova, ritam i lukovi jednaki su u svih šesnaest taktova, i ponavljanje drugog dijela.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=413",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 413"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n412/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 413"
     }
   ],
   "kitice": [

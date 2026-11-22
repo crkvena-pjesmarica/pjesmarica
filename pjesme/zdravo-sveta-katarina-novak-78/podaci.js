@@ -5,7 +5,7 @@ window.PJESMA = {
  "teme": [
   "svetačke"
  ],
- "izvorKratko": "Crkvena pjesmarica za ženska srednja učilišta, Zagreb 1909., str. 72, br. 78",
+ "izvorKratko": "Crkvena pjesmarica za srednje škole, Zagreb 1907., str. 72, br. 78",
  "pocetak": [0,5.123],
  "tempo": 88,
  "mjera": "4/4",
@@ -150,7 +150,7 @@ window.PJESMA = {
  "kitice": [
   {
    "broj": 1,
-   "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 78, str. 72.",
+   "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 78, str. 72.",
    "tekst": [
     "Zdravo, sveta Katarina,",
     "puna umnijeh darova,",
@@ -177,7 +177,7 @@ window.PJESMA = {
   },
   {
    "broj": 2,
-   "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 78, str. 72.",
+   "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 78, str. 72.",
    "tekst": [
     "Zdravo, jer si zaslužila,",
     "Spasitelja što te tvoga",

@@ -12,11 +12,11 @@
     "broj": "VII",
     "skenovi": [
       {
-        "oznaka": "str. 42 (predigra)",
+        "oznaka": "Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah (1850.), str. 42 (predigra)",
         "poveznica": "https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n60/mode/1up"
       },
       {
-        "oznaka": "str. 43",
+        "oznaka": "Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah (1850.), str. 43",
         "poveznica": "https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n61/mode/1up"
       }
     ]
@@ -29,14 +29,14 @@
     {
       "uloga": "Kitice",
       "podatak": "Kruh nebeski (1961.), str. 382, br. IV: tri kitice s pripjevom, iste kao u Malom misalu (2020., B16).",
-      "poveznica": "https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=197",
-      "oznakaPoveznice": "Kruh nebeski 1961."
+      "poveznica": "https://archive.org/details/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/page/n196/mode/1up",
+      "oznakaPoveznice": "Kruh nebeski (Rim, 1961.), str. 382–383"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu, br. 810, str. 713 („Podunavlje”, harm. A. Klobučar) donosi isti tekst uz drugi napjev u D-duru i mjeri 4/4.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=713",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 713"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n712/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 713"
     }
   ],
   "kitice": [

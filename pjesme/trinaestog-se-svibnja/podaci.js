@@ -5,7 +5,7 @@ window.PJESMA = {
  "teme": [
   "marijanske"
  ],
- "izvorKratko": "Mali misal (tekst); napjev: Ave de Fátima, notni list Svetišta u Fatimi, Zagreb 2020., str. 237, br. M 22",
+ "izvorKratko": "Mali misal za tradicionalnu latinsku misu, ur. Igor Jurić, prvo izdanje, Društvo Benedictus, Zagreb 2020., str. 237, br. M 22",
  "pocetak": [0,6.85],
  "tempo": 120,
  "mjera": "3/4",

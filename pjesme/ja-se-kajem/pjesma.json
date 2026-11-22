@@ -12,7 +12,7 @@
     "broj": 10,
     "skenovi": [
       {
-        "oznaka": "str. 286",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 286",
         "poveznica": "https://archive.org/details/KantualA4/page/n310/mode/1up"
       }
     ]
@@ -29,8 +29,8 @@
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 457, str. 391 („Dalmacija, harm. A. Klobučar”). Isti tonalitet (Es-dur) i isti slijed tonova u sva četiri stiha; zapis je u 3/4, 5/4 i 4/4 s dvostruko duljim vrijednostima. Razlika: na „ka-jem” i „sr-ce” Kantual ima g1 s točkom i b1 (osminka s točkom i šesnaestinka), a Pjevajte Gospodu polovinku g1 i b1 kao predudar.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=391",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 391"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n390/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 391"
     }
   ],
   "kitice": [

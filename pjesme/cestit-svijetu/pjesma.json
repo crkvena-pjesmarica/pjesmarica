@@ -12,7 +12,7 @@
     "broj": "XIV",
     "skenovi": [
       {
-        "oznaka": "str. 45",
+        "oznaka": "Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah (1850.), str. 45",
         "poveznica": "https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n63/mode/1up"
       }
     ]
@@ -25,14 +25,14 @@
     {
       "uloga": "Kitice",
       "podatak": "Kruh nebeski (1961.), str. 381, br. I: deset kitica s pripjevom. Mali misal (2020., B15) donosi prve tri.",
-      "poveznica": "https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=196",
-      "oznakaPoveznice": "Kruh nebeski 1961."
+      "poveznica": "https://archive.org/details/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/page/n195/mode/1up",
+      "oznakaPoveznice": "Kruh nebeski (Rim, 1961.), str. 380–381"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 828, str. 725 („Pučki napjev”, harm. I. Špralja), u 4/4 i F-duru. Napjev je srodan, ali pojednostavljen, bez Jaićevih ukrasnih osminki. Obris se slaže u 1., 2. i 4. stihu te u drugom dijelu pripjeva („vi-šnje-mu”: e–e–d; „a mir ljud-ma po nje-mu”: c–A–B–G–A–A–G, preračunato u G-dur). Razlike: kraj 1. i 2. stiha („sve-mu”) u Jaića je g–d, a u PG h–g; 3. stih („Tužni mrak je prošao”) u Jaića je d–g | fis–e–d | e–fis–g–e | d, a u PG c–a–h–g | e–e–d; u PG se drugi dio pripjeva ponavlja.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=725",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 725"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n724/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 725"
     }
   ],
   "kitice": [

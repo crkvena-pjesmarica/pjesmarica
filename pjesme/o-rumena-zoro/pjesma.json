@@ -13,7 +13,7 @@
     "broj": 11,
     "skenovi": [
       {
-        "oznaka": "str. 202",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 202",
         "poveznica": "https://archive.org/details/KantualA4/page/n226/mode/1up"
       }
     ]
@@ -34,25 +34,26 @@
     {
       "uloga": "Kajkavska inačica",
       "podatak": "Cithara octochorda, Zagreb 1757., str. 55: „O rumena prelepa zorja” (drukčiji tekst).",
-      "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n63/mode/1up"
+      "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n63/mode/1up",
+      "oznakaPoveznice": "Cithara octochorda (Zagreb, 1757.), str. 55"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu, str. 316. Br. 373 donosi isti slijed tonova u drugom tonalitetu. Na istoj stranici br. 374 donosi drugi napjev, potpisan N. Dujić.",
       "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=316",
-      "oznakaPoveznice": "Usporedi oba napjeva"
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu, Zagreb, 2013., br. 373–374, str. 316, oba napjeva pjesme „O rumena zoro jasna”"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Varaždinska biskupija. Melodija je zapisana cijeli ton niže nego u Kantualu. Podudaraju se sve tri fraze, uključujući pripjev.",
       "poveznica": "https://glazba.biskupija-varazdinska.hr/userdocsimages/skladbe/O%2C%20rumena%20zoro%20jasna.pdf",
-      "oznakaPoveznice": "Pjevačka dionica"
+      "oznakaPoveznice": "„O, rumena zoro jasna”, pjevačka dionica Varaždinske biskupije, napjev iz Cithare octochorde (1701.), tekst priredio Ferdo Rožić"
     },
     {
       "uloga": "Usporedna izvedba",
       "podatak": "Cantores sancti Marci, Rosite nebesa. U snimci se mogu usporediti početak kitice i pripjev.",
       "poveznica": "https://www.youtube.com/watch?v=8D85Rc8eOfc",
-      "oznakaPoveznice": "Poslušaj zbor"
+      "oznakaPoveznice": "Cantores sancti Marci, „O rumena zoro jasna”, album Rosite nebesa, Glas Koncila, 2023. (snimka)"
     }
   ],
   "kitice": [

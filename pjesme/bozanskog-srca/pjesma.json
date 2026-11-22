@@ -1,7 +1,9 @@
 {
   "naslov": "Božanskog Srca",
   "pocetniStih": "Božanskog Srca svet slušam glas",
-  "teme": ["Srce Isusovo"],
+  "teme": [
+    "Srce Isusovo"
+  ],
   "izvor": {
     "naziv": "Maja Milošević Carić, Katalog muzikalija u arhivu Dominikanskog samostana sv. Petra Mučenika u Starome Gradu na Hvaru",
     "mjesto": "Split",
@@ -9,15 +11,15 @@
     "stranice": "122 (notni početak VII.190/d)",
     "skenovi": [
       {
-        "oznaka": "Šibenski rukopis VII.190/d iz 1933., str. 122",
+        "oznaka": "Maja Milošević Carić, Katalog muzikalija u arhivu Dominikanskog samostana sv. Petra Mučenika u Starome Gradu na Hvaru (Split, 2017.), str. 121–122, VII.190/d. Notni početak iz Šibenika, 1933.",
         "poveznica": "https://www.gidal.org/katalog/KatalogDsSG2017.pdf#page=133"
       },
       {
-        "oznaka": "Rukopis VII.279/a, str. 185",
+        "oznaka": "Maja Milošević Carić, Katalog muzikalija u arhivu Dominikanskog samostana sv. Petra Mučenika u Starome Gradu na Hvaru (Split, 2017.), str. 184–185, VII.279/a. „Srcu Isusovu”, notni početak u A-duru",
         "poveznica": "https://www.gidal.org/katalog/KatalogDsSG2017.pdf#page=196"
       },
       {
-        "oznaka": "Družba sestara Presvetoga Srca Isusova, Slaviti srcem, str. 29",
+        "oznaka": "S. Marijana Mohorić, prir., Slaviti srcem. Srce Isusovo, str. 29, „Božanskog Srca” (tekst triju kitica)",
         "poveznica": "https://www.sestre-scj.hr/site/documents/devetnicapsi/Slaviti_srcem.pdf#page=29"
       }
     ]
@@ -25,13 +27,13 @@
   "osobe": [
     {
       "uloga": "Napjev",
-      "podatak": "U četveroglasnom rukopisu prepisanom u Šibeniku 1933. početak napjeva stoji u G-duru, s istim slijedom tonova i punktiranim ritmom. Ovdje je prepisana cijela gornja dionica iz četveroglasnoga notnog lista u G-duru bez naznačenog autora i godine."
+      "podatak": "U četveroglasnom rukopisu prepisanom u Šibeniku 1933. (VII.190/d), koji katalog vodi pod naslovom „Božanskog sna glas”, početak napjeva stoji u G-duru, s istim slijedom tonova i punktiranim ritmom. Ovdje je prepisana cijela gornja dionica iz četveroglasnoga notnog lista u G-duru bez naznačenog autora i godine."
     },
     {
       "uloga": "Riječi",
       "podatak": "Tri kitice prema riječima pod notama. Družba sestara Presvetoga Srca Isusova donosi sve tri i bilježi inačice „tu stan je ljubavi” i „dok dođe smrtni san” te isti pripjev uz svaku kiticu.",
       "poveznica": "https://www.sestre-scj.hr/site/documents/devetnicapsi/Slaviti_srcem.pdf#page=29",
-      "oznakaPoveznice": "Slaviti srcem, str. 29"
+      "oznakaPoveznice": "S. Marijana Mohorić, prir., Slaviti srcem. Srce Isusovo, str. 29, „Božanskog Srca” (tekst triju kitica)"
     }
   ],
   "kitice": [

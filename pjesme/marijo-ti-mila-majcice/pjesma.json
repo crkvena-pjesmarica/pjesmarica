@@ -5,18 +5,18 @@
     "marijanske"
   ],
   "izvor": {
-    "naziv": "Crkvena pjesmarica Vilka Novaka (I. dio; sken Ureda za crkvenu glazbu Varaždinske biskupije)",
+    "naziv": "Crkvena pjesmarica za srednje škole",
     "mjesto": "Zagreb",
-    "godina": 1909,
+    "godina": 1907,
     "stranice": "68–69",
     "broj": 74,
     "skenovi": [
       {
-        "oznaka": "Novak, br. 74, str. 68–69",
+        "oznaka": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 74, str. 68–69, „Marijo, ti mila majčice”",
         "poveznica": "https://glazba.biskupija-varazdinska.hr/UserDocsImages/file/Pjesmarica_Vilka_Novaka.pdf#page=66"
       },
       {
-        "oznaka": "tekst: Anđeosko cvijeće 1938., br. 327",
+        "oznaka": "Franjo Perše, Anđeosko cvijeće (Zagreb, 1938.), br. 327, str. 230–231 (tekst)",
         "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n122/mode/1up"
       }
     ]
@@ -24,13 +24,13 @@
   "osobe": [
     {
       "uloga": "Napjev",
-      "podatak": "Novak, br. 74 („Uznosito.”), četveroglasni stavak bez imena autora; kitica u C-duru, pripjev „Marijo, Hrvati te zovu” u F-duru, iza pripjeva „D. C. al fine”. Anđeosko cvijeće (1938.), br. 327, za note upućuje na „Novak I-68, II-119” i Magnificat br. 290. Godinu izdanja (1909.) navodi Klobučar za Novakovu pjesmaricu; sken nema naslovne stranice."
+      "podatak": "Novak, br. 74 („Uznosito.”), četveroglasni stavak bez imena autora; kitica u C-duru, pripjev „Marijo, Hrvati te zovu” u F-duru, iza pripjeva „D. C. al fine”. Anđeosko cvijeće (1938.), br. 327, za note upućuje na „Novak I-68, II-119” i Magnificat br. 290. Pjevani je glas prepisan iz Novakove Crkvene pjesmarice za srednje škole (Zagreb, 1907.)."
     },
     {
       "uloga": "Tekst",
       "podatak": "Novak, br. 74: prva kitica i pripjev pod notama, druga kitica ispod nota. Anđeosko cvijeće (1938.) ima iste dvije kitice i pripjev, s nekoliko razlika (u 1. kitici „Pred Tobom” bez „Mi”, u 2. „Zaštita nam Ti budi sveta”). Mali misal (M24) ima tri kitice; njegova druga („Al grijeha velik nas straši broj …”) nije pronađena u starijim izvorima.",
       "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n122/mode/1up",
-      "oznakaPoveznice": "Anđeosko cvijeće, str. 230"
+      "oznakaPoveznice": "Franjo Perše, Anđeosko cvijeće (Zagreb, 1938.), str. 230"
     }
   ],
   "kitice": [

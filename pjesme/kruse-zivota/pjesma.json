@@ -11,12 +11,12 @@
     "stranice": "1",
     "skenovi": [
       {
-        "oznaka": "notni list (PDF)",
+        "oznaka": "„Kruše života”, napjev Louisa Lambillottea (1843.), harmonizacija Marina Römera, Varaždinska biskupija",
         "poveznica": "https://glazba.biskupija-varazdinska.hr/userdocsimages/skladbe/20220614-185624-Kru%C5%A1e%20%C5%BEivota.pdf"
       },
       {
-        "oznaka": "Stenjevec 1976., br. 28",
-        "poveznica": "https://archive.org/details/pjevajte_s_nama_crkvena_pjesmarica_zupe_stenjevec_1976"
+        "oznaka": "Slavko Dubovečak (prir.), Pjevajte s nama, pjesmarica župe Stenjevec (Zagreb, 1977.), br. 28, str. 27",
+        "poveznica": "https://archive.org/details/pjevajte_s_nama_crkvena_pjesmarica_zupe_stenjevec_1976/page/n15/mode/1up"
       }
     ]
   },
@@ -27,9 +27,9 @@
     },
     {
       "uloga": "Riječi",
-      "podatak": "Hrvatski autor nije naveden. Datacija riječi: najraniji ovdje utvrđen hrvatski otisak početka pjesme je pjesmarica župe Stenjevec „Pjevajte s nama” (1976.), br. 28, sa stvarnim riječima i pripjevom. U molitvenicima Kruh nebeski (1941. i 1961.) izraz „Kruše života” pojavljuje se samo u proznoj molitvi.",
-      "poveznica": "https://archive.org/details/pjevajte_s_nama_crkvena_pjesmarica_zupe_stenjevec_1976",
-      "oznakaPoveznice": "Stenjevec 1976."
+      "podatak": "Autor hrvatskih riječi nije naveden. Pjesmarica župe Stenjevec Pjevajte s nama (Zagreb, 1977.), br. 28, str. 27, donosi početak „Kruše života, ljubavi vir” i pripjev. U molitvenicima Kruh nebeski iz 1941. i 1961. izraz „Kruše života” pojavljuje se u proznoj molitvi.",
+      "poveznica": "https://archive.org/details/pjevajte_s_nama_crkvena_pjesmarica_zupe_stenjevec_1976/page/n15/mode/1up",
+      "oznakaPoveznice": "Slavko Dubovečak (prir.), Pjevajte s nama, pjesmarica župe Stenjevec (Zagreb, 1977.), br. 28, str. 27"
     }
   ],
   "kitice": [
@@ -61,7 +61,7 @@
   ],
   "napomene": [
     "Napjev je prepisan iz notnog lista (F-dur, 3/4, „Odlučno”); prepisan je gornji glas. Drugi dio pripjeva („Ti vodiš nas u Očev dom”) dolazi dvaput: prvi put završava na c², drugi put na f¹.",
-    "riječi su potvrđene tek od 1976.; datacija je zato navedena odvojeno od napjeva (1843.). Notni list ima još dvije kitice („Lik kruha Tijelo skriva nam tu …”, „O, dođi, dođi, čekamo mi …”). Ovdje su tri kitice iz Malog misala.",
+    "Notni list ima još dvije kitice („Lik kruha Tijelo skriva nam tu …”, „O, dođi, dođi, čekamo mi …”). Ovdje su tri kitice iz Malog misala.",
     "„svjetlom” se pjeva s „je” kao jednim slogom; „Tv'a” je jedan slog.",
     "Snimka je izrađena u tempu od 104 četvrtinke u minuti; izvor ima oznaku „Odlučno”."
   ]

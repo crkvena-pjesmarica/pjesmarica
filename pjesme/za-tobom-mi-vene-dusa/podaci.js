@@ -5,7 +5,7 @@ window.PJESMA = {
  "teme": [
   "euharistijske"
  ],
- "izvorKratko": "Crkvena pjesmarica za ženska srednja učilišta, Zagreb 1909., str. 47, br. 53",
+ "izvorKratko": "Crkvena pjesmarica za srednje škole, Zagreb 1907., str. 47, br. 53",
  "pocetak": [0,9.034],
  "tempo": 76,
  "mjera": "3/4",
@@ -97,7 +97,7 @@ window.PJESMA = {
  "kitice": [
   {
    "broj": 1,
-   "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 53, str. 47.",
+   "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 53, str. 47.",
    "tekst": [
     "Za tobom mi vene duša, Spasitelju moj,",
     "daj da Tebe sretna kuša, daj joj pokoj svoj.",
@@ -116,7 +116,7 @@ window.PJESMA = {
   },
   {
    "broj": 2,
-   "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 53, str. 47.",
+   "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 53, str. 47.",
    "tekst": [
     "Žiće moje neka bude ots’jev žića Tvog,",
     "Volja Tvoja kaži tude stazu žića mog.",
@@ -135,7 +135,7 @@ window.PJESMA = {
   },
   {
    "broj": 3,
-   "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 53, str. 47.",
+   "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 53, str. 47.",
    "tekst": [
     "Dođi, dođi, željo moja, Tebe žudim ja,",
     "Samo ljubav sveta Tvoja pokoj dati zna.",

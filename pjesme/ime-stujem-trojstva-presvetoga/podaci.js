@@ -5,7 +5,7 @@ window.PJESMA = {
  "teme": [
   "misne"
  ],
- "izvorKratko": "Crkvena pjesmarica za ženska srednja učilišta, Zagreb 1909., str. 45, br. 51",
+ "izvorKratko": "Crkvena pjesmarica za srednje škole, Zagreb 1907., str. 45, br. 51",
  "pocetak": [0,10.577],
  "tempo": 88,
  "mjera": "4/4",
@@ -133,7 +133,7 @@ window.PJESMA = {
  "kitice": [
   {
    "broj": 1,
-   "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 51, str. 45.",
+   "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 51, str. 45.",
    "tekst": [
     "Ime štujem Trojstva presvetoga,",
     "Od sve duše, iz sveg srca svoga;",
@@ -160,7 +160,7 @@ window.PJESMA = {
   },
   {
    "broj": 2,
-   "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 51, str. 45.",
+   "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 51, str. 45.",
    "tekst": [
     "U jedinom bivstva pravog Boga",
     "Tri su sopstva Trojstva presvetoga,",

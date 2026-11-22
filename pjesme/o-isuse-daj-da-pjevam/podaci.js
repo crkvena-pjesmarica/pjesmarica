@@ -5,7 +5,7 @@ window.PJESMA = {
  "teme": [
   "korizma"
  ],
- "izvorKratko": "Crkvena pjesmarica za ženska srednja učilišta (Vilko Novak), Zagreb 1900., str. 48–49, br. 33",
+ "izvorKratko": "Crkvena pjesmarica za ženska srednja učilišta (Vilko Novak), Zagreb, bez godine, str. 48–49, br. 33",
  "pocetak": [0,6.064],
  "tempo": 84,
  "mjera": "4/4",

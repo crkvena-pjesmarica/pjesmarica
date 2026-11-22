@@ -13,11 +13,11 @@
     "broj": 6,
     "skenovi": [
       {
-        "oznaka": "str. 196",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 196",
         "poveznica": "https://archive.org/details/KantualA4/page/n220/mode/1up"
       },
       {
-        "oznaka": "str. 197",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 197",
         "poveznica": "https://archive.org/details/KantualA4/page/n221/mode/1up"
       }
     ]
@@ -38,8 +38,8 @@
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 371, str. 314 („HC Kantual, Harm: M. Lešćan”). Slijed tonova je isti, u D-duru (ovdje F-dur). Zapisan je u mjeri 6/8, s upola kraćim trajanjima i s jednim taktom 3/8.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=314",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 314"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n313/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 314"
     }
   ],
   "kitice": [
@@ -70,4 +70,3 @@
     "Oznaka tempa u izvorniku: „Umjereno”. Snimka je izrađena u tempu od 96 četvrtinki u minuti, a za vježbu se može usporiti."
   ]
 }
-

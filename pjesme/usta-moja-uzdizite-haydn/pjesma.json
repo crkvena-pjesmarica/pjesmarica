@@ -10,7 +10,7 @@
     "stranice": "1–3",
     "skenovi": [
       {
-        "oznaka": "Hrvatski notni zapis, str. 1–3",
+        "oznaka": "Michael Haydn, „Usta moja” i „Divnoj dakle”, obrada Miroslava Martinjaka za zbor i orgulje (2003.), str. 1–3",
         "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2023/03/Usta-moja-Divnoj-dakle-M.-Haydn-obr.-M.-Martinjak.pdf"
       }
     ],
@@ -24,32 +24,32 @@
     {
       "uloga": "Kitice",
       "podatak": "Kantual ima tri kitice („Usta moja”, „Divnoj dakle”, „Bogu Ocu”). Srce Isusovo (1932.), br. 79, Kruh nebeski (1961.) i Mali misal (2020.), S13, imaju i tri kitice između njih („Dan je svima”, „Kad je s braćom”, „Gospod zbori”); one su ovdje uvrštene prema Srcu Isusovu.",
-      "poveznica": "https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=253",
-      "oznakaPoveznice": "Srce Isusovo 1932."
+      "poveznica": "https://archive.org/details/srce_isusovo_spasenje_nase_molitvenik_1932/page/n252/mode/1up",
+      "oznakaPoveznice": "Srce Isusovo, spasenje naše, 6. izdanje (Zagreb, 1932.), str. 502–503"
     },
     {
       "uloga": "Hrvatska izvedba",
       "podatak": "Usta moja, uzdižite (M. Haydn), zagrebački Kaptol.",
       "poveznica": "https://www.youtube.com/watch?v=eXsf5RyLXmg",
-      "oznakaPoveznice": "Poslušaj izvedbu"
+      "oznakaPoveznice": "Koralisti zagrebačke katedrale i pjevači Zbora HRT-a, „Usta moja (Divnoj dakle)”, zagrebački Kaptol, 31. svibnja 2024. (snimka)"
     },
     {
       "uloga": "Tirolski rukopis, 1843.",
       "podatak": "Sopranski početak anonimnoga Tantum ergo u zbirci iz dominikanskoga samostana u Lienzu ima istih prvih deset tonova nakon transpozicije. Početni se ritam razlikuje. Prepisivačka bilješka datira zbirku u siječanj 1843. (M 5366/2, Innsbruck).",
-      "poveznica": "https://rism.online/sources/650001618/incipits/1.1.1",
-      "oznakaPoveznice": "RISM, notni početak"
+      "poveznica": "https://rism.online/sources/650001618",
+      "oznakaPoveznice": "Tantum ergo u C-duru (Lienz, 1843., Innsbruck, Tiroler Landesmuseum Ferdinandeum, M 5366/2, RISM 650001618)"
     },
     {
       "uloga": "Godina prijepisa",
       "podatak": "Pisarska bilješka u zbirci imenuje sestre Mariju Ceciliju Vergeiner i Mariju Tereziju Staffler te mjesec prepisivanja.",
       "poveznica": "https://rism.online/sources/650001616",
-      "oznakaPoveznice": "RISM, matična zbirka"
+      "oznakaPoveznice": "Zbirka šest duhovnih pjesama (Lienz, siječanj 1843., Innsbruck, M 5366, RISM 650001616)"
     },
     {
       "uloga": "Druga stara potvrda početka",
-      "podatak": "Latinski Tantum ergo u F-duru iz razdoblja 1900.–1949. ima isti slijed prvih deset tonova i iste omjere njihovih trajanja. Katalog objavljuje notni početak.",
+      "podatak": "Anonimni rukopis „Tantum ergo” u F-duru potječe iz razdoblja 1900.–1949. Čuva se u arhivu samostana San Jorge u Córdobi u Argentini (X011.01). Prvih deset tonova nakon transpozicije i omjeri njihovih trajanja podudaraju se s početkom hrvatskoga notnog zapisa.",
       "poveznica": "https://rism.online/sources/1001096054",
-      "oznakaPoveznice": "RISM, rukopis i notni početak"
+      "oznakaPoveznice": "Tantum ergo u F-duru (1900.–1949., Córdoba, Archivo Histórico Convento San Jorge, X011.01, RISM 1001096054)"
     }
   ],
   "kitice": [

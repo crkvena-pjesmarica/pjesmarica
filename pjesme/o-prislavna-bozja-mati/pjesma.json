@@ -11,12 +11,12 @@
     "stranice": "167",
     "skenovi": [
       {
-        "oznaka": "Tusculum 6, str. 167 (PDF)",
-        "poveznica": "https://hrcak.srce.hr/en/file/156889"
+        "oznaka": "Mirko Jankov, „Nekoliko crkvenih pučkih napjeva iz Solina”, Tusculum 6 (2013.), str. 167, prilog 2. Jankovljev prijepis solinskoga napjeva",
+        "poveznica": "https://hrcak.srce.hr/en/file/156889#page=11"
       },
       {
-        "oznaka": "Pjevajte Gospodu, str. 689 (tekst)",
-        "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=689"
+        "oznaka": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 689",
+        "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n688/mode/1up"
       }
     ]
   },
@@ -24,20 +24,20 @@
     {
       "uloga": "Napjev",
       "podatak": "Pučki napjev iz Solina koji pjevaju Pučki pivači Gospe od Otoka. Pjeva se na misi i u svečanim prigodama. Transkripciju za troglasni muški zbor izradio je Mirko Jankov (2013.). Uz nju je objavljen i zapis Jerka Martinića iz 1974. (prilog 1, F-dur). Prepisan je prvi tenor.",
-      "poveznica": "https://hrcak.srce.hr/en/file/156889",
-      "oznakaPoveznice": "Jankov 2013."
+      "poveznica": "https://hrcak.srce.hr/en/file/156889#page=11",
+      "oznakaPoveznice": "Mirko Jankov, „Nekoliko crkvenih pučkih napjeva iz Solina”, Tusculum 6 (2013.), str. 167, prilog 2. Jankovljev prijepis solinskoga napjeva"
     },
     {
       "uloga": "Riječi",
-      "podatak": "Fra Petar Knežević. Pjesma je tiskana u njegovim Pismama (1765., str. 21–26) i u Pisctolama i evangjeljima (Venecija 1773., str. 270–272). Jankov upozorava da autorstvo nije sigurno. Prva kitica glasi kako se pjeva u Solinu („dostoj nam se”, Knežević: „Dòſtojmise”). Ostale kitice uzete su iz pjesmarice Pjevajte Gospodu pjesmu novu (2010., str. 689, „O preslavna Božja mati”, sedam kitica).",
-      "poveznica": "https://hrcak.srce.hr/en/file/156889",
-      "oznakaPoveznice": "Jankov 2013., sl. 6–7"
+      "podatak": "Pjesma je tiskana u izdanjima fra Petra Kneževića, u Pismama (1765., str. 21–26) i u Pisctolama i evangjeljima (Venecija 1773., str. 270–272). Mirko Jankov ostavlja otvorenim pitanje Kneževićeva autorstva. Prva kitica glasi kako se pjeva u Solinu („dostoj nam se”, Knežević: „Dòſtojmise”). Ostale kitice uzete su iz pjesmarice Pjevajte Gospodu pjesmu novu (2010., str. 689, „O preslavna Božja mati”, sedam kitica).",
+      "poveznica": "https://hrcak.srce.hr/en/file/156889#page=9",
+      "oznakaPoveznice": "Mirko Jankov, „Nekoliko crkvenih pučkih napjeva iz Solina”, Tusculum 6 (2013.), str. 165, slike 6–7. Tiskani i rukopisni tekst"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "J. Martinić, Solin 1974. (Jankov, prilog 1): napjev je isti, s nešto bogatijim ukrasima prvog tenora. Pjevajte Gospodu tekst pjeva na napjev „Zdravo Tijelo Isusovo”, a ne na solinski napjev.",
-      "poveznica": "https://hrcak.srce.hr/en/file/156889",
-      "oznakaPoveznice": "Jankov 2013., prilog 1"
+      "poveznica": "https://hrcak.srce.hr/en/file/156889#page=10",
+      "oznakaPoveznice": "Mirko Jankov, „Nekoliko crkvenih pučkih napjeva iz Solina”, Tusculum 6 (2013.), str. 166, prilog 1. Prijepis Jerka Martinića iz 1974."
     }
   ],
   "kitice": [

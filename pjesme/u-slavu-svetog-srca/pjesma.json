@@ -11,11 +11,11 @@
     "stranice": "456–457",
     "skenovi": [
       {
-        "oznaka": "str. 456",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 456",
         "poveznica": "https://archive.org/details/KantualA4/page/n480/mode/1up"
       },
       {
-        "oznaka": "str. 457",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 457",
         "poveznica": "https://archive.org/details/KantualA4/page/n481/mode/1up"
       }
     ]
@@ -28,26 +28,24 @@
     {
       "uloga": "Kitice",
       "podatak": "Kruh nebeski (1941.), str. 421, br. II: pet kitica s pripjevom. Uz tri Kantualove donosi kitice „U rani Tvoga Srce …” i „I kad ugasne oko …”. Srce Isusovo – spasenje naše (1932.), br. 107, ima iste tri kitice kao Kantual.",
-      "poveznica": "https://archive.org/download/KruhNebeskiCrkveniMolitvenik1941/kruh%20nebeski%20crkveni%20molitvenik%201941.pdf#page=211",
-      "oznakaPoveznice": "Kruh nebeski 1941."
+      "poveznica": "https://archive.org/details/KruhNebeskiCrkveniMolitvenik1941/page/n210/mode/1up",
+      "oznakaPoveznice": "Kruh nebeski, 13. izdanje (Zagreb, 1941.), str. 420–421"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 176, str. 156 („U slavu svetog Srca”, K. Odak), u C-duru, za veliku sekundu niže. Mjera, ritam i slijed tonova u kitici i pripjevu jednaki su, uključujući povišeni četvrti stupanj u pripjevu („hva-lje-no”, „bu-de čas, to”). Ondje su otisnute dvije kitice, a na kraju je dodan orguljski završetak. Pod br. 756 (str. 677) ista je pjesma uglazbljena drugim napjevom (I. Hladnik, G-dur).",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=156",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 156"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n155/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 156"
     },
     {
       "uloga": "Skladba",
       "podatak": "Hrvatsko društvo skladatelja navodi Odakovu skladbu pod 1911. godinom.",
       "poveznica": "https://www.hds.hr/clan/odak-krsto/",
-      "oznakaPoveznice": "Popis skladbi Krste Odaka"
+      "oznakaPoveznice": "Hrvatsko društvo skladatelja, „Odak, Krsto”, popis skladbi za mješoviti zbor, „U slavu svetog srca” (1911.)"
     },
     {
       "uloga": "Izvedba",
-      "podatak": "Odakov napjev izvodi i Akademski zbor „Palma” iz Zagreba.",
-      "poveznica": "https://hkm.hr/vijesti/domovina/u-slavu-svetog-srca-album-akademskog-zbora-palma-posvecen-srcu-isusovu/",
-      "oznakaPoveznice": "Album zbora „Palma”"
+      "podatak": "Akademski zbor „Palma” iz Zagreba uvrstio je Odakovu skladbu kao prvu pjesmu na album U slavu svetog Srca (Hrvatska katolička mreža, prikaz albuma, 19. lipnja 2020.)."
     },
     {
       "uloga": "Drugi napjev",

@@ -12,12 +12,12 @@
     "broj": 138,
     "skenovi": [
       {
-        "oznaka": "str. 153",
+        "oznaka": "Miroslava Hadžihusejnović Valašek, Tradicijske crkvene pučke pjesme na području Požeške biskupije, Požega, 2020., br. 138, str. 153, „Ja sam sirota”, Nova Bukovica, 1996.",
         "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=154"
       },
       {
-        "oznaka": "Kruh nebeski 1961., str. 436",
-        "poveznica": "https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=224"
+        "oznaka": "Kruh nebeski (Rim, 1961.), str. 436",
+        "poveznica": "https://archive.org/details/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/page/n223/mode/1up"
       }
     ]
   },
@@ -26,13 +26,13 @@
       "uloga": "Napjev",
       "podatak": "Pučki napjev. Snimljen 28. travnja 1996. u Novoj Bukovici (mješovita skupina, dvoglasno). Snimila i transkribirala Miroslava Hadžihusejnović Valašek; zbirka, Požega 2020., br. 138, str. 153. Zbirka navodi da je zapis izrađen prema živoj izvedbi i da je pjesma snimljena i u Slatini. Prepisan je gornji glas.",
       "poveznica": "https://pozeska-biskupija.hr/wp-content/uploads/2021/04/Tradicijske%20crkvene%20pucke%20pjesme%20PB.pdf#page=154",
-      "oznakaPoveznice": "zbirka, str. 153"
+      "oznakaPoveznice": "Miroslava Hadžihusejnović Valašek, Tradicijske crkvene pučke pjesme na području Požeške biskupije, Požega, 2020., br. 138, str. 153, „Ja sam sirota”, Nova Bukovica, 1996."
     },
     {
       "uloga": "Riječi",
       "podatak": "Autor nije naveden. Sve tri misalske kitice tiskane su 1961. u molitveniku Kruh nebeski (Zavod sv. Jeronima, „Pjesme Bl. Dj. Mariji”, VII., str. 436). Druga kitica ondje počinje „Anđela rajskih slavi je broj”. Požeška zbirka navodi da je tekst objavljen u pjesmarici Hvalimo Gospodina (1984.), br. 278, te ima četiri kitice. Između druge i treće misalske kitice ondje je kitica „Moja si Majka, Marijo, ti, / štono si puna milosti, / srce je tvoje slatki vir, / iz kojeg izvire sav moj mir.”",
-      "poveznica": "https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=224",
-      "oznakaPoveznice": "Kruh nebeski 1961."
+      "poveznica": "https://archive.org/details/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/page/n223/mode/1up",
+      "oznakaPoveznice": "Kruh nebeski (Rim, 1961.), str. 436–437"
     }
   ],
   "kitice": [

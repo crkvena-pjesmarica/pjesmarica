@@ -12,11 +12,11 @@
     "stranice": "65–68",
     "skenovi": [
       {
-        "oznaka": "str. 65–68 (prijevod Milana Pavelića)",
-        "poveznica": "https://archive.org/download/crkveni_himni-milan_pavelic/crkveni_himni-milan_pavelic.pdf#page=52"
+        "oznaka": "Milan Pavelić, Crkveni himni, 2. izdanje (Zagreb, 1945.), str. 65–68 (Pavelićev prijevod)",
+        "poveznica": "https://archive.org/details/crkveni_himni-milan_pavelic/page/n51/mode/1up"
       },
       {
-        "oznaka": "Hrvatski notni zapis, Varaždinska biskupija",
+        "oznaka": "„Usta moja, opjevajte”, himan sv. Venancija Fortunata, gregorijanski napjev Crux fidelis, Varaždinska biskupija",
         "poveznica": "https://glazba.biskupija-varazdinska.hr/userdocsimages/skladbe/Usta%20moja%2C%20opjevajte%20-%20gregorijanski%20himan.pdf"
       }
     ]
@@ -30,25 +30,25 @@
       "uloga": "Napjev",
       "podatak": "Gregorijanski dorski napjev. Visine, skupine tonova po slogu i završni „Amen” prepisani su iz hrvatskoga notnog lista Varaždinske biskupije. Napjev je također u pjesmarici Pjevajte Gospodu pjesmu novu, br. 516.",
       "poveznica": "https://glazba.biskupija-varazdinska.hr/userdocsimages/skladbe/Usta%20moja%2C%20opjevajte%20-%20gregorijanski%20himan.pdf",
-      "oznakaPoveznice": "Hrvatske note"
+      "oznakaPoveznice": "„Usta moja, opjevajte”, himan sv. Venancija Fortunata, gregorijanski napjev Crux fidelis, Varaždinska biskupija"
     },
     {
       "uloga": "Latinski notni izvornik",
-      "podatak": "Graduale Romanum (Solesmes, 1961.), str. 232 i 236, donosi antifonu „Crux fidelis” i himan u I. načinu. Slijed visina svih šest stihova podudara se s hrvatskim notnim listom.",
+      "podatak": "Graduale Romanum (Solesmes, 1961.) donosi antifonu „Crux fidelis” i himan u I. načinu. Na str. 232 početak himna glasi „Pange lingua gloriosi lauream certaminis”, a na str. 236 „Pange lingua gloriosi praelium certaminis”. Slijed tonova svih šest stihova podudara se s hrvatskim notnim zapisom.",
       "poveznica": "https://gregobase.selapa.net/chant.php?id=1128",
-      "oznakaPoveznice": "Graduale Romanum, str. 232 i 236 (sken)"
+      "oznakaPoveznice": "Crux fidelis i Pange lingua gloriosi (Graduale Romanum, Solesmes, 1961., str. 232 i 236)"
     },
     {
       "uloga": "Veliki petak",
       "podatak": "Missale Romanum (1962.), Feria VI in Passione et Morte Domini, Poklon križu, IV. Počinje cijela antifona, a zatim se njezina dva dijela izmjenjuju nakon kitica.",
-      "poveznica": "https://www.clerus.org/bibliaclerusonline/en/gmo.htm",
-      "oznakaPoveznice": "Misal iz 1962., odlomak 955"
+      "poveznica": "https://www.clerus.org/bibliaclerusonline/en/gmo.htm#cbd",
+      "oznakaPoveznice": "Missale Romanum (1962.), obred Velikoga petka, klanjanje križu, IV, br. 955 („Crux fidelis”, „Pange lingua”)"
     },
     {
       "uloga": "Hrvatska obredna potvrda",
-      "podatak": "Pazinski list Gore srca! (1947., br. 7), u prikazu Velikoga petka, donosi početak himna i otpjev „Križu sveti”.",
-      "poveznica": "https://ino.unipu.hr/data/gore_srca/1947/7.pdf",
-      "oznakaPoveznice": "Gore srca!, 1947."
+      "podatak": "Riječki vjerski list Gore srca!, koji je izdavalo Književno društvo sv. Mohora za Istru, u broju od 1. travnja 1947. na str. 2 donosi početak himna „Usta moja, opjevajte” i otpjev „Križu sveti” za Veliki petak.",
+      "poveznica": "https://ino.unipu.hr/data/gore_srca/1947/7.pdf#page=2",
+      "oznakaPoveznice": "„Život s Crkvom”, Gore srca!, god. II, br. 7 (Rijeka, 1. travnja 1947.), str. 2. Veliki petak"
     }
   ],
   "kitice": [

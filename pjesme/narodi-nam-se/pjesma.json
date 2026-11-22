@@ -13,11 +13,11 @@
     "broj": 22,
     "skenovi": [
       {
-        "oznaka": "str. 252",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 252",
         "poveznica": "https://archive.org/details/KantualA4/page/n276/mode/1up"
       },
       {
-        "oznaka": "str. 253",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 253",
         "poveznica": "https://archive.org/details/KantualA4/page/n277/mode/1up"
       }
     ]
@@ -39,19 +39,19 @@
       "uloga": "Usporedni notni zapis",
       "podatak": "Varaždinska biskupija. Melodijski slijed u kitici i pripjevu odgovara br. 22. Varaždinski zapis dijeli početni ton drugog stiha te označuje ponavljanje pripjeva.",
       "poveznica": "https://glazba.biskupija-varazdinska.hr/userdocsimages/skladbe/Narodi%20nam%20se%20Kralj%20nebeski%20%28dionica%29.pdf",
-      "oznakaPoveznice": "Pjevačka dionica"
+      "oznakaPoveznice": "„Narodi nam se Kralj nebeski”, pjevačka dionica prema Cithari octochordi (1701.), Varaždinska biskupija"
     },
     {
       "uloga": "Usporedna obrada",
       "podatak": "Anđelko Klobučar, br. 420. Isti se napjev prepoznaje i u drugom tonalitetu.",
       "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2019/11/Narodi-nam-se-A.-Klobu%C4%8Dar.pdf",
-      "oznakaPoveznice": "Notni zapis"
+      "oznakaPoveznice": "„Narodi nam se”, br. 420, str. 355 zasebno objavljene stranice kantuala, napjev iz Cithare octochorde, harmonizacija Anđelka Klobučara"
     },
     {
       "uloga": "Usporedna izvedba",
       "podatak": "Patria pjeva isti napjev. Početak kitice, silazak na „nebeski” i melodija pripjeva podudaraju se i u drugom tonalitetu.",
-      "poveznica": "https://vjeronaucni-portal.com/wp-content/uploads/2017/12/Narodi-nam-se-Patria.mp3",
-      "oznakaPoveznice": "Poslušaj izvedbu"
+      "poveznica": "https://vjeronaucni-portal.com/hrvatske-bozicne-pjesme-mp3-vjeronauk/#audio-16386-4",
+      "oznakaPoveznice": "Patria, „Narodi nam se”, u izboru Hrvatske božićne pjesme (Vjeronaučni portal, zvučni zapis)"
     }
   ],
   "kitice": [

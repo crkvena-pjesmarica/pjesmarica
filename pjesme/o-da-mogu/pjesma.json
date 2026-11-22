@@ -12,11 +12,11 @@
     "broj": "6",
     "skenovi": [
       {
-        "oznaka": "str. 128",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 128",
         "poveznica": "https://archive.org/details/KantualA4/page/n152/mode/1up"
       },
       {
-        "oznaka": "str. 129",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 129",
         "poveznica": "https://archive.org/details/KantualA4/page/n153/mode/1up"
       }
     ]
@@ -33,14 +33,14 @@
     {
       "uloga": "Kitice",
       "podatak": "Srce Isusovo (1932.), br. 92, Anđeosko cvijeće (1938.), br. 25, Kruh nebeski (1941.), br. VIII, i Mali misal (2020.), S8, imaju iste tri kitice.",
-      "poveznica": "https://archive.org/download/srce_isusovo_spasenje_nase_molitvenik_1932/srce_isusovo_spasenje_nase_molitvenik_1932.pdf#page=256",
-      "oznakaPoveznice": "Srce Isusovo 1932."
+      "poveznica": "https://archive.org/details/srce_isusovo_spasenje_nase_molitvenik_1932/page/n255/mode/1up",
+      "oznakaPoveznice": "Srce Isusovo, spasenje naše, 6. izdanje (Zagreb, 1932.), str. 508–509"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Virgini Matri (1921.), str. 68 („O, da mogu!”), ima iste riječi na drugi napjev (A. Canjuga – F. Dugan). Anđeosko cvijeće (1938.) navodi i Svetu Ceciliju (1903., 1915., 1919.) i Magnifikat br. 150.",
       "poveznica": "https://archive.org/details/virgini_matri_crkvena_pjesmarica_za_dvo_i_troglasni_zenski_zbor_uz_pratnju_orgulja_1921/page/n39/mode/1up",
-      "oznakaPoveznice": "Virgini Matri, str. 68"
+      "oznakaPoveznice": "Virgini Matri, crkvena pjesmarica za dvo- i troglasni ženski zbor (Zagreb, 1921.), str. 68"
     }
   ],
   "kitice": [

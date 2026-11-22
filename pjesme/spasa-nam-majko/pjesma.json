@@ -12,7 +12,7 @@
     "broj": "6",
     "skenovi": [
       {
-        "oznaka": "str. 481",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 481",
         "poveznica": "https://archive.org/details/KantualA4/page/n505/mode/1up"
       }
     ]
@@ -25,14 +25,14 @@
     {
       "uloga": "Kitice",
       "podatak": "Anđeosko cvijeće (1938.), br. 191, i Pjevajte Gospodu pjesmu novu (2010.), br. 603, imaju iste tri kitice.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=506",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 506"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n505/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 506"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 603, str. 506–507 („Spasa nam Majko”, Cithara octochorda, harm. S. Golenić), cijeli ton niže (F-dur). Slijed tonova i ritam jednaki su u svih četrnaest taktova, i ponavljanje druge polovice.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=506",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 506"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n505/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 506"
     }
   ],
   "kitice": [

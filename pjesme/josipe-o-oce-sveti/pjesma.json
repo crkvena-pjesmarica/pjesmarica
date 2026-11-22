@@ -12,12 +12,12 @@
     "broj": 232,
     "skenovi": [
       {
-        "oznaka": "str. 195, br. 232",
+        "oznaka": "Nova crkvena pjesmarica, Kršćanska sadašnjost, Zagreb, 1974., br. 232, str. 195, „Josipe, o oče sveti”, napjev V. Mikulčića, harm. Anđelko Klobučar",
         "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2017/11/Nova-crkvena-pjesmarica-KS-1974-06-svetacka-slavlja.pdf#page=33"
       },
       {
-        "oznaka": "Pjevajte Gospodu, str. 532, br. 631",
-        "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=532"
+        "oznaka": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), br. 631, str. 532",
+        "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n531/mode/1up"
       }
     ]
   },
@@ -33,8 +33,8 @@
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 631, str. 532 („V. Mikulčić, Harm: A. Klobučar”). Napjev je isti, nota po nota: C-dur, mjera 3+2/4, a drugi dio se ponavlja. Prema požeškoj zbirci (Požega 2020., str. 250, bilj. 4), izvedba snimljena u Buku odgovara zapisu u toj pjesmarici.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=532",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 532"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n531/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 532"
     }
   ],
   "kitice": [
@@ -81,4 +81,3 @@
     "Oznaka tempa u izvoru: „Umjereno”. Snimka je izrađena u tempu od 92 četvrtinke u minuti."
   ]
 }
-

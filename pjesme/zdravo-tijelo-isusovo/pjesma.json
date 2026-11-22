@@ -13,8 +13,8 @@
     "stranice": "104",
     "skenovi": [
       {
-        "oznaka": "str. 104",
-        "poveznica": "https://archive.org/download/sveta_cecilija_br_1922_1939/sveta_cecilija_br_3_1932_text.pdf#page=26"
+        "oznaka": "Fra Augustin Kristić, „Pučki crkveni napjevi u Kreševu”, Sveta Cecilija (1932.), br. 3, str. 104",
+        "poveznica": "https://archive.org/details/sveta_cecilija_br_1922_1939/sveta_cecilija_br_3_1932/page/n25/mode/1up"
       }
     ]
   },
@@ -33,27 +33,33 @@
     },
     {
       "uloga": "O kreševskom napjevu",
-      "podatak": "Svjetlo riječi zasebno svjedoči o mjesnoj pjevačkoj predaji. Note i zvuk ove stranice slijede notni primjer iz Svete Cecilije. Drugi notni zapis ili snimka upravo te inačice još se traži.",
+      "podatak": "Fra Slavko Topić ubraja „Zdravo tijelo Isusovo” među zasebne kreševske napjeve. Notni zapis i zvučna izvedba prikazani na ovoj stranici slijede primjer objavljen u Svetoj Ceciliji.",
       "poveznica": "https://www.svjetlorijeci.ba/poboznost-sedam-zalosti-marijinih-u-kresevu/",
-      "oznakaPoveznice": "O pjevanju u Kreševu"
+      "oznakaPoveznice": "Fra Slavko Topić, „Pobožnost Sedam žalosti Marijinih u Kreševu”, Svjetlo riječi, 27. ožujka 2018., odjeljak „Napjevi”"
     },
     {
       "uloga": "Sarajevska snimka za usporedbu",
-      "podatak": "Bosanski napjev u obradi fra Slavka Topića. Sarajevskim zborovima 1984. ravnao je Franjo Komarica. Točan odnos ove izvedbe i tiskanih inačica još se provjerava.",
+      "podatak": "Bosanski napjev u obradi fra Slavka Topića izvode sarajevski zborovi pod ravnanjem Franje Komarice. Snimka je nastala 1984. u crkvi sv. Ćirila i Metoda u Sarajevu.",
       "poveznica": "https://www.youtube.com/watch?v=_Hg0yLFuEXM",
-      "oznakaPoveznice": "Poslušaj sarajevsku izvedbu"
+      "oznakaPoveznice": "„Zdravo, Tijelo Isusovo”, sarajevski zborovi, obrada fra Slavka Topića, ravna Franjo Komarica, Sarajevo, 1984. (snimka)"
     },
     {
       "uloga": "Sarajevski napjev",
-      "podatak": "Fra Slavko Topić razlikuje sarajevski i kreševski tip.",
-      "poveznica": "https://hrcak.srce.hr/file/365455",
-      "oznakaPoveznice": "Sveta Cecilija (1987.), str. 42"
+      "podatak": "U izvještaju s tečaja za crkvene glazbenike u Zadru (Sveta Cecilija, 1987., str. 42–43) zabilježena je rasprava s fra Slavkom Topićem o napjevu pod br. 250. Uz sarajevski navode se i različiti napjevi iz Travnika, Kreševa i Vareša.",
+      "poveznica": "https://hrcak.srce.hr/file/365455#page=2",
+      "oznakaPoveznice": "A. K. Samardžić, „Izvještaj s Tečaja za crkvene glazbenike”, Sveta Cecilija 57, br. 2 (1987.), str. 42–43. O sarajevskom i kreševskom napjevu „Zdravo tijelo Isusovo”"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.) ima devet zavičajnih napjeva „Zdravo Tijelo” (br. 248–256). Kreševski napjev iz Svete Cecilije nije isti kao bosanski br. 250 (S. Topić) ni br. 251. Br. 252 ima zasebnu stranicu. Kad Pjevajte Gospodu na str. 689 kaže da se pjesma „O preslavna Božja mati” pjeva „na napjev Zdravo Tijelo Isusovo”, ne navodi koji.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=226",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 226"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n225/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 226"
+    },
+    {
+      "uloga": "Istarski napjev",
+      "podatak": "Na zasebnoj je stranici kastavska inačica s notama i usporedbom s Kantualom iz 1934.",
+      "poveznica": "../zdravo-tijelo-isusovo-kastav/",
+      "oznakaPoveznice": "Zdravo Tijelo Isusovo (Kastav)"
     }
   ],
   "kitice": [
@@ -177,8 +183,7 @@
     "Kitice 2–12 u izvoru ponavljaju početak znakom »; ovdje je ispisan cijeli tekst. Pravopis „gj” zamijenjen je sa „đ” (porođeno, slađi, posađeno); ostali oblici zadržani su kako su otisnuti (npr. „vele gorko”, „uznešeno”, „s desna Oca”).",
     "U 16. kitici „vijeke” i „vijekom” pjevaju se u tri sloga (vi-je-ke, vi-je-kom), jer tek tako stih „po sve vi-je-ke vi-je-kom” ima osam slogova kao ostali. „Amen” je otisnut na kraju 16. kitice, ali nije podložen pod note pa se ovdje ne pjeva.",
     "Mali misal (2020., S1) donosi istih šesnaest stihova s nekoliko razlika: „velegorko”, „uzneseno”, „zdesna Ocu posađeno”, „Zdrav’, od meda slađi kruše”, „zdrav’, Isuse u Božanstvu” i „po sve vijeke vijeka”. Ovdje je zadržan tekst Svete Cecilije, uz koji je otisnut napjev.",
-    "Kantual (1934., str. 124) donosi istarski napjev pod istim naslovom; on će se dodati kao druga inačica.",
+    "Istarski napjev pod istim naslovom donosi Hrvatski crkveni kantual (1934., str. 124–126).",
     "Oznaka tempa u izvorniku: „Oduševljeno”. Snimka je izrađena u tempu od 88 četvrtinki u minuti, a za vježbu se može usporiti."
   ]
 }
-

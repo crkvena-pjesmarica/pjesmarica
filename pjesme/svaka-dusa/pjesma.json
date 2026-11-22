@@ -12,7 +12,7 @@
     "broj": 2,
     "skenovi": [
       {
-        "oznaka": "str. 278",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 278",
         "poveznica": "https://archive.org/details/KantualA4/page/n302/mode/1up"
       }
     ]
@@ -33,13 +33,14 @@
     {
       "uloga": "Kajkavska inačica",
       "podatak": "Cithara octochorda, Zagreb 1757., str. 148–149: „Vszaka dussa, ka Jesusa hoche pravo lyubiti”, s napjevom i 17 kitica o Kristovoj muci (drukčiji tekst od 2. kitice u Kantualu).",
-      "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n156/mode/1up"
+      "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n156/mode/1up",
+      "oznakaPoveznice": "Cithara octochorda (Zagreb, 1757.), str. 148"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 492, str. 414 („Cithara octochorda, Harm: L. Županović”). Napjev je isti, u Es-duru (ovdje F-dur), ali bez fermata koje ima Kantual.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=414",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 414"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n413/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 414"
     }
   ],
   "kitice": [
@@ -73,4 +74,3 @@
     "Oznaka tempa u izvorniku: „Polagano”. Snimka je izrađena u tempu od 72 četvrtinke u minuti, a za vježbu se može usporiti."
   ]
 }
-

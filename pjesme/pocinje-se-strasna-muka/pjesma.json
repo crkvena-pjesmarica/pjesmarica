@@ -5,18 +5,18 @@
     "korizma"
   ],
   "izvor": {
-    "naziv": "Crkvena pjesmarica Vilka Novaka",
+    "naziv": "Crkvena pjesmarica za srednje škole",
     "mjesto": "Zagreb",
-    "godina": 1909,
+    "godina": 1907,
     "stranice": "30–31",
     "broj": "34",
     "skenovi": [
       {
-        "oznaka": "početak",
+        "oznaka": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 34, str. 30, početak pjesme „Počinje se strašna muka”",
         "poveznica": "https://glazba.biskupija-varazdinska.hr/UserDocsImages/file/Pjesmarica_Vilka_Novaka.pdf#page=28"
       },
       {
-        "oznaka": "nastavak i pripjev",
+        "oznaka": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 34, str. 31, nastavak pjesme „Počinje se strašna muka” i pripjev",
         "poveznica": "https://glazba.biskupija-varazdinska.hr/UserDocsImages/file/Pjesmarica_Vilka_Novaka.pdf#page=29"
       }
     ]
@@ -25,12 +25,14 @@
     {
       "uloga": "Tekst",
       "podatak": "Franjo Perše, Anđeosko cvijeće (1938.), br. 277, str. 210–211, svih devet kitica. U našem Malom misalu na str. 224 odabrane su kitice 1, 2, 3 i 6.",
-      "poveznica": "https://archive.org/download/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/aneosko%20cvijece%20crkvena%20pjesmarica%201938%20-%20franjo%20perse.pdf#page=113"
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n112/mode/1up",
+      "oznakaPoveznice": "Franjo Perše, Anđeosko cvijeće (Zagreb, 1938.), str. 210–211"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu, br. 855, navodi Jaićev Pjevnik. Gornji glas pod naslovom „Počinje se slavna muka” podudara se s Novakovim u početku, ponovljenoj frazi i pripjevu, uključujući razriješeni g u pripjevu.",
-      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pocinje-se-i-O-Isuse-daj-da-pjevam.pdf"
+      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pocinje-se-i-O-Isuse-daj-da-pjevam.pdf",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu, br. 855, str. 753, „Počinje se slavna muka”, prema Jaićevu Pjevniku"
     }
   ],
   "kitice": [

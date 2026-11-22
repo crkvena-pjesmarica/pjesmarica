@@ -175,7 +175,7 @@
     "broj": "484",
     "skenovi": [
       {
-        "oznaka": "str. 410, br. 484",
+        "oznaka": "Pjevajte Gospodu pjesmu novu, Zagreb, 2013., br. 483–484, str. 410, „Stala plačuć tužna Mati”, gregorijanski napjev i napjev iz Cithare octochorde",
         "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=410"
       }
     ]
@@ -189,19 +189,19 @@
       "uloga": "Povijesni notni izvor",
       "podatak": "Cithara octochorda, III. izdanje, Zagreb 1757., tiskana str. 139. Uz latinski tekst zapisan je napjev pjesme „Stabat Mater”, s ponavljanjem zadnjega stiha. Na tiskanoj str. 147 izdanje za hrvatski tekst izrijekom upućuje na napjev „Stabat Mater” na str. 139.",
       "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n147/mode/1up",
-      "oznakaPoveznice": "Cithara octochorda, str. 139"
+      "oznakaPoveznice": "Cithara octochorda (Zagreb, 1757.), str. 139"
     },
     {
       "uloga": "Usporedna potvrda",
       "podatak": "S. Ruža Domagoja Ljubičić u članku „Korizmene crkvene pučke popijevke” povezuje pučki napjev br. 485 s trećim izdanjem Cithara octochorda.",
-      "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2016/02/2011_Korizmene_crkvene_pucke_popijevke.pdf#page=5",
-      "oznakaPoveznice": "Sveta Cecilija, „Korizmene crkvene pučke popijevke”"
+      "poveznica": "https://hrcak.srce.hr/206794",
+      "oznakaPoveznice": "Ruža s. Domagoja Ljubičić, „Korizmene crkvene pučke popijevke”, Sveta Cecilija 81 (2011.), br. 1–2, str. 35–40"
     },
     {
       "uloga": "Tekst svih dvadeset kitica",
       "podatak": "Hrvatski crkveni kantual, Zagreb 1934., str. 272–275. Ovdje se hrvatske kitice iz Kantuala pjevaju na isti napjev u svakoj kitici.",
       "poveznica": "https://archive.org/details/KantualA4/page/n296/mode/1up",
-      "oznakaPoveznice": "Kantual, str. 272–275"
+      "oznakaPoveznice": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 272–275"
     }
   ],
   "napomene": [

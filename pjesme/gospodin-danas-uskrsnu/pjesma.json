@@ -12,7 +12,7 @@
     "broj": 2,
     "skenovi": [
       {
-        "oznaka": "str. 375",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 375",
         "poveznica": "https://archive.org/details/KantualA4/page/n399/mode/1up"
       }
     ]
@@ -29,8 +29,8 @@
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 555, str. 464 („Gospodin slavno uskrsnu”, Cithara octochorda, harm. F. Dugan). Isti tonalitet (C-dur) i isti slijed tonova u cijeloj kitici; zapisan je u 6/8, pa je omjer duge i kratke note (polovinka i četvrtinka u 3/4) ondje četvrtinka i osminka. Razlika: u 1. stihu ondje „slav-no” umjesto „da-nas”, pa je podloga slogova u 2. i 3. taktu malo drukčija.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=464",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 464"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n463/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 464"
     }
   ],
   "kitice": [

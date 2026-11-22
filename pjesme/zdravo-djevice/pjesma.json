@@ -13,7 +13,7 @@
     "broj": 12,
     "skenovi": [
       {
-        "oznaka": "str. 203",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 203",
         "poveznica": "https://archive.org/details/KantualA4/page/n227/mode/1up"
       }
     ]
@@ -34,8 +34,8 @@
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 598, str. 502 („Cithara octochorda, Harm: A. Klobučar”). Napjev je isti, pola tona niže (jedna povisilica, završetak na e) i u mjeri 7/4. Ondje ima sedam kitica.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=502",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 502"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n501/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 502"
     }
   ],
   "kitice": [
@@ -113,4 +113,3 @@
     "Oznaka tempa u izvorniku: „Andante”. Snimka je izrađena u tempu od 88 četvrtinki u minuti, a za vježbu se može usporiti."
   ]
 }
-

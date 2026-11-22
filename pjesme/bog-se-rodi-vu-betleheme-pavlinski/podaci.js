@@ -5,7 +5,7 @@ window.PJESMA = {
  "teme": [
   "Božić"
  ],
- "izvorKratko": "Pavlinski zbornik, fol. 102r (napjev „Dete se rodi vu Betleheme”), prema Virtualnom svitku Hrvatskoga katoličkog sveučilišta, Zagreb 1644., str. fol. 102r",
+ "izvorKratko": "Pavlinski zbornik (napjev „Dete se rodi vu Betleheme”), rukopis, Nacionalna i sveučilišna knjižnica u Zagrebu, R 3629, 1644., fol. 102r",
  "pocetak": [0,6.778],
  "tempo": 112,
  "mjera": "4/4",

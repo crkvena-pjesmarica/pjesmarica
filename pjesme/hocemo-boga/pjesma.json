@@ -11,19 +11,15 @@
     "stranice": "31",
     "skenovi": [
       {
-        "oznaka": "Danica 1926., str. 31, devet kitica i pripjev",
+        "oznaka": "Subotička Danica. Kalendar za god. 1926., „Hoćemo Boga!” (Međunarodna katolička himna), str. 31, digitalizacija ZKVH-a",
         "poveznica": "https://zkvh.org.rs/storage/app/media/digital/periodika/danica/danica_1926.pdf#page=33"
       },
       {
-        "oznaka": "Hoćemo Boga, hrvatski notni zapis",
-        "poveznica": "https://www.scribd.com/document/516203692/Ho%C4%87emo-Boga-2"
+        "oznaka": "François-Xavier Moreau, Nous voulons Dieu, 4. izdanje, Tours, 1885. Notna stranica iz primjerka Bibliothèque nationale de France",
+        "poveznica": "https://commons.wikimedia.org/?curid=169295096"
       },
       {
-        "oznaka": "Moreau, autorsko izdanje, Tours 1885., str. 2",
-        "poveznica": "https://gallica.bnf.fr/ark:/12148/bpt6k8586591/f2.item"
-      },
-      {
-        "oznaka": "Lanišće, 1957., snimka 34/5 u fonoteci Staroslavenskog instituta",
+        "oznaka": "Vinko Žganec, „Djevice dobra (Hoćemo Boga)”, Lanišće, 10. i 11. studenoga 1957. Fonoteka Staroslavenskoga instituta, CD 34, br. 5",
         "poveznica": "https://stin.hr/wp-content/uploads/2021/06/CD-34-5.ogg"
       }
     ]
@@ -37,7 +33,7 @@
       "uloga": "Hrvatski prepjev",
       "podatak": "Branko Storov, na poticaj Ivana Merza.",
       "poveznica": "https://www.glas-koncila.hr/mercev-studijski-kolega-31-svibnja-1899-roden-hrvatski-knjizevnik-branko-storov/",
-      "oznakaPoveznice": "Glas Koncila o hrvatskom prepjevu"
+      "oznakaPoveznice": "Glas Koncila, „Merčev studijski kolega”, br. 22/2026., 31. svibnja 2026."
     }
   ],
   "kitice": [

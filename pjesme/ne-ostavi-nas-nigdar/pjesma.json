@@ -12,11 +12,11 @@
     "broj": 5,
     "skenovi": [
       {
-        "oznaka": "str. 438",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 438",
         "poveznica": "https://archive.org/details/KantualA4/page/n462/mode/1up"
       },
       {
-        "oznaka": "str. 439",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 439",
         "poveznica": "https://archive.org/details/KantualA4/page/n463/mode/1up"
       }
     ]
@@ -24,9 +24,9 @@
   "osobe": [
     {
       "uloga": "Napjev",
-      "podatak": "Drugi dio pjesme „5. Svet.” u Kantualu (1934.); autor napjeva nije naveden. Zagrebačka nadbiskupija pjesmu povezuje sa starom bistričkom predajom i navodi Kantual iz 1934. kao izvor.",
-      "poveznica": "https://zg-nadbiskupija.hr/print.aspx?id=24903&url=print",
-      "oznakaPoveznice": "Zagrebačka nadbiskupija"
+      "podatak": "U Hrvatskom crkvenom kantualu (1934.) ovo je drugi dio pjesme „5. Svet.”. Autor napjeva nije naveden. Biskup Ivan Šaško povezuje redak „Budi s nama svaki čas!” s geslom zagrebačkoga hodočašća u Mariju Bistricu 2024. i kao izvor pjesme navodi Kantual iz 1934.",
+      "poveznica": "https://www.zg-nadbiskupija.hr/UserDocsImages/arhiva/stories/SVZG/2024/sv4_2024.pdf_s%20koricama.pdf#page=34",
+      "oznakaPoveznice": "Ivan Šaško, „Budi s nama svaki čas!”, Službeni vjesnik Zagrebačke nadbiskupije 4/2024., str. 430–432"
     },
     {
       "uloga": "Harmonizacija",
@@ -35,8 +35,8 @@
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjesmu donosi i Pjevajte Gospodu pjesmu novu, br. 263, str. 232.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=232",
-      "oznakaPoveznice": "Pjevajte Gospodu, br. 263"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n231/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), br. 263, str. 232"
     }
   ],
   "kitice": [

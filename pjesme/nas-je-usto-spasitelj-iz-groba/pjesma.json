@@ -11,11 +11,11 @@
     "stranice": "1",
     "skenovi": [
       {
-        "oznaka": "Hrvatska partitura s dva pjevana teksta",
-        "poveznica": "https://www.crkvena-glazba.hr/wp-content/uploads/2018/02/Nas%CC%8C-je-usto-Spasitelj-iz-groba-G.-Rihar.pdf"
+        "oznaka": "Gregor Rihar, „Naš je usto Spasitelj iz groba”, hrvatska četveroglasna partitura s dvjema kiticama, Institut za crkvenu glazbu",
+        "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2018/02/Nas%CC%8C-je-usto-Spasitelj-iz-groba-G.-Rihar.pdf"
       },
       {
-        "oznaka": "Povijest hrvatskoga prepjeva, str. 1",
+        "oznaka": "Ruža s. Domagoja Ljubičić i Tihomir Prša, „Glazbena suradnja hrvatskih i slovenskih cecilijanaca u časopisu Sv. Cecilija”, str. 1",
         "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2022/11/Glazbena-suradnja-hrvatskih-i-slovenskih-cecilijanaca-u-casopisu-Sv-Cecilija.docx.pdf"
       }
     ]
@@ -25,7 +25,7 @@
       "uloga": "Skladatelj",
       "podatak": "Gregor Rihar, slovenska uskrsna popijevka Zveličar naš je vstal iz groba. Hrvatski je prepjev posvjedočen u repertoriju prve polovice 20. stoljeća.",
       "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2022/11/Glazbena-suradnja-hrvatskih-i-slovenskih-cecilijanaca-u-casopisu-Sv-Cecilija.docx.pdf",
-      "oznakaPoveznice": "Glazbena suradnja hrvatskih i slovenskih cecilijanaca"
+      "oznakaPoveznice": "Ruža s. Domagoja Ljubičić i Tihomir Prša, „Glazbena suradnja hrvatskih i slovenskih cecilijanaca u časopisu Sv. Cecilija”, str. 1"
     }
   ],
   "kitice": [

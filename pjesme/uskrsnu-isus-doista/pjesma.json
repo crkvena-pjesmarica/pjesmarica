@@ -12,7 +12,7 @@
     "broj": 1,
     "skenovi": [
       {
-        "oznaka": "str. 374",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 374",
         "poveznica": "https://archive.org/details/KantualA4/page/n398/mode/1up"
       }
     ]
@@ -33,8 +33,8 @@
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 553, str. 462 („Cithara octochorda, Harm: A. Klobučar”). Napjev je isti, cijeli ton niže, s jednom snizilicom; kitica i „Aleluja” se podudaraju.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=462",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 462"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n461/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 462"
     }
   ],
   "kitice": [
@@ -96,4 +96,3 @@
     "Oznaka tempa u izvorniku: „Maestoso”. Snimka je izrađena u tempu od 66 polovinki u minuti, a za vježbu se može usporiti."
   ]
 }
-

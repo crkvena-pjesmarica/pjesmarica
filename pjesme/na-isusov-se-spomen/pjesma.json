@@ -11,7 +11,7 @@
     "stranice": "260",
     "skenovi": [
       {
-        "oznaka": "str. 260",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 260",
         "poveznica": "https://archive.org/details/KantualA4/page/n284/mode/1up"
       }
     ]
@@ -24,14 +24,14 @@
     {
       "uloga": "Kitice",
       "podatak": "Kruh nebeski (1941.) i Mali misal (2020.), R9, imaju istih pet kitica.",
-      "poveznica": "https://archive.org/download/KruhNebeskiCrkveniMolitvenik1941/kruh%20nebeski%20crkveni%20molitvenik%201941.pdf#page=213",
-      "oznakaPoveznice": "Kruh nebeski 1941."
+      "poveznica": "https://archive.org/details/KruhNebeskiCrkveniMolitvenik1941/page/n212/mode/1up",
+      "oznakaPoveznice": "Kruh nebeski, 13. izdanje (Zagreb, 1941.), str. 424–425"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 188, str. 169 („Na Isusov se spomen sâm”, gregorijanski napjev, harm. A. Milanović), u g-molu, cijeli ton niže. Slijed tonova i trajanja jednaki su u sva četiri stiha i u „Amen”. Pod br. 282 (str. 245) ondje je drugi napjev (S. Preprek).",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=169",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 169"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n168/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 169"
     }
   ],
   "kitice": [

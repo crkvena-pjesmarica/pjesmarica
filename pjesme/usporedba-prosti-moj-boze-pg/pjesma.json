@@ -12,7 +12,7 @@
     "broj": 456,
     "skenovi": [
       {
-        "oznaka": "str. 390",
+        "oznaka": "Pjevajte Gospodu pjesmu novu, Zagreb, 2013., br. 456, str. 390, „Prosti, moj Bože”, dalmatinski napjev, harm. I. Ocvirk",
         "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=390"
       }
     ]
@@ -22,19 +22,19 @@
       "uloga": "Napjev i harmonizacija",
       "podatak": "Dalmatinski pučki napjev, harmonizacija Ivana Ocvirka. Isti je napjev zapisan u Hrvatskom crkvenom kantualu 1934., str. 287, br. 11.",
       "poveznica": "https://archive.org/details/KantualA4/page/n311/mode/1up",
-      "oznakaPoveznice": "Kantual 1934., str. 287"
+      "oznakaPoveznice": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 287"
     },
     {
       "uloga": "Usporedba napjeva",
       "podatak": "Ruža s. Domagoja Ljubičić u članku „Korizmene crkvene pučke popijevke” opisuje sedam taktova inačice br. 456 i pjevanje pripjeva na melodiju kitice. Napjev navodi i u Badurinovoj pjesmarici Pjevajte Gospodinu (Washington, 1968.).",
       "poveznica": "https://www.klanjateljice.hr/liturgijski-kutak/korizmene-crkvene-pucke-popijevke/",
-      "oznakaPoveznice": "Analiza napjeva br. 456"
+      "oznakaPoveznice": "Ruža s. Domagoja Ljubičić, „Korizmene crkvene pučke popijevke”, Klanjateljice Krvi Kristove, 27. travnja 2014., odlomak o br. 456"
     },
     {
       "uloga": "Koncertna izvedba",
       "podatak": "Vokalisti Lada, crkva sv. Marka u Zagrebu, 7. svibnja 2014. Program za ovu izvedbu navodi Hrvatski crkveni kantual iz 1934. i obradu J. Primorca.",
       "poveznica": "https://www.youtube.com/watch?v=Gomny5svqJw&t=871s",
-      "oznakaPoveznice": "Lado, početak pjesme (14 min 31 s)"
+      "oznakaPoveznice": "Vokalisti Lada, „Prosti moj Bože”, 16. festival sv. Marka, Zagreb, 7. svibnja 2014. (od 14:31)"
     }
   ],
   "kitice": [

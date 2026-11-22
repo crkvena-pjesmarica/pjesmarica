@@ -12,7 +12,7 @@
     "broj": "8",
     "skenovi": [
       {
-        "oznaka": "str. 130",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 130",
         "poveznica": "https://archive.org/details/KantualA4/page/n154/mode/1up"
       }
     ]
@@ -25,14 +25,14 @@
     {
       "uloga": "Kitice",
       "podatak": "Anđeosko cvijeće (1938.), Božje dijete (1959.), Kruh nebeski (1961.) i Mali misal (2020.), S3, imaju iste četiri kitice.",
-      "poveznica": "https://archive.org/download/bozje_dijete_molitvenik_1959-frano_kovacevic/bozje_dijete_molitvenik_1959-frano_kovacevic.pdf#page=132",
-      "oznakaPoveznice": "Božje dijete 1959."
+      "poveznica": "https://archive.org/details/bozje_dijete_molitvenik_1959-frano_kovacevic/page/n131/mode/1up",
+      "oznakaPoveznice": "Frano Kovačević, Božje dijete, 2. izdanje (Dubrovnik, 1959.), str. 262–263"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 244, str. 221 („Odzivam se, Isuse”, R. Taclik), u istom tonalitetu (D-dur) i mjeri. Slijed tonova, ritam i lukovi jednaki su u svih osam taktova; ondje je dodan orguljski uvod i znak za dah iza „zoveš”.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=221",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 221"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n220/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 221"
     }
   ],
   "kitice": [

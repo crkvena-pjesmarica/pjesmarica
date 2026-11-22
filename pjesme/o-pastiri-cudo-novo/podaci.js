@@ -5,7 +5,7 @@ window.PJESMA = {
  "teme": [
   "Božić"
  ],
- "izvorKratko": "Crkvena pjesmarica za ženska srednja učilišta (Vilko Novak), Zagreb 1900., str. 41, br. 24",
+ "izvorKratko": "Crkvena pjesmarica za ženska srednja učilišta (Vilko Novak), Zagreb, bez godine, str. 41, br. 24",
  "pocetak": [0,5.567],
  "tempo": 92,
  "mjera": "4/4",

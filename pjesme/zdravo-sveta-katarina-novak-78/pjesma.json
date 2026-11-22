@@ -5,14 +5,14 @@
     "svetačke"
   ],
   "izvor": {
-    "naziv": "Crkvena pjesmarica za ženska srednja učilišta",
+    "naziv": "Crkvena pjesmarica za srednje škole",
     "mjesto": "Zagreb",
-    "godina": 1909,
+    "godina": 1907,
     "stranice": "72",
     "broj": "78",
     "skenovi": [
       {
-        "oznaka": "Note i sve kitice, str. 72",
+        "oznaka": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 78, str. 72, „Zdravo sveta Katarina”",
         "poveznica": "https://glazba.biskupija-varazdinska.hr/UserDocsImages/file/Pjesmarica_Vilka_Novaka.pdf#page=70"
       }
     ]
@@ -20,14 +20,14 @@
   "osobe": [
     {
       "uloga": "Drugi Novakov zapis",
-      "podatak": "U troglasnom izdanju istoga priređivača, br. 63, melodija je zapisana u prvoj pjevačkoj dionici uz početne riječi „Zdravo sveta Katarino”. Zadržan je oblik „Katarina” iz izdanja 1909.",
+      "podatak": "U troglasnom izdanju istoga priređivača, br. 63, melodija je zapisana u prvoj pjevačkoj dionici uz početne riječi „Zdravo sveta Katarino”. Zadržan je oblik „Katarina” iz izdanja za mješoviti đački zbor.",
       "poveznica": "https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n88/mode/1up",
-      "oznakaPoveznice": "Troglasno izdanje s orguljama, str. 87"
+      "oznakaPoveznice": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, troglasno s orguljama (Zagreb, bez godine), str. 87"
     }
   ],
   "kitice": [
     {
-      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 78, str. 72.",
+      "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 78, str. 72.",
       "tekst": [
         "Zdravo, sveta Katarina,",
         "puna umnijeh darova,",
@@ -40,7 +40,7 @@
       ]
     },
     {
-      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 78, str. 72.",
+      "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 78, str. 72.",
       "tekst": [
         "Zdravo, jer si zaslužila,",
         "Spasitelja što te tvoga",

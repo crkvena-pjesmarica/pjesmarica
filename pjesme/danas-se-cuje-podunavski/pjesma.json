@@ -12,7 +12,7 @@
     "broj": "810",
     "skenovi": [
       {
-        "oznaka": "str. 713",
+        "oznaka": "Pjevajte Gospodu pjesmu novu, Zagreb, 2013., br. 810, str. 713, „Danas se čuje”, podunavski napjev, harm. Anđelko Klobučar",
         "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=713"
       }
     ]
@@ -22,7 +22,7 @@
       "uloga": "Podrijetlo napjeva",
       "podatak": "Kantual navodi Podunavlje. Varaždinska biskupija isti napjev donosi s uputnicom na Pjevnik. Kantuale crkvenih popievaka (Zagreb, 1895.).",
       "poveznica": "https://glazba.biskupija-varazdinska.hr/userdocsimages/skladbe/Dionice%20bo%C5%BEi%C4%87nih%20pjesama%20za%20pjeva%C4%8De.pdf#page=2",
-      "oznakaPoveznice": "Dionice božićnih pjesama za pjevače, str. 2 PDF-a"
+      "oznakaPoveznice": "Dionice božićnih pjesama za pjevače, Varaždinska biskupija, str. 2, „Danas se čuje”, prema Pjevniku iz 1895."
     },
     {
       "uloga": "Harmonizacija u kantualu",
@@ -32,19 +32,19 @@
       "uloga": "Drugi notni zapis",
       "podatak": "U notnom arhivu Hrvatskoga društva crkvenih glazbenika sačuvan je i zborski zapis Vilka Novaka s istim napjevom. Ondje posljednji ton na riječima „pohitite” i „vidite” traje četvrtinku, nakon koje slijedi stanka.",
       "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2016/02/Danas-se-%C4%8Duje.pdf",
-      "oznakaPoveznice": "Hrvatske narodne božićne popijevke"
+      "oznakaPoveznice": "Vilko Novak, „Danas se čuje”, Hrvatske narodne božićne popijevke, zborski zapis"
     },
     {
       "uloga": "Zvučna usporedba",
       "podatak": "Isti napjev izvode tamburaši crkve sv. Mihalja u Gračanima. U njihovoj se snimci melodija trećeg i četvrtog stiha i pripjeva podudara s ovim zapisom.",
-      "poveznica": "https://music.apple.com/us/album/danas-se-%C4%8Duje/490634524?i=490634550",
-      "oznakaPoveznice": "Poslušaj ulomak izvedbe"
+      "poveznica": "https://music.apple.com/hr/song/danas-se-%C4%8Duje/490634550",
+      "oznakaPoveznice": "Tamburaši crkve sv. Mihalja u Gračanima, „Danas se čuje”, album O kakva to svetlost, 2011. (zvučni ulomak)"
     },
     {
       "uloga": "Tekst",
       "podatak": "Kruh nebeski, Zagreb 1961., str. 382, br. IV.",
-      "poveznica": "https://archive.org/download/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima.pdf#page=197",
-      "oznakaPoveznice": "str. 382"
+      "poveznica": "https://archive.org/details/kruh_nebeski_molitvenik_1961-zavod_sv_jeronima/page/n196/mode/1up",
+      "oznakaPoveznice": "Kruh nebeski (Rim, 1961.), str. 382"
     }
   ],
   "kitice": [

@@ -12,11 +12,11 @@
     "broj": "2",
     "skenovi": [
       {
-        "oznaka": "str. 192",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 192",
         "poveznica": "https://archive.org/details/KantualA4/page/n216/mode/1up"
       },
       {
-        "oznaka": "str. 193",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 193",
         "poveznica": "https://archive.org/details/KantualA4/page/n217/mode/1up"
       }
     ]
@@ -26,19 +26,19 @@
       "uloga": "Napjev",
       "podatak": "Cithara octochorda, 1723. (prema Kantualu, str. 192; harm. Vinko Žganec). U izdanju iz 1757. pjesma je na str. 66 s kajkavskim početkom „Ptichicze lepo zpevaju”.",
       "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n74/mode/1up",
-      "oznakaPoveznice": "Cithara 1757., str. 66"
+      "oznakaPoveznice": "Cithara octochorda (Zagreb, 1757.), str. 66"
     },
     {
       "uloga": "Kitice",
       "podatak": "Anđeosko cvijeće (1938.), br. 45, ima istih pet kitica.",
       "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n21/mode/1up",
-      "oznakaPoveznice": "Anđeosko cvijeće 1938."
+      "oznakaPoveznice": "Franjo Perše, Anđeosko cvijeće (Zagreb, 1938.), str. 28–29"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Virgini Matri (1921.), str. 26, br. 1 („Ptičice lijepo pjevaju”, „Cithara octochorda g. 1704.”, harm. F. Dugan), u istom tonalitetu (A-dur) i mjeri. Slijed tonova i ritam jednaki su u svim taktovima osim t. 4 i 18, gdje je umjesto cijele note polovinka s točkom i četvrtinska stanka. Ondje je ponavljanje posljednjih dvaju stihova zatvoreno (‖: … :‖). Cithara (1757.), str. 66, ima isti obris napjeva u romboidnim notama bez trajanja i bez ponavljanja.",
       "poveznica": "https://archive.org/details/virgini_matri_crkvena_pjesmarica_za_dvo_i_troglasni_zenski_zbor_uz_pratnju_orgulja_1921/page/n18/mode/1up",
-      "oznakaPoveznice": "Virgini Matri, str. 26"
+      "oznakaPoveznice": "Virgini Matri, crkvena pjesmarica za dvo- i troglasni ženski zbor (Zagreb, 1921.), str. 26"
     }
   ],
   "kitice": [

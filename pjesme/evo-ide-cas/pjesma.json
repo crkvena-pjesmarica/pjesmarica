@@ -12,11 +12,11 @@
     "broj": "4",
     "skenovi": [
       {
-        "oznaka": "str. 194",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 194",
         "poveznica": "https://archive.org/details/KantualA4/page/n218/mode/1up"
       },
       {
-        "oznaka": "str. 195",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 195",
         "poveznica": "https://archive.org/details/KantualA4/page/n219/mode/1up"
       }
     ]
@@ -30,13 +30,13 @@
       "uloga": "Kitice",
       "podatak": "Anđeosko cvijeće (1938.), br. 47, ima iste četiri kitice.",
       "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n22/mode/1up",
-      "oznakaPoveznice": "Anđeosko cvijeće 1938."
+      "oznakaPoveznice": "Franjo Perše, Anđeosko cvijeće (Zagreb, 1938.), str. 30–31"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Virgini Matri (1921.), str. 27–28, br. 3 („Evo, ide čas”, „Cithara octochorda g. 1757.”, harm. F. Dugan), cijeli ton više (dvije povisilice, završava na e). Slijed tonova i ritam jednaki su u svih petnaest taktova. Ondje 3. kitica glasi „U taj svet će dan svaki pjevat kraj, jer mjesto hudi jed svud slatki teć će med”.",
       "poveznica": "https://archive.org/details/virgini_matri_crkvena_pjesmarica_za_dvo_i_troglasni_zenski_zbor_uz_pratnju_orgulja_1921/page/n18/mode/1up",
-      "oznakaPoveznice": "Virgini Matri, str. 27"
+      "oznakaPoveznice": "Virgini Matri, crkvena pjesmarica za dvo- i troglasni ženski zbor (Zagreb, 1921.), str. 27"
     }
   ],
   "kitice": [

@@ -5,7 +5,7 @@ window.PJESMA = {
  "teme": [
   "marijanske"
  ],
- "izvorKratko": "Tradicijske crkvene pučke pjesme Požeške biskupije (zapis Ivana Sučića, Čađavica 1953.–1957.), Požega 2020., str. 175, br. 160",
+ "izvorKratko": "Tradicijske crkvene pučke pjesme na području Požeške biskupije (rukopisni zapis Ivana Sučića), Požega 2020., str. 175, br. 160",
  "pocetak": [0,9.992],
  "tempo": 168,
  "mjera": "4/4",

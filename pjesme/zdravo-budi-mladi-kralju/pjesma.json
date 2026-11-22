@@ -12,15 +12,15 @@
     "broj": 17,
     "skenovi": [
       {
-        "oznaka": "str. 245",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 245",
         "poveznica": "https://archive.org/details/KantualA4/page/n269/mode/1up"
       },
       {
-        "oznaka": "str. 246",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 246",
         "poveznica": "https://archive.org/details/KantualA4/page/n270/mode/1up"
       },
       {
-        "oznaka": "str. 247",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 247",
         "poveznica": "https://archive.org/details/KantualA4/page/n271/mode/1up"
       }
     ]
@@ -37,8 +37,8 @@
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 406, str. 347 („Zdravo budi, mladi Kralju / Zdrav Kralj mladi”, Međimurje, harm. I. Špralja). Zapis je u D-duru, cijeli ton niže; intervali i ritam jednaki su u svih osam taktova. Ondje se kitica ne ponavlja, a uz štokavski tekst otisnut je i kajkavski („Zdrav Kralj mladi, Jezuš dragi”).",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=347",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 347"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n346/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 347"
     }
   ],
   "kitice": [

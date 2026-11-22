@@ -5,14 +5,14 @@
     "misne"
   ],
   "izvor": {
-    "naziv": "Crkvena pjesmarica za ženska srednja učilišta",
+    "naziv": "Crkvena pjesmarica za srednje škole",
     "mjesto": "Zagreb",
-    "godina": 1909,
+    "godina": 1907,
     "stranice": "45",
     "broj": "51",
     "skenovi": [
       {
-        "oznaka": "Note i sve kitice, str. 45",
+        "oznaka": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 51, str. 45, „Ime štujem Trojstva presvetoga”",
         "poveznica": "https://glazba.biskupija-varazdinska.hr/UserDocsImages/file/Pjesmarica_Vilka_Novaka.pdf#page=43"
       }
     ]
@@ -25,7 +25,7 @@
   ],
   "kitice": [
     {
-      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 51, str. 45.",
+      "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 51, str. 45.",
       "tekst": [
         "Ime štujem Trojstva presvetoga,",
         "Od sve duše, iz sveg srca svoga;",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 51, str. 45.",
+      "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 51, str. 45.",
       "tekst": [
         "U jedinom bivstva pravog Boga",
         "Tri su sopstva Trojstva presvetoga,",

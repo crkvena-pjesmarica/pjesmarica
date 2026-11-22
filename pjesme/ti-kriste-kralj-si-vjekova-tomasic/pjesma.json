@@ -12,8 +12,8 @@
     "broj": "183",
     "skenovi": [
       {
-        "oznaka": "Str. 164–165, br. 183",
-        "poveznica": "https://kateheza.wordpress.com/wp-content/uploads/2015/12/1-200.pdf#page=164"
+        "oznaka": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica, Zagreb, 2010., br. 183, str. 164–165 (note, Varaždinska biskupija)",
+        "poveznica": "https://glazba.biskupija-varazdinska.hr/userdocsimages/skladbe/Kantual%20PGPN.pdf#page=164"
       }
     ]
   },
@@ -25,38 +25,36 @@
     {
       "uloga": "Stariji notni zapis",
       "podatak": "Ista je melodija svih četiriju stihova otisnuta u D-duru uz latinsku pjesmu „Cor dulce, cor amabile” u zbirci The Pius X Hymnal (Boston, 1953.), str. 4, br. 4. Iznad nota stoji „German, 1669”. Taj zapis sadrži samo napjev kitica.",
-      "poveznica": "https://www.villa1929.org/uploaded/photos/Alumni/Alumni_Corner/PiusXHymnal_Full_Version.pdf#page=28",
-      "oznakaPoveznice": "The Pius X Hymnal, str. 4"
+      "poveznica": "https://archive.ccwatershed.org/media/pdfs/13/12/13/20-37-55_0.pdf#page=28",
+      "oznakaPoveznice": "The Pius X Hymnal, „Cor dulce, cor amabile”, Boston, McLaughlin & Reilly, 1953., br. 4, str. 4 (note, Corpus Christi Watershed)"
     },
     {
       "uloga": "Pripjev",
       "podatak": "Nova crkvena pjesmarica (Zagreb, 1974.) donosi cijelu pjesmu na str. 23, br. 27, a sam pripjev s istom melodijom i ritmom na str. 34, br. 43. Za napjev pripjeva izričito navodi 17. stoljeće, za harmonizaciju Đuru Tomašića. U br. 27 označeni su tekst i obrada Đure Tomašića. Godina nastanka hrvatskih riječi pripjeva nije utvrđena.",
       "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2017/11/Nova-crkvena-pjesmarica-KS-1974-03-vrijeme-kroz-godinu.pdf#page=21",
-      "oznakaPoveznice": "Nova crkvena pjesmarica, str. 34"
+      "oznakaPoveznice": "Nova crkvena pjesmarica, Kršćanska sadašnjost, Zagreb, 1974., br. 43, str. 34, samostalni pripjev „Kriste, kralju”"
     },
     {
       "uloga": "Tempo",
       "podatak": "U Novoj crkvenoj pjesmarici (1974.), br. 27, uz oznaku „Gipko” stoji 88 četvrtinki u minuti.",
       "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2017/11/Nova-crkvena-pjesmarica-KS-1974-03-vrijeme-kroz-godinu.pdf#page=10",
-      "oznakaPoveznice": "Nova crkvena pjesmarica, str. 23"
+      "oznakaPoveznice": "Nova crkvena pjesmarica, Kršćanska sadašnjost, Zagreb, 1974., br. 27, str. 23, „Ti Kriste, kralj si vjekova”"
     },
     {
       "uloga": "Stariji hrvatski tekst",
       "podatak": "Hrvatski crkveni kantual (1934.), str. 459, sadrži osam kitica uz gregorijanski napjev. U ovdje donesenoj drugoj kitici Pjevajte Gospodu spaja prva dva stiha šeste kitice i zadnja dva stiha druge kitice iz 1934. godine.",
       "poveznica": "https://archive.org/details/KantualA4/page/n483/mode/1up",
-      "oznakaPoveznice": "Hrvatski crkveni kantual, str. 459"
+      "oznakaPoveznice": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 459"
     },
     {
       "uloga": "Uporaba u crkvi",
-      "podatak": "Devet zborova iz Splita i okolice zajednički je otpjevalo Tomašićevu obradu na svetkovinu Krista Kralja 2017.",
-      "poveznica": "https://ika.hkm.hr/novosti/sesti-susret-crkvenih-zborova-splita-i-okolice/",
-      "oznakaPoveznice": "Izvještaj sa susreta zborova"
+      "podatak": "Prema izvještaju Informativne katoličke agencije „Šesti susret crkvenih zborova Splita i okolice” (27. studenoga 2017.), devet je zborova dan ranije na splitskoj Visokoj zajednički otpjevalo Tomašićevu obradu."
     },
     {
       "uloga": "Snimka napjeva",
       "podatak": "Ivan Marković, orgulje. Na snimci pleterničke izvedbe iz 2017. označena je obrada Đure Tomašića.",
       "poveznica": "https://www.youtube.com/watch?v=_v9rhIJCqS8",
-      "oznakaPoveznice": "Poslušaj na YouTubeu"
+      "oznakaPoveznice": "Ivan Marković, „Ti, Kriste, Kralj si vjekova”, Pleternica, 2017. (orguljska izvedba Tomašićeve obrade)"
     },
     {
       "uloga": "Drugi napjev",

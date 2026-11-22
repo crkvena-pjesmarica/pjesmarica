@@ -12,11 +12,11 @@
     "broj": "XIII",
     "skenovi": [
       {
-        "oznaka": "str. 45",
+        "oznaka": "Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah (1850.), str. 45",
         "poveznica": "https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n63/mode/1up"
       },
       {
-        "oznaka": "kitice: Vinac 1852., str. 59–60",
+        "oznaka": "Marijan Jaić, Vinac bogoljubnih pisamah (Budim, 1852.), str. 59–60 (tekst kitica)",
         "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n84/mode/1up"
       }
     ]
@@ -30,7 +30,7 @@
       "uloga": "Kitice",
       "podatak": "Vinac bogoljubnih pisamah (1852.), str. 59–60, Pisma XIII, ima osam kitica i pripjev puka.",
       "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n85/mode/1up",
-      "oznakaPoveznice": "Vinac 1852., str. 60"
+      "oznakaPoveznice": "Marijan Jaić, Vinac bogoljubnih pisamah (Budim, 1852.), str. 60"
     }
   ],
   "kitice": [

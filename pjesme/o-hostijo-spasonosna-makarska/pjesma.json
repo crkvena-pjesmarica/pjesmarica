@@ -10,12 +10,12 @@
     "godina": 1967,
     "skenovi": [
       {
-        "oznaka": "Notni zapis, harmonizacija Šime Marovića",
+        "oznaka": "„O Hostijo spasonosna”, napjev iz pjesmarice Pjevajmo, braćo kršćani (Makarska, 1967.), harmonizacija Šime Marovića",
         "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2020/09/O-hostijo-spasonosna-harm.-S.-Marovic.pdf"
       },
       {
-        "oznaka": "Franjo Perše, Anđeosko cvijeće, br. 31, str. 21 (1938.)",
-        "poveznica": "https://archive.org/download/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/aneosko%20cvijece%20crkvena%20pjesmarica%201938%20-%20franjo%20perse.pdf#page=18"
+        "oznaka": "Franjo Perše, Anđeosko cvijeće (Zagreb, 1938.), br. 31, str. 21",
+        "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n17/mode/1up"
       }
     ],
     "stranice": "1 zasebnog notnog lista"
@@ -25,13 +25,11 @@
       "uloga": "Harmonizacija",
       "podatak": "Šime Marović. U prijepisu je pjevačka melodija soprana iz njegove obrade napjeva makarske pjesmarice.",
       "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2020/09/O-hostijo-spasonosna-harm.-S.-Marovic.pdf",
-      "oznakaPoveznice": "Partitura Instituta za crkvenu glazbu"
+      "oznakaPoveznice": "„O Hostijo spasonosna”, napjev iz pjesmarice Pjevajmo, braćo kršćani (Makarska, 1967.), harmonizacija Šime Marovića"
     },
     {
       "uloga": "Izvedba",
-      "podatak": "Zborovi iz Karlovca i Zdenčine 22. studenoga 1998. pjevali su ovaj himan u Nacionalnom svetištu sv. Josipa na Dubovcu. Izvještaj kao izvor napjeva navodi „Pjevajmo Braćo”.",
-      "poveznica": "https://hrcak.srce.hr/file/373979",
-      "oznakaPoveznice": "Sveta Cecilija (1999.), str. 11"
+      "podatak": "Na susretu zborova Karlovca i Zdenčine 22. studenoga 1998. u Nacionalnom svetištu sv. Josipa na Dubovcu pjevala se „O Hostijo spasonosna”. U izvještaju „Proslava sv. Cecilije u Zagrebačkoj nadbiskupiji” (Sveta Cecilija, br. 1, 1999., str. 11) uz pjesmu je navedeno „Pjevajmo Braćo”."
     },
     {
       "uloga": "Drugi napjev",

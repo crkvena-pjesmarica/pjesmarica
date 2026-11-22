@@ -11,7 +11,7 @@
     "stranice": "459",
     "skenovi": [
       {
-        "oznaka": "str. 459",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 459",
         "poveznica": "https://archive.org/details/KantualA4/page/n483/mode/1up"
       }
     ]
@@ -24,14 +24,14 @@
     {
       "uloga": "Kitice",
       "podatak": "Anđeosko cvijeće (1938.), br. 178 (uz uputu „Hrv. Crkv. Kantual 459, Mag. 243, 244”) ima prvih sedam kitica, a Kruh nebeski (1961.), „Himan Krista Kralja”, iste kitice kao Kantual. Mali misal (2020.), R10, ima tri kitice i pripjev.",
-      "poveznica": "https://archive.org/download/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/aneosko%20cvijece%20crkvena%20pjesmarica%201938%20-%20franjo%20perse.pdf#page=80",
-      "oznakaPoveznice": "Anđeosko cvijeće 1938."
+      "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n79/mode/1up",
+      "oznakaPoveznice": "Franjo Perše, Anđeosko cvijeće (Zagreb, 1938.), str. 144–145"
     },
     {
       "uloga": "Usporedni notni zapis",
-      "podatak": "Gregorijanski napjev svih četiriju stihova kitice i završnoga „Amen” nalazi se i u izdanju Liber usualis (1961.), str. 1716.",
+      "podatak": "Liber usualis (1961.) donosi isti gregorijanski napjev na str. 1716–1718. Prva kitica s notama počinje na str. 1716, a završni „Amen” otisnut je na str. 1718.",
       "poveznica": "https://gregobase.selapa.net/chant.php?id=2654",
-      "oznakaPoveznice": "Liber usualis, str. 1716"
+      "oznakaPoveznice": "Te saeculorum Principem (Liber usualis, 1961., str. 1716–1718)"
     },
     {
       "uloga": "Drugi napjev",
@@ -124,4 +124,3 @@
   ],
   "napjev": "gregorijanskog himna „Te saeculorum Principem”"
 }
-

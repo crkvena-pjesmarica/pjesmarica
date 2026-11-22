@@ -12,7 +12,7 @@
     "broj": "3",
     "skenovi": [
       {
-        "oznaka": "str. 376",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 376",
         "poveznica": "https://archive.org/details/KantualA4/page/n400/mode/1up"
       }
     ]
@@ -25,14 +25,14 @@
     {
       "uloga": "Kitice",
       "podatak": "Anđeosko cvijeće (1938.), br. 126, i Pjevajte Gospodu pjesmu novu (2010.), br. 554, imaju istih pet kitica s pripjevom.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=463",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 463"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n462/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 463"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 554, str. 463 („Isus je uskrsnuo”, harm. L. Županović), cijeli ton niže, u mjeri 4/2. U kitici je slijed tonova jednak u svim taktovima (ondje bez stanke na kraju polustiha); pripjev ima isti obris (prema ovom zapisu d–e–e–e, fis–e–e, d–e–fis–e), uz razlike u trajanju.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=463",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 463"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n462/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 463"
     }
   ],
   "kitice": [

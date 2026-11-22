@@ -12,17 +12,17 @@
     "broj": 794,
     "skenovi": [
       {
-        "oznaka": "str. 703",
-        "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=703"
+        "oznaka": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 703",
+        "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n702/mode/1up"
       }
     ]
   },
   "osobe": [
     {
       "uloga": "Riječi i napjev",
-      "podatak": "Ćiril Brajša („Ć. Brajša”, Pjevajte Gospodu, br. 794, uz podnaslov „Gospi kamenitih vrata”). Prema Glasniku mira (2015.) tekst i napjev potvrđeni su 1933.",
-      "poveznica": "https://archive.medjugorje.hr/files/file/glasnik-mira/glasnik-4-2015s.pdf",
-      "oznakaPoveznice": "Glasnik mira 4/2015"
+      "podatak": "Ćiril Brajša potpisan je u pjesmarici Pjevajte Gospodu pjesmu novu, br. 794, uz podnaslov „Gospi kamenitih vrata”. Glasnik mira pripisuje mu riječi i glazbu te navodi dozvolu Nadbiskupskoga duhovnog stola u Zagrebu od 13. rujna 1933., br. 6041.",
+      "poveznica": "https://medjugorje.s16.novenaweb.info/files/file/glasnik-mira/glasnik-4-2015s.pdf#page=30",
+      "oznakaPoveznice": "„Majci Božjoj od Kamenitih vrata (O mila Majko nebeska)”, Glasnik mira, god. X, br. 4, travanj 2015., str. 59"
     }
   ],
   "kitice": [
@@ -55,7 +55,7 @@
     }
   ],
   "napomene": [
-    "Prepisan je gornji, pjevački glas stavka iz Pjevajte Gospodu (2010.). To je zasad jedini dostupni notni zapis.",
+    "Prepisan je gornji, pjevački glas stavka iz pjesmarice Pjevajte Gospodu pjesmu novu (2010.).",
     "Drugi dio kitice (3. i 4. stih) ponavlja se s istim riječima, kao u izvoru i Malom misalu (|: :|).",
     "Kitice su prema Malom misalu. Pjevajte Gospodu ima isti tekst, ali 2. i 3. kiticu obrnutim redom.",
     "Oznaka tempa u izvoru: „Pobožno”. Snimka je izrađena u tempu od 88 četvrtinki u minuti, a za vježbu se može usporiti."

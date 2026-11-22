@@ -13,7 +13,7 @@
     "broj": 1,
     "skenovi": [
       {
-        "oznaka": "str. 191",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 191",
         "poveznica": "https://archive.org/details/KantualA4/page/n215/mode/1up"
       }
     ]
@@ -34,8 +34,8 @@
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 370, str. 313 („Cithara octochorda, Harm: I. Špralja”). Napjev je isti, nota po nota, ali u D-duru (ovdje F-dur prema Kantualu) i u mjeri 4/2. Drugi dio se ponavlja, kao u Kantualu.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=313",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 313"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n312/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 313"
     }
   ],
   "kitice": [
@@ -103,4 +103,3 @@
     "Oznaka tempa u izvorniku: „Moderato”. Snimka je izrađena u tempu od 60 polovinki u minuti, a za vježbu se može usporiti."
   ]
 }
-

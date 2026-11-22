@@ -11,12 +11,12 @@
     "stranice": "1–2",
     "skenovi": [
       {
-        "oznaka": "notni list (PDF)",
+        "oznaka": "„O kakva to svetlost”, međimurski napjev u obradi Miroslava Martinjaka za mješoviti zbor, str. 1–2",
         "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2016/02/O-kakva-to-svetlost-Me%C4%91imurje-M.-Martinjak.pdf"
       },
       {
-        "oznaka": "starije čitanje: Sveta Cecilija 1931., str. 203",
-        "poveznica": "https://archive.org/download/sveta_cecilija_br_1922_1939/sveta_cecilija_br_6_1931_text.pdf#page=17"
+        "oznaka": "Bela Tumbas, „Božićne popijevke kod Bunjevaca”, Sveta Cecilija (1931.), br. 6, str. 203 (starije čitanje)",
+        "poveznica": "https://archive.org/details/sveta_cecilija_br_1922_1939/sveta_cecilija_br_6_1931/page/n16/mode/1up"
       }
     ]
   },
@@ -28,8 +28,8 @@
     {
       "uloga": "Riječi",
       "podatak": "Tri kitice pod notama Martinjakove obrade; iste su u Malom misalu (2020.), B 19. Starija potvrda pjesme: B. Tumbas, Sveta Cecilija 25 (1931.), sv. 6, str. 203, navodi „onu kajkavsku popijevku »Kakva je to svetlost s kum Betlem gori?«” koju je priopćio kanonik Milan Kučenjak u članku „Božić u sretno staro doba” (Sveta Cecilija 1916., str. 182), i donosi njezin svršetak: „Jezušek pak srce najrajši ima, / koi' mu ga daruje, najviše mu da; / sim' anda šetujte, mu srce aldujte, / to malomu, malomu Jezušu bu.”",
-      "poveznica": "https://archive.org/download/sveta_cecilija_br_1922_1939/sveta_cecilija_br_6_1931_text.pdf#page=17",
-      "oznakaPoveznice": "Sveta Cecilija 1931., str. 203"
+      "poveznica": "https://archive.org/details/sveta_cecilija_br_1922_1939/sveta_cecilija_br_6_1931/page/n16/mode/1up",
+      "oznakaPoveznice": "Bela Tumbas, „Božićne popijevke kod Bunjevaca”, Sveta Cecilija (1931.), br. 6, str. 203"
     },
     {
       "uloga": "Usporedni notni zapis",
@@ -69,7 +69,7 @@
     "Napjev je prepisan iz Martinjakove obrade (G-dur, 3/4), u zapisanoj visini prvoga crtovlja. Zadnji dio („v radosti, v radosti …”) u izvoru ima znak ponavljanja s prvim i drugim završetkom; ovdje je ispisan dvaput.",
     "Godina 2016. je godina objave notnog lista na mrežnim stranicama crkvena-glazba.hr; godina nastanka obrade nije navedena.",
     "Inačica i starije čitanje: Kučenjakov zapis (1916.), prema Tumbasu (1931.), počinje „Kakva je to svetlost s kum Betlem gori?” i ima zadnju kiticu „Jezušek pak srce najrajši ima, / koi' mu ga daruje, najviše mu da; / sim' anda šetujte, mu srce aldujte, / to malomu, malomu Jezušu bu.” U toj se pjesmi pastiri pozivaju da donesu darove (maslac, med, sir, mlijeko …); te kitice ovdje nisu pronađene u cijelosti.",
-    "notni zapis je suvremena obrada pučkog napjeva; stariji notni zapis nije pronađen.",
+    "Notni zapis je suvremena obrada pučkog napjeva; stariji Notni zapis nije pronađen.",
     "„s kom”, „v visini”, „v nizini” i „v radosti” pjevaju se s predlogom spojenim uz idući slog.",
     "Snimka je izrađena u tempu od 100 četvrtinki u minuti; izvor nema oznake tempa."
   ]

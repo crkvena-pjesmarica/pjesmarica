@@ -12,11 +12,11 @@
     "broj": "VII",
     "skenovi": [
       {
-        "oznaka": "str. 50",
+        "oznaka": "Marijan Jaić, Napivi bogoljubnih cerkvenih pisamah (1850.), str. 50",
         "poveznica": "https://archive.org/details/napivi_bogoljubnih_cerkvenih_pisamah_1850-marian_jaic/page/n68/mode/1up"
       },
       {
-        "oznaka": "kitice: Vinac 1852., str. 76–77",
+        "oznaka": "Marijan Jaić, Vinac bogoljubnih pisamah (Budim, 1852.), str. 76–77 (tekst kitica)",
         "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n101/mode/1up"
       }
     ]
@@ -30,7 +30,7 @@
       "uloga": "Kitice",
       "podatak": "Vinac bogoljubnih pisamah (1852.), str. 76–77, Pisma korizmena VII, ima osam kitica.",
       "poveznica": "https://archive.org/details/vinac_bogoljubnih_pisamah_kojenose_nediljom_i_prigodom_razlicitih_svetkovinah_pod_s_missom_1852/page/n102/mode/1up",
-      "oznakaPoveznice": "Vinac 1852., str. 77"
+      "oznakaPoveznice": "Marijan Jaić, Vinac bogoljubnih pisamah (Budim, 1852.), str. 77"
     }
   ],
   "kitice": [

@@ -5,7 +5,7 @@ window.PJESMA = {
  "teme": [
   "marijanske"
  ],
- "izvorKratko": "Crkvena pjesmarica Vilka Novaka (I. dio; sken Ureda za crkvenu glazbu Varaždinske biskupije), Zagreb 1909., str. 68–69, br. 74",
+ "izvorKratko": "Crkvena pjesmarica za srednje škole, Zagreb 1907., str. 68–69, br. 74",
  "pocetak": [0,11.259],
  "tempo": 88,
  "mjera": "4/4",

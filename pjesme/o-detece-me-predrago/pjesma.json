@@ -11,11 +11,11 @@
     "stranice": "127–128",
     "skenovi": [
       {
-        "oznaka": "str. 127, napjev i kitice 1–4",
+        "oznaka": "Cithara octochorda (Zagreb, 1757.), str. 127 (napjev i kitice 1–4)",
         "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n135/mode/1up"
       },
       {
-        "oznaka": "str. 128, kitice 5–6",
+        "oznaka": "Cithara octochorda (Zagreb, 1757.), str. 128 (kitice 5–6)",
         "poveznica": "https://archive.org/details/cithara-octochorda-seu-cantis-sacri-latino-croatici-1757-nsk/page/n136/mode/1up"
       }
     ]
@@ -23,15 +23,15 @@
   "osobe": [
     {
       "uloga": "Napjev i tekst",
-      "podatak": "Kajkavska božićna uspavanka. Ivan Zvonar navodi prva tri izdanja Cithare, a za prvo izdanje (Beč, 1701.) daje str. 155–156.",
-      "poveznica": "https://kaj-spravisce.hr/wp-content/uploads/2023/12/Kaj-3-4-2023-puni-opseg.pdf",
-      "oznakaPoveznice": "I. Zvonar, Kaj, 2023., rasprava o pjesmi"
+      "podatak": "Ivan Zvonar uspoređuje kajkavsku božićnu uspavanku u rukopisnoj pjesmarici Pavla Matiča sa zapisima u svim trima izdanjima Cithare octochorde. Navodi prvo izdanje (Beč, 1701., str. 155–156) i treće (Zagreb, 1757., str. 127–128).",
+      "poveznica": "https://hrcak.srce.hr/file/455491#page=16",
+      "oznakaPoveznice": "Ivan Zvonar, „Još jedna latinsko-kajkavska rukopisna pjesmarica s kraja 18. stoljeća (Pjesmarica Pavla Matiča)”, Kaj 56, br. 3–4 (2023.), str. 36"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Tihomir Prša obradio je napjev prema Cithari iz 1701. U njegovu gornjem glasu napjev počinje f–f–b–b, za čistu kvartu više od zapisa iz 1757. Od Prše su preuzeti četveročetvrtinska mjera, trajanja i zapisana stanka.",
       "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2019/02/O-Detece-me-predrago-Full-Score.pdf",
-      "oznakaPoveznice": "Pršina obrada"
+      "oznakaPoveznice": "„O, Detece mê predrago”, napjev iz Cithare octochorde (1701.), obrada Tihomira Prše"
     }
   ],
   "kitice": [

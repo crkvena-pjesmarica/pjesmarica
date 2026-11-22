@@ -175,7 +175,7 @@
     "broj": "483",
     "skenovi": [
       {
-        "oznaka": "str. 410, br. 483",
+        "oznaka": "Pjevajte Gospodu pjesmu novu, Zagreb, 2013., br. 483–484, str. 410, „Stala plačuć tužna Mati”, gregorijanski napjev i napjev iz Cithare octochorde",
         "poveznica": "https://crkvena-glazba.hr/wp-content/uploads/2021/02/Pjevajte_Gospodu_pjesmu_novu-kantual1.pdf#page=410"
       }
     ]
@@ -187,21 +187,19 @@
     },
     {
       "uloga": "Starija notna potvrda",
-      "podatak": "Liber usualis (1961.), str. 1424, Stabat Mater, ad libitum. Početni niz i sva tri stiha odgovaraju melodiji hrvatskog br. 483.",
+      "podatak": "Liber usualis (1961.), str. 1424, donosi „Stabat Mater dolorosa” kao himan u VI. načinu za blagdan Sedam žalosti Blažene Djevice Marije. Napjev svih triju stihova odgovara hrvatskom zapisu u pjesmarici Pjevajte Gospodu pjesmu novu, br. 483.",
       "poveznica": "https://gregobase.selapa.net/chant.php?id=2163",
-      "oznakaPoveznice": "Liber usualis, str. 1424"
+      "oznakaPoveznice": "Stabat Mater dolorosa, jednostavni napjev (Liber usualis, 1961., str. 1424)"
     },
     {
       "uloga": "Križni put",
-      "podatak": "Riječka nadbiskupija među pjesmama za Križni put navodi upravo brojeve 483 i 485 iz pjesmarice Pjevajte Gospodu pjesmu novu.",
-      "poveznica": "https://zvona-ri.org/storage/app/media/2023/zvona-2023-02.pdf#page=19",
-      "oznakaPoveznice": "Zvona, ožujak 2023., str. 19"
+      "podatak": "Andrejka Srdoč Geraci u članku „Izbor pjesama u korizmi” (Zvona, br. 2/559, ožujak 2023., str. 19) za križni put navodi gregorijanski napjev br. 483 i pučki napjev br. 485 iz pjesmarice Pjevajte Gospodu pjesmu novu."
     },
     {
       "uloga": "Tekst svih dvadeset kitica",
       "podatak": "Hrvatski crkveni kantual, Zagreb 1934., str. 272–275. Ovdje se hrvatske kitice iz Kantuala pjevaju na isti napjev u svakoj kitici.",
       "poveznica": "https://archive.org/details/KantualA4/page/n296/mode/1up",
-      "oznakaPoveznice": "Kantual, str. 272–275"
+      "oznakaPoveznice": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 272–275"
     }
   ],
   "napomene": [

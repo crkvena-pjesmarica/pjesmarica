@@ -5,14 +5,14 @@
     "marijanske"
   ],
   "izvor": {
-    "naziv": "Crkvena pjesmarica za ženska srednja učilišta",
+    "naziv": "Crkvena pjesmarica za srednje škole",
     "mjesto": "Zagreb",
-    "godina": 1909,
+    "godina": 1907,
     "stranice": "64",
     "broj": "70",
     "skenovi": [
       {
-        "oznaka": "Note i sve kitice, str. 64",
+        "oznaka": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 70, str. 64, „O pruži mile ruke”",
         "poveznica": "https://glazba.biskupija-varazdinska.hr/UserDocsImages/file/Pjesmarica_Vilka_Novaka.pdf#page=62"
       }
     ]
@@ -20,14 +20,14 @@
   "osobe": [
     {
       "uloga": "Drugi Novakov zapis",
-      "podatak": "U troglasnom izdanju istoga priređivača, br. 50, zasebno je ispisana vokalna partitura iznad orguljske pratnje. Prvi pjevački glas potvrđuje obris melodije. To izdanje završava riječima „o Marijo čuj!”, a izdanje iz 1909. riječima „ti pomozi nam!”.",
+      "podatak": "U troglasnom izdanju istoga priređivača, br. 50, zasebno je ispisana vokalna partitura iznad orguljske pratnje. Prvi pjevački glas potvrđuje obris melodije. To izdanje završava riječima „o Marijo čuj!”, a izdanje za mješoviti đački zbor riječima „ti pomozi nam!”.",
       "poveznica": "https://archive.org/details/crkvena_pjesmarica_za_zenska_srednja_ucilista-vilko_novak/page/n66/mode/1up",
-      "oznakaPoveznice": "Troglasno izdanje s orguljama, str. 65"
+      "oznakaPoveznice": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, troglasno s orguljama (Zagreb, bez godine), str. 65"
     }
   ],
   "kitice": [
     {
-      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 70, str. 64.",
+      "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 70, str. 64.",
       "tekst": [
         "O pruži mile ruke,",
         "kad žića tone brod,",
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 70, str. 64.",
+      "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 70, str. 64.",
       "tekst": [
         "Kad srce cvili, plače,",
         "A ne zna pomoć nać,",
@@ -57,7 +57,7 @@
       ]
     },
     {
-      "izvor": "Vilko Novak, Crkvena pjesmarica za ženska srednja učilišta, Zagreb, 1909., br. 70, str. 64.",
+      "izvor": "Vilko Novak, Crkvena pjesmarica za srednje škole, Zagreb, 1907., br. 70, str. 64.",
       "tekst": [
         "Od Boga milost prosi,",
         "Da mir nam dade svoj,",

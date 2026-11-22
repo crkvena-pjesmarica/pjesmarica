@@ -12,15 +12,15 @@
     "broj": "11",
     "skenovi": [
       {
-        "oznaka": "str. 487",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 487",
         "poveznica": "https://archive.org/details/KantualA4/page/n511/mode/1up"
       },
       {
-        "oznaka": "str. 488",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 488",
         "poveznica": "https://archive.org/details/KantualA4/page/n512/mode/1up"
       },
       {
-        "oznaka": "str. 489",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 489",
         "poveznica": "https://archive.org/details/KantualA4/page/n513/mode/1up"
       }
     ]
@@ -34,13 +34,13 @@
       "uloga": "Kitice",
       "podatak": "Anđeosko cvijeće (1938.), br. 195, ima istih pet kitica s nekoliko manjih razlika (vidi napomene).",
       "poveznica": "https://archive.org/details/AneoskoCvijeceCrkvenaPjesmarica1938FranjoPerse/page/n85/mode/1up",
-      "oznakaPoveznice": "Anđeosko cvijeće, str. 156–157"
+      "oznakaPoveznice": "Franjo Perše, Anđeosko cvijeće (Zagreb, 1938.), str. 156–157"
     },
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 780, str. 692 („Marijo, pogledaj nas”, iz zbirke Đ. Vejkovića, harm. F. Dugan, „Suzdržano”), cijeli ton niže (C-dur), s oznakom mjere 3+2/4. Slijed tonova i ritam jednaki su u svim taktovima.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=692",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 692"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n691/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 692"
     }
   ],
   "kitice": [

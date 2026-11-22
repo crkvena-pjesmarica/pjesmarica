@@ -6,32 +6,20 @@
   ],
   "izvor": {
     "naziv": "Pavlinski zbornik",
-    "mjesto": "rukopis, NSK, Zagreb",
+    "mjesto": "rukopis, Nacionalna i sveučilišna knjižnica u Zagrebu, R 3629,",
     "godina": 1644,
     "stranice": "fol. 146r–147v",
     "skenovi": [
       {
-        "oznaka": "fol. 146r",
+        "oznaka": "Hodte k mene, veli Kristus (Pavlinski zbornik, 1644., NSK R 3629, fol. 146r–147v)",
         "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=351"
       },
       {
-        "oznaka": "fol. 146v",
-        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=352"
-      },
-      {
-        "oznaka": "fol. 147r",
-        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=353"
-      },
-      {
-        "oznaka": "fol. 147v",
-        "poveznica": "https://commons.wikimedia.org/wiki/File:Pavlinska_pjesmarica_(Pavlinski_obredni_priru%C4%8Dnik)_(1644.).pdf?page=354"
-      },
-      {
-        "oznaka": "Barle, Sv. Cecilija 1917., str. 123, početak napjeva",
+        "oznaka": "Janko Barle, „Pavlinska pjesmarica iz god. 1644.”, Sveta Cecilija (1917.), str. 123. Početak napjeva br. 45",
         "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5070524"
       },
       {
-        "oznaka": "Barle, Sv. Cecilija 1917., str. 124, nastavak napjeva",
+        "oznaka": "Janko Barle, „Pavlinska pjesmarica iz god. 1644.”, Sveta Cecilija (1917.), str. 124. Završetak napjeva br. 45 i bilješka o kiticama",
         "poveznica": "https://digitalna.nsk.hr/admin/api.php?storage=iiif.i&pi=5070527"
       }
     ]
@@ -41,7 +29,7 @@
       "uloga": "Napjev",
       "podatak": "Anonimni jednoglasni napjev u rukopisu. Janko Barle donosi ga pod br. 45, na str. 31 izdanja Pavlinska pjesmarica iz godine 1644. (Zagreb, 1917.).",
       "poveznica": "https://www.dlib.si/details/URN:NBN:SI:DOC-UECCMSVG",
-      "oznakaPoveznice": "Barle, 1917."
+      "oznakaPoveznice": "Janko Barle, Pavlinska pjesmarica iz godine 1644. (Zagreb, 1917.), Digitalna knjižnica Slovenije"
     }
   ],
   "kitice": [

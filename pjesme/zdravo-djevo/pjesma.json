@@ -12,11 +12,11 @@
     "broj": 16,
     "skenovi": [
       {
-        "oznaka": "str. 495",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 495",
         "poveznica": "https://archive.org/details/KantualA4/page/n519/mode/1up"
       },
       {
-        "oznaka": "str. 496",
+        "oznaka": "Hrvatski crkveni kantual (Zagreb, 1934.), str. 496",
         "poveznica": "https://archive.org/details/KantualA4/page/n520/mode/1up"
       }
     ]
@@ -25,7 +25,8 @@
     {
       "uloga": "Riječi",
       "podatak": "Petar Perica, 1904.",
-      "poveznica": "https://www.franjevci-split.hr/pitanje-autorstva-pjesama-do-nebesa-i-zdravo-djevo/"
+      "poveznica": "https://www.franjevci-split.hr/pitanje-autorstva-pjesama-do-nebesa-i-zdravo-djevo/",
+      "oznakaPoveznice": "Fra Stipica Grgat, „Pitanje autorstva pjesama Do nebesa i Zdravo, Djevo”, Franjevačka provincija Presvetog Otkupitelja, 20. studenoga 2025."
     },
     {
       "uloga": "Napjev",

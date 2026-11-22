@@ -5,7 +5,7 @@ window.PJESMA = {
  "teme": [
   "Uzašašće"
  ],
- "izvorKratko": "Pavlinski zbornik, rukopis, NSK, Zagreb 1644., str. fol. 129v–131r",
+ "izvorKratko": "Pavlinski zbornik, rukopis, Nacionalna i sveučilišna knjižnica u Zagrebu, R 3629, 1644., fol. 129v–131r",
  "pocetak": [0,10.168],
  "tempo": 110,
  "mjera": "4/4",

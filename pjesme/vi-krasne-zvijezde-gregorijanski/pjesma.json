@@ -5,36 +5,31 @@
     "svetačke"
   ],
   "izvor": {
-    "naziv": "Antiphonale sacrosanctae Romanae Ecclesiae (Antiphonale Romanum)",
-    "mjesto": "Rim",
+    "naziv": "Antiphonale sacrosanctae Romanae Ecclesiae pro diurnis horis",
+    "mjesto": "Rim, Typis Polyglottis Vaticanis,",
     "godina": 1912,
     "stranice": "654–655",
     "skenovi": [
       {
-        "oznaka": "str. 654 – gregorijanski napjev",
-        "poveznica": "https://s9.imslp.org/files/imglnks/usimg/7/72/IMSLP52088-PMLP29411-A4_Proprium_Sanctorum.pdf#page=170"
-      },
-      {
-        "oznaka": "str. 655 – latinske kitice",
-        "poveznica": "https://s9.imslp.org/files/imglnks/usimg/7/72/IMSLP52088-PMLP29411-A4_Proprium_Sanctorum.pdf#page=171"
+        "oznaka": "Lux o decora patriae (Antiphonale Romanum, Rim, 1912., Proprium sanctorum, str. 654–655)",
+        "poveznica": "https://imslp.org/wiki/Special:ReverseLookup/52088"
       }
     ]
   },
   "osobe": [
     {
       "uloga": "Napjev",
-      "podatak": "„Lux o decora patriae”, himan za Hvale svetih Ćirila i Metoda, tada 7. srpnja. Sedmi gregorijanski modus.",
-      "poveznica": "https://s9.imslp.org/files/imglnks/usimg/7/72/IMSLP52088-PMLP29411-A4_Proprium_Sanctorum.pdf#page=170"
+      "podatak": "„Lux o decora patriae”, himan za Hvale svetih Ćirila i Metoda, tada 7. srpnja. Sedmi gregorijanski modus."
     },
     {
       "uloga": "Hrvatski prepjev",
       "podatak": "Milan Pavelić, Crkveni himni, Zagreb 1945., str. 198–199. Svih sedam kitica slijedi to izdanje, uključujući „I pastirsku vam dade vlast” i „U stranama, gdje vlado mrak”.",
-      "poveznica": "https://archive.org/download/crkveni_himni-milan_pavelic/crkveni_himni-milan_pavelic.pdf#page=119"
+      "poveznica": "https://archive.org/details/crkveni_himni-milan_pavelic/page/n118/mode/1up",
+      "oznakaPoveznice": "Milan Pavelić, Crkveni himni, 2. izdanje (Zagreb, 1945.), str. 198–199"
     },
     {
       "uloga": "Usporedni notni zapis",
-      "podatak": "Javor Genov, notni primjer 9 na str. 51. Melodija i neume provjerene su i u vatikanskom antifonaru iz 1912.",
-      "poveznica": "https://artstudies.bg/books/Yavor_Genov_Latin.pdf#page=51"
+      "podatak": "Javor Genov, notni primjer 9 na str. 51. Melodija i neume provjerene su i u vatikanskom antifonaru iz 1912."
     }
   ],
   "kitice": [

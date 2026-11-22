@@ -12,7 +12,7 @@
     "broj": 9,
     "skenovi": [
       {
-        "oznaka": "str. 145",
+        "oznaka": "Stjepan Hadrović, Hosanna. Crkvena pjesmarica (Zagreb, 1911.), str. 145",
         "poveznica": "https://archive.org/details/crkvena_pjesmarica_hosanna-stjepan_hadrovic/page/n76/mode/1up"
       }
     ]
@@ -29,8 +29,8 @@
     {
       "uloga": "Usporedni notni zapis",
       "podatak": "Pjevajte Gospodu pjesmu novu (2010.), br. 829, str. 726 ima drugi napjev („F. Pintarić”, C-dur, 6/8) na iste kitice s pripjevom. Taj je napjev na zasebnoj stranici „Djetešce nam se rodilo (napjev F. Pintarić)”.",
-      "poveznica": "https://archive.org/download/pjevajte_gospodu_pjesmu_novu_2010/pjevajte_gospodu_pjesmu_novu_2010.pdf#page=726",
-      "oznakaPoveznice": "Pjevajte Gospodu, str. 726"
+      "poveznica": "https://archive.org/details/pjevajte_gospodu_pjesmu_novu_2010/page/n725/mode/1up",
+      "oznakaPoveznice": "Pjevajte Gospodu pjesmu novu. Hrvatska liturgijska pjesmarica (Zagreb, 2010.), str. 726"
     }
   ],
   "kitice": [
@@ -114,4 +114,3 @@
     "Tempo u izvoru nije naveden; snimka je izrađena u tempu od 104 četvrtinke u minuti, a za vježbu se može usporiti."
   ]
 }
-
