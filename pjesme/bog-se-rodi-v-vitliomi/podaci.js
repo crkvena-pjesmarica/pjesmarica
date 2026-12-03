@@ -55,8 +55,8 @@ window.PJESMA = {
     "Bog se rodi v Vitliomi",
     "djavlju silu tagda slomi."
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Bog se ro-di v~Vit-li-o-mi\nc c c c2 _d c _B c2 z |]\nw: dja-vlju si-lu tag-da slo-mi.\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Bog se ro-di v~Vit-li-o-mi\nc c c c2 _d c _B c2 z |]\nw: dja-vlju si-lu tag-da slo-mi.\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Bog se ro-di v~Vit-li-o-mi\nc c c c2 _d c _B c2 z |]\nw: dja-vlju si-lu tag-da slo-mi.\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Bog se ro-di v~Vit-li-o-mi\nc c c c2 _d c _B c2 z |]\nw: dja-vlju si-lu tag-da slo-mi.\n",
    "zvuk": 0,
    "stihovi": [
     "Bog se rodi v Vitliomi",
@@ -69,8 +69,8 @@ window.PJESMA = {
     "Gradu ime tako biše",
     "kako božji prorok piše."
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Gra-du i-me ta-ko bi-še\nc c c c2 _d c _B c2 z |]\nw: ka-ko bo-žji pro-rok pi-še.\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Gra-du i-me ta-ko bi-še\nc c c c2 _d c _B c2 z |]\nw: ka-ko bo-žji pro-rok pi-še.\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Gra-du i-me ta-ko bi-še\nc c c c2 _d c _B c2 z |]\nw: ka-ko bo-žji pro-rok pi-še.\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Gra-du i-me ta-ko bi-še\nc c c c2 _d c _B c2 z |]\nw: ka-ko bo-žji pro-rok pi-še.\n",
    "zvuk": 0,
    "stihovi": [
     "Gradu ime tako biše",
@@ -83,8 +83,8 @@ window.PJESMA = {
     "Tu pastiri blizu stahu",
     "pri ovčicah i ne spahu."
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Tu pa-sti-ri bli-zu sta-hu\nc c c c2 _d c _B c2 z |]\nw: pri ov-či-cah i ne spa-hu.\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Tu pa-sti-ri bli-zu sta-hu\nc c c c2 _d c _B c2 z |]\nw: pri ov-či-cah i ne spa-hu.\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Tu pa-sti-ri bli-zu sta-hu\nc c c c2 _d c _B c2 z |]\nw: pri ov-či-cah i ne spa-hu.\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Tu pa-sti-ri bli-zu sta-hu\nc c c c2 _d c _B c2 z |]\nw: pri ov-či-cah i ne spa-hu.\n",
    "zvuk": 0,
    "stihovi": [
     "Tu pastiri blizu stahu",
@@ -97,8 +97,8 @@ window.PJESMA = {
     "Svitlost božja na njih pride",
     "pred kov noćna tma otide."
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Svi-tlost bo-žja na njih pri-de\nc c c c2 _d c _B c2 z |]\nw: pred kov noć-na tma o-ti-de.\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Svi-tlost bo-žja na njih pri-de\nc c c c2 _d c _B c2 z |]\nw: pred kov noć-na tma o-ti-de.\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Svi-tlost bo-žja na njih pri-de\nc c c c2 _d c _B c2 z |]\nw: pred kov noć-na tma o-ti-de.\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Svi-tlost bo-žja na njih pri-de\nc c c c2 _d c _B c2 z |]\nw: pred kov noć-na tma o-ti-de.\n",
    "zvuk": 0,
    "stihovi": [
     "Svitlost božja na njih pride",
@@ -111,8 +111,8 @@ window.PJESMA = {
     "Pastiri se čudovahu,",
     "glasom k Bogu vsi vapjahu."
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Pa-sti-ri se ču-do-va-hu,\nc c c c2 _d c _B c2 z |]\nw: gla-som k~Bo-gu vsi va-pja-hu.\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Pa-sti-ri se ču-do-va-hu,\nc c c c2 _d c _B c2 z |]\nw: gla-som k~Bo-gu vsi va-pja-hu.\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Pa-sti-ri se ču-do-va-hu,\nc c c c2 _d c _B c2 z |]\nw: gla-som k~Bo-gu vsi va-pja-hu.\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Pa-sti-ri se ču-do-va-hu,\nc c c c2 _d c _B c2 z |]\nw: gla-som k~Bo-gu vsi va-pja-hu.\n",
    "zvuk": 0,
    "stihovi": [
     "Pastiri se čudovahu,",
@@ -125,8 +125,8 @@ window.PJESMA = {
     "Mnoštvo an'jel tu vijahu,",
     "slavu božju ki pojahu."
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Mno-štvo an'-jel tu vi-ja-hu,\nc c c c2 _d c _B c2 z |]\nw: sla-vu bo-žju ki po-ja-hu.\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Mno-štvo an'-jel tu vi-ja-hu,\nc c c c2 _d c _B c2 z |]\nw: sla-vu bo-žju ki po-ja-hu.\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Mno-štvo an'-jel tu vi-ja-hu,\nc c c c2 _d c _B c2 z |]\nw: sla-vu bo-žju ki po-ja-hu.\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Mno-štvo an'-jel tu vi-ja-hu,\nc c c c2 _d c _B c2 z |]\nw: sla-vu bo-žju ki po-ja-hu.\n",
    "zvuk": 0,
    "stihovi": [
     "Mnoštvo an'jel tu vijahu,",
@@ -139,8 +139,8 @@ window.PJESMA = {
     "Jedan an'jel do njih teče",
     "i prišad im tako reče:"
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Je-dan an'-jel do njih te-če\nc c c c2 _d c _B c2 z |]\nw: i pri-šad im ta-ko re-če:\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Je-dan an'-jel do njih te-če\nc c c c2 _d c _B c2 z |]\nw: i pri-šad im ta-ko re-če:\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Je-dan an'-jel do njih te-če\nc c c c2 _d c _B c2 z |]\nw: i pri-šad im ta-ko re-če:\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Je-dan an'-jel do njih te-če\nc c c c2 _d c _B c2 z |]\nw: i pri-šad im ta-ko re-če:\n",
    "zvuk": 0,
    "stihovi": [
     "Jedan an'jel do njih teče",
@@ -153,8 +153,8 @@ window.PJESMA = {
     "\"Ja vam danas radost pravlju",
     "i na put vas ja nastavlju."
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: \"Ja vam da-nas ra-dost pra-vlju\nc c c c2 _d c _B c2 z |]\nw: i na put vas ja na-sta-vlju.\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: \"Ja vam da-nas ra-dost pra-vlju\nc c c c2 _d c _B c2 z |]\nw: i na put vas ja na-sta-vlju.\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: \"Ja vam da-nas ra-dost pra-vlju\nc c c c2 _d c _B c2 z |]\nw: i na put vas ja na-sta-vlju.\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: \"Ja vam da-nas ra-dost pra-vlju\nc c c c2 _d c _B c2 z |]\nw: i na put vas ja na-sta-vlju.\n",
    "zvuk": 0,
    "stihovi": [
     "\"Ja vam danas radost pravlju",
@@ -167,8 +167,8 @@ window.PJESMA = {
     "Spasitelj se rodi danas",
     "ki je prišal z neba za nas."
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Spa-si-telj se ro-di da-nas\nc c c c2 _d c _B c2 z |]\nw: ki je pri-šal z~ne-ba za nas.\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Spa-si-telj se ro-di da-nas\nc c c c2 _d c _B c2 z |]\nw: ki je pri-šal z~ne-ba za nas.\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Spa-si-telj se ro-di da-nas\nc c c c2 _d c _B c2 z |]\nw: ki je pri-šal z~ne-ba za nas.\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Spa-si-telj se ro-di da-nas\nc c c c2 _d c _B c2 z |]\nw: ki je pri-šal z~ne-ba za nas.\n",
    "zvuk": 0,
    "stihovi": [
     "Spasitelj se rodi danas",
@@ -181,8 +181,8 @@ window.PJESMA = {
     "Ne kasnite dulgo stati,",
     "oćete ga blizu najti."
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Ne ka-sni-te dul-go sta-ti,\nc c c c2 _d c _B c2 z |]\nw: o-će-te ga bli-zu naj-ti.\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Ne ka-sni-te dul-go sta-ti,\nc c c c2 _d c _B c2 z |]\nw: o-će-te ga bli-zu naj-ti.\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Ne ka-sni-te dul-go sta-ti,\nc c c c2 _d c _B c2 z |]\nw: o-će-te ga bli-zu naj-ti.\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Ne ka-sni-te dul-go sta-ti,\nc c c c2 _d c _B c2 z |]\nw: o-će-te ga bli-zu naj-ti.\n",
    "zvuk": 0,
    "stihovi": [
     "Ne kasnite dulgo stati,",
@@ -195,8 +195,8 @@ window.PJESMA = {
     "Povit leži v Vitliomi,",
     "u jasalceh, v tujem domi.\""
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Po-vit le-ži v~Vit-li-o-mi,\nc c c c2 _d c _B c2 z |]\nw: u ja-sal-ceh, v~tu-jem do-mi.\"\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Po-vit le-ži v~Vit-li-o-mi,\nc c c c2 _d c _B c2 z |]\nw: u ja-sal-ceh, v~tu-jem do-mi.\"\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Po-vit le-ži v~Vit-li-o-mi,\nc c c c2 _d c _B c2 z |]\nw: u ja-sal-ceh, v~tu-jem do-mi.\"\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Po-vit le-ži v~Vit-li-o-mi,\nc c c c2 _d c _B c2 z |]\nw: u ja-sal-ceh, v~tu-jem do-mi.\"\n",
    "zvuk": 0,
    "stihovi": [
     "Povit leži v Vitliomi,",
@@ -209,8 +209,8 @@ window.PJESMA = {
     "Kad pastiri to slišaše",
     "Duhom svetim se važgaše"
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Kad pa-sti-ri to sli-ša-še\nc c c c2 _d c _B c2 z |]\nw: Du-hom sve-tim se važ-ga-še\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Kad pa-sti-ri to sli-ša-še\nc c c c2 _d c _B c2 z |]\nw: Du-hom sve-tim se važ-ga-še\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Kad pa-sti-ri to sli-ša-še\nc c c c2 _d c _B c2 z |]\nw: Du-hom sve-tim se važ-ga-še\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Kad pa-sti-ri to sli-ša-še\nc c c c2 _d c _B c2 z |]\nw: Du-hom sve-tim se važ-ga-še\n",
    "zvuk": 0,
    "stihovi": [
     "Kad pastiri to slišaše",
@@ -223,8 +223,8 @@ window.PJESMA = {
     "ter se na vkup zgovoriše",
     "jednim glasom vsi rekoše:"
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: ter se na vkup zgo-vo-ri-še\nc c c c2 _d c _B c2 z |]\nw: jed-nim gla-som vsi re-ko-še:\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: ter se na vkup zgo-vo-ri-še\nc c c c2 _d c _B c2 z |]\nw: jed-nim gla-som vsi re-ko-še:\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: ter se na vkup zgo-vo-ri-še\nc c c c2 _d c _B c2 z |]\nw: jed-nim gla-som vsi re-ko-še:\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: ter se na vkup zgo-vo-ri-še\nc c c c2 _d c _B c2 z |]\nw: jed-nim gla-som vsi re-ko-še:\n",
    "zvuk": 0,
    "stihovi": [
     "ter se na vkup zgovoriše",
@@ -237,8 +237,8 @@ window.PJESMA = {
     "\"Potacimo k Vitliomu,",
     "potacimo k božju domu;"
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: \"Po-ta-ci-mo k~Vit-li-o-mu,\nc c c c2 _d c _B c2 z |]\nw: po-ta-ci-mo k~bo-žju do-mu;\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: \"Po-ta-ci-mo k~Vit-li-o-mu,\nc c c c2 _d c _B c2 z |]\nw: po-ta-ci-mo k~bo-žju do-mu;\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: \"Po-ta-ci-mo k~Vit-li-o-mu,\nc c c c2 _d c _B c2 z |]\nw: po-ta-ci-mo k~bo-žju do-mu;\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: \"Po-ta-ci-mo k~Vit-li-o-mu,\nc c c c2 _d c _B c2 z |]\nw: po-ta-ci-mo k~bo-žju do-mu;\n",
    "zvuk": 0,
    "stihovi": [
     "\"Potacimo k Vitliomu,",
@@ -251,8 +251,8 @@ window.PJESMA = {
     "pogledajmo božja grada,",
     "pozdravimo Boga mlada!\""
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: po-gle-daj-mo bo-žja gra-da,\nc c c c2 _d c _B c2 z |]\nw: po-zdra-vi-mo Bo-ga mla-da!\"\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: po-gle-daj-mo bo-žja gra-da,\nc c c c2 _d c _B c2 z |]\nw: po-zdra-vi-mo Bo-ga mla-da!\"\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: po-gle-daj-mo bo-žja gra-da,\nc c c c2 _d c _B c2 z |]\nw: po-zdra-vi-mo Bo-ga mla-da!\"\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: po-gle-daj-mo bo-žja gra-da,\nc c c c2 _d c _B c2 z |]\nw: po-zdra-vi-mo Bo-ga mla-da!\"\n",
    "zvuk": 0,
    "stihovi": [
     "pogledajmo božja grada,",
@@ -265,8 +265,8 @@ window.PJESMA = {
     "Oni tamo skoro tekše",
     "i najdoše čudo vekše:"
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: O-ni ta-mo sko-ro tek-še\nc c c c2 _d c _B c2 z |]\nw: i naj-do-še ču-do vek-še:\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: O-ni ta-mo sko-ro tek-še\nc c c c2 _d c _B c2 z |]\nw: i naj-do-še ču-do vek-še:\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: O-ni ta-mo sko-ro tek-še\nc c c c2 _d c _B c2 z |]\nw: i naj-do-še ču-do vek-še:\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: O-ni ta-mo sko-ro tek-še\nc c c c2 _d c _B c2 z |]\nw: i naj-do-še ču-do vek-še:\n",
    "zvuk": 0,
    "stihovi": [
     "Oni tamo skoro tekše",
@@ -279,8 +279,8 @@ window.PJESMA = {
     "Diva sina povijaše",
     "ki vsim svitom obladaše."
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Di-va si-na po-vi-ja-še\nc c c c2 _d c _B c2 z |]\nw: ki vsim svi-tom o-bla-da-še.\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Di-va si-na po-vi-ja-še\nc c c c2 _d c _B c2 z |]\nw: ki vsim svi-tom o-bla-da-še.\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Di-va si-na po-vi-ja-še\nc c c c2 _d c _B c2 z |]\nw: ki vsim svi-tom o-bla-da-še.\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Di-va si-na po-vi-ja-še\nc c c c2 _d c _B c2 z |]\nw: ki vsim svi-tom o-bla-da-še.\n",
    "zvuk": 0,
    "stihovi": [
     "Diva sina povijaše",
@@ -293,8 +293,8 @@ window.PJESMA = {
     "Travicu mu prostiraše,",
     "Bog v jasalceh počivaše."
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Tra-vi-cu mu pro-sti-ra-še,\nc c c c2 _d c _B c2 z |]\nw: Bog v~ja-sal-ceh po-či-va-še.\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Tra-vi-cu mu pro-sti-ra-še,\nc c c c2 _d c _B c2 z |]\nw: Bog v~ja-sal-ceh po-či-va-še.\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Tra-vi-cu mu pro-sti-ra-še,\nc c c c2 _d c _B c2 z |]\nw: Bog v~ja-sal-ceh po-či-va-še.\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Tra-vi-cu mu pro-sti-ra-še,\nc c c c2 _d c _B c2 z |]\nw: Bog v~ja-sal-ceh po-či-va-še.\n",
    "zvuk": 0,
    "stihovi": [
     "Travicu mu prostiraše,",
@@ -307,8 +307,8 @@ window.PJESMA = {
     "Mladenac je slaji meda",
     "ki na pravih slatko gleda."
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Mla-de-nac je sla-ji me-da\nc c c c2 _d c _B c2 z |]\nw: ki na pra-vih slat-ko gle-da.\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Mla-de-nac je sla-ji me-da\nc c c c2 _d c _B c2 z |]\nw: ki na pra-vih slat-ko gle-da.\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Mla-de-nac je sla-ji me-da\nc c c c2 _d c _B c2 z |]\nw: ki na pra-vih slat-ko gle-da.\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Mla-de-nac je sla-ji me-da\nc c c c2 _d c _B c2 z |]\nw: ki na pra-vih slat-ko gle-da.\n",
    "zvuk": 0,
    "stihovi": [
     "Mladenac je slaji meda",
@@ -321,8 +321,8 @@ window.PJESMA = {
     "Volak zimu odgonjaše,",
     "oslak mu se poklanjaše."
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Vo-lak zi-mu od-go-nja-še,\nc c c c2 _d c _B c2 z |]\nw: o-slak mu se po-kla-nja-še.\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Vo-lak zi-mu od-go-nja-še,\nc c c c2 _d c _B c2 z |]\nw: o-slak mu se po-kla-nja-še.\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Vo-lak zi-mu od-go-nja-še,\nc c c c2 _d c _B c2 z |]\nw: o-slak mu se po-kla-nja-še.\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Vo-lak zi-mu od-go-nja-še,\nc c c c2 _d c _B c2 z |]\nw: o-slak mu se po-kla-nja-še.\n",
    "zvuk": 0,
    "stihovi": [
     "Volak zimu odgonjaše,",
@@ -335,8 +335,8 @@ window.PJESMA = {
     "Skoti Boga znahu tada,",
     "a grišnik ga ne zna sada."
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Sko-ti Bo-ga zna-hu ta-da,\nc c c c2 _d c _B c2 z |]\nw: a gri-šnik ga ne zna sa-da.\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Sko-ti Bo-ga zna-hu ta-da,\nc c c c2 _d c _B c2 z |]\nw: a gri-šnik ga ne zna sa-da.\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Sko-ti Bo-ga zna-hu ta-da,\nc c c c2 _d c _B c2 z |]\nw: a gri-šnik ga ne zna sa-da.\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Sko-ti Bo-ga zna-hu ta-da,\nc c c c2 _d c _B c2 z |]\nw: a gri-šnik ga ne zna sa-da.\n",
    "zvuk": 0,
    "stihovi": [
     "Skoti Boga znahu tada,",
@@ -349,8 +349,8 @@ window.PJESMA = {
     "Pastiri se povratiše,",
     "glasom Boga pohvališe."
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Pa-sti-ri se po-vra-ti-še,\nc c c c2 _d c _B c2 z |]\nw: gla-som Bo-ga po-hva-li-še.\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Pa-sti-ri se po-vra-ti-še,\nc c c c2 _d c _B c2 z |]\nw: gla-som Bo-ga po-hva-li-še.\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Pa-sti-ri se po-vra-ti-še,\nc c c c2 _d c _B c2 z |]\nw: gla-som Bo-ga po-hva-li-še.\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Pa-sti-ri se po-vra-ti-še,\nc c c c2 _d c _B c2 z |]\nw: gla-som Bo-ga po-hva-li-še.\n",
    "zvuk": 0,
    "stihovi": [
     "Pastiri se povratiše,",
@@ -363,8 +363,8 @@ window.PJESMA = {
     "Slavu božju ku vidiše",
     "i druzim ju navistiše."
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Sla-vu bo-žju ku vi-di-še\nc c c c2 _d c _B c2 z |]\nw: i dru-zim ju na-vi-sti-še.\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Sla-vu bo-žju ku vi-di-še\nc c c c2 _d c _B c2 z |]\nw: i dru-zim ju na-vi-sti-še.\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Sla-vu bo-žju ku vi-di-še\nc c c c2 _d c _B c2 z |]\nw: i dru-zim ju na-vi-sti-še.\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Sla-vu bo-žju ku vi-di-še\nc c c c2 _d c _B c2 z |]\nw: i dru-zim ju na-vi-sti-še.\n",
    "zvuk": 0,
    "stihovi": [
     "Slavu božju ku vidiše",
@@ -377,8 +377,8 @@ window.PJESMA = {
     "O Isuse, božji sinu,",
     "slava budi tebi vinu!"
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: O I-su-se, bo-žji si-nu,\nc c c c2 _d c _B c2 z |]\nw: sla-va bu-di te-bi vi-nu!\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: O I-su-se, bo-žji si-nu,\nc c c c2 _d c _B c2 z |]\nw: sla-va bu-di te-bi vi-nu!\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: O I-su-se, bo-žji si-nu,\nc c c c2 _d c _B c2 z |]\nw: sla-va bu-di te-bi vi-nu!\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: O I-su-se, bo-žji si-nu,\nc c c c2 _d c _B c2 z |]\nw: sla-va bu-di te-bi vi-nu!\n",
    "zvuk": 0,
    "stihovi": [
     "O Isuse, božji sinu,",
@@ -391,8 +391,8 @@ window.PJESMA = {
     "Sinu božji, budi hvaljen",
     "va vse viki vikom. Amen."
    ],
-   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Si-nu bo-žji, bu-di hva-ljen\nc c c c2 _d c _B c2 z |]\nw: va vse vi-ki vi-kom. A-men.\n",
-   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\nc c c c2 _d c _B c2 z |\nw: Si-nu bo-žji, bu-di hva-ljen\nc c c c2 _d c _B c2 z |]\nw: va vse vi-ki vi-kom. A-men.\n",
+   "abc": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Si-nu bo-žji, bu-di hva-ljen\nc c c c2 _d c _B c2 z |]\nw: va vse vi-ki vi-kom. A-men.\n",
+   "abcUsko": "X:1\nT:Bog se rodi v Vitliomi\nM:none\nL:1/8\nQ:1/4=69\nK:none\n[I:stretchlast 1] c c c c2 _d c _B c2 z |\nw: Si-nu bo-žji, bu-di hva-ljen\nc c c c2 _d c _B c2 z |]\nw: va vse vi-ki vi-kom. A-men.\n",
    "zvuk": 0,
    "stihovi": [
     "Sinu božji, budi hvaljen",

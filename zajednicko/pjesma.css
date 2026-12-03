@@ -326,6 +326,19 @@ main {
 
 /* ---- Naslovnica ---- */
 
+.vrh {
+  border-bottom: 1px solid var(--rub);
+  font: 500 0.9rem/1.5 system-ui, sans-serif;
+}
+
+.vrh .okvir {
+  padding-block: 0.65rem;
+}
+
+.vrh a {
+  text-underline-offset: 0.18em;
+}
+
 .pretraga {
   margin: 12px 0 16px;
   font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;

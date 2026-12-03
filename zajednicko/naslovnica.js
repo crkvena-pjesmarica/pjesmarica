@@ -196,11 +196,12 @@
       if (naslov && naslov.classList.contains('tema')) naslov.hidden = !vidljiv;
     });
     if (aktivna && aktivna.gumb.closest('li').hidden) zaustavi();
-    var n = pogodci.size;
+    var n = upit ? pogodci.size : POPIS.length;
     var zadnja = n % 10;
-    var oblik = zadnja === 1 && n % 100 !== 11 ? 'pogodak' :
-      (zadnja >= 2 && zadnja <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'pogotka' : 'pogodaka');
-    rezultat.textContent = !upit ? '' : n ? n + ' ' + oblik : 'Nijedna pjesma ne odgovara upitu.';
+    var oblik = zadnja === 1 && n % 100 !== 11 ? 'pjesma' :
+      (zadnja >= 2 && zadnja <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'pjesme' : 'pjesama');
+    rezultat.textContent = n || !upit ? n + ' ' + oblik : 'Nijedna pjesma ne odgovara upitu.';
+    if (upit && n) rezultat.textContent += ' (ukupno ' + POPIS.length + ')';
   }
 
   function zapamti() {
