@@ -42,6 +42,20 @@ window.POPIS_PJESAMA = [
   ]
  },
  {
+  "adresa": "pjesme/bog-se-rodi-v-vitliomi/",
+  "naslov": "Bog se rodi v Vitliomi",
+  "pocetniStih": "Bog se rodi v Vitliomi, djavlju silu tagda slomi.",
+  "teme": [
+   "Božić"
+  ],
+  "izvor": "Pariška pjesmarica, Pariz, Bibliothèque nationale de France, Slave 11, oko 1380., fol. 196r–196v",
+  "zvuk": "pjesme/bog-se-rodi-v-vitliomi/zvuk/bog-se-rodi-v-vitliomi.mp3",
+  "pocetak": [
+   0,
+   4.698
+  ]
+ },
+ {
   "adresa": "pjesme/bog-se-rodi-vu-betleheme-pavlinski/",
   "naslov": "Bog se rodi vu Betleheme (Pavlinski zbornik)",
   "pocetniStih": "Bog se rodi vu Betleheme, vragu silu on polomi",
